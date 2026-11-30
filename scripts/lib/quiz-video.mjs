@@ -26,7 +26,7 @@ const SANS = '"IBM Plex Sans", "STIX Two Text", system-ui, sans-serif', BLACK = 
 const VERDE = '#2fbf71', ROJO = '#ff5a5f';
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 // Opacidad de la escena (FADE es el fundido de salida)
-let FADE = 1, SOMBRA = false;
+let FADE = 1, SOMBRA = false, SIN_RELOJ = false;
 const alfa = (ctx, v) => { ctx.globalAlpha = clamp(v) * FADE; };
 const ease = (x) => 1 - (1 - clamp(x)) ** 3;
 const back = (x) => { x = clamp(x); const c = 1.70158; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2; };
@@ -145,6 +145,7 @@ function pildora(ctx, texto, y, tema, s = 1) {
 }
 // Cuenta atrás: un círculo que se vacía con el número en el centro
 function reloj(ctx, cx, cy, r, restante, total, tema) {
+  if (SIN_RELOJ) return;
   const f = clamp(restante / total), urge = restante <= 2;
   ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill();
   ctx.strokeStyle = 'rgba(255,255,255,0.2)'; ctx.lineWidth = 12; ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.stroke();
@@ -553,8 +554,77 @@ const ESCENAS = {
     ctx.font = font(600, 38); ctx.fillStyle = e.tema.acento; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(e.pie, W / 2, 1320 + dy);
     alfa(ctx, 1);
   },
+  // Repaso del final (modo difícil): las respuestas de todo el video, una por renglón, que entran una por una
+  // e.lista: [{ n, texto }], e.paso: segundos entre una y otra
+  respuestas(ctx, e, lt) {
+    pildora(ctx, '✅ LAS RESPUESTAS', 290, e.tema, back(lt / 0.35));
+    const n = e.lista.length, alto = Math.min(118, 1010 / n), size = Math.min(52, alto * 0.5);
+    e.lista.forEach((it, i) => {
+      const s = back((lt - 0.4 - i * e.paso) / 0.3); if (s <= 0.01) return;
+      const y = 410 + i * alto, h = alto - 16;
+      escala(ctx, s, W / 2, y + h / 2, () => {
+        caja(ctx, 70, y, W - 140, h, h / 2, 'rgba(0,0,0,0.35)', 'rgba(255,255,255,0.18)', 3);
+        ctx.fillStyle = e.tema.acento; ctx.beginPath(); ctx.arc(70 + h / 2, y + h / 2, h / 2 - 6, 0, Math.PI * 2); ctx.fill();
+        ctx.font = font(400, size * 0.9, BLACK); ctx.fillStyle = '#111'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(it.n), 70 + h / 2, y + h / 2 + 3);
+        let k = size; ctx.font = font(700, k); while (ctx.measureText(it.texto).width > W - 260 - h && k > 24) { k -= 2; ctx.font = font(700, k); }
+        ctx.fillStyle = '#fff'; ctx.textAlign = 'left'; ctx.fillText(it.texto, 70 + h + 18, y + h / 2 + 2);
+      });
+    });
+  },
+  // Memoriza las posiciones: la cuadrícula con figuras se ve e.ver segundos, las casillas se voltean (quedan con su número)
+  // y sale la pregunta con tres opciones. e: { cols, figs: [{ celda, forma, color }], ver, piensa, pregunta, opciones, respuesta }
+  memoria(ctx, e, lt) {
+    const oculto = lt >= e.ver, rt = lt - e.ver;
+    pildora(ctx, e.etiqueta, 290, e.tema, back(lt / 0.35));
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    if (!oculto) {
+      escala(ctx, back((lt - 0.1) / 0.3), W / 2, 432, () => { ctx.font = font(400, 66, BLACK); ctx.fillStyle = '#fff'; ctx.fillText('¡MEMORIZA! 👀', W / 2, 432); });
+      caja(ctx, 190, 486, W - 380, 16, 8, 'rgba(255,255,255,0.2)');
+      caja(ctx, 190, 486, Math.max(16, (W - 380) * (1 - clamp(lt / e.ver))), 16, 8, e.tema.acento);
+    } else {
+      alfa(ctx, ease(rt / 0.25));
+      bloque(ctx, fit(ctx, e.pregunta, W - 160, 130, { from: 60, to: 38, peso: 700 }), W / 2, 385, 130);
+      alfa(ctx, 1);
+    }
+    const n = e.cols, lado = 700, gap = n > 3 ? 14 : 20, s = (lado - gap * (n - 1)) / n, x0 = (W - lado) / 2, y0 = 525;
+    for (let k = 0; k < n * n; k++) {
+      const x = x0 + (k % n) * (s + gap), y = y0 + Math.floor(k / n) * (s + gap), cx = x + s / 2, cy = y + s / 2;
+      const fig = e.figs.find((f) => f.celda === k), entra = back((lt - 0.05 - k * 0.025) / 0.3);
+      const giro = oculto ? (rt < 0.16 ? 1 - rt / 0.16 : clamp((rt - 0.16) / 0.16)) : 1, cara = !oculto || rt < 0.16;
+      if (entra <= 0.01 || giro <= 0.01) continue;
+      ctx.save(); ctx.translate(cx, cy); ctx.scale(entra * giro, entra); ctx.translate(-cx, -cy);
+      caja(ctx, x, y, s, s, 22, cara ? '#fdfaf2' : 'rgba(0,0,0,0.38)', cara ? 'rgba(0,0,0,0.12)' : 'rgba(255,255,255,0.3)', 3);
+      if (cara && fig) forma(ctx, fig.forma, fig.color, cx, cy, s * 0.33);
+      if (!cara) { ctx.font = font(400, s * 0.4, BLACK); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(k + 1), cx, cy + 4); }
+      ctx.restore();
+    }
+    if (oculto) {
+      const w = (W - 140 - 48) / 3;
+      e.opciones.forEach((op, i) => {
+        const sx = back((rt - 0.3 - i * 0.08) / 0.3); if (sx <= 0.01) return;
+        const x = 70 + i * (w + 24);
+        escala(ctx, sx, x + w / 2, 1290, () => {
+          caja(ctx, x, 1240, w, 100, 50, 'rgba(255,255,255,0.16)', null);
+          const t = `${'ABC'[i]}) ${op}`; let k = 44; ctx.font = font(700, k); while (ctx.measureText(t).width > w - 30 && k > 24) { k -= 2; ctx.font = font(700, k); }
+          ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(t, x + w / 2, 1292);
+        });
+      });
+      reloj(ctx, W / 2, 1400, 46, e.piensa - lt, e.piensa - e.ver, e.tema);
+    }
+  },
   cierre(ctx, e, lt) { ESCENAS.intro(ctx, { ...e, y0: e.y0 || 560 }, lt); }
 };
+// Figuras de «memoria»: círculo, cuadrado, triángulo, estrella, corazón y rombo, de color con contorno oscuro
+function forma(ctx, tipo, color, cx, cy, r) {
+  ctx.beginPath();
+  if (tipo === 'circulo') ctx.arc(cx, cy, r, 0, Math.PI * 2);
+  else if (tipo === 'cuadrado') ctx.roundRect(cx - r * 0.88, cy - r * 0.88, r * 1.76, r * 1.76, r * 0.18);
+  else if (tipo === 'triangulo') { ctx.moveTo(cx, cy - r * 1.05); ctx.lineTo(cx + r * 1.05, cy + r * 0.8); ctx.lineTo(cx - r * 1.05, cy + r * 0.8); ctx.closePath(); }
+  else if (tipo === 'rombo') { ctx.moveTo(cx, cy - r * 1.1); ctx.lineTo(cx + r * 0.85, cy); ctx.lineTo(cx, cy + r * 1.1); ctx.lineTo(cx - r * 0.85, cy); ctx.closePath(); }
+  else if (tipo === 'estrella') { for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.45 : r * 1.08; ctx.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr); } ctx.closePath(); }
+  else { const k = r * 1.05; ctx.moveTo(cx, cy + k * 0.85); ctx.bezierCurveTo(cx - k * 1.3, cy + k * 0.05, cx - k * 0.75, cy - k * 1.05, cx, cy - k * 0.4); ctx.bezierCurveTo(cx + k * 0.75, cy - k * 1.05, cx + k * 1.3, cy + k * 0.05, cx, cy + k * 0.85); ctx.closePath(); }
+  ctx.fillStyle = color; ctx.fill(); ctx.lineJoin = 'round'; ctx.lineWidth = Math.max(4, r * 0.1); ctx.strokeStyle = '#1d1d2b'; ctx.stroke();
+}
 function sello(ctx, texto, color, rt, y = 1335) {
   const s = back(rt / 0.3);
   escala(ctx, s, W / 2, y, () => {
@@ -605,7 +675,7 @@ export function ajustarDuracion(escenas, { min = DURACION_MIN, max = DURACION_MA
   const antes = total(escenas);
   if (antes < min) { const extra = (min + 0.3 - antes) / contenido.length; for (const e of contenido) e.dur += extra; }
   else if (antes > max) {
-    const piso = (e) => Math.max(e.pisoVoz || 0, e.piensa != null ? e.piensa + 1.4 : 3.5), holgura = contenido.reduce((a, e) => a + Math.max(0, e.dur - piso(e)), 0);
+    const piso = (e) => Math.max(e.pisoVoz || 0, e.piensa != null ? e.piensa + (e.ocultar ? 0.8 : 1.4) : 3.5), holgura = contenido.reduce((a, e) => a + Math.max(0, e.dur - piso(e)), 0);
     const quitar = Math.min(antes - (max - 0.3), holgura);
     for (const e of contenido) e.dur -= (Math.max(0, e.dur - piso(e)) / (holgura || 1)) * quitar;
   }
@@ -662,7 +732,14 @@ export async function renderQuiz({ escenas, out, melodia, estilo = 'pop', semill
     if (e.idx != null) cabecera(ctx, e.tema, e.idx, e.total, lt / e.dur); else marca(ctx, e.tema, 235);
     // Salida: las escenas se desvanecen el último cuarto de segundo
     FADE = e === lista.at(-1) ? 1 : clamp((e.dur - lt) / 0.22);
-    alfa(ctx, 1); ESCENAS[e.tipo](ctx, e, lt);
+    alfa(ctx, 1);
+    // Modo difícil (e.ocultar): la respuesta no se muestra aquí; la escena se queda quieta sin reloj y sale «¿LA TIENES?».
+    // Todas las respuestas van juntas al final (escena «respuestas»)
+    if (e.ocultar && lt >= e.piensa) {
+      SIN_RELOJ = true; ESCENAS[e.tipo](ctx, e, e.piensa - 0.001); SIN_RELOJ = false; alfa(ctx, 1);
+      const yS = { emoji: 1050, visual: 1345, cuadros: 1350, memoria: 1400, vf: 1335 }[e.tipo] ?? (e.geo || e.bandera ? 1360 : 1335);
+      sello(ctx, '¿LA TIENES? 👀', '#7b4bb7', lt - e.piensa, yS);
+    } else ESCENAS[e.tipo](ctx, e, lt);
     if (e.credito) { ctx.globalAlpha = FADE; credito(ctx, e.credito); }
     FADE = 1; ctx.globalAlpha = 1; SOMBRA = false;
   };

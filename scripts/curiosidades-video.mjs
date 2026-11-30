@@ -39,7 +39,7 @@ const HIST = path.join(ROOT, 'data', 'curiosidades-video-historial.json'), HIST_
 const leer = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const azar = (a) => a[Math.floor(Math.random() * a.length)];
 // Una línea que pide comentar (la gente casi no comentaba): se pone justo debajo de la primera línea de la descripción
-const CTA = { banderas: 'Comenta cuántas sacaste 👇', geo: 'Comenta cuántas sacaste 👇', quiz: 'Comenta tu puntaje 👇', gtaquiz: 'Comenta cuántas sacaste 👇', retos: 'Comenta hasta qué nivel llegaste 👇', datos5: 'Comenta cuántas ya sabías 👇', top10: 'Comenta cuántas ya sabías 👇', prefieres: 'Comenta A o B 👇', emojis: 'Comenta cuántas adivinaste 👇', debate: 'Comenta tus 5 respuestas 👇', comosehace: 'Dime qué producto quieres ver 👇' };
+const CTA = { banderas: 'Comenta cuántas sacaste 👇', geo: 'Comenta cuántas sacaste 👇', quiz: 'Comenta tu puntaje 👇', gtaquiz: 'Comenta cuántas sacaste 👇', retos: 'Comenta hasta qué nivel llegaste 👇', memoria: 'Comenta tu puntaje 👇', datos5: 'Comenta cuántas ya sabías 👇', top10: 'Comenta cuántas ya sabías 👇', prefieres: 'Comenta A o B 👇', emojis: 'Comenta cuántas adivinaste 👇', debate: 'Comenta tus 5 respuestas 👇', comosehace: 'Dime qué producto quieres ver 👇' };
 const conCta = (texto, formato) => { const c = CTA[formato]; if (!c || texto.includes(c)) return texto; const i = texto.indexOf('\n'); return i < 0 ? `${texto}\n💬 ${c}` : `${texto.slice(0, i)}\n💬 ${c}${texto.slice(i)}`; };
 const mezclar = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
 const entre = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
@@ -48,9 +48,9 @@ const OCULTAR = '\n\n.\n.\n.\n\n'; // lo que sigue queda debajo de «Ver más»
 // Las banderas, lo que más vistas tuvo (informe del 2026-11-01), salen 2 de cada 10. Las noticias las pide el
 // workflow en sus horarios (--formato noticias).
 // Música propia (scripts/lib/musica.mjs) según el formato; dentro de cada lista, al azar
-const ESTILO = { debate: ['lofi', 'pop'], comosehace: ['lofi', 'electro', 'pop'], banderas: ['pop', 'dembow', 'electro'], retos: ['electro', 'synthwave'], quiz: ['pop', 'electro'], prefieres: ['lofi', 'pop'], emojis: ['dembow', 'pop'], top10: ['lofi', 'pop', 'synthwave'], noticias: ['electro', 'synthwave'] };
+const ESTILO = { debate: ['lofi', 'pop'], comosehace: ['lofi', 'electro', 'pop'], banderas: ['pop', 'dembow', 'electro'], retos: ['electro', 'synthwave'], memoria: ['electro', 'synthwave'], quiz: ['pop', 'electro'], prefieres: ['lofi', 'pop'], emojis: ['dembow', 'pop'], top10: ['lofi', 'pop', 'synthwave'], noticias: ['electro', 'synthwave'] };
 // «Cómo se hace» tiene su propio workflow (como-se-hace.yml, 2 al día): no entra en la rotación de los Reels
-const ROTACION = ['banderas', 'retos', 'quiz', 'prefieres', 'emojis', 'banderas', 'top10', 'retos', 'prefieres', 'quiz'];
+const ROTACION = ['banderas', 'retos', 'quiz', 'prefieres', 'emojis', 'banderas', 'top10', 'retos', 'prefieres', 'memoria'];
 const TEMAS_DATOS = ['animales', 'cuerpo', 'ciencia', 'geografia', 'historia', 'comida', 'deportes', 'tecnologia', 'inventos'];
 
 // ---------- banderas ----------
@@ -200,7 +200,7 @@ function banderas(hist) {
   const paises = [];
   // 2026-11-10: «muy fáciles», decían en los comentarios → 2 fáciles, 3 medias, 3 difíciles y 2 GOD (de países que casi
   // nadie conoce), menos tiempo al final y la 9 pixelada
-  for (const [lista, n] of [[FACILES, 2], [GEO.MEDIOS.filter((c) => TODOS.includes(c)), 3], [GEO.DIFICILES.filter((c) => TODOS.includes(c)), 3], [GEO.GOD.filter((c) => TODOS.includes(c)), 2]]) {
+  for (const [lista, n] of [[GEO.MEDIOS.filter((c) => TODOS.includes(c)), 3], [GEO.DIFICILES.filter((c) => TODOS.includes(c)), 4], [GEO.GOD.filter((c) => TODOS.includes(c)), 3]]) {
     for (const c of elegir(lista, n, ya)) { ya.add(c); paises.push(c); }
   }
   const escenas = [
@@ -208,7 +208,9 @@ function banderas(hist) {
       lineas: [{ texto: 'ADIVINA', size: 120 }, { texto: 'LAS 10', size: 160, color: TEMAS.historia.acento }, { texto: 'BANDERAS', size: 120 }, { texto: 'De fácil a GOD 💀', size: 54, color: 'rgba(255,255,255,0.8)' }] },
     ...paises.map((c, i) => {
       // Dos opciones falsas del mismo continente (más difícil que al azar)
-      const otros = mezclar(CONTINENTES[continente(c)].split(' ').filter((x) => x !== c)).slice(0, 2);
+      // Trampa: si la bandera tiene una casi igual (GEO.GEMELAS), esa va de opción falsa
+      const gem = mezclar((GEO.GEMELAS.find((g) => g.includes(c)) || []).filter((x) => x !== c && TODOS.includes(x)));
+      const otros = [...gem, ...mezclar(CONTINENTES[continente(c)].split(' ').filter((x) => x !== c && !gem.includes(x)))].slice(0, 2);
       const ops = mezclar([c, ...otros]), piensa = [3.5, 3.5, 3.5, 3.5, 3.5, 3, 3, 3, 3.5, 2.5][i];
       return { tipo: 'opciones', dur: piensa + 1.6, piensa, idx: i, total: 10, tema: 'historia', etiqueta: i < 2 ? 'FÁCIL 🟢' : i < 5 ? 'MEDIO 🟡' : i < 8 ? 'DIFÍCIL 🟠' : i === 8 ? 'IMPOSIBLE 🔴 · PIXELADA' : 'GOD 💀 · 2 SEGUNDOS',
         geo: { c, modo: i === 8 ? 'pixel' : 'bandera' }, opciones: ops.map(nombrePais), respuesta: ops.indexOf(c), sonidos: cuenta(piensa, 'bien') };
@@ -357,6 +359,105 @@ function gtaQuiz(hist) {
   return { formato: 'gtaquiz', titulo: '¿Cuánto sabes de GTA?', escenas, texto, gtaquiz: qs.map((q) => q.id) };
 }
 
+// ---------- «Memoriza las posiciones» (2026-11-29): una cuadrícula con figuras se ve unos segundos, se voltea y preguntan
+// dónde estaba una, qué había en una casilla o cuántas había de un color. 6 niveles: de 3×3 con 4 figuras a 4×4 con 9
+const FORMAS = { circulo: ['el círculo', 'Círculo', 'm'], cuadrado: ['el cuadrado', 'Cuadrado', 'm'], triangulo: ['el triángulo', 'Triángulo', 'm'], estrella: ['la estrella', 'Estrella', 'f'], corazon: ['el corazón', 'Corazón', 'm'], rombo: ['el rombo', 'Rombo', 'm'] };
+const COLORES = { rojo: ['#ff4d4d', 'rojo', 'roja', 'ROJAS'], azul: ['#3d8bff', 'azul', 'azul', 'AZULES'], verde: ['#2fbf71', 'verde', 'verde', 'VERDES'], amarillo: ['#ffd60a', 'amarillo', 'amarilla', 'AMARILLAS'], morado: ['#9b5de5', 'morado', 'morada', 'MORADAS'] };
+const nombreFig = (f, art = true) => { const [con, sin, g] = FORMAS[f.forma]; return `${art ? con : sin} ${COLORES[f.color][g === 'f' ? 2 : 1]}`; };
+const RONDAS = [
+  { cols: 3, n: 4, ver: 2.5, tipo: 'donde' }, { cols: 3, n: 5, ver: 2.5, tipo: 'dondeColor' }, { cols: 3, n: 6, ver: 3, tipo: 'que' },
+  { cols: 4, n: 6, ver: 3, tipo: 'dondeColor' }, { cols: 4, n: 8, ver: 3, tipo: 'que' }, { cols: 4, n: 9, ver: 3, tipo: 'cuantos' }
+];
+function rondaMemoria(r) {
+  const celdas = mezclar([...Array(r.cols * r.cols).keys()]).slice(0, r.n), figs = [];
+  const formas = Object.keys(FORMAS), colores = Object.keys(COLORES);
+  if (r.tipo === 'donde') mezclar(formas).slice(0, r.n).forEach((forma, i) => figs.push({ celda: celdas[i], forma, color: azar(colores) }));
+  else {
+    // Trampa: la misma figura en otro color
+    const base = azar(formas), cols = mezclar(colores);
+    figs.push({ celda: celdas[0], forma: base, color: cols[0] }, { celda: celdas[1], forma: base, color: cols[1] });
+    for (const c of celdas.slice(2)) { let f; do { f = { celda: c, forma: azar(formas), color: azar(colores) }; } while (figs.some((x) => x.forma === f.forma && x.color === f.color)); figs.push(f); }
+  }
+  let pregunta, ok, malas;
+  const otrasCeldas = (c, sin = []) => mezclar(figs.map((f) => String(f.celda + 1)).filter((x) => x !== String(c + 1) && !sin.includes(x)));
+  if (r.tipo === 'donde' || r.tipo === 'dondeColor') {
+    const t = r.tipo === 'donde' ? azar(figs) : figs[0];
+    pregunta = `¿En qué casilla estaba ${r.tipo === 'donde' ? FORMAS[t.forma][0] : nombreFig(t)}?`; ok = String(t.celda + 1);
+    const gemela = String(figs[1].celda + 1);
+    malas = r.tipo === 'dondeColor' ? [gemela, otrasCeldas(t.celda, [gemela])[0]] : otrasCeldas(t.celda).slice(0, 2);
+  } else if (r.tipo === 'que') {
+    const t = figs[0], otro = figs[1];
+    pregunta = `¿Qué había en la casilla ${t.celda + 1}?`; ok = nombreFig(t, false);
+    let f3; do { f3 = { forma: azar(formas), color: t.color }; } while (f3.forma === t.forma);
+    malas = [nombreFig(otro, false), nombreFig(f3, false)];
+  } else {
+    const color = azar(colores), extra = entre(2, 3);
+    figs.slice(-extra).forEach((f) => { f.color = color; });
+    const n = figs.filter((f) => f.color === color).length;
+    pregunta = `¿Cuántas figuras ${COLORES[color][3]} había?`; ok = String(n); malas = [String(n + 1), String(n > 1 ? n - 1 : n + 2)];
+  }
+  figs.forEach((f) => { f.color = COLORES[f.color][0]; });
+  const opciones = mezclar([ok, ...malas]);
+  return { pregunta, opciones, respuesta: opciones.indexOf(ok), figs, ok };
+}
+function memoriaVideo() {
+  const n = RONDAS.length, PIENSA = 3.5;
+  const rondas = RONDAS.map((r, i) => {
+    const m = rondaMemoria(r), piensa = r.ver + PIENSA;
+    return { tipo: 'memoria', dur: piensa + 1.6, piensa, ver: r.ver, idx: i, total: n, tema: 'matematicas', etiqueta: `${NIVEL(i, n)} · ${r.cols}×${r.cols}`, cols: r.cols, figs: m.figs, pregunta: m.pregunta, opciones: m.opciones, respuesta: m.respuesta,
+      resp: r.tipo === 'que' || r.tipo === 'cuantos' ? m.ok : `Casilla ${m.ok}`,
+      sonidos: [[0, 'whoosh'], [0.05, 'pop'], [r.ver, 'whoosh'], [piensa - 3, 'tock'], [piensa - 2, 'tick'], [piensa - 1, 'tick']] };
+  });
+  const escenas = [
+    { tipo: 'intro', dur: INTRO, tema: 'matematicas', portada: true, sonidos: introSonidos, iconos: ['🧠', '👀', '⭐', '🔷', '❤️'],
+      lineas: [{ texto: 'MEMORIZA', size: 140, color: TEMAS.matematicas.acento }, { texto: 'LAS POSICIONES', size: 100 }, { texto: '3 segundos para verlas', size: 56, color: 'rgba(255,255,255,0.85)' }] },
+    ...rondas,
+    cierre('matematicas', '¿CUÁNTAS SACASTE?', `Comenta tu puntaje de ${n}`)
+  ];
+  const texto = `🧠 Memoriza las posiciones: ves las figuras 3 segundos y luego te pregunto. 6 niveles, de 3×3 a 4×4. ¿Cuántas sacas?${OCULTAR}Respuestas:\n${rondas.map((e, i) => `${i + 1}. ${e.resp}`).join('\n')}\n\n${tags('memoria', 'retos', 'retomental', 'juegosmentales', 'agilidadmental')}`;
+  return { formato: 'memoria', titulo: 'Memoriza las posiciones', escenas, texto, clave: { modo: 'puntaje', max: n } };
+}
+
+// ---------- modo difícil (2026-11-29: «dijeron que estaban muy fáciles») ----------
+// A todos los retos: intro «subimos el nivel», menos tiempo, ningún nivel FÁCIL, la última «solo el 1 %», las
+// respuestas NO salen en cada pregunta sino todas juntas al final (para que vean hasta el final) y un marcador al cierre.
+// RETOS_FACILES=1 lo apaga.
+const CON_NIVEL = new Set(['banderas', 'geo', 'retos', 'quiz', 'emojis', 'gtaquiz', 'memoria']);
+const SUBE = { 'FÁCIL 🟢': 'DIFÍCIL 🟠', 'MEDIO 🟡': 'DIFÍCIL 🟠', 'DIFÍCIL 🟠': 'IMPOSIBLE 🔴' };
+function respuestaDe(e) {
+  if (e.resp) return e.resp;
+  if (e.tipo === 'vf') return e.verdadero ? 'Verdadero' : 'Falso';
+  if (e.tipo === 'opciones') return `${'ABC'[e.respuesta]}) ${e.opciones[e.respuesta]}`;
+  if (e.tipo === 'cuadros') return `${'ABCD'[e.respuesta]}${e.items[e.respuesta].nota ? `) ${e.items[e.respuesta].nota}` : ''}`;
+  if (e.tipo === 'emoji') return e.respuesta;
+  if (e.tipo === 'visual') return e.visual.corta.replace(/[¡!]/g, '');
+  return '';
+}
+function subirNivel(p) {
+  const intro = p.escenas.find((e) => e.tipo === 'intro'), fin = p.escenas.findIndex((e) => e.tipo === 'cierre');
+  const c = p.escenas.filter((e) => e.piensa != null && ['vf', 'opciones', 'cuadros', 'emoji', 'visual', 'memoria'].includes(e.tipo));
+  if (!intro || fin < 0 || c.length < 3) return p;
+  const acento = (TEMAS[intro.tema] || TEMAS.inventos).acento;
+  intro.dur = Math.max(intro.dur, 5);
+  intro.y0 = 430;
+  intro.voz = 'Dijeron que estaban muy fáciles… así que subimos el nivel. A ver si le atinas. Las respuestas, hasta el final.';
+  intro.lineas = [{ texto: '«MUY FÁCILES», DIJERON 😏', size: 56, color: 'rgba(255,255,255,0.85)' }, ...intro.lineas.filter((l) => l.size > 60), { texto: 'SUBIMOS EL NIVEL', size: 84, color: acento }, { texto: 'Respuestas al final 👀', size: 54, color: 'rgba(255,255,255,0.85)' }];
+  c.forEach((e, i) => {
+    e.resp = respuestaDe(e);
+    if (e.etiqueta) { const [niv, ...resto] = e.etiqueta.split(' · '); e.etiqueta = [SUBE[niv] || niv, ...resto].join(' · '); }
+    if (i === c.length - 1) e.etiqueta = ['SOLO EL 1 % 💀', ...String(e.etiqueta || '').split(' · ').slice(1)].join(' · ');
+    if (e.tipo !== 'memoria') { e.piensa = Math.max(2.5, Math.round(e.piensa * 0.8 * 2) / 2); e.sonidos = cuenta(e.piensa, 'pop'); }
+    e.dur = e.piensa + 0.8; e.ocultar = true;
+  });
+  const n = c.length, paso = 0.45, a = Math.floor(n * 0.4);
+  p.escenas.splice(fin, 1,
+    { tipo: 'respuestas', dur: 0.4 + n * paso + 2.4, paso, tema: intro.tema, voz: 'Ahora sí: las respuestas.', lista: c.map((e, i) => ({ n: i + 1, texto: e.resp })), sonidos: [[0, 'whoosh'], ...c.map((_, i) => [0.4 + i * paso, 'pop'])] },
+    { tipo: 'cierre', dur: 4.2, tema: intro.tema, y0: 470, sonidos: [[0, 'final']], voz: '¿Cuántas sacaste? Comenta tu puntaje.',
+      lineas: [{ texto: '¿CUÁNTAS SACASTE?', size: 96, color: acento }, { texto: `0 a ${a}: normal 😅`, size: 60 }, { texto: `${a + 1} a ${n - 1}: genio 🧠`, size: 60 }, { texto: `${n} de ${n}: mientes 🤥`, size: 60 }, { texto: 'Comenta tu puntaje 👇', size: 54, color: acento }] });
+  p.texto = `😏 Dijeron que estaban muy fáciles… subimos el nivel. Las respuestas, al final del video.\n${p.texto}`;
+  return p;
+}
+
 // ---------- retos visuales, ¿qué prefieres?, emojis y noticias (2026-11-01) ----------
 const cierre = (tema, l1, l2) => ({ tipo: 'cierre', dur: CIERRE, tema, sonidos: [[0, 'final']],
   lineas: [{ texto: l1, size: 100, color: TEMAS[tema].acento }, { texto: l2, size: 62 }, { texto: `Sigue a ${MARCA} para más`, size: 50, color: 'rgba(255,255,255,0.8)' }] });
@@ -365,7 +466,7 @@ const tags = (...t) => [...t, 'reels', 'potterplay'].map((x) => `#${x}`).join(' 
 function retosVideo() {
   // De fácil a GOD: un tipo distinto en cada nivel
   // 5 de los 6 tipos, cada uno en un nivel (el primero ya cuesta; el GOD de verdad)
-  const vs = mezclar(VISUALES).slice(0, 5).map((t, i) => crearVisual(t, i));
+  const vs = mezclar(VISUALES).slice(0, 5).map((t, i) => crearVisual(t, Math.min(4, i + 1)));
   const NOMBRE_TIPO = { duplicado: 'número repetido', diferente: 'letra escondida', color: 'círculo de otro tono', fraccion: 'fracción', operacion: 'operación', nombre: 'nombre' };
   const escenas = [
     { tipo: 'intro', dur: INTRO, tema: 'matematicas', portada: true, sonidos: introSonidos, iconos: ['👀', '🔎', '🧮', '✍️', '🎨'],
@@ -415,7 +516,8 @@ const CATEGORIA_EMOJI = { pelicula: '🎬 PELÍCULA', serie: '📺 SERIE', canci
 function emojisVideo(hist) {
   const base = leer(path.join(ROOT, 'data', 'emojis.json'), []), usados = new Set(hist.emojis.slice(-130));
   // De más fácil a más difícil
-  const elegidos = mezclar(base.filter((x) => !usados.has(x.id))).concat(mezclar(base)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 8).sort((a, b) => a.dificultad - b.dificultad);
+  const duros = base.filter((x) => x.dificultad >= 2);
+  const elegidos = mezclar(duros.filter((x) => !usados.has(x.id))).concat(mezclar(duros), mezclar(base)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 8).sort((a, b) => a.dificultad - b.dificultad);
   if (elegidos.length < 8) return null;
   const escenas = [
     { tipo: 'intro', dur: INTRO, tema: 'emojis', portada: true, sonidos: introSonidos, iconos: ['🎬', '🎵', '🌎', '🦸', '💬'],
@@ -509,12 +611,13 @@ async function main() {
   // «estrella»: los dos formatos que más vistas tienen en Instagram (Banderas y Retos, ~1.250 de mediana), un día cada uno
   const diaHN = Math.floor((Date.now() - 6 * 3600e3) / 86400e3);
   // «estrella»: retos un día y los retos de geografía (geo) el otro; las banderas (ya más difíciles) quedan a las 9:00
-  const formato = o.formato === 'estrella' ? (diaHN % 2 ? 'retos' : 'geo') : o.formato !== 'auto' ? o.formato : ROTACION[paso % ROTACION.length];
+  const formato = o.formato === 'estrella' ? ['retos', 'geo', 'memoria'][diaHN % 3] : o.formato !== 'auto' ? o.formato : ROTACION[paso % ROTACION.length];
   const base = cargarDatos();
-  const hacer = { debate: debateVideo, comosehace: () => comoSeHace(hist), top10: () => top10(base, hist, o.tema), datos5: () => datos5(base, hist, o.tema), geo: () => geoVideo(hist, emojiFont, o.tema), gtaquiz: () => gtaQuiz(hist), quiz: () => quiz(base, hist), banderas: () => banderas(hist), retos: retosVideo, prefieres: () => prefieresVideo(hist), emojis: () => emojisVideo(hist), noticias: () => noticiasVideo(hist), noticiashn: () => noticiasVideo(hist, 'honduras') };
+  const hacer = { debate: debateVideo, comosehace: () => comoSeHace(hist), top10: () => top10(base, hist, o.tema), datos5: () => datos5(base, hist, o.tema), geo: () => geoVideo(hist, emojiFont, o.tema), gtaquiz: () => gtaQuiz(hist), quiz: () => quiz(base, hist), banderas: () => banderas(hist), retos: retosVideo, memoria: memoriaVideo, prefieres: () => prefieresVideo(hist), emojis: () => emojisVideo(hist), noticias: () => noticiasVideo(hist), noticiashn: () => noticiasVideo(hist, 'honduras') };
   if (!hacer[formato]) throw new Error(`--formato debe ser ${Object.keys(hacer).join(', ')} o auto`);
   // Si un formato no tiene material (sin noticias frescas, por ejemplo), sale un quiz
   const pieza = (await hacer[formato]()) || quiz(base, hist);
+  if (CON_NIVEL.has(pieza.formato) && process.env.RETOS_FACILES !== '1') subirNivel(pieza);
   console.error(`Formato: ${pieza.titulo}`);
   const fondos = await ponerFondos(pieza.escenas);
   if (fondos) console.error(`Fotos y videos reales: ${fondos}`);
@@ -614,4 +717,4 @@ async function mandarAlPerfil({ video, pieza, duracion }) {
   console.error(`Perfil: ${ok ? 'enviado a Telegram' : 'no se pudo enviar el video'}`);
 }
 
-main().catch((e) => { console.error(`Error: ${e.message}`); process.exit(1); });
+main().catch((e) => { console.error(process.env.DEBUG_RETOS ? e.stack : `Error: ${e.message}`); process.exit(1); });

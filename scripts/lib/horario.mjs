@@ -47,6 +47,7 @@ const PIEZAS = {
   gta: { workflow: 'gta6.yml', que: 'Reel GTA VI «Faltan N días»' },
   // Semana del lanzamiento de GTA VI (2026-11-11): «¿Cuánto sabes de GTA?», 8 preguntas de data/gta6.json
   gtaquiz: { workflow: R, que: 'Reel: ¿Cuánto sabes de GTA? (quiz de 8 preguntas)', inputs: { formato: 'gtaquiz' } },
+  memoria: { workflow: R, que: 'Reel: Memoriza las posiciones (6 niveles)', inputs: { formato: 'memoria' } },
   // Después del lanzamiento (2026-11-25): guía de GTA VI en video, narrada, una por día (scripts/gta6-guias.mjs)
   gtaguias: { workflow: 'gta6-guias.yml', que: 'Reel: guía de GTA VI (narrada, sin spoilers)' },
   nombres: { workflow: 'nombres.yml', que: 'Nombre o pareja con círculos' },
@@ -234,12 +235,13 @@ export const ALIAS = Object.entries({
   video2d3: ['2d de las 6', '2d 3'],
   imagen: ['imagen', 'foto', 'curiosidad'],
   gtaquiz: ['quiz de gta', 'quiz gta', 'cuanto sabes de gta', 'preguntas de gta'],
+  memoria: ['memoria', 'memoriza', 'reto de memoria', 'posiciones'],
   gta: ['gta 6', 'gta vi', 'gta'],
   nombres: ['nombres', 'nombre', 'parejas', 'pareja'],
   famosos: ['futbolistas', 'futbolista', 'jugadores', 'jugador', 'famosos', 'futbol'],
   largo: ['video largo', 'largo de youtube']
 }).flatMap(([p, xs]) => xs.map((x) => [x, p])).sort((a, b) => b[0].length - a[0].length);
-export const NOMBRE_PIEZA = { noticiashn: 'Noticias Honduras', comosehace: 'Cómo se hace', banderas: 'Banderas', retos: 'Retos', estrella: 'Retos/Geografía', geo: 'Geografía difícil', prefieres: '¿Qué prefieres?', emojis: 'Emojis', quiz: 'Quiz', noticias: 'Noticias (video)', noticiasimg: 'Noticias (imagen)', debate: 'Debate (video)', debateimg: 'Debate (imagen)', video3d1: '3D mediodía', video3d2: '3D tarde', video3d3: '3D 15:30', video2d1: '2D mañana', video2d2: '2D noche', video2d3: '2D 18:00', imagen: 'Imagen', gta: 'GTA VI', gtaquiz: 'Quiz GTA', nombres: 'Nombres', famosos: 'Futbolista', largo: 'Video largo YT', metas: 'Metas FB', reenvio: 'Reenvío', datos: '5 datos (video)' };
+export const NOMBRE_PIEZA = { noticiashn: 'Noticias Honduras', comosehace: 'Cómo se hace', banderas: 'Banderas', retos: 'Retos', estrella: 'Retos/Geografía', geo: 'Geografía difícil', prefieres: '¿Qué prefieres?', emojis: 'Emojis', quiz: 'Quiz', noticias: 'Noticias (video)', noticiasimg: 'Noticias (imagen)', debate: 'Debate (video)', debateimg: 'Debate (imagen)', video3d1: '3D mediodía', video3d2: '3D tarde', video3d3: '3D 15:30', video2d1: '2D mañana', video2d2: '2D noche', video2d3: '2D 18:00', imagen: 'Imagen', gta: 'GTA VI', gtaquiz: 'Quiz GTA', memoria: 'Memoria', nombres: 'Nombres', famosos: 'Futbolista', largo: 'Video largo YT', metas: 'Metas FB', reenvio: 'Reenvío', datos: '5 datos (video)' };
 export const nombreSlot = (s) => NOMBRE_PIEZA[s.pieza] || (s.workflow === 'metas.yml' ? 'Metas FB' : NOMBRES[s.workflow] || s.workflow);
 
 // Tabla para Telegram (va dentro de <pre>): hora, pieza y redes; con estado si viene de diaConEstado
