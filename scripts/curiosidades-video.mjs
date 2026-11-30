@@ -51,6 +51,8 @@ const OCULTAR = '\n\n.\n.\n.\n\n'; // lo que sigue queda debajo de «Ver más»
 // Música propia (scripts/lib/musica.mjs) según el formato; dentro de cada lista, al azar
 const ESTILO = { debate: ['lofi', 'pop'], comosehace: ['lofi', 'electro', 'pop'], banderas: ['pop', 'dembow', 'electro'], retos: ['electro', 'synthwave'], memoria: ['electro', 'synthwave'], quiz: ['pop', 'electro'], prefieres: ['lofi', 'pop'], emojis: ['dembow', 'pop'], top10: ['lofi', 'pop', 'synthwave'], noticias: ['electro', 'synthwave'] };
 // «Cómo se hace» tiene su propio workflow (como-se-hace.yml, 2 al día): no entra en la rotación de los Reels
+// Lo que rota en los turnos «variado» (de los retos nuevos, los que existan en scripts/lib/retos)
+const VARIADO = ['mixto', 'intruso', 'memoria', 'vasos', 'acertijos', 'retos', 'secuencia', 'logos', 'cuenta', 'honduras', 'colores'];
 const ROTACION = ['banderas', 'retos', 'quiz', 'prefieres', 'emojis', 'banderas', 'top10', 'retos', 'prefieres', 'memoria'];
 const TEMAS_DATOS = ['animales', 'cuerpo', 'ciencia', 'geografia', 'historia', 'comida', 'deportes', 'tecnologia', 'inventos'];
 
@@ -485,11 +487,20 @@ function videoReto(mod, hist) {
 }
 // «Mixto»: 8 retos de tipos distintos, de difícil a GOD (uno de cada módulo mezclable, al azar)
 function mixtoVideo(hist) {
-  const mods = mezclar(Object.values(RETOS).filter((m) => m.mezclable && m.conRespuesta !== false)), n = Math.min(8, mods.length);
-  if (n < 4) return null;
-  const nuevos = {};
-  const rondas = mods.slice(0, n).map((mod, i) => {
-    const usados = usadosDe(hist, mod.id), r = mod.crear(Math.min(4, Math.floor((i * 5) / n)), usados, AZAR);
+  const mods = mezclar(Object.values(RETOS).filter((m) => m.mezclable && m.conRespuesta !== false));
+  if (mods.length < 4) return null;
+  // Se agregan rondas mientras quepan en 59 s (en modo difícil: intro 5 s, repaso 2,8 s + 0,45 por ronda y cierre 4,2 s);
+  // las largas (vasos, acertijos) dejan lugar a menos rondas. Entre 5 y 8.
+  const nuevos = {}, elegidas = [], durDe = (r) => (r.relojDesde ? r.piensa : Math.max(2.5, Math.round((r.piensa ?? 5) * 0.8 * 2) / 2)) + 0.8;
+  let usado = 5 + 4.2 + 2.8;
+  for (const mod of mods) {
+    if (elegidas.length >= 8) break;
+    const i = elegidas.length, r = mod.crear(Math.min(4, Math.floor((i * 5) / 7)), usadosDe(hist, mod.id), AZAR), d = durDe(r) + 0.45;
+    if (usado + d > 59 && elegidas.length >= 5) continue;
+    usado += d; elegidas.push([mod, r]);
+  }
+  const n = elegidas.length;
+  const rondas = elegidas.map(([mod, r], i) => {
     if (r.id) (nuevos[mod.id] ||= []).push(r.id);
     const e = escenaNueva(mod, r, i, n);
     e.etiqueta = `${NIVEL(i, n)} · ${mod.formato.corto || mod.formato.titulo.toUpperCase()}`;
@@ -501,7 +512,7 @@ function mixtoVideo(hist) {
     ...rondas,
     cierre('matematicas', '¿CUÁNTAS SACASTE?', `Comenta tu puntaje de ${n}`)
   ];
-  const texto = `🧠 ${n} retos distintos en un minuto: ${mods.slice(0, n).map((m) => m.formato.titulo.toLowerCase()).join(', ').replace(/, ([^,]+)$/, ' y $1')}. ¿Cuántos sacas?${OCULTAR}Respuestas:\n${rondas.map((e, i) => `${i + 1}. ${e.resp}`).join('\n')}\n\n${tags('retos', 'retomental', 'acertijos', 'juegosmentales', 'logica')}`;
+  const texto = `🧠 ${n} retos distintos en un minuto: ${elegidas.map(([m]) => m.formato.titulo.toLowerCase()).join(', ').replace(/, ([^,]+)$/, ' y $1')}. ¿Cuántos sacas?${OCULTAR}Respuestas:\n${rondas.map((e, i) => `${i + 1}. ${e.resp}`).join('\n')}\n\n${tags('retos', 'retomental', 'acertijos', 'juegosmentales', 'logica')}`;
   return { formato: 'mixto', titulo: `${n} retos distintos: de difícil a GOD`, escenas, texto, retosNuevos: nuevos, clave: { modo: 'puntaje', max: n } };
 }
 
@@ -658,7 +669,12 @@ async function main() {
   // «estrella»: los dos formatos que más vistas tienen en Instagram (Banderas y Retos, ~1.250 de mediana), un día cada uno
   const diaHN = Math.floor((Date.now() - 6 * 3600e3) / 86400e3);
   // «estrella»: retos un día y los retos de geografía (geo) el otro; las banderas (ya más difíciles) quedan a las 9:00
-  const formato = o.formato === 'estrella' ? ['retos', 'geo', 'memoria'][diaHN % 3] : o.formato !== 'auto' ? o.formato : ROTACION[paso % ROTACION.length];
+  let formato = o.formato === 'estrella' ? ['retos', 'geo', 'memoria'][diaHN % 3] : o.formato !== 'auto' ? o.formato : ROTACION[paso % ROTACION.length];
+  // «variado» (2026-11-29): en cada turno sale el reto que hace más tiempo que no sale; «dilemas»: ¿qué prefieres? o
+  // «elige uno, elimina uno», el que toque
+  const masViejo = (lista) => lista.map((f, i) => [hist.formatos.lastIndexOf(f), i, f]).sort((a, b) => a[0] - b[0] || a[1] - b[1])[0][2];
+  if (formato === 'variado') formato = masViejo(VARIADO.filter((f) => ['mixto', 'retos', 'memoria'].includes(f) || RETOS[f]));
+  if (formato === 'dilemas') formato = masViejo(['prefieres', ...(RETOS.eligeuno ? ['eligeuno'] : [])]);
   const base = cargarDatos();
   const hacer = { debate: debateVideo, comosehace: () => comoSeHace(hist), top10: () => top10(base, hist, o.tema), datos5: () => datos5(base, hist, o.tema), geo: () => geoVideo(hist, emojiFont, o.tema), gtaquiz: () => gtaQuiz(hist), quiz: () => quiz(base, hist), banderas: () => banderas(hist), retos: retosVideo, memoria: memoriaVideo, prefieres: () => prefieresVideo(hist), emojis: () => emojisVideo(hist), noticias: () => noticiasVideo(hist), noticiashn: () => noticiasVideo(hist, 'honduras') };
   hacer.mixto = () => mixtoVideo(hist);

@@ -17,7 +17,7 @@ on:
       formato:
         description: Qué video (auto = el que toca en la rotación)
         type: choice
-        options: [auto, estrella, debate, banderas, retos, memoria, quiz, prefieres, emojis, top10, datos5, geo, gtaquiz, noticias, noticiashn]
+        options: [auto, estrella, variado, dilemas, mixto, debate, banderas, retos, memoria, secuencia, intruso, cuenta, colores, vasos, logos, acertijos, eligeuno, honduras, quiz, prefieres, emojis, top10, datos5, geo, gtaquiz, noticias, noticiashn]
         default: auto
       tiktok:
         description: También como borrador en TikTok (cuenta para los 5 borradores pendientes)
