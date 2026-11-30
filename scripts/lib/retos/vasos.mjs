@@ -64,7 +64,7 @@ export function crear(nivel, usados, h) {
   for (let k = 1; k <= 3; k++) if (piensa - k > relojDesde + 0.2) sonidos.push([piensa - k, k === 3 ? 'tock' : 'tick']);
   sonidos.push([piensa, 'pop']);
   return {
-    piensa, relojDesde,
+    piensa, relojDesde, ...(letras.length > 3 ? { yReloj: 1395 } : {}), // con 4 opciones el reloj baja para no tapar la D
     pregunta: '¿Dónde está la bolita?',
     opciones: letras.map((x) => `Vaso ${LETRAS[x]}`), respuesta: letras.indexOf(final),
     resp: `Vaso ${LETRAS[final]} (${cfg.cambios} cambios)`,
@@ -191,7 +191,7 @@ export function dibujar(ctx, e, lt, A) {
     }
     // Los botones entran cuando los vasos paran (se corre el tiempo para su animación de entrada)
     const corre = INICIO + fin;
-    A.botones(ctx, { ...e, piensa: e.piensa - corre }, lt - corre, 965, { alto: 95, sep: 103 });
+    A.botones(ctx, { ...e, piensa: e.piensa - corre }, lt - corre, 965, e.opciones.length > 3 ? { alto: 82, sep: 90 } : { alto: 95, sep: 103 });
   }
 }
 
