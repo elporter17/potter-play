@@ -202,6 +202,52 @@ function Subtitulos({ e, t }) {
     </div>);
 }
 
+// ---------- portada (primer cuadro, lo que las redes muestran como miniatura) ----------
+// Título enorme con contorno y una palabra resaltada, el dibujo principal de la escena 1 en grande y un fondo de rayos.
+// Dura PORTADA cuadros y se desvanece hacia la escena 1. Guion: portada (texto, por defecto el título), portadaClave
+// (palabra que se resalta, por defecto la más larga) y portadaEtiqueta (píldora de arriba).
+const PORTADA = 26, PORTADA_FIN = 8;
+function Portada({ render }) {
+  const f = useCurrentFrame();
+  const po = render.portada || { texto: render.titulo || '' }, hn = !!po.honduras;
+  const op = interpolate(f, [PORTADA, PORTADA + PORTADA_FIN], [1, 0], clamp);
+  if (op <= 0) return null;
+  const e0 = render.escenas[0] || {}, capa = (e0.capas || []).filter((c) => c.svg && render.dibujos?.[c.svg]).sort((a, b) => (b.ancho || 500) - (a.ancho || 500))[0];
+  let svg = capa ? render.dibujos[capa.svg] : null;
+  if (svg) for (const [de, a] of Object.entries(capa.colores || {})) svg = svg.split(de).join(a).split(de.toUpperCase()).join(a).split(de.toLowerCase()).join(a);
+  const pr = proporcion(svg), anchoH = Math.min(capa?.ancho >= 1000 ? 1000 : 820, 900 / Math.max(pr, 0.3)), altoH = anchoH * pr;
+  const palabras = String(po.texto).split(/\s+/).filter(Boolean);
+  const claves = new Set(String(po.clave || '').split(/\s+/).map(norm).filter(Boolean));
+  if (!claves.size) claves.add(palabras.map(norm).sort((a, b) => b.length - a.length)[0]);
+  const largo = String(po.texto).length, tam = largo <= 18 ? 132 : largo <= 28 ? 116 : largo <= 38 ? 100 : 88;
+  const rot = f * 0.4, rayos = hn ? ['#1565d8', '#2f86ff'] : ['#ff8a00', '#ffb11f'];
+  const zoom = interpolate(f, [0, PORTADA + PORTADA_FIN], [1, 1.06], clamp);
+  const contorno = { WebkitTextStroke: '14px #120d2e', paintOrder: 'stroke fill' };
+  return (
+    <AbsoluteFill style={{ opacity: op }}>
+      <svg width={W} height={H} style={{ position: 'absolute', left: 0, top: 0 }}>
+        <defs><radialGradient id="po-v" cx="50%" cy="58%" r="70%"><stop offset="0.35" stopColor="#00000000" /><stop offset="1" stopColor="#00000070" /></radialGradient></defs>
+        <rect width={W} height={H} fill={rayos[0]} />
+        <g transform={`rotate(${rot} 540 1150)`}>
+          {Array.from({ length: 16 }, (_, i) => { const a1 = (i / 16) * Math.PI * 2, a2 = a1 + Math.PI / 16, R = 2400;
+            return <path key={i} d={`M540 1150L${540 + Math.cos(a1) * R} ${1150 + Math.sin(a1) * R}L${540 + Math.cos(a2) * R} ${1150 + Math.sin(a2) * R}Z`} fill={rayos[1]} />; })}
+        </g>
+        <circle cx={540} cy={1150} r={460} fill="#ffffff" opacity={0.28} />
+        <rect width={W} height={H} fill="url(#po-v)" />
+      </svg>
+      {svg && <Img src={svgUrl(svg)} style={{ position: 'absolute', left: 540 - anchoH / 2, top: 1150 - altoH / 2, width: anchoH, height: altoH, transform: `scale(${zoom}) rotate(-3deg)`, filter: 'drop-shadow(0 18px 30px #0007)' }} />}
+      <div style={{ position: 'absolute', top: 170, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
+        <div style={{ fontFamily: 'Archivo Black', fontSize: 46, letterSpacing: 2, color: '#120d2e', background: hn ? '#ffd60a' : '#ffffff', padding: '10px 34px', borderRadius: 999, transform: 'rotate(-2deg)', boxShadow: '0 8px 0 #120d2e' }}>{po.etiqueta}</div>
+      </div>
+      <div style={{ position: 'absolute', top: 290, left: 50, right: 50, textAlign: 'center', fontFamily: 'Archivo Black', fontSize: tam, lineHeight: 1.12, color: '#fff', ...contorno, textShadow: '0 10px 0 #120d2e' }}>
+        {palabras.map((w, i) => claves.has(norm(w))
+          ? <span key={i} style={{ display: 'inline-block', margin: '6px 10px', padding: '0 22px', background: '#6b4fe0', borderRadius: 18, transform: 'rotate(-2deg)', color: '#ffe14d', boxShadow: '0 10px 0 #120d2e' }}>{w}</span>
+          : <span key={i} style={{ display: 'inline-block', margin: '6px 10px' }}>{w}</span>)}
+      </div>
+    </AbsoluteFill>);
+}
+
+
 // ---------- tarjeta final ----------
 function Cierre({ f, fps }) {
   const sp = spring({ frame: f - 4, fps, config: { damping: 12, stiffness: 140 } });
@@ -251,6 +297,7 @@ export const Explica = ({ render }) => {
         <Sequence key={i} from={Math.max(0, Math.round(e.inicio * fps) - (i ? CRUCE : 0))} durationInFrames={Math.ceil(e.dur * fps) + (i ? CRUCE : 0) + 1}>
           <Escena e={e} dibujos={dibujos} pal={paleta} primera={i === 0} />
         </Sequence>))}
+      <Sequence from={0} durationInFrames={PORTADA + PORTADA_FIN + 1}><Portada render={render} /></Sequence>
       <div style={{ position: 'absolute', left: 40, bottom: 120, fontFamily: 'Plex', fontWeight: 700, fontSize: 30, color: '#ffffffaa' }}>{render.marca}</div>
       {escenas.map((x, i) => (<Sequence key={`v${i}`} from={Math.round((x.inicio + INICIO_VOZ) * fps)} durationInFrames={Math.ceil((x.voz + 0.2) * fps)}><Audio src={staticFile(x.audio)} /></Sequence>))}
       {(render.sfx || []).map((s, i) => (<Sequence key={`s${i}`} from={Math.max(0, Math.round(s.t * fps))} durationInFrames={Math.round(2 * fps)}><Audio src={staticFile(`sfx/${s.s}.wav`)} volume={s.v ?? 0.4} /></Sequence>))}

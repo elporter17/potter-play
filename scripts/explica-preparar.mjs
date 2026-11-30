@@ -88,6 +88,6 @@ const mus = new Float32Array(Math.ceil((t + 0.5) * SR));
 pistaMusical(mus, t, { estilo: g.musica || 'lofi', semilla: [...g.id].reduce((a, c) => a * 31 + c.charCodeAt(0), 7), SR });
 fs.writeFileSync(path.join(PUB, 'musica.wav'), wavBuffer(mus.map((x) => Math.tanh(x * 0.9) * 0.9), SR));
 
-fs.writeFileSync(path.join(PUB, 'render.json'), JSON.stringify({ motor: 'explica', id: g.id, titulo: g.titulo, duracion: t, paleta: g.paleta || {}, dibujos: conBiblioteca(g.dibujos, g.escenas, ROOT), escenas, sfx, marca: g.marca || '@potterplay' }, null, 2));
+fs.writeFileSync(path.join(PUB, 'render.json'), JSON.stringify({ motor: 'explica', id: g.id, titulo: g.titulo, portada: { texto: g.portada || g.titulo, clave: g.portadaClave || '', etiqueta: g.portadaEtiqueta || (g.categoria === 'honduras' ? 'HONDURAS' : '¿SABÍAS ESTO?'), honduras: g.categoria === 'honduras' }, duracion: t, paleta: g.paleta || {}, dibujos: conBiblioteca(g.dibujos, g.escenas, ROOT), escenas, sfx, marca: g.marca || '@potterplay' }, null, 2));
 console.log(`${g.titulo}: ${escenas.length} escenas · ${t.toFixed(1)} s`);
 for (const e of escenas) console.log(`  ${e.inicio.toFixed(1).padStart(5)} s · ${(e.fondo || e.tipo || 'escena').padEnd(8)} ${e.dur.toFixed(1)} s · ${e.capas.length} capas`);
