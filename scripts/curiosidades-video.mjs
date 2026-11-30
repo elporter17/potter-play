@@ -32,6 +32,7 @@ import { hoyHN } from './lib/video3d-cola.mjs';
 import { ponerFondos, guardarStock } from './lib/stock.mjs';
 import { textoConTono, vozConTono, tonoDe } from './lib/tono.mjs';
 import * as GEO from './lib/geo-retos.mjs';
+import { RETOS } from './lib/retos/index.mjs';
 import { hayArte, fondosVerticales, recortesAlAzar, CIERRE_GTA, CREDITO_GTA } from './lib/gta-arte.mjs';
 
 const DIR = path.join(ROOT, 'data', 'curiosidades');
@@ -435,7 +436,7 @@ function respuestaDe(e) {
 }
 function subirNivel(p) {
   const intro = p.escenas.find((e) => e.tipo === 'intro'), fin = p.escenas.findIndex((e) => e.tipo === 'cierre');
-  const c = p.escenas.filter((e) => e.piensa != null && ['vf', 'opciones', 'cuadros', 'emoji', 'visual', 'memoria'].includes(e.tipo));
+  const c = p.escenas.filter((e) => e.piensa != null && ['vf', 'opciones', 'cuadros', 'emoji', 'visual', 'memoria', 'nuevo'].includes(e.tipo));
   if (!intro || fin < 0 || c.length < 3) return p;
   const acento = (TEMAS[intro.tema] || TEMAS.inventos).acento;
   intro.dur = Math.max(intro.dur, 5);
@@ -446,7 +447,7 @@ function subirNivel(p) {
     e.resp = respuestaDe(e);
     if (e.etiqueta) { const [niv, ...resto] = e.etiqueta.split(' · '); e.etiqueta = [SUBE[niv] || niv, ...resto].join(' · '); }
     if (i === c.length - 1) e.etiqueta = ['SOLO EL 1 % 💀', ...String(e.etiqueta || '').split(' · ').slice(1)].join(' · ');
-    if (e.tipo !== 'memoria') { e.piensa = Math.max(2.5, Math.round(e.piensa * 0.8 * 2) / 2); e.sonidos = cuenta(e.piensa, 'pop'); }
+    if (e.tipo !== 'memoria' && !(e.tipo === 'nuevo' && e.relojDesde)) { e.piensa = Math.max(2.5, Math.round(e.piensa * 0.8 * 2) / 2); e.sonidos = cuenta(e.piensa, 'pop'); }
     e.dur = e.piensa + 0.8; e.ocultar = true;
   });
   const n = c.length, paso = 0.45, a = Math.floor(n * 0.4);
@@ -456,6 +457,52 @@ function subirNivel(p) {
       lineas: [{ texto: '¿CUÁNTAS SACASTE?', size: 96, color: acento }, { texto: `0 a ${a}: normal 😅`, size: 60 }, { texto: `${a + 1} a ${n - 1}: genio 🧠`, size: 60 }, { texto: `${n} de ${n}: mientes 🤥`, size: 60 }, { texto: 'Comenta tu puntaje 👇', size: 54, color: acento }] });
   p.texto = `😏 Dijeron que estaban muy fáciles… subimos el nivel. Las respuestas, al final del video.\n${p.texto}`;
   return p;
+}
+
+// ---------- retos nuevos (scripts/lib/retos/*.mjs, 2026-11-29): un formato por reto y el «mixto» ----------
+const AZAR = { azar, mezclar, entre };
+function escenaNueva(mod, r, i, n) {
+  const piensa = r.piensa ?? 5;
+  return { dur: piensa + 1.6, sonidos: cuenta(piensa, 'bien'), etiqueta: mod.conRespuesta === false ? undefined : NIVEL(i, n), ...r, tipo: 'nuevo', modulo: mod.id, piensa, idx: i, total: n, tema: r.tema || mod.formato.tema };
+}
+const usadosDe = (hist, id) => new Set((hist.retosNuevos || {})[id] || []);
+const portada = (f) => f.lineas.map((l) => ({ ...l, color: l.color === 'acento' ? TEMAS[f.tema].acento : l.color }));
+function videoReto(mod, hist) {
+  const f = mod.formato, n = f.n || 8, usados = usadosDe(hist, mod.id), nuevos = [];
+  const rondas = Array.from({ length: n }, (_, i) => {
+    const r = mod.crear(Math.min(4, Math.floor((i * 5) / n)), usados, AZAR);
+    if (r.id) { usados.add(r.id); nuevos.push(r.id); }
+    return escenaNueva(mod, r, i, n);
+  });
+  const escenas = [
+    { tipo: 'intro', dur: INTRO, tema: f.tema, portada: true, sonidos: introSonidos, iconos: f.iconos, lineas: portada(f) },
+    ...rondas,
+    cierre(f.tema, mod.conRespuesta === false ? '¿CUÁL FUE LA MÁS DIFÍCIL?' : '¿CUÁNTAS SACASTE?', mod.conRespuesta === false ? 'Comenta tus respuestas 👇' : `Comenta tu puntaje de ${n}`)
+  ];
+  const resp = mod.conRespuesta === false ? '' : `${OCULTAR}Respuestas:\n${rondas.map((e, i) => `${i + 1}. ${e.resp}`).join('\n')}`;
+  const texto = `${f.descripcion}${resp}\n\n${tags(...(f.tags || ['retos']))}`;
+  return { formato: mod.id, titulo: f.titulo, escenas, texto, retosNuevos: { [mod.id]: nuevos }, clave: mod.conRespuesta === false ? undefined : { modo: 'puntaje', max: n } };
+}
+// «Mixto»: 8 retos de tipos distintos, de difícil a GOD (uno de cada módulo mezclable, al azar)
+function mixtoVideo(hist) {
+  const mods = mezclar(Object.values(RETOS).filter((m) => m.mezclable && m.conRespuesta !== false)), n = Math.min(8, mods.length);
+  if (n < 4) return null;
+  const nuevos = {};
+  const rondas = mods.slice(0, n).map((mod, i) => {
+    const usados = usadosDe(hist, mod.id), r = mod.crear(Math.min(4, Math.floor((i * 5) / n)), usados, AZAR);
+    if (r.id) (nuevos[mod.id] ||= []).push(r.id);
+    const e = escenaNueva(mod, r, i, n);
+    e.etiqueta = `${NIVEL(i, n)} · ${mod.formato.corto || mod.formato.titulo.toUpperCase()}`;
+    return e;
+  });
+  const escenas = [
+    { tipo: 'intro', dur: INTRO, tema: 'matematicas', portada: true, sonidos: introSonidos, iconos: ['🧠', '👀', '🔢', '🎯', '💀'],
+      lineas: [{ texto: `${n} RETOS`, size: 150, color: TEMAS.matematicas.acento }, { texto: 'TODOS DISTINTOS', size: 100 }, { texto: 'De difícil a GOD 💀', size: 56, color: 'rgba(255,255,255,0.85)' }] },
+    ...rondas,
+    cierre('matematicas', '¿CUÁNTAS SACASTE?', `Comenta tu puntaje de ${n}`)
+  ];
+  const texto = `🧠 ${n} retos distintos en un minuto: ${mods.slice(0, n).map((m) => m.formato.titulo.toLowerCase()).join(', ').replace(/, ([^,]+)$/, ' y $1')}. ¿Cuántos sacas?${OCULTAR}Respuestas:\n${rondas.map((e, i) => `${i + 1}. ${e.resp}`).join('\n')}\n\n${tags('retos', 'retomental', 'acertijos', 'juegosmentales', 'logica')}`;
+  return { formato: 'mixto', titulo: `${n} retos distintos: de difícil a GOD`, escenas, texto, retosNuevos: nuevos, clave: { modo: 'puntaje', max: n } };
 }
 
 // ---------- retos visuales, ¿qué prefieres?, emojis y noticias (2026-11-01) ----------
@@ -614,10 +661,13 @@ async function main() {
   const formato = o.formato === 'estrella' ? ['retos', 'geo', 'memoria'][diaHN % 3] : o.formato !== 'auto' ? o.formato : ROTACION[paso % ROTACION.length];
   const base = cargarDatos();
   const hacer = { debate: debateVideo, comosehace: () => comoSeHace(hist), top10: () => top10(base, hist, o.tema), datos5: () => datos5(base, hist, o.tema), geo: () => geoVideo(hist, emojiFont, o.tema), gtaquiz: () => gtaQuiz(hist), quiz: () => quiz(base, hist), banderas: () => banderas(hist), retos: retosVideo, memoria: memoriaVideo, prefieres: () => prefieresVideo(hist), emojis: () => emojisVideo(hist), noticias: () => noticiasVideo(hist), noticiashn: () => noticiasVideo(hist, 'honduras') };
+  hacer.mixto = () => mixtoVideo(hist);
+  for (const m of Object.values(RETOS)) hacer[m.id] ||= () => videoReto(m, hist);
   if (!hacer[formato]) throw new Error(`--formato debe ser ${Object.keys(hacer).join(', ')} o auto`);
   // Si un formato no tiene material (sin noticias frescas, por ejemplo), sale un quiz
   const pieza = (await hacer[formato]()) || quiz(base, hist);
-  if (CON_NIVEL.has(pieza.formato) && process.env.RETOS_FACILES !== '1') subirNivel(pieza);
+  const conNivel = CON_NIVEL.has(pieza.formato) || pieza.formato === 'mixto' || (RETOS[pieza.formato] && RETOS[pieza.formato].conRespuesta !== false);
+  if (conNivel && process.env.RETOS_FACILES !== '1') subirNivel(pieza);
   console.error(`Formato: ${pieza.titulo}`);
   const fondos = await ponerFondos(pieza.escenas);
   if (fondos) console.error(`Fotos y videos reales: ${fondos}`);
@@ -691,6 +741,7 @@ async function main() {
     hist.prefieres = hist.prefieres.slice(-150); hist.emojis = hist.emojis.slice(-160); hist.noticias = hist.noticias.slice(-300);
     hist.formatos.push(pieza.formato); hist.total++;
     if (pieza.tema5) hist.temas5 = [...(hist.temas5 || []), pieza.tema5].slice(-10);
+    for (const [k, ids] of Object.entries(pieza.retosNuevos || {})) { hist.retosNuevos ||= {}; hist.retosNuevos[k] = [...(hist.retosNuevos[k] || []), ...ids].slice(-200); }
     if (pieza.gtaquiz) hist.gtaquiz = [...(hist.gtaquiz || []), ...pieza.gtaquiz].slice(-40);
     if (pieza.geo) { hist.geoN = (hist.geoN || 0) + 1; for (const k of ['capitales', 'gemelas']) hist[k] = [...(hist[k] || []), ...pieza.geo[k]].slice(-60); }
     hist.ids = hist.ids.slice(-500); hist.retos = hist.retos.slice(-60); hist.banderas = hist.banderas.slice(-150); hist.formatos = hist.formatos.slice(-100);

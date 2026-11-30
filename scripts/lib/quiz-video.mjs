@@ -19,6 +19,7 @@ import { dibujarMaquina, fondoFabrica } from './maquinas.mjs';
 import { cargarObjetos } from './objetos3d.mjs';
 import { narrar } from './voz.mjs';
 import { banderaCanvas, variante, dibujarSilueta } from './geo-retos.mjs';
+import { RETOS } from './retos/index.mjs';
 
 export const W = 1080, H = 1920;
 const SR = 44100, FPS = 30;
@@ -612,6 +613,17 @@ const ESCENAS = {
       reloj(ctx, W / 2, 1400, 46, e.piensa - lt, e.piensa - e.ver, e.tema);
     }
   },
+  // Retos nuevos (scripts/lib/retos/*.mjs): el módulo dibuja el contenido; aquí van la píldora de nivel, el reloj y el sello
+  nuevo(ctx, e, lt) {
+    const m = RETOS[e.modulo];
+    if (e.etiqueta) pildora(ctx, e.etiqueta, 290, e.tema, back(lt / 0.35));
+    m.dibujar(ctx, e, lt, AYUDA);
+    alfa(ctx, 1);
+    const y = e.yReloj ?? 1340, ini = e.relojDesde ?? 0;
+    if (lt < e.piensa) { if (lt >= ini) reloj(ctx, W / 2, y, 58, e.piensa - lt, e.piensa - ini, e.tema); }
+    else if (m.conRespuesta !== false && e.respuesta != null) sello(ctx, `¡ES LA ${'ABCD'[e.respuesta]}!`, VERDE, lt - e.piensa, y);
+    else if (m.conRespuesta === false) sello(ctx, e.sello || '¿CUÁL ELEGISTE?', '#7b4bb7', lt - e.piensa, y);
+  },
   cierre(ctx, e, lt) { ESCENAS.intro(ctx, { ...e, y0: e.y0 || 560 }, lt); }
 };
 // Figuras de «memoria»: círculo, cuadrado, triángulo, estrella, corazón y rombo, de color con contorno oscuro
@@ -625,6 +637,22 @@ function forma(ctx, tipo, color, cx, cy, r) {
   else { const k = r * 1.05; ctx.moveTo(cx, cy + k * 0.85); ctx.bezierCurveTo(cx - k * 1.3, cy + k * 0.05, cx - k * 0.75, cy - k * 1.05, cx, cy - k * 0.4); ctx.bezierCurveTo(cx + k * 0.75, cy - k * 1.05, cx + k * 1.3, cy + k * 0.05, cx, cy + k * 0.85); ctx.closePath(); }
   ctx.fillStyle = color; ctx.fill(); ctx.lineJoin = 'round'; ctx.lineWidth = Math.max(4, r * 0.1); ctx.strokeStyle = '#1d1d2b'; ctx.stroke();
 }
+// Opciones A/B/C(/D) una debajo de otra (las usan los retos nuevos); con la respuesta en verde si no es modo difícil
+function botones(ctx, e, lt, y0, { alto = 120, sep = 145 } = {}) {
+  const revela = lt >= e.piensa && !e.ocultar, rt = lt - e.piensa;
+  e.opciones.forEach((op, i) => {
+    const y = y0 + i * sep, ok = i === e.respuesta, s0 = back((lt - 0.15 - i * 0.08) / 0.35);
+    const s = s0 * (revela && ok ? 1 + 0.06 * back(rt / 0.3) : 1);
+    alfa(ctx, revela && !ok ? 0.3 : 1);
+    if (s > 0.01) escala(ctx, s, W / 2, y + alto / 2, () => {
+      caja(ctx, 110, y, W - 220, alto, alto / 2, revela && ok ? VERDE : 'rgba(255,255,255,0.14)', revela && ok ? '#fff' : null, 4);
+      bloque(ctx, fit(ctx, `${'ABCD'[i]})  ${op}`, W - 300, alto - 24, { from: 52, to: 28, peso: 700 }), W / 2, y + 12, alto - 24);
+    });
+  });
+  alfa(ctx, 1);
+}
+// Lo que reciben los retos nuevos para dibujar
+const AYUDA = { W, H, VERDE, ROJO, SANS, BLACK, font, caja, fit, bloque, back, ease, clamp, emoji, escala, alfa, botones, forma, panel, wrap };
 function sello(ctx, texto, color, rt, y = 1335) {
   const s = back(rt / 0.3);
   escala(ctx, s, W / 2, y, () => {
@@ -737,7 +765,7 @@ export async function renderQuiz({ escenas, out, melodia, estilo = 'pop', semill
     // Todas las respuestas van juntas al final (escena «respuestas»)
     if (e.ocultar && lt >= e.piensa) {
       SIN_RELOJ = true; ESCENAS[e.tipo](ctx, e, e.piensa - 0.001); SIN_RELOJ = false; alfa(ctx, 1);
-      const yS = { emoji: 1050, visual: 1345, cuadros: 1350, memoria: 1400, vf: 1335 }[e.tipo] ?? (e.geo || e.bandera ? 1360 : 1335);
+      const yS = e.tipo === 'nuevo' ? (e.yReloj ?? 1340) : { emoji: 1050, visual: 1345, cuadros: 1350, memoria: 1400, vf: 1335 }[e.tipo] ?? (e.geo || e.bandera ? 1360 : 1335);
       sello(ctx, '¿LA TIENES? 👀', '#7b4bb7', lt - e.piensa, yS);
     } else ESCENAS[e.tipo](ctx, e, lt);
     if (e.credito) { ctx.globalAlpha = FADE; credito(ctx, e.credito); }
