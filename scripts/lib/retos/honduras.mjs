@@ -7,7 +7,7 @@ import path from 'node:path';
 import { ROOT } from '../node-env.mjs';
 
 export const id = 'honduras';
-export const mezclable = true;
+export const mezclable = false; // en pausa desde 2026-12-05 (el público se aburrió de lo de Honduras)
 export const conRespuesta = true;
 export const formato = {
   titulo: 'Reto catracho',

@@ -768,6 +768,8 @@ export async function renderQuiz({ escenas, out, melodia, estilo = 'pop', semill
   const conVideo = lista.filter((e) => e.fondo);
   const dibujar = (t, debajo) => {
     const e = lista.find((x) => t < x.t0 + x.dur) || lista.at(-1), lt = t - e.t0;
+    // Formatos con cara propia (por ejemplo «¿Lo recuerdas?»): el módulo dibuja el cuadro entero, sin fondo ni cabecera
+    if (e.propio && RETOS[e.propio]?.pantalla) { FADE = 1; SOMBRA = false; ctx.globalAlpha = 1; RETOS[e.propio].pantalla(ctx, e, lt, t, AYUDA); ctx.globalAlpha = 1; return; }
     // Con video, el canvas es una capa transparente (velo y texto) que ffmpeg pone encima del clip
     if (e.fondo) { ctx.clearRect(0, 0, W, H); if (debajo) ctx.drawImage(debajo, 0, 0, W, H); velo(ctx); }
     else if (e.imgFondo) { fondoImagen(ctx, e.imgFondo, lt, e.dur, e.idx % 2 ? -1 : 1); velo(ctx); }

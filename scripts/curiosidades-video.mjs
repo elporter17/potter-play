@@ -52,7 +52,7 @@ const OCULTAR = '\n\n.\n.\n.\n\n'; // lo que sigue queda debajo de «Ver más»
 const ESTILO = { debate: ['lofi', 'pop'], comosehace: ['lofi', 'electro', 'pop'], banderas: ['pop', 'dembow', 'electro'], retos: ['electro', 'synthwave'], memoria: ['electro', 'synthwave'], quiz: ['pop', 'electro'], prefieres: ['lofi', 'pop'], emojis: ['dembow', 'pop'], top10: ['lofi', 'pop', 'synthwave'], noticias: ['electro', 'synthwave'] };
 // «Cómo se hace» tiene su propio workflow (como-se-hace.yml, 2 al día): no entra en la rotación de los Reels
 // Lo que rota en los turnos «variado» (de los retos nuevos, los que existan en scripts/lib/retos)
-const VARIADO = ['mixto', 'intruso', 'memoria', 'vasos', 'acertijos', 'retos', 'secuencia', 'logos', 'cuenta', 'honduras', 'colores'];
+const VARIADO = ['mixto', 'intruso', 'memoria', 'vasos', 'acertijos', 'retos', 'secuencia', 'logos', 'cuenta', 'colores']; // 'honduras' en pausa (2026-12-05)
 const ROTACION = ['banderas', 'retos', 'quiz', 'prefieres', 'emojis', 'banderas', 'top10', 'retos', 'prefieres', 'memoria'];
 const TEMAS_DATOS = ['animales', 'cuerpo', 'ciencia', 'geografia', 'historia', 'comida', 'deportes', 'tecnologia', 'inventos'];
 
@@ -489,6 +489,7 @@ function videoReto(mod, hist) {
     f.cierre ? { ...cierre(f.tema, f.cierre[0], f.cierre[1]), ...(f.cierre[2] ? { voz: f.cierre[2] } : {}) }
       : cierre(f.tema, mod.conRespuesta === false ? '¿CUÁL FUE LA MÁS DIFÍCIL?' : '¿CUÁNTAS SACASTE?', mod.conRespuesta === false ? 'Comenta tus respuestas 👇' : `Comenta tu puntaje de ${n}`)
   ];
+  if (mod.pantalla) for (const e of escenas) e.propio = mod.id; // cara propia: el módulo dibuja todo el cuadro
   const resp = mod.conRespuesta === false ? '' : `${OCULTAR}Respuestas:\n${rondas.map((e, i) => `${i + 1}. ${e.resp}`).join('\n')}`;
   const texto = `${f.descripcion}${resp}${mod.extraTexto ? mod.extraTexto(rondas) : ''}\n\n${tags(...(f.tags || ['retos']))}`;
   return { formato: mod.id, titulo: f.titulo, escenas, texto, retosNuevos: { [mod.id]: nuevos }, clave: mod.conRespuesta === false ? undefined : { modo: 'puntaje', max: n } };
@@ -618,7 +619,8 @@ async function noticiasVideo(hist, enfoque = '') {
   const elegidas = ordenadas.slice(0, N_REEL);
   // Siempre una de Honduras (2026-11-28): si el reel no trae ninguna, se toma la mejor de Honduras de la lista o, si no hay,
   // se buscan las de los últimos 3 días; va en el segundo lugar (la primera sigue siendo la más importante)
-  if (!elegidas.some((n) => n.cat === 'honduras')) {
+  // En pausa desde 2026-12-05 (el público se aburrió de lo de Honduras); con HONDURAS=1 vuelve
+  if (process.env.HONDURAS === '1' && !elegidas.some((n) => n.cat === 'honduras')) {
     let hn = frescas.find((n) => n.cat === 'honduras');
     if (!hn) hn = (await juntarNoticias({ horas: 72, max: 80, yaSalieron: titulos, vistos: vistas }).catch(() => [])).find((n) => n.cat === 'honduras' && !elegidas.some((x) => x.link === n.link));
     if (hn) { elegidas.splice(Math.min(1, elegidas.length), 0, hn); if (elegidas.length > N_REEL) elegidas.pop(); console.error(`Noticias: agregada una de Honduras: ${hn.titulo}`); }

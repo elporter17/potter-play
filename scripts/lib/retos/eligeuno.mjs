@@ -1,4 +1,4 @@
-// Elige uno, elimina uno: cuatro opciones de una categoría (comida catracha, superpoderes, apps, futbolistas…) en una
+// Elige uno, elimina uno: cuatro opciones de una categoría (comida, superpoderes, apps, futbolistas…) en una
 // cuadrícula de 2 × 2 con su emoji grande. El espectador comenta cuál se queda y cuál elimina: no hay respuesta correcta.
 // El banco está en data/retos/eligeuno.json: { id, cat, items: [[emoji, nombre] × 4] }.
 import fs from 'node:fs';
@@ -15,13 +15,15 @@ export const formato = {
   // Sin respuesta no hay modo difícil: intro 2.6 + 8 × 6.3 + cierre 3.2 ≈ 56.2 s
   n: 8,
   lineas: [{ texto: 'ELIGE UNO', size: 140, color: 'acento' }, { texto: 'ELIMINA UNO', size: 120 }, { texto: 'Comenta: A, B, C o D 👇', size: 58, color: 'rgba(255,255,255,0.85)' }],
-  iconos: ['✅', '❌', '🌯', '⚽', '🦸'],
+  iconos: ['✅', '❌', '🍕', '⚽', '🦸'],
   descripcion: '✅❌ Elige uno, elimina uno: comida catracha, superpoderes, apps, futbolistas y más. Comenta cuál te quedas y cuál eliminas de cada uno.',
-  tags: ['eligeuno', 'queprefieres', 'honduras', 'catracho', 'retos'],
+  tags: ['eligeuno', 'queprefieres', 'retos', 'tuopinion'],
   cta: 'Comenta cuál eliminas 👇'
 };
 
-const BANCO = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'retos', 'eligeuno.json'), 'utf8'));
+// Los grupos de Honduras (catracho, -hn) en pausa desde 2026-12-05; con HONDURAS=1 vuelven
+const HN = (x) => /catrach|honduras|-hn|^equipos-hn|^lugares-hn|^ciudades-hn|^ferias-hn|baleada/i.test(`${x.id} ${x.cat}`);
+const BANCO = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'retos', 'eligeuno.json'), 'utf8')).filter((x) => process.env.HONDURAS === '1' || !HN(x));
 const PIENSA = 4.5, DUR = 6.3;
 
 // El nivel no aplica (no hay respuesta): cualquier grupo sin usar; que no salgan dos seguidos de la misma categoría

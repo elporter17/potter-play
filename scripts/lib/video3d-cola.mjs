@@ -29,7 +29,9 @@ export function guiones() {
 // (y que no esté ya listo para el otro turno)
 export function elegir(fecha, estado = leerEstado(), turno = 'mediodia') {
   const hechos = new Set([...estado.publicados.map((p) => p.id), ...Object.entries(estado.listos).filter(([k, v]) => k !== turno && v).map(([, v]) => v.id)]), todos = guiones();
-  const libres = todos.filter((g) => !g.fecha && !hechos.has(g.id)), l2d = libres.filter((g) => g.motor === '2d'), l3d = libres.filter((g) => g.motor !== '2d');
+  // Honduras en pausa (2026-12-05: el público se aburrió). Con HONDURAS=1 vuelven a salir
+  const pausa = (g) => g.categoria === 'honduras' && process.env.HONDURAS !== '1';
+  const libres = todos.filter((g) => !g.fecha && !hechos.has(g.id) && !pausa(g)), l2d = libres.filter((g) => g.motor === '2d'), l3d = libres.filter((g) => g.motor !== '2d');
   // Prueba de Honduras (2026-11-21): la tarde (Facebook y TikTok) toma primero los de categoría «honduras»; el mediodía (IG y YouTube) los salta
   // mientras haya otros, así se comparan sin mezclarlos
   // Los turnos «dos…» son del motor 2D (sin IA); mediodía, noche y tarde, del 3D (la tarde, con los de Honduras primero). Si de un tipo
@@ -38,7 +40,7 @@ export function elegir(fecha, estado = leerEstado(), turno = 'mediodia') {
   // Un guion con «fecha» sale ese día exacto en su «turno» (por defecto la tarde); los demás, en orden
   return todos.find((g) => g.fecha === fecha && !g.manual && (g.turno || 'tarde') === turno && !hechos.has(g.id)) || pref || (turno.startsWith('dos') ? (l3d.find((g) => g.categoria !== 'honduras') || l3d[0]) : l3d[0] || l2d[0]) || l2d[0] || null;
 }
-export const pendientes = (estado = leerEstado(), motor) => { const hechos = new Set(estado.publicados.map((p) => p.id)); return guiones().filter((g) => motor === undefined || (g.motor === '2d') === (motor === '2d')).filter((g) => !g.fecha && !hechos.has(g.id)).length; };
+export const pendientes = (estado = leerEstado(), motor) => { const hechos = new Set(estado.publicados.map((p) => p.id)); return guiones().filter((g) => g.categoria !== 'honduras' || process.env.HONDURAS === '1').filter((g) => motor === undefined || (g.motor === '2d') === (motor === '2d')).filter((g) => !g.fecha && !hechos.has(g.id)).length; };
 // Avisos extra para Telegram (los lee scripts/aviso.mjs al final de la corrida)
 export function avisoExtra(texto) { fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true }); fs.appendFileSync(path.join(ROOT, 'out', 'aviso-extra.txt'), texto.trim() + '\n'); }
 
