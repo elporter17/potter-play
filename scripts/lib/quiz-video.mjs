@@ -316,10 +316,11 @@ const ESCENAS = {
     // La pregunta encima (al revelar puede cambiar: «Es Bután»)
     const preg = revela && e.revela ? e.revela : e.pregunta;
     if (preg) { ctx.font = font(700, 46); ctx.fillStyle = revela && e.revela ? VERDE : '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(preg, W / 2, 405); }
-    if (e.geo) { visualGeo(ctx, e, lt, revela, rt, e.pregunta ? 665 : 620); yOp = e.pregunta ? 885 : 870; }
+    const sin = e.sinOpciones, dy = sin ? 150 : 0;
+    if (e.geo) { visualGeo(ctx, e, lt, revela, rt, (e.pregunta ? 665 : 620) + dy); yOp = e.pregunta ? 885 : 870; }
     else if (e.bandera) {
       const s = back((lt - 0.05) / 0.4);
-      escala(ctx, s, W / 2, 610, () => emoji(ctx, e.bandera, W / 2, 610, 300));
+      escala(ctx, s, W / 2, 610 + dy, () => emoji(ctx, e.bandera, W / 2, 610 + dy, sin ? 380 : 300));
       yOp = 850;
     } else {
       caja(ctx, 70, 420, W - 140, 370, 36, panel(e), 'rgba(255,255,255,0.16)', 3);
@@ -329,7 +330,8 @@ const ESCENAS = {
       } else bloque(ctx, fit(ctx, e.texto, W - 220, 320, { from: 70, to: 38, peso: 700 }), W / 2, 445, 320);
       yOp = 830;
     }
-    e.opciones.forEach((op, i) => {
+    if (sin) sinOpciones(ctx, e, lt, e.geo || e.bandera ? 1090 : 960);
+    else e.opciones.forEach((op, i) => {
       const y = yOp + i * 150, ok = i === e.respuesta, s0 = back((lt - 0.15 - i * 0.08) / 0.35);
       const s = s0 * (revela && ok ? 1 + 0.06 * back(rt / 0.3) : 1);
       alfa(ctx, a * (revela && !ok ? 0.3 : 1));
@@ -638,7 +640,19 @@ function forma(ctx, tipo, color, cx, cy, r) {
   ctx.fillStyle = color; ctx.fill(); ctx.lineJoin = 'round'; ctx.lineWidth = Math.max(4, r * 0.1); ctx.strokeStyle = '#1d1d2b'; ctx.stroke();
 }
 // Opciones A/B/C(/D) una debajo de otra (las usan los retos nuevos); con la respuesta en verde si no es modo difícil
+// Modo «sin opciones» (2026-12-05): en lugar de A/B/C, un letrero; las respuestas salen todas al final del video
+function sinOpciones(ctx, e, lt, y) {
+  const s = back((lt - 0.2) / 0.4); if (s <= 0.01) return;
+  escala(ctx, s, W / 2, y, () => {
+    caja(ctx, 130, y - 95, W - 260, 190, 48, 'rgba(0,0,0,0.35)', e.tema.acento, 5);
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.font = font(400, 64, BLACK); ctx.fillStyle = '#fff'; ctx.fillText('SIN OPCIONES 😈', W / 2, y - 30);
+    ctx.font = font(700, 42); ctx.fillStyle = e.tema.acento; ctx.fillText('Dila antes de que acabe el tiempo', W / 2, y + 45);
+  });
+  alfa(ctx, 1);
+}
 function botones(ctx, e, lt, y0, { alto = 120, sep = 145 } = {}) {
+  if (e.sinOpciones) return sinOpciones(ctx, e, lt, y0 + Math.min(e.opciones.length * sep, 400) / 2 - 20);
   const revela = lt >= e.piensa && !e.ocultar, rt = lt - e.piensa;
   e.opciones.forEach((op, i) => {
     const y = y0 + i * sep, ok = i === e.respuesta, s0 = back((lt - 0.15 - i * 0.08) / 0.35);

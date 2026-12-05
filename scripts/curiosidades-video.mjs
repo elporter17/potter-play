@@ -430,6 +430,7 @@ const SUBE = { 'FÁCIL 🟢': 'DIFÍCIL 🟠', 'MEDIO 🟡': 'DIFÍCIL 🟠', 'D
 function respuestaDe(e) {
   if (e.resp) return e.resp;
   if (e.tipo === 'vf') return e.verdadero ? 'Verdadero' : 'Falso';
+  if (e.tipo === 'opciones' && e.sinOpciones) return e.revela ? `${e.revela.replace(/^Es /, '')}: ${e.opciones[e.respuesta]}` : e.opciones[e.respuesta];
   if (e.tipo === 'opciones') return `${'ABC'[e.respuesta]}) ${e.opciones[e.respuesta]}`;
   if (e.tipo === 'cuadros') return `${'ABCD'[e.respuesta]}${e.items[e.respuesta].nota ? `) ${e.items[e.respuesta].nota}` : ''}`;
   if (e.tipo === 'emoji') return e.respuesta;
@@ -445,6 +446,12 @@ function subirNivel(p) {
   intro.y0 = 430;
   intro.voz = 'Dijeron que estaban muy fáciles… así que subimos el nivel. A ver si le atinas. Las respuestas, hasta el final.';
   intro.lineas = [{ texto: '«MUY FÁCILES», DIJERON 😏', size: 56, color: 'rgba(255,255,255,0.85)' }, ...intro.lineas.filter((l) => l.size > 60), { texto: 'SUBIMOS EL NIVEL', size: 84, color: acento }, { texto: 'Respuestas al final 👀', size: 54, color: 'rgba(255,255,255,0.85)' }];
+  // Trivias, banderas, geo, GTA, Honduras, logos y acertijos (no las de cálculo ni las visuales): sin opciones; solo la
+  // pregunta y el reloj, y la respuesta en el repaso del final (pedido del 2026-12-05). RETOS_CON_OPCIONES=1 las regresa.
+  const TRIVIA = ['honduras', 'logos', 'acertijos'];
+  if (process.env.RETOS_CON_OPCIONES !== '1') for (const e of c) if ((e.opciones?.length ?? 0) > 2 && ((e.tipo === 'opciones' && e.tema !== 'matematicas') || (e.tipo === 'nuevo' && TRIVIA.includes(e.modulo)))) e.sinOpciones = true;
+  const sinOps = c.some((e) => e.sinOpciones);
+  if (sinOps) { intro.voz = intro.voz.replace('A ver si le atinas.', 'Y ahora sin opciones. A ver si le atinas.'); intro.lineas[intro.lineas.length - 1].texto = 'Sin opciones 😈 · respuestas al final'; }
   c.forEach((e, i) => {
     e.resp = respuestaDe(e);
     if (e.etiqueta) { const [niv, ...resto] = e.etiqueta.split(' · '); e.etiqueta = [SUBE[niv] || niv, ...resto].join(' · '); }
