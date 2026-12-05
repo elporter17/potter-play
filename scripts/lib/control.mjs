@@ -120,6 +120,7 @@ export { hoyHN as hoyControl };
 export async function limpiarViejos() {
   const limite = new Date(Date.now() - 7 * 864e5 - 6 * 3600e3).toISOString().slice(0, 10);
   await db('kv-limpiar', { prefijo: 'noticias:', antes: limite }).catch(() => {});
+  await db('kv-limpiar', { prefijo: 'relojero-', antes: limite }).catch(() => {});
 }
 
 // ---------- noticias del día ----------
