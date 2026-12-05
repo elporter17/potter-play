@@ -51,6 +51,8 @@ const PIEZAS = {
   // 2026-11-29: el reto que hace más tiempo que no sale (mixto, intruso, memoria, vasos, acertijos, retos visuales…)
   variado: { workflow: R, que: 'Reel: reto variado (cada vez uno distinto: mixto, intruso, memoria, vasos, acertijos…)', inputs: { formato: 'variado' } },
   dilemas: { workflow: R, que: 'Reel: ¿qué prefieres? o elige uno, elimina uno (alterna)', inputs: { formato: 'dilemas' } },
+  // 2026-12-05: nostalgia de los 2000 (fotos libres de Commons y dibujos propios)
+  recuerdas: { workflow: R, que: 'Reel: ¿Lo recuerdas? Nostalgia de los 2000', inputs: { formato: 'recuerdas' } },
   // Después del lanzamiento (2026-11-25): guía de GTA VI en video, narrada, una por día (scripts/gta6-guias.mjs)
   gtaguias: { workflow: 'gta6-guias.yml', que: 'Reel: guía de GTA VI (narrada, sin spoilers)' },
   nombres: { workflow: 'nombres.yml', que: 'Nombre o pareja con círculos' },
@@ -241,12 +243,13 @@ export const ALIAS = Object.entries({
   memoria: ['memoria', 'memoriza', 'reto de memoria', 'posiciones'],
   variado: ['reto variado', 'variado', 'retos variados', 'mixto'],
   dilemas: ['dilemas', 'elige uno', 'elimina uno'],
+  recuerdas: ['recuerdas', 'lo recuerdas', 'nostalgia', 'dos mil', '2000'],
   gta: ['gta 6', 'gta vi', 'gta'],
   nombres: ['nombres', 'nombre', 'parejas', 'pareja'],
   famosos: ['futbolistas', 'futbolista', 'jugadores', 'jugador', 'famosos', 'futbol'],
   largo: ['video largo', 'largo de youtube']
 }).flatMap(([p, xs]) => xs.map((x) => [x, p])).sort((a, b) => b[0].length - a[0].length);
-export const NOMBRE_PIEZA = { noticiashn: 'Noticias Honduras', comosehace: 'Cómo se hace', banderas: 'Banderas', retos: 'Retos', estrella: 'Retos/Geografía', geo: 'Geografía difícil', prefieres: '¿Qué prefieres?', emojis: 'Emojis', quiz: 'Quiz', noticias: 'Noticias (video)', noticiasimg: 'Noticias (imagen)', debate: 'Debate (video)', debateimg: 'Debate (imagen)', video3d1: '3D mediodía', video3d2: '3D tarde', video3d3: '3D 15:30', video2d1: '2D mañana', video2d2: '2D noche', video2d3: '2D 18:00', imagen: 'Imagen', gta: 'GTA VI', gtaquiz: 'Quiz GTA', memoria: 'Memoria', variado: 'Reto variado', dilemas: 'Dilemas', nombres: 'Nombres', famosos: 'Futbolista', largo: 'Video largo YT', metas: 'Metas FB', reenvio: 'Reenvío', datos: '5 datos (video)' };
+export const NOMBRE_PIEZA = { noticiashn: 'Noticias Honduras', comosehace: 'Cómo se hace', banderas: 'Banderas', retos: 'Retos', estrella: 'Retos/Geografía', geo: 'Geografía difícil', prefieres: '¿Qué prefieres?', emojis: 'Emojis', quiz: 'Quiz', noticias: 'Noticias (video)', noticiasimg: 'Noticias (imagen)', debate: 'Debate (video)', debateimg: 'Debate (imagen)', video3d1: '3D mediodía', video3d2: '3D tarde', video3d3: '3D 15:30', video2d1: '2D mañana', video2d2: '2D noche', video2d3: '2D 18:00', imagen: 'Imagen', gta: 'GTA VI', gtaquiz: 'Quiz GTA', memoria: 'Memoria', variado: 'Reto variado', dilemas: 'Dilemas', recuerdas: '¿Lo recuerdas?', nombres: 'Nombres', famosos: 'Futbolista', largo: 'Video largo YT', metas: 'Metas FB', reenvio: 'Reenvío', datos: '5 datos (video)' };
 export const nombreSlot = (s) => NOMBRE_PIEZA[s.pieza] || (s.workflow === 'metas.yml' ? 'Metas FB' : NOMBRES[s.workflow] || s.workflow);
 
 // Tabla para Telegram (va dentro de <pre>): hora, pieza y redes; con estado si viene de diaConEstado

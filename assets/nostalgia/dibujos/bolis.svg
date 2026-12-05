@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="juice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff4d5e"/><stop offset="1" stop-color="#d7263d"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="400" cy="690" rx="250" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+    <g transform="rotate(-35 400 420)">
+      <!-- bag film -->
+      <path d="M180 345 L600 345 Q608 362 620 356 Q626 374 640 368 Q646 386 662 384 L662 495 L180 495 Z" fill="#f2f7ff" opacity="0.95"/>
+      <!-- juice -->
+      <path d="M192 360 L590 360 Q600 376 612 372 Q620 390 648 396 L648 480 L192 480 Z" fill="url(#juice)" stroke-width="6"/>
+      <path d="M195 455 L645 455 L645 478 L195 478 Z" fill="#a8172c" stroke="none" opacity="0.6"/>
+      <!-- ice crystals -->
+      <g stroke="#ffd0d6" stroke-width="5" fill="none">
+        <path d="M260 395 l14 14 m0 -14 l-14 14"/>
+        <path d="M380 420 l14 14 m0 -14 l-14 14"/>
+        <path d="M500 390 l14 14 m0 -14 l-14 14"/>
+        <path d="M320 440 l10 10 m0 -10 l-10 10"/>
+        <path d="M560 430 l10 10 m0 -10 l-10 10"/>
+      </g>
+      <!-- film highlight -->
+      <path d="M210 372 L540 372" stroke="#ffffff" stroke-width="10" fill="none" opacity="0.9"/>
+      <path d="M570 372 L585 372" stroke="#ffffff" stroke-width="10" fill="none" opacity="0.9"/>
+      <!-- crimped seal -->
+      <path d="M180 338 L140 338 L150 356 L140 374 L150 392 L140 410 L150 428 L140 446 L150 464 L140 482 L150 500 L140 502 L180 502 Z" fill="#dfe8f5"/>
+      <path d="M160 350 L160 490 M170 350 L170 490" stroke="#b6c3d6" stroke-width="4" fill="none"/>
+      <!-- bitten open corner outline re-stroke -->
+      <path d="M600 345 Q608 362 620 356 Q626 374 640 368 Q646 386 662 384" fill="none" stroke-width="10"/>
+      <!-- teeth marks -->
+      <path d="M612 364 l-4 -6 M632 378 l-4 -6" stroke-width="4" fill="none"/>
+    </g>
+    <!-- drops -->
+    <g fill="#ff4d5e" stroke-width="7">
+      <path d="M640 255 Q660 285 660 300 A20 20 0 0 1 620 300 Q620 285 640 255 Z"/>
+      <path d="M680 330 Q694 352 694 362 A14 14 0 0 1 666 362 Q666 352 680 330 Z"/>
+      <path d="M610 360 Q622 378 622 386 A12 12 0 0 1 598 386 Q598 378 610 360 Z"/>
+    </g>
+    <g fill="#ffffff" stroke="none">
+      <circle cx="632" cy="294" r="5"/><circle cx="674" cy="358" r="4"/>
+    </g>
+    <!-- sparkles of cold -->
+    <g fill="#bfe8fb" stroke-width="6">
+      <path d="M180 220 L190 248 L218 258 L190 268 L180 296 L170 268 L142 258 L170 248 Z"/>
+      <path d="M520 600 L528 620 L548 628 L528 636 L520 656 L512 636 L492 628 L512 620 Z"/>
+    </g>
+  </g>
+</svg>

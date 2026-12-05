@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="night" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3a3270"/>
+      <stop offset="1" stop-color="#1f1a45"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff59a" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#ffe04a" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffe04a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- dark night disc -->
+    <circle cx="400" cy="430" r="310" fill="url(#night)"/>
+    <g fill="#fff6c8" stroke="none">
+      <circle cx="190" cy="300" r="5"/><circle cx="620" cy="560" r="6"/><circle cx="230" cy="600" r="4"/><circle cx="610" cy="330" r="4"/>
+    </g>
+    <path d="M150 330 a55 55 0 1 0 50 70 a45 45 0 1 1 -50 -70 Z" fill="#ffe9a0" stroke-width="7"/>
+
+    <!-- ears -->
+    <path d="M280 310 Q200 230 205 120 Q300 160 360 260 Z" fill="#8a5cc7"/>
+    <path d="M285 270 Q240 220 235 165 Q290 195 325 255 Z" fill="#ff9fc7" stroke-width="6"/>
+    <path d="M520 310 Q600 230 595 120 Q500 160 440 260 Z" fill="#8a5cc7"/>
+    <path d="M515 270 Q560 220 565 165 Q510 195 475 255 Z" fill="#ff9fc7" stroke-width="6"/>
+    <!-- feet -->
+    <ellipse cx="335" cy="650" rx="55" ry="26" fill="#ff9f43"/>
+    <ellipse cx="465" cy="650" rx="55" ry="26" fill="#ff9f43"/>
+    <!-- furry body -->
+    <path d="M400 230
+      L425 250 L452 238 L470 262 L500 256 L510 284 L540 288 L540 318 L566 330 L556 358 L580 378 L562 402 L582 428 L560 448 L576 476 L550 492 L560 522 L530 532 L532 562 L500 566 L494 596 L465 594 L450 620 L425 604 L400 626 L375 604 L350 620 L335 594 L306 596 L300 566 L268 562 L270 532 L240 522 L250 492 L224 476 L240 448 L218 428 L238 402 L220 378 L244 358 L234 330 L260 318 L260 288 L290 284 L300 256 L330 262 L348 238 L375 250 Z" fill="#a072dd"/>
+    <!-- belly -->
+    <path d="M400 440 L420 452 L440 446 L452 466 L470 476 L466 500 L478 520 L462 540 L462 562 L440 566 L425 584 L400 576 L375 584 L360 566 L338 562 L338 540 L322 520 L334 500 L330 476 L348 466 L360 446 L380 452 Z" fill="#f4e3ff" stroke-width="8"/>
+    <!-- fur shading tufts -->
+    <path d="M270 450 l18 -10 M290 520 l16 -12 M520 450 l-18 -10 M510 520 l-16 -12 M330 300 l10 18 M470 300 l-10 18" stroke="#6b44a8" stroke-width="7" fill="none"/>
+    <!-- head tuft -->
+    <path d="M390 236 Q380 190 400 175 Q395 205 412 236" fill="#a072dd" stroke-width="8"/>
+
+    <!-- glow -->
+    <circle cx="340" cy="370" r="95" fill="url(#glow)" stroke="none"/>
+    <circle cx="460" cy="370" r="95" fill="url(#glow)" stroke="none"/>
+    <!-- eyes -->
+    <circle cx="340" cy="370" r="54" fill="#fffbe0"/>
+    <circle cx="460" cy="370" r="54" fill="#fffbe0"/>
+    <circle cx="345" cy="375" r="32" fill="#ffd23f" stroke-width="6"/>
+    <circle cx="455" cy="375" r="32" fill="#ffd23f" stroke-width="6"/>
+    <circle cx="347" cy="378" r="16" fill="#1d1d2b" stroke="none"/>
+    <circle cx="453" cy="378" r="16" fill="#1d1d2b" stroke="none"/>
+    <circle cx="338" cy="366" r="7" fill="#ffffff" stroke="none"/>
+    <circle cx="444" cy="366" r="7" fill="#ffffff" stroke="none"/>
+    <!-- eyelids hint -->
+    <path d="M292 340 Q340 300 388 340" fill="none" stroke-width="8"/>
+    <path d="M412 340 Q460 300 508 340" fill="none" stroke-width="8"/>
+    <!-- beak -->
+    <path d="M375 428 Q400 418 425 428 L400 462 Z" fill="#ff9f43"/>
+    <path d="M385 442 L415 442 L400 462 Z" fill="#e06d1e" stroke="none"/>
+    <path d="M384 428 Q392 424 402 425" stroke="#ffffff" stroke-width="5" fill="none"/>
+
+    <!-- speech bubble -->
+    <path d="M560 110 Q560 70 600 70 L700 70 Q740 70 740 110 L740 160 Q740 200 700 200 L640 200 L600 240 L608 200 L600 200 Q560 200 560 160 Z" fill="#ffffff"/>
+    <text x="650" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="56" fill="#3a3270" stroke="none">zzz</text>
+  </g>
+</svg>

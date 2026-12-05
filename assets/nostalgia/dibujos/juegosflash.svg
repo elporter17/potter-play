@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3fa7e0"/>
+      <stop offset="1" stop-color="#9fe0ff"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- base and neck -->
+    <path d="M250 690 L550 690 L520 640 L280 640 Z" fill="#d9cfb4"/>
+    <path d="M250 690 L550 690 L540 672 L260 672 Z" fill="#b8ad90" stroke="none"/>
+    <path d="M330 640 L470 640 L455 590 L345 590 Z" fill="#c9bf9f"/>
+    <!-- monitor back depth -->
+    <path d="M160 140 L640 140 Q670 140 670 170 L670 570 Q670 600 640 600 L160 600 Q130 600 130 570 L130 170 Q130 140 160 140 Z" fill="#b8ad90"/>
+    <!-- monitor face -->
+    <rect x="115" y="120" width="545" height="460" rx="34" fill="#efe6cc"/>
+    <path d="M150 548 L630 548 Q648 548 648 530 L648 560 Q648 572 630 572 L150 572 Z" fill="#d9cfb4" stroke="none"/>
+    <!-- screen bezel -->
+    <rect x="160" y="160" width="455" height="340" rx="26" fill="#5a5a6e"/>
+    <rect x="185" y="182" width="405" height="296" rx="18" fill="url(#scr)"/>
+    <!-- sun / cloud -->
+    <circle cx="540" cy="230" r="24" fill="#ffd84a" stroke-width="6"/>
+    <path d="M215 285 h60 v-14 h20 v14 h20 v16 h-100 Z" fill="#ffffff" stroke-width="5"/>
+    <!-- ground with pixel bricks -->
+    <rect x="190" y="412" width="395" height="60" fill="#6bc24a" stroke-width="6"/>
+    <rect x="190" y="430" width="395" height="42" fill="#a8683a" stroke="none"/>
+    <path d="M190 430 H585 M250 430 V472 M320 430 V472 M390 430 V472 M460 430 V472 M530 430 V472" stroke-width="5" fill="none"/>
+    <!-- floating block and coin -->
+    <rect x="420" y="300" width="40" height="40" fill="#ffb02e" stroke-width="6"/>
+    <rect x="436" y="310" width="8" height="20" fill="#1d1d2b" stroke="none"/>
+    <circle cx="510" cy="370" r="13" fill="#ffd84a" stroke-width="5"/>
+    <!-- pixel stickman (white pixels) -->
+    <g stroke="none" fill="#1d1d2b">
+      <rect x="282" y="318" width="28" height="28"/>
+      <rect x="292" y="346" width="8" height="34"/>
+      <rect x="272" y="356" width="20" height="8"/>
+      <rect x="300" y="350" width="22" height="8"/>
+      <rect x="318" y="342" width="8" height="10"/>
+      <rect x="282" y="380" width="10" height="8"/>
+      <rect x="274" y="388" width="10" height="16"/>
+      <rect x="300" y="380" width="10" height="8"/>
+      <rect x="308" y="388" width="10" height="16"/>
+    </g>
+    <rect x="288" y="324" width="16" height="16" fill="#ffffff" stroke="none"/>
+    <rect x="298" y="328" width="5" height="5" fill="#1d1d2b" stroke="none"/>
+    <!-- loading bar -->
+    <rect x="230" y="208" width="250" height="24" rx="6" fill="#2b2b3d" stroke-width="5"/>
+    <rect x="236" y="214" width="150" height="12" rx="3" fill="#7dff6a" stroke="none"/>
+    <path d="M244 217 H376" stroke="#d2ffca" stroke-width="3" fill="none"/>
+    <!-- screen glare -->
+    <path d="M200 200 Q205 190 220 190 L300 190" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.8"/>
+    <!-- power button and led -->
+    <circle cx="595" cy="538" r="14" fill="#c9bf9f" stroke-width="6"/>
+    <circle cx="545" cy="538" r="7" fill="#58e05a" stroke-width="4"/>
+    <rect x="180" y="530" width="90" height="14" rx="7" fill="#d9cfb4" stroke-width="5"/>
+    <!-- cursor arrow -->
+    <path d="M500 400 L500 520 L528 494 L548 538 L568 529 L548 486 L586 484 Z" fill="#ffffff" stroke-width="9"/>
+    <!-- highlights -->
+    <path d="M140 160 Q140 140 165 140" fill="none" stroke="#ffffff" stroke-width="8"/>
+  </g>
+</svg>

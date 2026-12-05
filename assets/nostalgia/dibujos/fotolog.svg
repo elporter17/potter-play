@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="pic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb26b"/>
+      <stop offset="1" stop-color="#ff6f91"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- dark page -->
+    <rect x="128" y="88" width="560" height="640" rx="32" fill="#1d1d2b" stroke="none" opacity="0.2"/>
+    <rect x="110" y="70" width="560" height="640" rx="32" fill="#2b2d42"/>
+    <path d="M132 120 v-14 a18 18 0 0 1 18 -18 h120" fill="none" stroke="#45486a" stroke-width="8"/>
+    <!-- photo -->
+    <rect x="210" y="110" width="360" height="290" rx="10" fill="#f4f4f4" stroke-width="9"/>
+    <rect x="228" y="128" width="324" height="254" rx="4" fill="url(#pic)" stroke-width="6"/>
+    <!-- sunset scene -->
+    <circle cx="390" cy="290" r="58" fill="#ffe36e" stroke-width="7"/>
+    <path d="M228 300 q60 -40 120 -10 q60 30 120 -10 q50 -30 84 -10 v112 h-324 z" fill="#5a3d7a" stroke-width="7"/>
+    <path d="M228 340 q80 -30 160 0 q80 30 164 -4 v46 h-324 z" fill="#3d2a5c" stroke="none"/>
+    <path d="M300 200 q10 -8 20 0 q10 -8 20 0" fill="none" stroke="#1d1d2b" stroke-width="6"/>
+    <path d="M440 170 q8 -6 16 0 q8 -6 16 0" fill="none" stroke="#1d1d2b" stroke-width="6"/>
+    <!-- open guestbook -->
+    <path d="M160 470 q115 -30 230 10 v210 q-115 -36 -230 -6 z" fill="#fff6e0"/>
+    <path d="M390 480 q115 -40 230 -10 v214 q-115 -30 -230 6 z" fill="#fff6e0"/>
+    <path d="M390 480 v210" fill="none" stroke-width="8"/>
+    <path d="M370 485 q10 -2 20 -5 v210 q-10 2 -20 5 z" fill="#ead8b0" stroke="none"/>
+    <path d="M160 674 q115 -30 230 16 q115 -46 230 -6 v18 q-115 -36 -230 6 q-115 -40 -230 -16 z" fill="#c47a3a"/>
+    <!-- signatures (squiggles) -->
+    <g fill="none" stroke-width="6">
+      <path d="M190 520 q10 -18 20 0 t20 0 t20 0 q10 -14 30 -4" stroke="#3b6fd8"/>
+      <path d="M190 570 q14 -22 26 0 q8 14 20 -6 t24 4 l40 -6" stroke="#d8345f"/>
+      <path d="M195 625 q12 -18 22 0 t22 0 q10 -10 40 0" stroke="#2a9d6a"/>
+      <path d="M420 505 q12 -20 24 0 t24 0 t24 0 q14 -12 40 -6" stroke="#8a4fd8"/>
+      <path d="M420 560 q16 -24 30 0 q10 12 22 -4 l50 -4" stroke="#3b6fd8"/>
+      <path d="M425 615 q10 -18 20 0 t20 0 t20 0 t20 0" stroke="#d8345f"/>
+    </g>
+    <!-- F/F tag -->
+    <rect x="470" y="420" width="100" height="44" rx="22" fill="#ffd23f" stroke-width="7"/>
+    <text x="520" y="453" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="30" fill="#1d1d2b" stroke="none">F/F</text>
+    <rect x="210" y="424" width="200" height="16" rx="8" fill="#45486a" stroke="none"/>
+  </g>
+  <!-- stars -->
+  <g stroke="#1d1d2b" stroke-width="6" stroke-linejoin="round">
+    <polygon points="640,140 649,162 672,164 654,179 660,202 640,189 620,202 626,179 608,164 631,162" fill="#ffd23f"/>
+    <polygon points="140,250 146,264 161,265 149,275 153,290 140,282 127,290 131,275 119,265 134,264" fill="#ffffff"/>
+    <polygon points="620,330 625,342 638,343 628,351 631,364 620,357 609,364 612,351 602,343 615,342" fill="#ff8ac4"/>
+    <polygon points="150,400 154,410 165,411 157,418 159,429 150,423 141,429 143,418 135,411 146,410" fill="#ffd23f"/>
+  </g>
+</svg>

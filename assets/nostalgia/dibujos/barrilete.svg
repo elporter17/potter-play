@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4fb3f6"/><stop offset="1" stop-color="#b6e3ff"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- sky disc -->
+    <circle cx="400" cy="400" r="320" fill="url(#sky)"/>
+    <!-- cloud -->
+    <path d="M150 560 Q130 520 175 505 Q185 460 235 470 Q265 435 305 465 Q350 455 350 500 Q385 510 370 545 Q365 565 340 565 L170 565 Q150 565 150 560 Z" fill="#ffffff"/>
+    <path d="M180 545 L330 545" stroke="#d6ecfb" stroke-width="12" fill="none"/>
+    <!-- small cloud -->
+    <path d="M560 180 Q560 155 588 158 Q600 135 628 148 Q655 140 658 168 Q680 172 672 192 L568 192 Q556 190 560 180 Z" fill="#ffffff" stroke-width="8"/>
+
+    <!-- flying string -->
+    <path d="M430 400 Q520 560 640 690" fill="none" stroke-width="5"/>
+
+    <!-- tail -->
+    <path d="M410 520 Q370 590 420 640 Q470 690 420 750" fill="none" stroke-width="6"/>
+    <g stroke-width="7">
+      <path d="M386 570 L362 552 L366 590 Z" fill="#ff5d8f"/>
+      <path d="M386 570 L410 552 L406 590 Z" fill="#ff5d8f"/>
+      <path d="M418 636 L394 620 L396 656 Z" fill="#ffd23f"/>
+      <path d="M418 636 L442 620 L440 656 Z" fill="#ffd23f"/>
+      <path d="M440 700 L416 686 L420 720 Z" fill="#4cd07d"/>
+      <path d="M440 700 L464 686 L460 720 Z" fill="#4cd07d"/>
+    </g>
+
+    <!-- kite diamond: 4 triangles, center at (400,330) -->
+    <path d="M400 110 L540 300 L400 300 Z" fill="#ff5d5d"/>
+    <path d="M400 110 L260 300 L400 300 Z" fill="#ffd23f"/>
+    <path d="M260 300 L400 520 L400 300 Z" fill="#3aa0ff"/>
+    <path d="M540 300 L400 520 L400 300 Z" fill="#4cd07d"/>
+    <!-- shading on two halves -->
+    <path d="M400 300 L540 300 L400 520 Z" fill="#2fa862" stroke="none" opacity="0.35"/>
+    <path d="M400 110 L540 300 L400 300 Z" fill="#c43c3c" stroke="none" opacity="0.25"/>
+    <!-- sticks -->
+    <path d="M400 110 L400 520" stroke="#8b5a2b" stroke-width="12" fill="none"/>
+    <path d="M260 300 L540 300" stroke="#8b5a2b" stroke-width="12" fill="none"/>
+    <!-- outer outline -->
+    <path d="M400 110 L540 300 L400 520 L260 300 Z" fill="none" stroke-width="11"/>
+    <circle cx="400" cy="300" r="10" fill="#1d1d2b" stroke="none"/>
+    <!-- highlights -->
+    <path d="M385 150 L295 275" stroke="#ffffff" stroke-width="8" fill="none" opacity="0.85"/>
+    <path d="M300 320 L340 380" stroke="#ffffff" stroke-width="7" fill="none" opacity="0.7"/>
+    <!-- wind lines -->
+    <path d="M600 330 Q640 320 680 335 M590 380 Q630 372 660 384" stroke="#ffffff" stroke-width="7" fill="none"/>
+  </g>
+</svg>

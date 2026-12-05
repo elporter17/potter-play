@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+
+<rect x="124" y="146" width="580" height="540" rx="30" fill="#1d1d2b" stroke="none" opacity=".25"/>
+<rect x="110" y="132" width="580" height="540" rx="30" fill="#fff"/>
+<path d="M110 240 V162 Q110 132 140 132 H660 Q690 132 690 162 V240 Z" fill="#2f80ed"/>
+<path d="M115 238 V215 H685 V238 Z" fill="#1d5fbf" stroke="none"/>
+<path d="M110 240 H690" fill="none"/>
+<text x="148" y="205" font-family="Arial, sans-serif" font-weight="bold" font-size="66" fill="#fff" stroke="none">taringa</text>
+<rect x="145" y="272" width="200" height="165" rx="16" fill="#bfe3ff" stroke-width="7"/>
+<circle cx="300" cy="312" r="20" fill="#ffd23f" stroke-width="6"/>
+<path d="M150 425 L215 345 L255 390 L280 365 L340 425 Z" fill="#36c26b" stroke-width="6"/>
+<rect x="372" y="285" width="285" height="22" rx="11" fill="#2f80ed" stroke="none"/>
+<rect x="372" y="330" width="270" height="14" rx="7" fill="#c9d1e3" stroke="none"/>
+<rect x="372" y="362" width="240" height="14" rx="7" fill="#c9d1e3" stroke="none"/>
+<rect x="372" y="394" width="260" height="14" rx="7" fill="#c9d1e3" stroke="none"/>
+<rect x="372" y="426" width="180" height="14" rx="7" fill="#c9d1e3" stroke="none"/>
+<rect x="210" y="478" width="380" height="140" rx="36" fill="#36c26b"/>
+<path d="M214 575 H586 V585 Q586 614 556 614 H244 Q214 614 214 585 Z" fill="#23994f" stroke="none"/>
+<rect x="210" y="478" width="380" height="140" rx="36" fill="none"/>
+<path d="M235 520 Q238 495 262 492" fill="none" stroke="#fff" stroke-width="8" opacity=".7"/>
+<path d="M400 500 V560 M368 532 L400 566 L432 532" fill="none" stroke="#1d1d2b" stroke-width="30"/>
+<path d="M358 590 H442" fill="none" stroke="#1d1d2b" stroke-width="30"/>
+<path d="M400 500 V560 M368 532 L400 566 L432 532" fill="none" stroke="#fff" stroke-width="14"/>
+<path d="M358 590 H442" fill="none" stroke="#fff" stroke-width="14"/>
+<polygon points="630.0,62.0 647.6,84.3 674.0,73.8 678.1,101.9 706.2,106.0 695.7,132.4 718.0,150.0 695.7,167.6 706.2,194.0 678.1,198.1 674.0,226.2 647.6,215.7 630.0,238.0 612.4,215.7 586.0,226.2 581.9,198.1 553.8,194.0 564.3,167.6 542.0,150.0 564.3,132.4 553.8,106.0 581.9,101.9 586.0,73.8 612.4,84.3" fill="#ffb020"/>
+<circle cx="630" cy="150" r="56" fill="#ffc93c" stroke-width="6"/>
+<text x="630" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="50" fill="#1d1d2b" stroke="none">+10</text>
+
+</g>
+</svg>

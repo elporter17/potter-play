@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- card -->
+    <rect x="128" y="148" width="560" height="530" rx="32" fill="#1d1d2b" stroke="none" opacity="0.18"/>
+    <rect x="110" y="130" width="560" height="530" rx="32" fill="#fffaf3"/>
+    <!-- header -->
+    <path d="M110 162 a32 32 0 0 1 32 -32 h496 a32 32 0 0 1 32 32 v98 h-560 z" fill="#ff8a1f"/>
+    <path d="M110 230 h560 v30 h-560 z" fill="#e86d00" stroke="none"/>
+    <path d="M110 260 h560" fill="none"/>
+    <path d="M132 210 v-44 a18 18 0 0 1 18 -18 h150" fill="none" stroke="#ffc180" stroke-width="8"/>
+    <text x="390" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="104" fill="#1d1d2b" stroke="#1d1d2b" stroke-width="20">sonico</text><text x="390" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="104" fill="#ffffff" stroke="none">sonico</text>
+    <!-- photo placeholder -->
+    <rect x="150" y="300" width="200" height="220" rx="18" fill="#ffffff" stroke-width="9"/>
+    <rect x="166" y="316" width="168" height="188" rx="10" fill="#d6dbe6" stroke-width="6"/>
+    <circle cx="250" cy="390" r="38" fill="#9aa3b8" stroke-width="7"/>
+    <path d="M182 504 q4 -66 68 -70 q64 4 68 70 z" fill="#9aa3b8" stroke-width="7"/>
+    <path d="M222 372 a30 30 0 0 1 22 -14" fill="none" stroke="#ffffff" stroke-width="7"/>
+    <!-- name lines -->
+    <rect x="380" y="305" width="250" height="30" rx="15" fill="#ffd2a6" stroke-width="7"/>
+    <rect x="380" y="352" width="190" height="18" rx="9" fill="#ead9c6" stroke="none"/>
+    <rect x="380" y="384" width="220" height="18" rx="9" fill="#ead9c6" stroke="none"/>
+    <!-- friend bubbles -->
+    <g>
+      <circle cx="420" cy="465" r="42" fill="#5fc4ff"/>
+      <circle cx="420" cy="452" r="13" fill="#ffffff" stroke-width="6"/>
+      <path d="M396 486 q24 -24 48 0" fill="#ffffff" stroke-width="6"/>
+      <circle cx="510" cy="465" r="42" fill="#7ad86a"/>
+      <circle cx="510" cy="452" r="13" fill="#ffffff" stroke-width="6"/>
+      <path d="M486 486 q24 -24 48 0" fill="#ffffff" stroke-width="6"/>
+      <circle cx="600" cy="465" r="42" fill="#ff7bb5"/>
+      <circle cx="600" cy="452" r="13" fill="#ffffff" stroke-width="6"/>
+      <path d="M576 486 q24 -24 48 0" fill="#ffffff" stroke-width="6"/>
+    </g>
+    <!-- count bubble -->
+    <path d="M520 540 h110 a24 24 0 0 1 24 24 v20 a24 24 0 0 1 -24 24 h-74 l-26 22 l4 -22 h-14 a24 24 0 0 1 -24 -24 v-20 a24 24 0 0 1 24 -24 z" fill="#ff8a1f" stroke-width="8"/>
+    <text x="575" y="596" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="46" fill="#1d1d2b" stroke="#1d1d2b" stroke-width="14">+128</text><text x="575" y="596" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="46" fill="#ffffff" stroke="none">+128</text>
+    <!-- buttons -->
+    <rect x="150" y="548" width="200" height="60" rx="30" fill="#ff8a1f" stroke-width="8"/>
+    <circle cx="225" cy="570" r="10" fill="#ffffff" stroke-width="5"/>
+    <path d="M207 596 q18 -22 36 0 z" fill="#ffffff" stroke-width="5"/>
+    <path d="M280 564 v28 M266 578 h28" fill="none" stroke="#ffffff" stroke-width="9"/>
+    <rect x="380" y="560" width="110" height="18" rx="9" fill="#ead9c6" stroke="none"/>
+  </g>
+  <!-- little stars -->
+  <g stroke="#1d1d2b" stroke-width="6" stroke-linejoin="round">
+    <path d="M700 110 l9 22 l22 9 l-22 9 l-9 22 l-9 -22 l-22 -9 l22 -9 z" fill="#ffd23f"/>
+    <path d="M85 600 l7 17 l17 7 l-17 7 l-7 17 l-7 -17 l-17 -7 l17 -7 z" fill="#ff8a1f"/>
+  </g>
+</svg>

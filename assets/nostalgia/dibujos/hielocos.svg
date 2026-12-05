@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6f1ff"/><stop offset="1" stop-color="#8fd3f5"/></linearGradient>
+    <linearGradient id="gp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe0ef"/><stop offset="1" stop-color="#f9a3c8"/></linearGradient>
+    <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2fbd8"/><stop offset="1" stop-color="#9fe28a"/></linearGradient>
+  </defs>
+  <g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- shadows -->
+    <ellipse cx="400" cy="660" rx="300" ry="28" fill="#1d1d2b" opacity="0.18" stroke="none"/>
+
+    <!-- BLUE cube (back left) -->
+    <g transform="translate(95 170)">
+      <path d="M20 70 L80 20 L260 20 L200 70 Z" fill="#bfe8fb"/>
+      <path d="M200 70 L260 20 L260 200 L200 250 Z" fill="#6cbfe6"/>
+      <rect x="20" y="70" width="180" height="180" rx="14" fill="url(#gb)"/>
+      <circle cx="75" cy="150" r="12" fill="#1d1d2b" stroke="none"/>
+      <circle cx="145" cy="150" r="12" fill="#1d1d2b" stroke="none"/>
+      <circle cx="79" cy="146" r="4" fill="#fff" stroke="none"/>
+      <circle cx="149" cy="146" r="4" fill="#fff" stroke="none"/>
+      <path d="M92 180 Q110 198 128 180" fill="none" stroke-width="7"/>
+      <ellipse cx="58" cy="182" rx="12" ry="7" fill="#7fb8e6" stroke="none"/>
+      <ellipse cx="162" cy="182" rx="12" ry="7" fill="#7fb8e6" stroke="none"/>
+      <path d="M40 100 L40 130 M40 100 L66 100" stroke="#ffffff" stroke-width="9" fill="none"/>
+      <path d="M215 60 L245 35" stroke="#ffffff" stroke-width="6" fill="none"/>
+    </g>
+
+    <!-- GREEN cube (back right) -->
+    <g transform="translate(425 150)">
+      <path d="M20 70 L80 20 L260 20 L200 70 Z" fill="#d1f6c4"/>
+      <path d="M200 70 L260 20 L260 200 L200 250 Z" fill="#78c964"/>
+      <rect x="20" y="70" width="180" height="180" rx="14" fill="url(#gg)"/>
+      <!-- winking face -->
+      <path d="M62 150 Q75 138 88 150" fill="none" stroke-width="7"/>
+      <circle cx="145" cy="150" r="12" fill="#1d1d2b" stroke="none"/>
+      <circle cx="149" cy="146" r="4" fill="#fff" stroke="none"/>
+      <path d="M88 178 Q110 205 132 178 Z" fill="#e8575f" stroke-width="7"/>
+      <ellipse cx="58" cy="182" rx="12" ry="7" fill="#f4a0a0" stroke="none" opacity="0.8"/>
+      <ellipse cx="162" cy="182" rx="12" ry="7" fill="#f4a0a0" stroke="none" opacity="0.8"/>
+      <path d="M40 100 L40 130 M40 100 L66 100" stroke="#ffffff" stroke-width="9" fill="none"/>
+      <path d="M215 60 L245 35" stroke="#ffffff" stroke-width="6" fill="none"/>
+    </g>
+
+    <!-- PINK cube (front center) -->
+    <g transform="translate(250 360)">
+      <path d="M20 70 L80 20 L260 20 L200 70 Z" fill="#ffd3e6"/>
+      <path d="M200 70 L260 20 L260 200 L200 250 Z" fill="#ee86b3"/>
+      <rect x="20" y="70" width="180" height="180" rx="14" fill="url(#gp)"/>
+      <!-- happy closed eyes -->
+      <path d="M60 155 Q75 138 90 155" fill="none" stroke-width="7"/>
+      <path d="M130 155 Q145 138 160 155" fill="none" stroke-width="7"/>
+      <path d="M95 182 Q110 196 125 182" fill="none" stroke-width="7"/>
+      <ellipse cx="58" cy="182" rx="13" ry="8" fill="#ff7aa8" stroke="none"/>
+      <ellipse cx="162" cy="182" rx="13" ry="8" fill="#ff7aa8" stroke="none"/>
+      <path d="M40 100 L40 130 M40 100 L66 100" stroke="#ffffff" stroke-width="9" fill="none"/>
+      <path d="M215 60 L245 35" stroke="#ffffff" stroke-width="6" fill="none"/>
+    </g>
+
+    <!-- sparkles -->
+    <g fill="#ffffff" stroke-width="6">
+      <path d="M380 120 L392 150 L422 162 L392 174 L380 204 L368 174 L338 162 L368 150 Z"/>
+      <path d="M140 470 L148 490 L168 498 L148 506 L140 526 L132 506 L112 498 L132 490 Z"/>
+      <path d="M650 470 L658 490 L678 498 L658 506 L650 526 L642 506 L622 498 L642 490 Z"/>
+    </g>
+  </g>
+</svg>

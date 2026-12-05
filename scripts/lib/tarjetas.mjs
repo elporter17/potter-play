@@ -21,6 +21,8 @@ export const TEMAS = {
   emojis: { nombre: 'Adivina con emojis', a: '#0f5c6b', b: '#062a31', acento: '#ffe066', tags: ['adivina', 'emojis'] },
   noticias: { nombre: 'Noticias', a: '#1b1b1f', b: '#0a0a0c', acento: '#ffd166', tags: ['noticias'] },
   // Retos de debate (scripts/lib/debate.mjs): escritorio de madera oscura
+  // Nostalgia de los 2000 (retos/recuerdas.mjs): morado y rosa Y2K
+  nostalgia: { nombre: 'Nostalgia 2000', a: '#4a1d6b', b: '#170a2b', acento: '#ff9ee5', tags: ['nostalgia', 'recuerdos'] },
   debate: { nombre: 'Debate', a: '#4a3322', b: '#22160d', acento: '#ffd166', tags: ['retos', 'debate'] }
 };
 export const FORMATOS = {

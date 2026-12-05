@@ -484,12 +484,13 @@ function videoReto(mod, hist) {
     return escenaNueva(mod, r, i, n);
   });
   const escenas = [
-    { tipo: 'intro', dur: INTRO, tema: f.tema, portada: true, sonidos: introSonidos, iconos: f.iconos, lineas: portada(f) },
+    { tipo: 'intro', dur: INTRO, tema: f.tema, portada: true, sonidos: introSonidos, iconos: f.iconos, lineas: portada(f), ...(f.voz ? { voz: f.voz } : {}) },
     ...rondas,
-    cierre(f.tema, mod.conRespuesta === false ? '¿CUÁL FUE LA MÁS DIFÍCIL?' : '¿CUÁNTAS SACASTE?', mod.conRespuesta === false ? 'Comenta tus respuestas 👇' : `Comenta tu puntaje de ${n}`)
+    f.cierre ? { ...cierre(f.tema, f.cierre[0], f.cierre[1]), ...(f.cierre[2] ? { voz: f.cierre[2] } : {}) }
+      : cierre(f.tema, mod.conRespuesta === false ? '¿CUÁL FUE LA MÁS DIFÍCIL?' : '¿CUÁNTAS SACASTE?', mod.conRespuesta === false ? 'Comenta tus respuestas 👇' : `Comenta tu puntaje de ${n}`)
   ];
   const resp = mod.conRespuesta === false ? '' : `${OCULTAR}Respuestas:\n${rondas.map((e, i) => `${i + 1}. ${e.resp}`).join('\n')}`;
-  const texto = `${f.descripcion}${resp}\n\n${tags(...(f.tags || ['retos']))}`;
+  const texto = `${f.descripcion}${resp}${mod.extraTexto ? mod.extraTexto(rondas) : ''}\n\n${tags(...(f.tags || ['retos']))}`;
   return { formato: mod.id, titulo: f.titulo, escenas, texto, retosNuevos: { [mod.id]: nuevos }, clave: mod.conRespuesta === false ? undefined : { modo: 'puntaje', max: n } };
 }
 // «Mixto»: 8 retos de tipos distintos, de difícil a GOD (uno de cada módulo mezclable, al azar)

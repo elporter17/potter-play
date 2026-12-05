@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- password field card behind -->
+    <g transform="rotate(8 470 220)">
+      <rect x="268" y="120" width="420" height="190" rx="24" fill="#1d1d2b" stroke="none" opacity="0.18" transform="translate(14 14)"/>
+      <rect x="268" y="120" width="420" height="190" rx="24" fill="#e9eef7"/>
+      <rect x="298" y="148" width="150" height="18" rx="9" fill="#9fb0c9" stroke="none"/>
+      <rect x="298" y="185" width="360" height="74" rx="14" fill="#ffffff" stroke-width="8"/>
+      <g fill="#1d1d2b" stroke="none" font-family="Arial, sans-serif" font-weight="bold" font-size="64">
+        <text x="318" y="252">* * * * * *</text>
+      </g>
+      <path d="M612 202 v40" stroke="#3b7fe0" stroke-width="7"/>
+    </g>
+    <!-- envelope shadow -->
+    <rect x="132" y="322" width="540" height="360" rx="26" fill="#1d1d2b" stroke="none" opacity="0.18"/>
+    <!-- envelope body -->
+    <rect x="115" y="305" width="540" height="360" rx="26" fill="#ffffff"/>
+    <!-- bottom flaps -->
+    <path d="M125 650 L330 470 M645 650 L440 470" fill="none" stroke-width="8"/>
+    <!-- top flap -->
+    <path d="M128 318 L385 515 L642 318" fill="#eef2f8"/>
+    <rect x="115" y="305" width="540" height="360" rx="26" fill="none"/>
+    <!-- @ badge -->
+    <circle cx="385" cy="520" r="96" fill="#3b7fe0"/>
+    <path d="M385 520 m-96 0 a96 96 0 0 0 192 0 z" fill="#2a63b8" stroke="none"/>
+    <circle cx="385" cy="520" r="96" fill="none"/>
+    <path d="M330 470 a70 70 0 0 1 60 -30" fill="none" stroke="#8ec0ff" stroke-width="9"/>
+    <text x="385" y="566" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="140" fill="#1d1d2b" stroke="#1d1d2b" stroke-width="12">@</text><text x="385" y="566" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="140" fill="#ffffff" stroke="none">@</text>
+    <!-- heart sticker -->
+    <g transform="translate(575 600) rotate(-14)">
+      <path d="M0 50 C-62 10 -58 -48 -26 -48 C-10 -48 0 -34 0 -24 C0 -34 10 -48 26 -48 C58 -48 62 10 0 50 Z" fill="#ff6fae"/>
+      <path d="M0 50 C30 30 50 6 52 -18 C40 10 20 30 0 50 Z" fill="#e0478d" stroke="none"/>
+      <path d="M-34 -26 q8 -12 20 -10" fill="none" stroke="#ffffff" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

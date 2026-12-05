@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- keychain -->
+    <path d="M300 160 L272 118" fill="none" stroke-width="10"/>
+    <circle cx="245" cy="88" r="44" fill="none" stroke="#1d1d2b" stroke-width="22"/>
+    <circle cx="245" cy="88" r="44" fill="none" stroke="#c9ccd6" stroke-width="10"/>
+    <path d="M216 62 Q230 50 248 50" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <rect x="280" y="140" width="36" height="28" rx="8" fill="#c9ccd6" stroke-width="8"/>
+    <!-- body shadow side -->
+    <path d="M240 175 Q240 150 265 150 L555 150 Q580 150 580 175 L580 640 Q580 720 500 720 L270 720 Q240 720 240 690 Z" fill="#c4331f"/>
+    <!-- body -->
+    <path d="M225 165 Q225 140 250 140 L545 140 Q570 140 570 165 L570 625 Q570 705 490 705 L250 705 Q225 705 225 680 Z" fill="#ff5a3c"/>
+    <path d="M250 150 L540 150" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.7"/>
+    <!-- screen bezel -->
+    <rect x="262" y="180" width="270" height="270" rx="22" fill="#3b3b52"/>
+    <!-- lcd -->
+    <rect x="292" y="205" width="210" height="222" rx="8" fill="#b9d58b" stroke-width="7"/>
+    <!-- grid blocks: falling T piece and stack (cell 21) -->
+    <g fill="#2f3d24" stroke="#b9d58b" stroke-width="3">
+      <!-- falling T -->
+      <rect x="355" y="220" width="21" height="21"/>
+      <rect x="376" y="220" width="21" height="21"/>
+      <rect x="397" y="220" width="21" height="21"/>
+      <rect x="376" y="241" width="21" height="21"/>
+      <!-- stack -->
+      <rect x="302" y="406" width="21" height="21" stroke-width="0"/>
+      <rect x="302" y="385" width="21" height="21"/>
+      <rect x="302" y="406" width="21" height="21"/>
+      <rect x="323" y="406" width="21" height="21"/>
+      <rect x="344" y="406" width="21" height="21"/>
+      <rect x="365" y="406" width="21" height="21"/>
+      <rect x="407" y="406" width="21" height="21"/>
+      <rect x="428" y="406" width="21" height="21"/>
+      <rect x="449" y="406" width="21" height="21"/>
+      <rect x="470" y="406" width="21" height="21"/>
+      <rect x="323" y="385" width="21" height="21"/>
+      <rect x="365" y="385" width="21" height="21"/>
+      <rect x="386" y="385" width="21" height="21"/>
+      <rect x="449" y="385" width="21" height="21"/>
+      <rect x="470" y="385" width="21" height="21"/>
+      <rect x="470" y="364" width="21" height="21"/>
+      <rect x="302" y="364" width="21" height="21"/>
+      <!-- small falling motion marks -->
+    </g>
+    <path d="M362 280 V300 M386 280 V310 M410 280 V300" stroke="#2f3d24" stroke-width="4" fill="none" opacity="0.5"/>
+    <path d="M300 214 L330 214" stroke="#ffffff" stroke-width="5" fill="none" opacity="0.7"/>
+    <!-- small top buttons -->
+    <rect x="295" y="480" width="56" height="20" rx="10" fill="#3b3b52" stroke-width="7"/>
+    <rect x="370" y="480" width="56" height="20" rx="10" fill="#3b3b52" stroke-width="7"/>
+    <circle cx="470" cy="490" r="13" fill="#ffd23f" stroke-width="7"/>
+    <!-- d-pad as 4 round buttons -->
+    <circle cx="320" cy="550" r="24" fill="#ffd23f"/>
+    <circle cx="320" cy="640" r="24" fill="#ffd23f"/>
+    <circle cx="275" cy="595" r="24" fill="#ffd23f"/>
+    <circle cx="365" cy="595" r="24" fill="#ffd23f"/>
+    <!-- big rotate button -->
+    <circle cx="482" cy="608" r="56" fill="#3aa0ff"/>
+    <path d="M482 664 A56 56 0 0 1 430 625" fill="none" stroke="#1f6fc4" stroke-width="10"/>
+    <circle cx="482" cy="608" r="56" fill="none"/>
+    <!-- highlights on buttons -->
+    <g fill="#ffffff" stroke="none">
+      <circle cx="312" cy="542" r="6"/>
+      <circle cx="312" cy="632" r="6"/>
+      <circle cx="267" cy="587" r="6"/>
+      <circle cx="357" cy="587" r="6"/>
+      <ellipse cx="462" cy="585" rx="14" ry="9" transform="rotate(-30 462 585)"/>
+    </g>
+    <!-- speaker holes -->
+    <g fill="#1d1d2b" stroke="none">
+      <circle cx="420" cy="668" r="5"/><circle cx="440" cy="676" r="5"/><circle cx="400" cy="676" r="5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="berry" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7a8a"/><stop offset="1" stop-color="#ef3d5a"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="420" cy="705" rx="210" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+    <!-- scent waves -->
+    <g fill="none">
+      <path d="M170 330 Q140 290 170 250 Q200 210 170 170" stroke="#1d1d2b" stroke-width="18"/>
+      <path d="M170 330 Q140 290 170 250 Q200 210 170 170" stroke="#ffb3c6" stroke-width="8"/>
+      <path d="M110 420 Q80 380 110 340 Q140 300 110 260" stroke="#1d1d2b" stroke-width="18"/>
+      <path d="M110 420 Q80 380 110 340 Q140 300 110 260" stroke="#ffd6e0" stroke-width="8"/>
+      <path d="M640 200 Q610 160 640 120 Q670 80 640 40" stroke="#1d1d2b" stroke-width="18"/>
+      <path d="M640 200 Q610 160 640 120 Q670 80 640 40" stroke="#ffb3c6" stroke-width="8"/>
+    </g>
+    <!-- strawberry body with bite on right -->
+    <path d="M410 250 Q598 222 615 335
+             Q568 368 575 375 Q536 411 555 432 Q530 460 565 492 Q547 503 585 535
+             Q510 615 410 680 Q190 560 200 380 Q215 230 410 250 Z" fill="url(#berry)"/>
+    <!-- shading -->
+    <path d="M410 680 Q510 615 585 535 Q520 610 410 650 Q300 610 240 520 Q290 610 410 680 Z" fill="#c92a47" stroke="none"/>
+    <!-- bite inner (eraser rubber) -->
+    <path d="M615 335 Q568 368 575 375 Q536 411 555 432 Q530 460 565 492 Q547 503 585 535" fill="none" stroke="#ffd6dd" stroke-width="18"/>
+    <path d="M615 335 Q568 368 575 375 Q536 411 555 432 Q530 460 565 492 Q547 503 585 535" fill="none"/>
+    <!-- seeds -->
+    <g fill="#ffe066" stroke-width="5">
+      <ellipse cx="290" cy="330" rx="8" ry="12" transform="rotate(-20 290 330)"/>
+      <ellipse cx="540" cy="320" rx="8" ry="12" transform="rotate(20 540 320)"/>
+      <ellipse cx="250" cy="430" rx="8" ry="12" transform="rotate(-20 250 430)"/>
+      <ellipse cx="300" cy="540" rx="8" ry="12" transform="rotate(-25 300 540)"/>
+      <ellipse cx="410" cy="600" rx="8" ry="12"/>
+      <ellipse cx="500" cy="545" rx="8" ry="12" transform="rotate(25 500 545)"/>
+      <ellipse cx="510" cy="420" rx="8" ry="12" transform="rotate(20 510 420)"/>
+      <ellipse cx="410" cy="300" rx="8" ry="12"/>
+    </g>
+    <!-- leaves -->
+    <path d="M410 268 L330 230 L370 215 L320 175 L385 190 L400 140 L430 190 L495 170 L455 215 L500 232 Z" fill="#4cd07d"/>
+    <path d="M410 262 L430 196 L480 186 L452 220 Z" fill="#2fa862" stroke="none"/>
+    <path d="M405 190 Q400 140 425 105" fill="none" stroke-width="14"/>
+    <path d="M405 190 Q400 140 425 105" fill="none" stroke="#8b5a2b" stroke-width="5"/>
+    <!-- face -->
+    <circle cx="350" cy="420" r="16" fill="#1d1d2b" stroke="none"/>
+    <circle cx="460" cy="420" r="16" fill="#1d1d2b" stroke="none"/>
+    <circle cx="355" cy="414" r="6" fill="#ffffff" stroke="none"/>
+    <circle cx="465" cy="414" r="6" fill="#ffffff" stroke="none"/>
+    <path d="M385 455 Q405 478 425 455" fill="none" stroke-width="8"/>
+    <ellipse cx="315" cy="460" rx="20" ry="11" fill="#ffb3c6" stroke="none"/>
+    <ellipse cx="495" cy="460" rx="20" ry="11" fill="#ffb3c6" stroke="none"/>
+    <!-- highlight -->
+    <path d="M240 360 Q250 300 300 280" fill="none" stroke="#ffffff" stroke-width="14"/>
+    <circle cx="238" cy="398" r="7" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>

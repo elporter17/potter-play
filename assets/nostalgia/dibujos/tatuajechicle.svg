@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- ARM, tilted -->
+    <g transform="rotate(-14 400 330)">
+      <!-- forearm -->
+      <path d="M170 250 L590 265 L590 405 L170 425 Z" fill="#f5c39b"/>
+      <path d="M170 395 L590 380 L590 405 L170 425 Z" fill="#dd9f73" stroke="none"/>
+      <path d="M170 250 L590 265 L590 405 L170 425 Z" fill="none"/>
+      <path d="M230 275 L520 285" stroke="#ffe3cc" stroke-width="10" fill="none"/>
+      <!-- fist -->
+      <rect x="565" y="235" width="165" height="190" rx="60" fill="#f5c39b"/>
+      <path d="M600 410 Q680 420 720 380 L725 395 Q690 432 610 425 Z" fill="#dd9f73" stroke="none"/>
+      <rect x="565" y="235" width="165" height="190" rx="60" fill="none"/>
+      <path d="M700 285 L728 285 M700 330 L730 330 M700 375 L726 375" stroke-width="8" fill="none"/>
+      <!-- thumb wrapping the front -->
+      <path d="M590 300 Q600 270 640 272 L690 280 Q712 286 706 305 Q700 322 676 318 L620 312 Z" fill="#f5c39b" stroke-width="8"/>
+      <path d="M676 290 Q690 292 694 302" stroke="#c7865b" stroke-width="5" fill="none"/>
+      <!-- sleeve -->
+      <path d="M60 220 L200 232 L210 445 L45 462 Z" fill="#4dabf7"/>
+      <path d="M180 232 L200 232 L210 445 L188 447 Z" fill="#2f80ed" stroke="none"/>
+      <path d="M60 220 L200 232 L210 445 L45 462 Z" fill="none"/>
+      <path d="M78 245 L82 300" stroke="#ffffff" stroke-width="8" fill="none"/>
+
+      <!-- tattoo: star + lightning -->
+      <path d="M330 270 L346 306 L385 309 L356 333 L365 371 L330 351 L295 371 L304 333 L275 309 L314 306 Z" fill="#ffd23f" stroke-width="8"/>
+      <path d="M326 292 L320 306" stroke="#ffffff" stroke-width="5" fill="none"/>
+      <path d="M455 268 L418 330 L446 330 L424 392 L490 316 L460 316 L486 268 Z" fill="#3aa0ff" stroke-width="8"/>
+    </g>
+
+    <!-- wrapped gum piece -->
+    <g transform="rotate(-10 540 610)">
+      <path d="M340 580 L290 545 L305 620 L290 695 L340 660 Z" fill="#ff7eb3"/>
+      <path d="M700 580 L750 545 L735 620 L750 695 L700 660 Z" fill="#ff7eb3"/>
+      <path d="M320 610 L305 620 L320 635 M720 610 L735 620 L720 635" stroke="#d14f88" stroke-width="6" fill="none"/>
+      <rect x="340" y="550" width="360" height="140" rx="28" fill="#ff9ccb"/>
+      <rect x="350" y="630" width="340" height="50" fill="#ff7eb3" stroke="none"/>
+      <rect x="340" y="550" width="360" height="140" rx="28" fill="none"/>
+      <rect x="430" y="550" width="180" height="140" fill="#ffe066"/>
+      <path d="M430 630 L610 630 L610 690 L430 690 Z" fill="#ffcc33" stroke="none"/>
+      <rect x="430" y="550" width="180" height="140" fill="none"/>
+      <circle cx="520" cy="620" r="42" fill="#ffffff" stroke-width="8"/>
+      <circle cx="505" cy="610" r="16" fill="#ff7eb3" stroke-width="6"/>
+      <circle cx="534" cy="630" r="20" fill="#ff9ccb" stroke-width="6"/>
+      <circle cx="500" cy="605" r="5" fill="#ffffff" stroke="none"/>
+      <path d="M360 568 L410 568" stroke="#ffffff" stroke-width="8" fill="none"/>
+      <path d="M450 568 L490 568" stroke="#ffffff" stroke-width="7" fill="none"/>
+    </g>
+    <!-- sparkles -->
+    <g fill="#ffffff" stroke-width="6">
+      <path d="M150 560 L160 588 L188 598 L160 608 L150 636 L140 608 L112 598 L140 588 Z"/>
+      <path d="M660 130 L668 152 L690 160 L668 168 L660 190 L652 168 L630 160 L652 152 Z"/>
+    </g>
+  </g>
+</svg>

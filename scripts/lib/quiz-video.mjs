@@ -621,6 +621,7 @@ const ESCENAS = {
     if (e.etiqueta) pildora(ctx, e.etiqueta, 290, e.tema, back(lt / 0.35));
     m.dibujar(ctx, e, lt, AYUDA);
     alfa(ctx, 1);
+    if (e.sinReloj) return; // escenas sin cuenta atrás (por ejemplo «¿Lo recuerdas?»)
     const y = e.yReloj ?? 1340, ini = e.relojDesde ?? 0;
     if (lt < e.piensa) { if (lt >= ini) reloj(ctx, W / 2, y, 58, e.piensa - lt, e.piensa - ini, e.tema); }
     else if (m.conRespuesta !== false && e.respuesta != null) sello(ctx, `¡ES LA ${'ABCD'[e.respuesta]}!`, VERDE, lt - e.piensa, y);
@@ -759,6 +760,7 @@ export async function renderQuiz({ escenas, out, melodia, estilo = 'pop', semill
     if (e.imagen) e.imgFondo = await loadImage(fs.readFileSync(e.imagen)).catch(() => null);
     if (e.recortes) e.imgRecortes = await Promise.all(e.recortes.map((f) => loadImage(fs.readFileSync(f)).catch(() => null)));
   }
+  for (const e of lista) if (e.imagenObj) e.imgObj = await loadImage(fs.readFileSync(e.imagenObj)).catch(() => null);
   for (const e of lista) if (e.fotos) e.imgs = await Promise.all(e.fotos.map((f) => (f ? loadImage(fs.readFileSync(f)).catch(() => null) : null)));
   // Objetos 3D de las máquinas de «Cómo se hace» (lo que entra, lo que sale y los ingredientes)
   const glifos = lista.flatMap((e) => (e.pasos || (e.maquina ? [e] : [])).flatMap((p) => [p.entrada, p.salida, ...(p.extra || [])]));

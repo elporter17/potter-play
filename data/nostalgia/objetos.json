@@ -1,0 +1,478 @@
+[
+ {
+  "id": "zumbido",
+  "nombre": "El zumbido del Messenger",
+  "cat": "internet",
+  "linea": "Le mandabas zumbido tras zumbido hasta que te contestaba.",
+  "dibujo": "a retro desktop chat window (blue title bar, two chat bubbles) shaking, with motion lines on both sides and a small yellow lightning bolt; NO logos, NO butterfly, NO little person icon"
+ },
+ {
+  "id": "nick",
+  "nombre": "El nick con caritas",
+  "cat": "internet",
+  "linea": "Tu nick tenía frases de canciones, corazones y letras raras.",
+  "dibujo": "a contact list window with three rows; each row has a round avatar and a colorful line made of stars, hearts and squiggles (no readable brand); one status dot green"
+ },
+ {
+  "id": "hotmail",
+  "nombre": "Tu primer correo de Hotmail",
+  "cat": "internet",
+  "linea": "Ese correo vergonzoso que creaste a los doce años.",
+  "dibujo": "a white envelope with a big '@' symbol on it, a small pink heart sticker and a password field with asterisks behind it; NO Microsoft or MSN logos"
+ },
+ {
+  "id": "hi5",
+  "nombre": "Hi5",
+  "cat": "internet",
+  "linea": "Tu perfil de Hi5, con fondo brillante y canción de fondo.",
+  "dibujo": "an old social profile page: square photo with a peace-sign hand pose silhouette, glittery sparkles background, a big text 'hi5' in plain rounded generic font, and a small music note player bar"
+ },
+ {
+  "id": "sonico",
+  "nombre": "Sónico",
+  "cat": "internet",
+  "linea": "La red social que todos tenían y nadie recuerda haber abierto.",
+  "dibujo": "an old social network profile card with a photo placeholder, friend count bubbles, and a big text 'sonico' in plain generic lowercase font, orange accents"
+ },
+ {
+  "id": "metroflog",
+  "nombre": "Metroflog",
+  "cat": "internet",
+  "linea": "Una foto al día y a pedir firmas en tu Metroflog.",
+  "dibujo": "a single photo frame with a selfie silhouette taken from above (camera angle), below it a list of comment bubbles with tiny hearts, and text 'flog' in plain generic font"
+ },
+ {
+  "id": "fotolog",
+  "nombre": "Fotolog",
+  "cat": "internet",
+  "linea": "Firmabas el Fotolog de tus amigos para que firmaran el tuyo.",
+  "dibujo": "a photo frame on a dark page with a guestbook book open below it with signatures (squiggles), small text 'F/F' and stars"
+ },
+ {
+  "id": "myspace",
+  "nombre": "MySpace",
+  "cat": "internet",
+  "linea": "Elegir a tu top ocho de amigos era un asunto serio.",
+  "dibujo": "a grid of 8 small square friend photos (simple faces) numbered 1 to 8, a rank number badge on the first, a music player bar; NO logos"
+ },
+ {
+  "id": "ares",
+  "nombre": "Descargar música con Ares",
+  "cat": "internet",
+  "linea": "Una canción tardaba una hora y a veces era otra cosa.",
+  "dibujo": "a download window with a slow green progress bar at 12%, a music note icon, a little red virus bug peeking from the corner; NO brand logos"
+ },
+ {
+  "id": "cibercafe",
+  "nombre": "El cibercafé",
+  "cat": "internet",
+  "linea": "Pagabas media hora y rezabas para que no se fuera la luz.",
+  "dibujo": "a row of three bulky beige CRT computers on a desk with numbered paper tags 1 2 3, a small wall clock and a sign shape with a coin"
+ },
+ {
+  "id": "modem",
+  "nombre": "El ruido del módem",
+  "cat": "internet",
+  "linea": "Nadie podía usar el teléfono mientras te conectabas.",
+  "dibujo": "a boxy beige modem with blinking lights connected by a curly cable to a home telephone, with jagged sound wave lines coming out"
+ },
+ {
+  "id": "encarta",
+  "nombre": "La enciclopedia en CD",
+  "cat": "internet",
+  "linea": "Las tareas se hacían copiando de la enciclopedia del CD.",
+  "dibujo": "a shiny CD disc half out of a jewel case, next to a stack of school sheets with a magnifier; NO logos"
+ },
+ {
+  "id": "winamp",
+  "nombre": "El reproductor con ecualizador",
+  "cat": "internet",
+  "linea": "Ver las barritas bailar era casi tan bueno como la canción.",
+  "dibujo": "a small dark retro music player window with a green bar spectrum equalizer and play/pause buttons, scrolling text line; generic, no logo"
+ },
+ {
+  "id": "cadena",
+  "nombre": "Las cadenas de correo",
+  "cat": "internet",
+  "linea": "Reenvíalo a diez personas o tendrás mala suerte siete años.",
+  "dibujo": "an email envelope with many chain links attached forming a chain, and a small black cat and number '10' bubble"
+ },
+ {
+  "id": "juegosflash",
+  "nombre": "Los juegos de internet de la compu",
+  "cat": "internet",
+  "linea": "Horas en juegos de navegador cuando decías que hacías tareas.",
+  "dibujo": "a CRT monitor showing a simple pixel stickman game with a loading bar and a cursor arrow"
+ },
+ {
+  "id": "cdquemado",
+  "nombre": "El CD quemado",
+  "cat": "tecnologia",
+  "linea": "Con nombre escrito a plumón: «Mix 2006 lo mejor».",
+  "dibujo": "a CD with handwritten-style marker scribbles (wavy lines, a heart) on a silver disc and a slim case; no readable brand"
+ },
+ {
+  "id": "discman",
+  "nombre": "El Discman",
+  "cat": "tecnologia",
+  "linea": "Si caminabas rápido, la canción se trababa.",
+  "dibujo": "a round portable CD player, silver, with lid buttons, connected to bulky over-ear headphones with a cable; no logos"
+ },
+ {
+  "id": "nokia",
+  "nombre": "El celular de la viborita",
+  "cat": "tecnologia",
+  "linea": "Indestructible, con batería para una semana y la viborita.",
+  "dibujo": "a chunky candybar phone with monochrome green screen showing a pixel snake game, number keypad; NO brand logo"
+ },
+ {
+  "id": "polifonico",
+  "nombre": "Los tonos polifónicos",
+  "cat": "tecnologia",
+  "linea": "Pagabas por un tono que sonaba a piano de juguete.",
+  "dibujo": "a small flip phone open with musical notes coming out and a tiny coin icon"
+ },
+ {
+  "id": "tapita",
+  "nombre": "El celular de tapita",
+  "cat": "tecnologia",
+  "linea": "Cerrarlo fuerte para colgar era lo más satisfactorio.",
+  "dibujo": "a shiny flip phone half open with antenna, colorful external small screen, motion lines showing it snapping closed"
+ },
+ {
+  "id": "sms",
+  "nombre": "Los mensajes de 160 letras",
+  "cat": "tecnologia",
+  "linea": "Escribías «q onda, k aces» para ahorrar saldo.",
+  "dibujo": "a phone screen with a text bubble of abbreviated squiggly text and a counter '160', plus a little coin with a minus sign"
+ },
+ {
+  "id": "mp4chino",
+  "nombre": "El MP4 de memoria",
+  "cat": "tecnologia",
+  "linea": "Le cabían veinte canciones y lo cuidabas como oro.",
+  "dibujo": "a small rectangular colorful mp3/mp4 player with tiny screen and earbuds tangled, 'MP4' generic text"
+ },
+ {
+  "id": "gameboy",
+  "nombre": "La consolita de bolsillo",
+  "cat": "tecnologia",
+  "linea": "Jugabas en el carro buscando luz para ver la pantalla.",
+  "dibujo": "a generic gray handheld game console with a green screen, cross pad and two round buttons; NO brand names or logos"
+ },
+ {
+  "id": "memorycard",
+  "nombre": "La tarjeta de memoria de la consola",
+  "cat": "tecnologia",
+  "linea": "Si alguien borraba tu partida, se acababa la amistad.",
+  "dibujo": "a small rectangular console memory card, gray, with an angry red X and a sad face progress save icon; no logos"
+ },
+ {
+  "id": "polystation",
+  "nombre": "La consola pirata",
+  "cat": "tecnologia",
+  "linea": "Venía con novecientos noventa y nueve juegos en uno.",
+  "dibujo": "a boxy fake game console with two controllers with cables, a cartridge labeled '9999 in 1' in generic font, shiny sticker"
+ },
+ {
+  "id": "tamagotchi",
+  "nombre": "La mascota virtual",
+  "cat": "juguete",
+  "linea": "Se te moría en clase y era un drama.",
+  "dibujo": "an egg-shaped keychain digital pet toy, pastel color, small pixel screen with a cute pixel blob creature and three buttons; no brand"
+ },
+ {
+  "id": "tetris",
+  "nombre": "La maquinita de bloques",
+  "cat": "juguete",
+  "linea": "La maquinita de bloques que decía tener mil juegos.",
+  "dibujo": "a small handheld brick game with a screen showing falling pixel blocks, big round colored buttons, a keychain ring"
+ },
+ {
+  "id": "tvculon",
+  "nombre": "La tele culona",
+  "cat": "tecnologia",
+  "linea": "Pesaba como un refrigerador y le dabas golpes para que agarrara.",
+  "dibujo": "a bulky deep CRT television with rabbit-ear antenna, static noise lines on screen, a hand slapping motion on the side"
+ },
+ {
+  "id": "videoclub",
+  "nombre": "Alquilar películas",
+  "cat": "tecnologia",
+  "linea": "Si no la rebobinabas, te cobraban multa.",
+  "dibujo": "a VHS cassette tape and a DVD case on a shelf with a price tag and a small 'rewind' arrow symbol"
+ },
+ {
+  "id": "disquete",
+  "nombre": "El disquete",
+  "cat": "tecnologia",
+  "linea": "El ícono de guardar en persona.",
+  "dibujo": "a 3.5 inch floppy disk, blue, with metal shutter and a blank white label"
+ },
+ {
+  "id": "desechable",
+  "nombre": "La cámara desechable",
+  "cat": "tecnologia",
+  "linea": "Veinticuatro fotos y esperar una semana para verlas.",
+  "dibujo": "a cardboard-wrapped disposable camera with flash and a winding wheel, and a strip of film negatives"
+ },
+ {
+  "id": "cassette",
+  "nombre": "Rebobinar con un lápiz",
+  "cat": "tecnologia",
+  "linea": "Un lápiz y paciencia para rebobinar el casete.",
+  "dibujo": "an audio cassette tape with a yellow pencil inserted in one reel, with a circular arrow showing rotation"
+ },
+ {
+  "id": "telefonopublico",
+  "nombre": "El teléfono público con tarjeta",
+  "cat": "tecnologia",
+  "linea": "Comprabas tarjeta para llamar a tu novia desde la esquina.",
+  "dibujo": "a public payphone booth unit with handset and a phone card being inserted; generic, no company logos"
+ },
+ {
+  "id": "sillybandz",
+  "nombre": "Las pulseras de formas",
+  "cat": "juguete",
+  "linea": "Las pulseras de hule con formas que llevabas hasta el codo.",
+  "dibujo": "an arm silhouette with many colorful thin rubber bracelets, plus three loose bands shaped like a star, a dolphin and a guitar"
+ },
+ {
+  "id": "tazos",
+  "nombre": "Los tazos",
+  "cat": "juguete",
+  "linea": "Venían en las papitas y se apostaban en el recreo.",
+  "dibujo": "a pile of round flat cardboard/plastic discs with generic abstract designs (spirals, stars), one flipping in the air; NO characters"
+ },
+ {
+  "id": "hielocos",
+  "nombre": "Los hielocos",
+  "cat": "juguete",
+  "linea": "Cubitos de hielo con cara que salían en los refrescos.",
+  "dibujo": "three translucent ice-cube-shaped toys with simple cute generic faces (not any specific official design), in pastel blue, pink and green, with little shine marks; NO brand logos or bottles"
+ },
+ {
+  "id": "yoyo",
+  "nombre": "El yoyo de competencia",
+  "cat": "juguete",
+  "linea": "Hacías «el perrito» y te sentías campeón.",
+  "dibujo": "a red plastic yo-yo on a string with motion arcs and sparkles; NO logos"
+ },
+ {
+  "id": "trompo",
+  "nombre": "El trompo",
+  "cat": "juguete",
+  "linea": "Si lo bailabas en la mano, eras leyenda.",
+  "dibujo": "a wooden spinning top with a metal tip and a wound string, spinning with motion lines"
+ },
+ {
+  "id": "canicas",
+  "nombre": "Las canicas",
+  "cat": "juguete",
+  "linea": "Canicas, chibolas, bolinchas… ¿cómo les decían donde creciste?",
+  "dibujo": "a handful of glass marbles with colorful swirl insides, one big shooter marble, in a small cloth bag"
+ },
+ {
+  "id": "trompobatalla",
+  "nombre": "Los trompos de batalla",
+  "cat": "juguete",
+  "linea": "Tres, dos, uno… ¡a girar en el estadio de plástico!",
+  "dibujo": "two generic metallic battle spinning tops clashing with sparks inside a round plastic arena bowl; no logos"
+ },
+ {
+  "id": "furby",
+  "nombre": "El muñeco que hablaba solo",
+  "cat": "juguete",
+  "linea": "Se despertaba de noche y te daba miedo.",
+  "dibujo": "a round furry owl-like generic toy with big eyes and tiny beak, glowing eyes in darkness, a speech bubble with 'zzz' (generic design, not a real product)"
+ },
+ {
+  "id": "slime",
+  "nombre": "El moco de juguete",
+  "cat": "juguete",
+  "linea": "Se te pegaba en la alfombra y tu mamá lo odiaba.",
+  "dibujo": "a small plastic container with neon green slime overflowing and dripping"
+ },
+ {
+  "id": "pistolaagua",
+  "nombre": "La pistola de agua grande",
+  "cat": "juguete",
+  "linea": "La de tanque grande era el arma más poderosa del barrio.",
+  "dibujo": "a big colorful pump-action water gun with a tank, splashing water drops"
+ },
+ {
+  "id": "album",
+  "nombre": "El álbum del Mundial",
+  "cat": "juguete",
+  "linea": "«Lo tengo, lo tengo, me falta.» Y siempre faltaba la misma.",
+  "dibujo": "an open sticker album with empty slots and some filled with generic player silhouettes, a stack of sticker packets; NO official logos"
+ },
+ {
+  "id": "barrilete",
+  "nombre": "El papalote",
+  "cat": "juguete",
+  "linea": "Papalote, barrilete, cometa, piscucha… ¿cuál era el tuyo?",
+  "dibujo": "a diamond-shaped homemade kite of colored paper and sticks with a long tail of ribbons flying in a blue sky with a cloud"
+ },
+ {
+  "id": "tatuajechicle",
+  "nombre": "El tatuaje del chicle",
+  "cat": "golosina",
+  "linea": "El chicle sabía a nada, pero el tatuaje era lo importante.",
+  "dibujo": "a wrapped bubble gum piece and a temporary tattoo on an arm of a star and lightning; generic"
+ },
+ {
+  "id": "chiclemaquina",
+  "nombre": "La máquina de chicles de bolita",
+  "cat": "golosina",
+  "linea": "Una moneda, una vuelta y a esperar que saliera de tu color.",
+  "dibujo": "a round glass gumball machine filled with colorful gumballs on a red stand with a coin slot and a crank"
+ },
+ {
+  "id": "bolis",
+  "nombre": "El helado de bolsita",
+  "cat": "golosina",
+  "linea": "Bolis, charamusca, congelada… cada país le dice distinto.",
+  "dibujo": "a long thin plastic bag ice pop with bright red frozen juice, one corner bitten open, with drops"
+ },
+ {
+  "id": "cigarrochicle",
+  "nombre": "Los chicles en forma de cigarro",
+  "cat": "golosina",
+  "linea": "Hoy no los venderían ni de broma.",
+  "dibujo": "a small box with candy sticks shaped like cigarettes with red tips and powdery puff; generic packaging with no brand"
+ },
+ {
+  "id": "estuche",
+  "nombre": "El estuche de dos pisos",
+  "cat": "escuela",
+  "linea": "Con imán, botones secretos y sacapuntas incluido.",
+  "dibujo": "a colorful two-level pencil case with magnetic lid open, pencils, eraser, a built-in sharpener and little buttons"
+ },
+ {
+  "id": "lapicero4",
+  "nombre": "El lapicero de cuatro colores",
+  "cat": "escuela",
+  "linea": "Apretar dos colores a la vez era tentar al destino.",
+  "dibujo": "a fat multi-color click pen with four colored sliders (blue, red, green, black) on top"
+ },
+ {
+  "id": "borradorolor",
+  "nombre": "El borrador con olor",
+  "cat": "escuela",
+  "linea": "Olía tan rico que alguien siempre lo mordía.",
+  "dibujo": "a cute fruit-shaped eraser (strawberry) with little scent waves and a bite mark"
+ },
+ {
+  "id": "mochilarueditas",
+  "nombre": "La mochila con rueditas",
+  "cat": "escuela",
+  "linea": "Hacía más ruido que un avión en las gradas.",
+  "dibujo": "a rolling school backpack with extendable handle and wheels, with noise lines behind wheels"
+ },
+ {
+  "id": "lonchera",
+  "nombre": "La lonchera metálica",
+  "cat": "escuela",
+  "linea": "Y el termo que siempre se derramaba adentro.",
+  "dibujo": "a metal lunch box with a handle and a small thermos, generic colorful pattern, NO characters"
+ },
+ {
+  "id": "corrector",
+  "nombre": "El corrector líquido",
+  "cat": "escuela",
+  "linea": "Más que corregir, lo usabas para escribir en la mochila.",
+  "dibujo": "a white correction fluid bottle with brush and a white blob on paper"
+ },
+ {
+  "id": "caricaturas",
+  "nombre": "Las caricaturas del sábado",
+  "cat": "costumbres",
+  "linea": "Entre semana no te levantabas, pero el sábado a las seis ya estabas despierto.",
+  "dibujo": "a kid in pajamas sitting on the floor with a cereal bowl in front of a CRT TV glowing, a window with sunrise"
+ },
+ {
+  "id": "fotosrollo",
+  "nombre": "Revelar las fotos",
+  "cat": "costumbres",
+  "linea": "Pagabas por veinticuatro fotos y la mitad salían movidas.",
+  "dibujo": "an envelope of printed photos spilling out, some blurry, with a film roll canister"
+ },
+ {
+  "id": "agenda",
+  "nombre": "El cuaderno de preguntas",
+  "cat": "costumbres",
+  "linea": "«¿Quién te gusta?» Y lo contestabas con letra chiquita.",
+  "dibujo": "an open decorated notebook with question lines, stickers, hearts and a padlock on the cover"
+ },
+ {
+  "id": "llamadafija",
+  "nombre": "Llamar al teléfono de la casa",
+  "cat": "costumbres",
+  "linea": "«Buenas tardes, ¿está Carlos?» y rezar que no contestara el papá.",
+  "dibujo": "a corded home telephone with a curly cord on a small table, with a speech bubble"
+ },
+ {
+  "id": "lamparalava",
+  "nombre": "La lámpara de lava",
+  "cat": "costumbres",
+  "linea": "Podías verla una hora entera sin aburrirte.",
+  "dibujo": "a tall lava lamp with purple and orange blobs floating, glowing softly"
+ },
+ {
+  "id": "bbpin",
+  "nombre": "El PIN de BlackBerry",
+  "cat": "internet",
+  "linea": "«¿Me pasas tu PIN?» era más importante que tu número.",
+  "dibujo": "a generic black smartphone with full QWERTY mini keyboard and a chat screen showing a code like 2A7F9C1B; NO logos"
+ },
+ {
+  "id": "salaschat",
+  "nombre": "Las salas de chat",
+  "cat": "internet",
+  "linea": "Entrabas con un nick inventado y le preguntabas a todos «edad, sexo, país».",
+  "dibujo": "a chat room window with a list of usernames on the right, colorful message lines on the left, a little smiley; generic, no brand"
+ },
+ {
+  "id": "yahoorespuestas",
+  "nombre": "Las páginas de preguntas y respuestas",
+  "cat": "internet",
+  "linea": "Donde alguien preguntaba cómo hacer la tarea y le contestaban cualquier cosa.",
+  "dibujo": "a big question mark speech bubble and three answer bubbles below with thumbs up/down icons; purple accents; no logos"
+ },
+ {
+  "id": "taringa",
+  "nombre": "Taringa",
+  "cat": "internet",
+  "linea": "Los posts con links de descarga y los puntos que nadie te daba.",
+  "dibujo": "a forum post card with a big title bar, a download arrow button and a +10 points badge; text \"taringa\" in plain generic font, blue accents"
+ },
+ {
+  "id": "toques",
+  "nombre": "Los toques de Facebook",
+  "cat": "internet",
+  "linea": "Nadie sabía para qué servían, pero los regresabas.",
+  "dibujo": "a pointing finger poking a notification bubble with motion lines and a \"1\" red badge; no logos"
+ },
+ {
+  "id": "granja",
+  "nombre": "La granja de Facebook",
+  "cat": "internet",
+  "linea": "Te levantabas temprano para cosechar tus fresas virtuales.",
+  "dibujo": "an isometric tiny pixel-style farm plot with crops, a little barn and a tractor, with a coin icon; generic"
+ },
+ {
+  "id": "cancionmsn",
+  "nombre": "«Escuchando:» en el Messenger",
+  "cat": "internet",
+  "linea": "Todos veían la canción que escuchabas, y elegías la más profunda.",
+  "dibujo": "a contact card with an avatar and a line with a music note icon followed by squiggly text, small play triangle; generic"
+ },
+ {
+  "id": "webcam",
+  "nombre": "La webcam de bolita",
+  "cat": "internet",
+  "linea": "Se veía pixelada, pero era como estar en el futuro.",
+  "dibujo": "a round ball-shaped webcam on a small stand clipped to a CRT monitor, with a pixelated face on screen"
+ }
+]
