@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="715" rx="300" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<g transform="rotate(-10 190 460)">
+<rect x="220" y="170" width="26" height="150" rx="10" fill="#3a3a4f"/><circle cx="233" cy="165" r="16" fill="#3a3a4f"/>
+<rect x="100" y="300" width="180" height="330" rx="34" fill="#ffd23f"/>
+<rect x="220" y="304" width="56" height="322" rx="28" fill="#e0b020" stroke="none" opacity=".6"/>
+<rect x="100" y="300" width="180" height="330" rx="34" fill="none"/>
+<rect x="128" y="340" width="124" height="70" rx="12" fill="#c6f7a8"/>
+<g stroke-width="9" fill="none"><path d="M140 450 H240 M140 480 H240 M140 510 H240 M140 540 H240"/></g>
+<circle cx="160" cy="590" r="18" fill="#e8434f" stroke-width="7"/><circle cx="220" cy="590" r="18" fill="#fff4d6" stroke-width="7"/>
+<rect x="82" y="410" width="22" height="80" rx="8" fill="#3a3a4f"/>
+<path d="M122 330 V420" stroke="#fff" stroke-width="9" opacity=".7" fill="none"/></g><g transform="rotate(10 610 460)">
+<rect x="640" y="170" width="26" height="150" rx="10" fill="#3a3a4f"/><circle cx="653" cy="165" r="16" fill="#3a3a4f"/>
+<rect x="520" y="300" width="180" height="330" rx="34" fill="#3fb6e8"/>
+<rect x="640" y="304" width="56" height="322" rx="28" fill="#2a8fc0" stroke="none" opacity=".6"/>
+<rect x="520" y="300" width="180" height="330" rx="34" fill="none"/>
+<rect x="548" y="340" width="124" height="70" rx="12" fill="#c6f7a8"/>
+<g stroke-width="9" fill="none"><path d="M560 450 H660 M560 480 H660 M560 510 H660 M560 540 H660"/></g>
+<circle cx="580" cy="590" r="18" fill="#e8434f" stroke-width="7"/><circle cx="640" cy="590" r="18" fill="#fff4d6" stroke-width="7"/>
+<rect x="502" y="410" width="22" height="80" rx="8" fill="#3a3a4f"/>
+<path d="M542 330 V420" stroke="#fff" stroke-width="9" opacity=".7" fill="none"/></g>
+<g fill="none" stroke-width="12" stroke="#ffffff"><path d="M360 320 A60 60 0 0 1 360 400"/><path d="M395 290 A100 100 0 0 1 395 430"/><path d="M440 320 A60 60 0 0 0 440 400" opacity=".6"/></g>
+</g>
+</svg>

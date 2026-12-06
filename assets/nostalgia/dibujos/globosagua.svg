@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="700" rx="300" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<g transform="rotate(-12 200 520)"><path d="M200 388 C321 388 332 542 216.5 630 L183.5 630 C68 542 78.99999999999999 388 200 388 Z" fill="#ff9be0"/><path d="M244 421 C310 454 299 553 216.5 624.5" fill="none" stroke="#e05aa8" stroke-width="24.200000000000003" opacity=".8"/><path d="M200 388 C321 388 332 542 216.5 630 L183.5 630 C68 542 78.99999999999999 388 200 388 Z" fill="none"/><path d="M183.5 630 L172.5 663 H227.5 L216.5 630" fill="#ff9be0"/><path d="M139.5 454 Q145 421 178 410" fill="none" stroke="#fff" stroke-width="15.400000000000002"/></g><g transform="rotate(8 390 560)"><path d="M390 452 C489 452 498 578 403.5 650 L376.5 650 C282 578 291 452 390 452 Z" fill="#ffd23f"/><path d="M426 479 C480 506 471 587 403.5 645.5" fill="none" stroke="#e0b020" stroke-width="19.8" opacity=".8"/><path d="M390 452 C489 452 498 578 403.5 650 L376.5 650 C282 578 291 452 390 452 Z" fill="none"/><path d="M376.5 650 L367.5 677 H412.5 L403.5 650" fill="#ffd23f"/><path d="M340.5 506 Q345 479 372 470" fill="none" stroke="#fff" stroke-width="12.6"/></g>
+<g transform="translate(560 330)">
+<path d="M0 -150 L30 -70 L110 -110 L70 -30 L160 0 L70 30 L110 110 L30 70 L0 150 L-30 70 L-110 110 L-70 30 L-160 0 L-70 -30 L-110 -110 L-30 -70 Z" fill="#8fd6ff"/>
+<path d="M0 -80 L18 -30 L70 -40 L35 0 L70 40 L18 30 L0 80 L-18 30 L-70 40 L-35 0 L-70 -40 L-18 -30 Z" fill="#dff4ff" stroke-width="7"/>
+<path d="M-30 -20 Q-40 20 -20 40 L10 10 Z" fill="#ffd23f" stroke-width="7"/><path d="M20 -30 Q50 -10 40 25 L5 0 Z" fill="#ff9be0" stroke-width="7"/>
+</g>
+<g fill="#8fd6ff" stroke-width="7"><path d="M720 180 Q735 205 735 215 A15 15 0 0 1 705 215 Q705 205 720 180 Z"/><path d="M430 170 Q442 190 442 198 A12 12 0 0 1 418 198 Q418 190 430 170 Z"/><path d="M700 520 Q714 542 714 552 A14 14 0 0 1 686 552 Q686 542 700 520 Z"/></g>
+
+</g>
+</svg>
