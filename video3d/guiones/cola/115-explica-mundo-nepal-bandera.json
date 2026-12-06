@@ -1,0 +1,85 @@
+{
+  "id": "explica-mundo-nepal-bandera",
+  "motor": "explica",
+  "titulo": "La bandera que no es rectángulo",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "nepal", "banderas", "paises", "curiosidades"],
+  "descripcion": "Nepal tiene la única bandera nacional que no es rectangular: dos triángulos con una luna y un sol. Y su Constitución explica cómo dibujarla paso a paso.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "De todas las banderas nacionales, solo una no es rectangular: la de Nepal.",
+      "clave": "no es rectangular",
+      "camara": { "de": [0.5, 0.62, 1.12], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "bandera", "x": 0.2, "y": 0.68, "ancho": 220, "anim": "fade", "en": 0 },
+        { "svg": "bandera", "x": 0.82, "y": 0.68, "ancho": 220, "anim": "fade", "colores": { "#e5392f": "#2f7fd2" }, "en": 0 },
+        { "svg": "bandera_nepal", "x": 0.5, "y": 0.62, "ancho": 440, "anim": "pop", "idle": "balanceo", "en": "una" },
+        { "etiqueta": "Nepal", "x": 0.5, "y": 0.9, "color": "#c8102e", "en": "Nepal" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Son dos triángulos, uno encima del otro, de color carmesí con borde azul.",
+      "clave": "dos triángulos",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.45, 0.6, 1.12] },
+      "capas": [
+        { "svg": "bandera_nepal", "x": 0.45, "y": 0.62, "ancho": 520, "anim": "fade", "en": 0 },
+        { "numero": "2 triángulos", "x": 0.5, "y": 0.34, "color": "#c8102e", "tam": 70, "en": "dos" },
+        { "etiqueta": "carmesí", "x": 0.82, "y": 0.52, "color": "#c8102e", "a": [0.5, 0.6], "en": "carmesí" },
+        { "etiqueta": "borde azul", "x": 0.82, "y": 0.8, "color": "#003893", "a": [0.62, 0.78], "en": "azul" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Se dice que representan los picos del Himalaya… o el hinduismo y el budismo, las dos grandes religiones del país.",
+      "clave": "Himalaya",
+      "camara": { "de": [0.5, 0.65, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "montana", "x": 0.28, "y": 0.74, "ancho": 620, "anim": "slideIn", "desde": "abajo", "en": "picos" },
+        { "svg": "montana", "x": 0.74, "y": 0.77, "ancho": 540, "anim": "slideIn", "desde": "abajo", "en": "Himalaya" },
+        { "svg": "bandera_nepal", "x": 0.5, "y": 0.45, "ancho": 340, "anim": "pop", "idle": "balanceo", "en": "representan" },
+        { "etiqueta": "hinduismo y budismo", "x": 0.5, "y": 0.92, "color": "#6b4fe0", "en": "hinduismo" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Arriba lleva una luna y abajo un sol: el deseo de que el país dure tanto como ellos.",
+      "clave": "luna",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.6, 1.1] },
+      "capas": [
+        { "svg": "bandera_nepal", "x": 0.5, "y": 0.62, "ancho": 420, "anim": "fade", "en": 0 },
+        { "svg": "luna", "x": 0.2, "y": 0.42, "ancho": 260, "anim": "pop", "idle": "flotar", "en": "luna" },
+        { "svg": "sol", "x": 0.8, "y": 0.8, "ancho": 300, "anim": "pop", "idle": "latido", "en": "sol" },
+        { "etiqueta": "que dure para siempre", "x": 0.5, "y": 0.34, "color": "#e09a17", "en": "dure" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Y su Constitución explica paso a paso, con medidas exactas, cómo dibujarla.",
+      "clave": "paso a paso",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "documento", "x": 0.4, "y": 0.62, "ancho": 520, "anim": "pop", "en": 0 },
+        { "svg": "bandera_nepal", "x": 0.76, "y": 0.66, "ancho": 260, "anim": "slideIn", "desde": "derecha", "en": "dibujarla" },
+        { "etiqueta": "medidas exactas", "x": 0.5, "y": 0.36, "color": "#003893", "en": "medidas" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para conocer otra bandera curiosa muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "bandera_nepal": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 500\"><rect x='22' y='10' width='16' height='490' rx='8' fill='#6b5a4a'/><path d='M40 20 L330 230 H150 L350 470 H40 Z' fill='#003893'/><path d='M56 52 L282 214 H118 L314 454 H56 Z' fill='#dc143c'/><circle cx='100' cy='136' r='34' fill='#ffffff'/><circle cx='100' cy='120' r='32' fill='#dc143c'/><circle cx='100' cy='172' r='24' fill='#ffffff'/><path d='M128 172 L140 172 M126 183 L137 187 M120 192 L128 200 M111 198 L115 209 M100 200 L100 212 M89 198 L85 209 M80 192 L72 200 M74 183 L63 187 M72 172 L60 172' stroke='#ffffff' stroke-width='6' stroke-linecap='round'/><path d='M149 373 L170 382 L149 391 L163 409 L140 406 L143 429 L125 415 L116 436 L107 415 L89 429 L92 406 L69 409 L83 391 L62 382 L83 373 L69 355 L92 358 L89 335 L107 349 L116 328 L125 349 L143 335 L140 358 L163 355 Z' fill='#ffffff'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "La bandera de Nepal es la única bandera nacional que no es un rectángulo ni un cuadrado: dos pendones triangulares superpuestos, carmesí con borde azul, con una luna y un sol blancos", "fuente": "Encyclopaedia Britannica, «Flag of Nepal»; Constitución de Nepal (2015), artículo 8 y Anexo 1" },
+    { "dato": "Los triángulos se asocian con el Himalaya y con el hinduismo y el budismo; la luna y el sol expresan el deseo de que la nación dure tanto como ellos", "fuente": "Encyclopaedia Britannica, «Flag of Nepal»; Gobierno de Nepal, símbolos nacionales" },
+    { "dato": "La Constitución incluye un anexo con el método geométrico, paso a paso, para trazar la bandera", "fuente": "Constitución de Nepal (2015), Anexo 1 «National Flag of Nepal» (texto oficial en lawcommission.gov.np)" }
+  ],
+  "nota": "La bandera actual se adoptó el 16 de diciembre de 1962, aunque el diseño de dos pendones es mucho más antiguo. Hay banderas no rectangulares de estados o provincias (como la de Ohio, en EE. UU.), pero entre las banderas nacionales la de Nepal es la única. Las interpretaciones de los triángulos varían según la fuente; por eso «se dice»."
+}

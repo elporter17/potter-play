@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M310 220 q-30 -40 0 -80 t0 -80 M400 210 q-30 -40 0 -80 t0 -80 M490 220 q-30 -40 0 -80 t0 -80" fill="none" stroke="#ffffff" stroke-width="12" opacity=".85"/>
+<path d="M60 560 H740 L700 700 H100 Z" fill="#ff7b7b"/>
+<path d="M90 600 H710 M110 650 H690 M200 560 L170 700 M320 560 L310 700 M480 560 L490 700 M600 560 L630 700" stroke="#fff" stroke-width="7" fill="none" opacity=".7"/>
+<path d="M60 560 H740 L700 700 H100 Z" fill="none"/>
+<ellipse cx="135" cy="590" rx="80" ry="22" fill="#fff"/><ellipse cx="135" cy="588" rx="50" ry="12" fill="#ffd23f" stroke-width="6"/>
+<ellipse cx="665" cy="590" rx="80" ry="22" fill="#fff"/><ellipse cx="665" cy="588" rx="50" ry="12" fill="#7ed957" stroke-width="6"/>
+<rect x="230" y="290" width="340" height="300" rx="40" fill="#c0573b"/>
+<path d="M234 520 H566 V550 Q566 586 530 586 H270 Q234 586 234 550 Z" fill="#9a3f2a" stroke="none"/>
+<rect x="230" y="290" width="340" height="300" rx="40" fill="none"/>
+<path d="M230 370 Q180 370 180 410 Q180 440 230 440" fill="none" stroke-width="22"/><path d="M570 370 Q620 370 620 410 Q620 440 570 440" fill="none" stroke-width="22"/>
+<ellipse cx="400" cy="290" rx="185" ry="40" fill="#e07a5a"/>
+<ellipse cx="400" cy="292" rx="150" ry="24" fill="#f2b84b" stroke-width="7"/>
+<circle cx="350" cy="290" r="12" fill="#7ed957" stroke-width="5"/><circle cx="440" cy="296" r="10" fill="#ff4d5e" stroke-width="5"/><circle cx="400" cy="282" r="9" fill="#ff9f1c" stroke-width="5"/>
+<path d="M260 330 Q262 310 280 306" fill="none" stroke="#f2a58a" stroke-width="10"/>
+<g transform="rotate(25 520 230)"><rect x="505" y="100" width="28" height="220" rx="12" fill="#c98a4a"/><ellipse cx="519" cy="100" rx="34" ry="50" fill="#c98a4a"/></g>
+<path transform="translate(400 450) scale(1.1)" d="M0 30 C-60 -10 -45 -60 -15 -55 C-5 -53 0 -45 0 -38 C0 -45 5 -53 15 -55 C45 -60 60 -10 0 30 Z" fill="#ffd23f" stroke-width="7.2727272727272725"/>
+</g>
+</svg>

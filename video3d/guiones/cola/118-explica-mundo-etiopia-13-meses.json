@@ -1,0 +1,91 @@
+{
+  "id": "explica-mundo-etiopia-13-meses",
+  "motor": "explica",
+  "titulo": "Etiopía y sus 13 meses",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "etiopia", "calendario", "paises", "curiosidades"],
+  "descripcion": "En Etiopía el año tiene 13 meses, el calendario va 7 u 8 años detrás del nuestro y el Año Nuevo cae el 11 de septiembre. Y las horas se cuentan desde el amanecer.",
+  "musica": "electro",
+  "escenas": [
+    {
+      "fondo": "plano",
+      "texto": "En Etiopía, el año tiene 13 meses.",
+      "voz": "En Etiopía, el año tiene trece meses.",
+      "clave": "13 meses",
+      "camara": { "de": [0.5, 0.62, 1.12], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "calendario_13", "x": 0.5, "y": 0.64, "ancho": 860, "anim": "pop", "en": 0 },
+        { "numero": "13", "x": 0.5, "y": 0.36, "color": "#e8b10e", "tam": 130, "en": "13" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Doce meses de 30 días y uno cortito, Pagume, de solo 5 días, o 6 en año bisiesto.",
+      "voz": "Doce meses de treinta días y uno cortito, Pagume, de solo cinco días, o seis en año bisiesto.",
+      "clave": "Pagume",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.62, 0.68, 1.15] },
+      "capas": [
+        { "svg": "calendario_13", "x": 0.5, "y": 0.64, "ancho": 860, "anim": "ninguna" },
+        { "etiqueta": "12 × 30 días", "x": 0.35, "y": 0.38, "color": "#078930", "en": "Doce" },
+        { "etiqueta": "Pagume: 5 o 6 días", "x": 0.68, "y": 0.9, "color": "#da121a", "a": [0.71, 0.75], "en": "Pagume" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y su calendario va siete u ocho años detrás del nuestro, según la época del año.",
+      "clave": "años detrás",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "calendario", "x": 0.5, "y": 0.62, "ancho": 560, "anim": "pop", "en": 0 },
+        { "svg": "reloj_arena", "x": 0.82, "y": 0.8, "ancho": 200, "anim": "pop", "idle": "balanceo", "en": "detrás" },
+        { "numero": "7 u 8 años menos", "x": 0.5, "y": 0.36, "color": "#da121a", "tam": 64, "en": "siete" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Su Año Nuevo es el 11 de septiembre, cuando terminan las lluvias y el campo se llena de flores amarillas.",
+      "voz": "Su Año Nuevo es el once de septiembre, cuando terminan las lluvias y el campo se llena de flores amarillas.",
+      "clave": "Año Nuevo",
+      "nota": "se llama Enkutatash",
+      "camara": { "de": [0.5, 0.66, 1.1], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "colinas", "x": 0.5, "y": 0.9, "ancho": 1080, "anim": "ninguna", "sombra": false, "en": 0 },
+        { "svg": "sol", "x": 0.78, "y": 0.44, "ancho": 260, "anim": "pop", "idle": "latido", "en": "terminan" },
+        { "svg": "flor_adey", "x": 0.22, "y": 0.72, "ancho": 220, "anim": "crecer", "idle": "balanceo", "en": "flores" },
+        { "svg": "flor_adey", "x": 0.5, "y": 0.75, "ancho": 260, "anim": "crecer", "idle": "balanceo", "en": "flores" },
+        { "svg": "flor_adey", "x": 0.8, "y": 0.74, "ancho": 220, "anim": "crecer", "idle": "balanceo", "en": "amarillas" },
+        { "numero": "11 de septiembre", "x": 0.4, "y": 0.36, "color": "#078930", "tam": 70, "en": "11" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y cuentan las horas desde el amanecer: a nuestras 7 de la mañana, allá les dicen la 1.",
+      "voz": "Y cuentan las horas desde el amanecer: a nuestras siete de la mañana, allá les dicen la una.",
+      "clave": "amanecer",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.1] },
+      "capas": [
+        { "svg": "sol", "x": 0.5, "y": 0.82, "ancho": 360, "anim": "slideIn", "desde": "abajo", "en": "amanecer" },
+        { "svg": "reloj", "x": 0.5, "y": 0.54, "ancho": 380, "anim": "pop", "en": "horas" },
+        { "numero": "7:00", "x": 0.2, "y": 0.36, "color": "#2f7fd2", "tam": 80, "en": "7" },
+        { "numero": "= 1:00", "x": 0.72, "y": 0.36, "color": "#e8b10e", "tam": 80, "en": "1" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos y que tu próximo dato no tarde trece meses.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "calendario_13": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 860 640\"><rect x='20' y='40' width='820' height='580' rx='30' fill='#f7f3ea'/><path d='M20 70 Q20 40 50 40 H810 Q840 40 840 70 V150 H20 Z' fill='#078930'/><rect x='20' y='110' width='820' height='20' fill='#fcdd09'/><rect x='20' y='130' width='820' height='20' fill='#da121a'/><rect x='190' y='10' width='24' height='70' rx='12' fill='#5a4a3a'/><rect x='646' y='10' width='24' height='70' rx='12' fill='#5a4a3a'/><g fill='#ffffff' stroke='#d9cfbd' stroke-width='4'><rect x='50' y='180' width='170' height='120' rx='14'/><rect x='240' y='180' width='170' height='120' rx='14'/><rect x='430' y='180' width='170' height='120' rx='14'/><rect x='620' y='180' width='170' height='120' rx='14'/><rect x='50' y='320' width='170' height='120' rx='14'/><rect x='240' y='320' width='170' height='120' rx='14'/><rect x='430' y='320' width='170' height='120' rx='14'/><rect x='620' y='320' width='170' height='120' rx='14'/><rect x='50' y='460' width='170' height='120' rx='14'/><rect x='240' y='460' width='170' height='120' rx='14'/><rect x='430' y='460' width='170' height='120' rx='14'/></g><rect x='620' y='460' width='80' height='120' rx='14' fill='#da121a'/><g font-family='sans-serif' font-weight='bold' font-size='54' fill='#078930' text-anchor='middle'><text x='135' y='260'>30</text><text x='325' y='260'>30</text><text x='515' y='260'>30</text><text x='705' y='260'>30</text><text x='135' y='400'>30</text><text x='325' y='400'>30</text><text x='515' y='400'>30</text><text x='705' y='400'>30</text><text x='135' y='540'>30</text><text x='325' y='540'>30</text><text x='515' y='540'>30</text></g><text x='660' y='540' font-family='sans-serif' font-weight='bold' font-size='54' fill='#ffffff' text-anchor='middle'>5</text></svg>",
+    "flor_adey": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 260 380\"><path d='M130 150 Q120 270 130 380' stroke='#3f8a3a' stroke-width='12' fill='none'/><path d='M128 280 Q80 250 60 280 Q90 300 128 290 Z M132 230 Q180 200 200 230 Q170 250 132 240 Z' fill='#4fa84a'/><g fill='#fcd116'><ellipse cx='130' cy='60' rx='22' ry='50'/><ellipse cx='130' cy='180' rx='22' ry='50'/><ellipse cx='70' cy='120' rx='50' ry='22'/><ellipse cx='190' cy='120' rx='50' ry='22'/><ellipse cx='88' cy='78' rx='22' ry='48' transform='rotate(-45 88 78)'/><ellipse cx='172' cy='78' rx='22' ry='48' transform='rotate(45 172 78)'/><ellipse cx='88' cy='162' rx='22' ry='48' transform='rotate(45 88 162)'/><ellipse cx='172' cy='162' rx='22' ry='48' transform='rotate(-45 172 162)'/></g><circle cx='130' cy='120' r='30' fill='#e09a17'/><circle cx='122' cy='112' r='8' fill='#f5c45a'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "El calendario etíope tiene 13 meses: 12 de 30 días y Pagume, de 5 días (6 en año bisiesto)", "fuente": "Encyclopaedia Britannica, «Ethiopian calendar»; Embajada de Etiopía, información sobre el calendario" },
+    { "dato": "El calendario etíope va 7 años detrás del gregoriano entre el 11 de septiembre y el 31 de diciembre, y 8 años detrás entre el 1 de enero y el 10 de septiembre", "fuente": "Encyclopaedia Britannica, «Ethiopian calendar»; Ethiopian Tourism Organization" },
+    { "dato": "El Año Nuevo etíope, Enkutatash, es el 11 de septiembre (12 de septiembre antes de un año bisiesto gregoriano), al final de la temporada de lluvias; se asocia con las flores amarillas adey abeba", "fuente": "Ethiopian Tourism Organization (visitethiopia.travel), «Enkutatash»; Encyclopaedia Britannica" },
+    { "dato": "En Etiopía las horas del día suelen contarse desde el amanecer (las 7 de la mañana son la «1»)", "fuente": "BBC, «Ethiopia: the country that runs on its own time»; guías de viaje (Lonely Planet, «Ethiopian time»)" }
+  ],
+  "nota": "El desfase de 7 u 8 años viene de un cálculo distinto de la fecha de la Anunciación. En el reloj etíope el día empieza hacia las 6 de la mañana (las «0» o «12»), así que las 7 son la «1». El dibujo del calendario es un esquema."
+}

@@ -1,0 +1,100 @@
+{
+  "id": "explica-persona-mas-alta",
+  "motor": "explica",
+  "titulo": "La persona más alta de la historia",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "records", "guinness", "robertwadlow", "curiosidades"],
+  "descripcion": "Robert Wadlow medía 2,72 metros: la persona más alta de la que hay registro. A los 8 años ya era más alto que su papá y calzaba zapatos de 47 centímetros.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "plano",
+      "texto": "La persona más alta de la que hay registro medía 2,72 metros: Robert Wadlow.",
+      "voz": "La persona más alta de la que hay registro medía dos metros con setenta y dos: Robert Wádlou.",
+      "clave": "2,72 metros",
+      "camara": { "de": [0.5, 0.75, 1.25], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "persona", "x": 0.4, "y": 0.62, "ancho": 476, "anim": "crecer", "colores": { "#f2a33a": "#2f7fd2", "#d98a25": "#2563a8" }, "en": 0 },
+        { "numero": "2,72 m", "x": 0.76, "y": 0.42, "color": "#d93427", "tam": 90, "en": "2,72" },
+        { "etiqueta": "Robert Wadlow", "x": 0.76, "y": 0.54, "color": "#1d1d2b", "en": "Wadlow" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Junto a una persona de 1,70 se ve así: le sacaba más de un metro.",
+      "voz": "Junto a una persona de uno setenta se ve así: le sacaba más de un metro.",
+      "clave": "más de un metro",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.5, 0.62, 1.05] },
+      "capas": [
+        { "svg": "persona", "x": 0.36, "y": 0.62, "ancho": 476, "anim": "ninguna", "colores": { "#f2a33a": "#2f7fd2", "#d98a25": "#2563a8" }, "en": 0 },
+        { "svg": "persona", "x": 0.72, "y": 0.718, "ancho": 298, "anim": "slideIn", "desde": "derecha", "en": "persona" },
+        { "etiqueta": "1,70 m", "x": 0.72, "y": 0.5, "color": "#e09a17", "en": "1,70" },
+        { "etiqueta": "2,72 m", "x": 0.36, "y": 0.32, "color": "#2f7fd2", "en": "metro" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Nació en Estados Unidos en 1918, y a los 8 años ya era más alto que su papá.",
+      "voz": "Nació en Estados Unidos en mil novecientos dieciocho, y a los ocho años ya era más alto que su papá.",
+      "clave": "más alto que su papá",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "numero": "1918", "x": 0.5, "y": 0.34, "color": "#6b4fe0", "tam": 80, "en": "1918" },
+        { "svg": "persona", "x": 0.35, "y": 0.68, "ancho": 300, "anim": "pop", "en": "papá" },
+        { "svg": "persona", "x": 0.65, "y": 0.66, "ancho": 330, "anim": "crecer", "colores": { "#f2a33a": "#2f7fd2", "#d98a25": "#2563a8" }, "en": "8" },
+        { "etiqueta": "8 años", "x": 0.65, "y": 0.9, "color": "#2f7fd2", "en": "años" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "No dejó de crecer por un problema en la hipófisis, una glándula del cerebro que controla el crecimiento.",
+      "clave": "hipófisis",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.58, 1.15] },
+      "capas": [
+        { "svg": "cerebro", "x": 0.5, "y": 0.6, "ancho": 620, "anim": "pop", "idle": "latido", "en": 0 },
+        { "marca": true, "x": 0.5, "y": 0.68, "radio": 70, "en": "hipófisis" },
+        { "etiqueta": "hipófisis", "x": 0.5, "y": 0.86, "color": "#d93427", "a": [0.5, 0.72], "en": "glándula" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Sus zapatos medían 47 centímetros: casi el doble que los de un adulto común.",
+      "voz": "Sus zapatos medían cuarenta y siete centímetros: casi el doble que los de un adulto común.",
+      "clave": "47 centímetros",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "zapato", "x": 0.5, "y": 0.52, "ancho": 900, "anim": "slideIn", "desde": "izquierda", "en": 0 },
+        { "numero": "47 cm", "x": 0.5, "y": 0.34, "color": "#d93427", "tam": 80, "en": "47" },
+        { "svg": "zapato", "x": 0.3, "y": 0.78, "ancho": 480, "anim": "pop", "colores": { "#5a3a24": "#8a8a96", "#3e2716": "#5f5f6b" }, "en": "adulto" },
+        { "etiqueta": "≈ 27 cm", "x": 0.72, "y": 0.8, "color": "#1d1d2b", "en": "común" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Murió joven, a los 22 años. Hoy el hombre vivo más alto es Sultan Kösen, de Turquía, con 2,51 metros.",
+      "voz": "Murió joven, a los veintidós años. Hoy el hombre vivo más alto es Sultán Kósen, de Turquía, con dos metros cincuenta y uno.",
+      "clave": "Sultan Kösen",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.5, 0.62, 1.06] },
+      "capas": [
+        { "svg": "persona", "x": 0.5, "y": 0.64, "ancho": 440, "anim": "pop", "colores": { "#f2a33a": "#d93427", "#d98a25": "#a82a20" }, "en": "Sultan" },
+        { "numero": "2,51 m", "x": 0.5, "y": 0.27, "color": "#ffcf4d", "tam": 70, "en": "2,51" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más récords del libro Guinness.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "zapato": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 600 260\"><ellipse cx='300' cy='240' rx='280' ry='14' fill='#000000' opacity='0.18'/><path d='M30 220 Q20 150 60 120 L80 40 Q90 20 120 20 H230 Q260 20 270 50 L290 110 Q420 120 520 150 Q590 170 580 210 Q575 225 550 225 H50 Q32 225 30 220 Z' fill='#5a3a24'/><path d='M30 200 H578 Q580 225 550 228 H50 Q30 228 30 200 Z' fill='#3e2716'/><path d='M120 40 H220 L240 110 H110 Z' fill='#3e2716' opacity='0.5'/><g stroke='#d9c4a0' stroke-width='6' stroke-linecap='round'><path d='M300 116 L330 150 M330 120 L300 150 M350 122 L380 156 M380 126 L350 156'/></g><path d='M60 130 Q80 160 120 150' stroke='#7a5236' stroke-width='6' fill='none'/><path d='M430 140 Q500 150 540 180' stroke='#7a5236' stroke-width='6' fill='none'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Robert Pershing Wadlow (Alton, Illinois, 1918-1940) midió 2,72 m (8 ft 11,1 in) el 27 de junio de 1940: el hombre más alto de la historia con evidencia irrefutable", "fuente": "Guinness World Records, «Tallest man ever» (guinnessworldrecords.com)" },
+    { "dato": "A los 8 años ya era más alto que su padre; su crecimiento se debió a una hipertrofia de la hipófisis (glándula pituitaria) que producía demasiada hormona del crecimiento", "fuente": "Guinness World Records, «Tallest man ever»; Encyclopaedia Britannica, «Robert Wadlow»" },
+    { "dato": "Sus zapatos eran talla 37AA (EE. UU.), unos 47 cm de largo; murió a los 22 años por una infección", "fuente": "Guinness World Records; Alton Museum of History and Art, «Robert Wadlow»" },
+    { "dato": "Sultan Kösen (Turquía), 2,51 m, es el hombre vivo más alto", "fuente": "Guinness World Records, «Tallest man living» (medido en 2011)" }
+  ],
+  "nota": "El pie de un adulto promedio mide unos 25–27 cm; 47 cm es «casi el doble». La escena 2 está a escala (2,72 frente a 1,70 m: 476 × 2,1 = 1.000 px frente a 298 × 2,1 = 625 px, mismo suelo). La voz escribe «Wádlou» y «Kósen» para la pronunciación. Récord de hombre vivo según Guinness a la fecha de escritura."
+}

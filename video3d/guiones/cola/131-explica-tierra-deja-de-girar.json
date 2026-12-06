@@ -1,0 +1,288 @@
+{
+  "id": "explica-tierra-deja-de-girar",
+  "motor": "explica",
+  "titulo": "¿Y si la Tierra deja de girar?",
+  "categoria": "ciencia",
+  "etiquetas": [
+    "ciencia",
+    "tierra",
+    "quepasaria",
+    "espacio",
+    "curiosidades"
+  ],
+  "descripcion": "De golpe, todo saldría disparado a 1.670 km/h. Despacio, el mar se iría a los polos y un día duraría un año.",
+  "musica": "synthwave",
+  "paleta": {
+    "a": "#8fd3ff",
+    "b": "#2f7fd2"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "La Tierra gira tan rápido que en el ecuador vas a unos 1.670 kilómetros por hora sin darte cuenta.",
+      "voz": "La Tierra gira tan rápido que en el ecuador vas a unos mil seiscientos setenta kilómetros por hora sin darte cuenta.",
+      "clave": "rápido",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.58,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "tierra",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 620,
+          "anim": "pop",
+          "idle": "balanceo",
+          "en": 0
+        },
+        {
+          "svg": "flecha_giro",
+          "x": 0.84,
+          "y": 0.42,
+          "ancho": 200,
+          "anim": "pop",
+          "sombra": false,
+          "en": "gira"
+        },
+        {
+          "numero": "1.670 km/h",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#c86400",
+          "tam": 64,
+          "en": "1.670"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Si se frenara de golpe, el suelo se detendría, pero tú, el aire y los mares seguirían a esa velocidad.",
+      "clave": "de golpe",
+      "capas": [
+        {
+          "svg": "persona",
+          "x": 0.3,
+          "y": 0.6,
+          "ancho": 340,
+          "anim": "slideIn",
+          "rot": 60,
+          "desde": "izquierda",
+          "en": 0
+        },
+        {
+          "svg": "viento",
+          "x": 0.7,
+          "y": 0.5,
+          "ancho": 420,
+          "anim": "pop",
+          "sombra": false,
+          "en": "aire"
+        },
+        {
+          "svg": "ola",
+          "x": 0.6,
+          "y": 0.82,
+          "ancho": 600,
+          "anim": "pop",
+          "en": "mares"
+        },
+        {
+          "numero": "¡frenazo!",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#d93427",
+          "en": "frenara"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Vientos más fuertes que cualquier huracán barrerían el planeta. Por suerte, nada puede frenarla así de un día para otro.",
+      "clave": "huracán",
+      "capas": [
+        {
+          "svg": "tormenta",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 620,
+          "anim": "pop",
+          "idle": "sacudir",
+          "en": 0
+        },
+        {
+          "svg": "viento",
+          "x": 0.5,
+          "y": 0.82,
+          "ancho": 520,
+          "anim": "pop",
+          "sombra": false,
+          "en": "vientos"
+        },
+        {
+          "etiqueta": "por suerte, imposible",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2e8b3e",
+          "en": "suerte"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Si se frenara despacio, el agua se iría hacia los polos y en el ecuador saldría un continente gigante.",
+      "clave": "polos",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "tierra_agua",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 620,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "océano",
+          "x": 0.82,
+          "y": 0.38,
+          "a": [
+            0.62,
+            0.46
+          ],
+          "color": "#2f7fd2",
+          "en": "polos"
+        },
+        {
+          "etiqueta": "supercontinente",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#2e8b3e",
+          "en": "continente"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y un día duraría un año entero: seis meses de sol sin parar y seis meses de noche.",
+      "clave": "un año",
+      "capas": [
+        {
+          "svg": "sol",
+          "x": 0.28,
+          "y": 0.56,
+          "ancho": 340,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "sol"
+        },
+        {
+          "svg": "luna",
+          "x": 0.74,
+          "y": 0.58,
+          "ancho": 280,
+          "anim": "pop",
+          "en": "noche"
+        },
+        {
+          "numero": "6 meses",
+          "x": 0.28,
+          "y": 0.84,
+          "color": "#c86400",
+          "en": "sol"
+        },
+        {
+          "numero": "6 meses",
+          "x": 0.74,
+          "y": 0.84,
+          "color": "#4a5aa8",
+          "en": "noche"
+        },
+        {
+          "etiqueta": "1 día = 1 año",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#1d1d2b",
+          "en": "año"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "La Tierra sí se está frenando, pero apenas unas dos milésimas de segundo por siglo.",
+      "clave": "frenando",
+      "capas": [
+        {
+          "svg": "tierra",
+          "x": 0.36,
+          "y": 0.6,
+          "ancho": 420,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "reloj",
+          "x": 0.76,
+          "y": 0.6,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "milésimas"
+        },
+        {
+          "numero": "≈ 2 ms / siglo",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#c86400",
+          "en": "siglo"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que tranquilo: puedes seguir girando con ella. Síguenos para más «¿qué pasaría si…?».",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "tierra_agua": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\">\n<defs><clipPath id=\"tac\"><circle cx=\"200\" cy=\"200\" r=\"188\"/></clipPath></defs>\n<circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"#2f8fd8\"/>\n<g clip-path=\"url(#tac)\"><path d=\"M0 140 C60 120 120 150 200 132 C280 115 330 150 400 130 L400 272 C330 290 270 255 200 272 C130 290 70 255 0 275Z\" fill=\"#5cb85c\"/>\n<path d=\"M60 190 C110 175 150 210 210 190 C260 172 300 205 350 188 L350 220 C300 238 260 205 210 222 C150 240 110 208 60 222Z\" fill=\"#c9a86a\"/>\n<ellipse cx=\"200\" cy=\"20\" rx=\"160\" ry=\"40\" fill=\"#e8f6ff\"/><ellipse cx=\"200\" cy=\"380\" rx=\"160\" ry=\"40\" fill=\"#e8f6ff\"/></g>\n<circle cx=\"200\" cy=\"200\" r=\"188\" fill=\"none\" stroke=\"#1d5f99\" stroke-width=\"6\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "La velocidad de rotación en el ecuador es de unos 1.670 km/h; si la Tierra se detuviera de golpe, la atmósfera y todo lo que no está anclado seguiría moviéndose a esa velocidad",
+      "fuente": "NASA Space Place / Ask an Astronomer (Cornell University), «What would happen if the Earth stopped rotating?»"
+    },
+    {
+      "dato": "Si dejara de girar poco a poco, el abultamiento ecuatorial del océano migraría hacia los polos: dos océanos polares y un gran continente ecuatorial",
+      "fuente": "Fraczek, «Mean sea level, GPS, and the geoid», ArcUser (Esri), 2003; Esri, «What if the Earth stopped spinning?»"
+    },
+    {
+      "dato": "Sin rotación, un día solar duraría lo mismo que un año",
+      "fuente": "Ask an Astronomer (Cornell University), «What would happen if the Earth stopped rotating?»"
+    },
+    {
+      "dato": "La duración del día aumenta en promedio unos 1,8 milisegundos por siglo por las mareas",
+      "fuente": "Stephenson, Morrison y Hohenkerk, «Measurement of the Earth's rotation: 720 BC to AD 2015», Proceedings of the Royal Society A 472 (2016)"
+    }
+  ],
+  "nota": "1,8 ms por siglo, redondeado a «unas dos milésimas». La persona inclinada simboliza salir disparado. Escenario hipotético: no puede pasar."
+}

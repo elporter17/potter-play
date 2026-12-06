@@ -1,0 +1,103 @@
+{
+  "id": "explica-oymyakon",
+  "motor": "explica",
+  "titulo": "El pueblo más frío del planeta",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "rusia", "siberia", "oymyakon", "records"],
+  "descripcion": "En Oymyakon, Siberia, el termómetro llegó a 67,7 grados bajo cero. Viven unas 500 personas que dejan el auto encendido todo el día.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "En Siberia hay un pueblo donde el termómetro marcó 67,7 grados bajo cero: Oymyakon.",
+      "voz": "En Siberia hay un pueblo donde el termómetro marcó sesenta y siete coma siete grados bajo cero: Oimiakón.",
+      "clave": "bajo cero",
+      "camara": { "de": [0.5, 0.64, 1.12], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "pueblo_nieve", "x": 0.5, "y": 0.7, "ancho": 1060, "anim": "fade", "en": 0 },
+        { "svg": "termometro", "x": 0.82, "y": 0.5, "ancho": 150, "anim": "slideIn", "desde": "derecha", "colores": { "#e84a3c": "#2f7fd2" }, "en": "termómetro" },
+        { "numero": "−67,7 °C", "x": 0.42, "y": 0.36, "color": "#2f7fd2", "tam": 90, "en": "67,7" },
+        { "etiqueta": "Oymyakon, Rusia", "x": 0.42, "y": 0.46, "color": "#1d1d2b", "en": "Oymyakon" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Viven ahí unas 500 personas. En enero, la temperatura promedio ronda los 46 grados bajo cero.",
+      "voz": "Viven ahí unas quinientas personas. En enero, la temperatura promedio ronda los cuarenta y seis grados bajo cero.",
+      "clave": "enero",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.1] },
+      "capas": [
+        { "svg": "cien_personas", "x": 0.5, "y": 0.56, "ancho": 520, "anim": "fade", "en": "personas" },
+        { "etiqueta": "≈ 500 habitantes", "x": 0.5, "y": 0.36, "color": "#1d1d2b", "en": "500" },
+        { "numero": "−46 °C", "x": 0.5, "y": 0.86, "color": "#2f7fd2", "tam": 80, "en": "46" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Con ese frío, las pestañas se escarchan y la tinta de los bolígrafos se congela.",
+      "clave": "se congela",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "persona", "x": 0.35, "y": 0.64, "ancho": 300, "anim": "pop", "idle": "sacudir", "en": 0 },
+        { "svg": "copo", "x": 0.35, "y": 0.4, "ancho": 160, "anim": "caer", "idle": "balanceo", "en": "pestañas" },
+        { "svg": "boligrafo", "x": 0.72, "y": 0.62, "ancho": 300, "anim": "slideIn", "desde": "derecha", "en": "bolígrafos" },
+        { "svg": "hielo", "x": 0.72, "y": 0.8, "ancho": 200, "anim": "pop", "en": "congela" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Mucha gente deja el auto encendido todo el día. Si lo apaga, quizá no vuelva a arrancar.",
+      "clave": "encendido",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.5, 0.64, 1.12] },
+      "capas": [
+        { "svg": "auto", "x": 0.5, "y": 0.66, "ancho": 700, "anim": "slideIn", "desde": "izquierda", "idle": "sacudir", "en": "auto" },
+        { "svg": "vapor", "x": 0.14, "y": 0.62, "ancho": 200, "anim": "fade", "idle": "flotar", "en": "encendido" },
+        { "svg": "reloj", "x": 0.75, "y": 0.4, "ancho": 200, "anim": "pop", "en": "día" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "El suelo está congelado todo el año, así que cuesta poner tuberías. Por eso muchos baños están afuera.",
+      "clave": "congelado",
+      "nota": "se llama permafrost",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.68, 1.12] },
+      "capas": [
+        { "svg": "suelo_helado", "x": 0.5, "y": 0.72, "ancho": 1060, "anim": "slideIn", "desde": "abajo", "en": 0 },
+        { "svg": "casa", "x": 0.3, "y": 0.5, "ancho": 300, "anim": "pop", "en": "baños" },
+        { "svg": "caseta", "x": 0.74, "y": 0.52, "ancho": 160, "anim": "pop", "en": "afuera" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Lo increíble: en verano puede pasar de 30 grados. Casi 100 grados de diferencia en un mismo año.",
+      "voz": "Lo increíble: en verano puede pasar de treinta grados. Casi cien grados de diferencia en un mismo año.",
+      "clave": "100 grados",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "termometro", "x": 0.3, "y": 0.62, "ancho": 200, "anim": "pop", "colores": { "#e84a3c": "#2f7fd2" }, "en": 0 },
+        { "svg": "termometro", "x": 0.7, "y": 0.62, "ancho": 200, "anim": "pop", "idle": "latido", "en": "verano" },
+        { "numero": "−67 °C", "x": 0.3, "y": 0.36, "color": "#2f7fd2", "tam": 64, "en": 0 },
+        { "numero": "+30 °C", "x": 0.7, "y": 0.36, "color": "#d93427", "tam": 64, "en": "30" },
+        { "etiqueta": "≈ 100 °C de diferencia", "x": 0.5, "y": 0.9, "color": "#6b4fe0", "en": "100" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más récords del planeta, de los fríos y de los calientes.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "pueblo_nieve": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1060 600\"><path d='M0 300 L180 160 L320 260 L480 120 L640 250 L820 140 L1060 280 V600 H0 Z' fill='#c9d6e6'/><path d='M180 160 L230 200 L200 210 L170 190 Z M480 120 L540 170 L500 180 L460 150 Z M820 140 L880 180 L840 190 L800 170 Z' fill='#ffffff'/><path d='M0 420 Q260 380 530 400 Q800 420 1060 390 V600 H0 Z' fill='#f4f8fc'/><g><rect x='120' y='330' width='160' height='100' fill='#7a5236'/><path d='M100 336 L200 270 L300 336 Z' fill='#ffffff'/><rect x='160' y='360' width='34' height='34' fill='#ffd65a'/><rect x='220' y='370' width='30' height='60' fill='#4a3020'/><rect x='420' y='320' width='190' height='110' fill='#8a5a3a'/><path d='M400 326 L515 256 L630 326 Z' fill='#ffffff'/><rect x='450' y='350' width='36' height='36' fill='#ffd65a'/><rect x='540' y='350' width='36' height='36' fill='#ffd65a'/><rect x='760' y='340' width='150' height='90' fill='#6b4a30'/><path d='M742 346 L835 286 L928 346 Z' fill='#ffffff'/><rect x='790' y='366' width='32' height='32' fill='#ffd65a'/></g><g fill='#ffffff' opacity='0.85'><path d='M560 250 q20 -30 0 -60 q-20 -30 0 -60' stroke='#e2e8f0' stroke-width='14' fill='none'/><rect x='550' y='240' width='24' height='40' fill='#5a3a24'/></g><g fill='#ffffff'><circle cx='80' cy='120' r='6'/><circle cx='300' cy='80' r='5'/><circle cx='640' cy='60' r='6'/><circle cx='960' cy='100' r='5'/><circle cx='400' cy='200' r='4'/><circle cx='720' cy='210' r='5'/><circle cx='1000' cy='220' r='4'/></g></svg>",
+    "boligrafo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 120\"><path d='M30 60 L70 40 H250 Q280 40 280 60 Q280 80 250 80 H70 Z' fill='#2f7fd2'/><path d='M30 60 L70 40 V80 Z' fill='#f2d2a0'/><path d='M10 60 L30 56 V64 Z' fill='#1d1d2b'/><rect x='200' y='26' width='60' height='14' rx='6' fill='#9aa4ae'/><path d='M80 48 H240' stroke='#8fc3ff' stroke-width='6' stroke-linecap='round'/><g fill='#d4ecff'><path d='M120 80 l6 14 l6 -14 z'/><path d='M170 80 l5 12 l5 -12 z'/></g></svg>",
+    "suelo_helado": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1060 460\"><rect x='0' y='40' width='1060' height='420' fill='#7f9db8'/><rect x='0' y='0' width='1060' height='60' fill='#f4f8fc'/><g fill='#a9c6e0' opacity='0.8'><path d='M60 140 l40 -20 l40 20 l-40 20 z'/><path d='M300 220 l50 -24 l50 24 l-50 24 z'/><path d='M620 160 l40 -20 l40 20 l-40 20 z'/><path d='M860 260 l50 -24 l50 24 l-50 24 z'/><path d='M180 340 l40 -20 l40 20 l-40 20 z'/><path d='M520 360 l50 -24 l50 24 l-50 24 z'/></g><g stroke='#d4ecff' stroke-width='5' fill='none' opacity='0.7'><path d='M0 120 Q200 100 400 130 T800 120 T1060 130'/><path d='M0 260 Q260 240 520 270 T1060 250'/><path d='M0 400 Q300 380 600 410 T1060 390'/></g></svg>",
+    "caseta": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 160 260\"><rect x='20' y='60' width='120' height='190' fill='#8a5a3a'/><path d='M10 64 L80 14 L150 64 Z' fill='#ffffff'/><rect x='40' y='90' width='80' height='150' fill='#6b4228'/><path d='M70 120 a10 14 0 1 0 20 0 a10 14 0 1 0 -20 0' fill='#ffd65a'/><circle cx='108' cy='170' r='6' fill='#ffd65a'/><rect x='10' y='244' width='140' height='16' fill='#f4f8fc'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Oymyakon (República de Sajá/Yakutia, Rusia) registró −67,7 °C en febrero de 1933; se le considera el asentamiento permanentemente habitado más frío del mundo (récord compartido en el hemisferio norte con Verjoyansk, −67,8 °C en 1892)", "fuente": "Organización Meteorológica Mundial (WMO), «Weather and Climate Extremes Archive»; Encyclopaedia Britannica, «Oymyakon»" },
+    { "dato": "Unos 500 habitantes; temperatura media de enero cercana a −46 °C; en verano se han superado los 30 °C (récord ≈ 34,6 °C)", "fuente": "Wikipedia, «Oymyakon» (datos de clima de Roshydromet); BBC Travel, «Oymyakon: the coldest inhabited place on Earth»" },
+    { "dato": "La gente deja los autos encendidos porque podrían no arrancar; el suelo es permafrost, lo que dificulta las tuberías, y muchos baños están afuera; las pestañas se escarchan y la tinta se congela", "fuente": "Smithsonian Magazine, «The Coldest Village on Earth» (Amos Chapple, 2013); BBC Travel" }
+  ],
+  "nota": "«Casi 100 grados de diferencia»: de −67,7 °C a +30 °C son 97,7 °C (y con el récord de 34,6 °C, más de 100). La voz escribe «Oimiakón» para la pronunciación. «La tinta se congela» y «las pestañas se escarchan» vienen de reportajes de viajeros y fotógrafos; son coherentes con esas temperaturas."
+}

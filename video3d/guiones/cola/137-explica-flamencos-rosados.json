@@ -1,0 +1,311 @@
+{
+  "id": "explica-flamencos-rosados",
+  "motor": "explica",
+  "titulo": "¿Por qué el flamenco es rosado?",
+  "categoria": "porque",
+  "etiquetas": [
+    "porque",
+    "animales",
+    "aves",
+    "flamencos",
+    "curiosidades"
+  ],
+  "descripcion": "Nacen grises: el rosado sale de los pigmentos de las algas y camaroncitos que comen. Y en una pata gastan menos fuerza.",
+  "musica": "pop",
+  "paleta": {
+    "a": "#ffd1dc",
+    "b": "#f78fa7"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Los flamencos no nacen rosados: sus pollitos salen grises o blancos.",
+      "clave": "no nacen rosados",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "flamenco",
+          "x": 0.36,
+          "y": 0.6,
+          "ancho": 380,
+          "anim": "pop",
+          "idle": "balanceo",
+          "en": 0
+        },
+        {
+          "svg": "flamenco",
+          "x": 0.76,
+          "y": 0.72,
+          "ancho": 200,
+          "anim": "pop",
+          "colores": {
+            "#f78fa7": "#b9b9bf",
+            "#ef6f8e": "#a9a9b0",
+            "#e2557a": "#9a9aa2",
+            "#e86a88": "#8f8f98"
+          },
+          "en": "pollitos"
+        },
+        {
+          "etiqueta": "pollito gris",
+          "x": 0.76,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "grises"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Su color sale de lo que comen: algas y camaroncitos llenos de pigmentos llamados carotenoides.",
+      "clave": "carotenoides",
+      "capas": [
+        {
+          "svg": "camaron",
+          "x": 0.32,
+          "y": 0.5,
+          "ancho": 380,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "camaroncitos"
+        },
+        {
+          "svg": "plancton",
+          "x": 0.74,
+          "y": 0.56,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "algas"
+        },
+        {
+          "svg": "camaron",
+          "x": 0.62,
+          "y": 0.76,
+          "ancho": 260,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "camaroncitos"
+        },
+        {
+          "etiqueta": "carotenoides",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#e2557a",
+          "en": "carotenoides"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Es la misma familia de pigmentos que pinta de naranja a las zanahorias.",
+      "clave": "zanahorias",
+      "capas": [
+        {
+          "svg": "zanahoria",
+          "x": 0.3,
+          "y": 0.6,
+          "ancho": 220,
+          "anim": "pop",
+          "idle": "balanceo",
+          "en": "zanahorias"
+        },
+        {
+          "svg": "flamenco",
+          "x": 0.7,
+          "y": 0.6,
+          "ancho": 340,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "=",
+          "x": 0.5,
+          "y": 0.6,
+          "color": "#1d1d2b",
+          "tam": 70,
+          "en": "misma"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Su cuerpo procesa esos pigmentos y los manda a las plumas, la piel y hasta las patas.",
+      "clave": "plumas",
+      "camara": {
+        "de": [
+          0.5,
+          0.58,
+          1
+        ],
+        "a": [
+          0.5,
+          0.56,
+          1.08
+        ]
+      },
+      "capas": [
+        {
+          "svg": "flamenco",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 420,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "plumas",
+          "x": 0.82,
+          "y": 0.42,
+          "a": [
+            0.6,
+            0.48
+          ],
+          "color": "#c86400",
+          "en": "plumas"
+        },
+        {
+          "etiqueta": "patas",
+          "x": 0.82,
+          "y": 0.8,
+          "a": [
+            0.56,
+            0.78
+          ],
+          "color": "#c86400",
+          "en": "patas"
+        },
+        {
+          "etiqueta": "piel",
+          "x": 0.2,
+          "y": 0.4,
+          "a": [
+            0.42,
+            0.33
+          ],
+          "color": "#c86400",
+          "en": "piel"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Si dejan de comerlos, sus plumas nuevas salen cada vez más pálidas. Por eso en los zoológicos les dan pigmentos en la comida.",
+      "clave": "pálidas",
+      "capas": [
+        {
+          "svg": "flamenco",
+          "x": 0.3,
+          "y": 0.6,
+          "ancho": 340,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "flamenco",
+          "x": 0.72,
+          "y": 0.6,
+          "ancho": 340,
+          "anim": "pop",
+          "colores": {
+            "#f78fa7": "#f3e4e8",
+            "#ef6f8e": "#ecd6dc",
+            "#e2557a": "#dcc3ca",
+            "#e86a88": "#d9b7c0"
+          },
+          "en": "pálidas"
+        },
+        {
+          "svg": "plato",
+          "x": 0.72,
+          "y": 0.88,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "comida"
+        },
+        {
+          "etiqueta": "pálido",
+          "x": 0.72,
+          "y": 0.36,
+          "color": "#1d1d2b",
+          "en": "pálidas"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "¿Y por qué se paran en una pata? Un estudio vio que así gastan menos fuerza para quedarse quietos, incluso dormidos.",
+      "clave": "una pata",
+      "capas": [
+        {
+          "svg": "flamenco",
+          "x": 0.42,
+          "y": 0.6,
+          "ancho": 400,
+          "anim": "pop",
+          "idle": "balanceo",
+          "en": 0
+        },
+        {
+          "marca": true,
+          "x": 0.47,
+          "y": 0.73,
+          "radio": 70,
+          "en": "pata"
+        },
+        {
+          "svg": "zzz",
+          "x": 0.78,
+          "y": 0.42,
+          "ancho": 160,
+          "anim": "pop",
+          "sombra": false,
+          "en": "dormidos"
+        },
+        {
+          "etiqueta": "menos esfuerzo",
+          "x": 0.5,
+          "y": 0.92,
+          "color": "#c86400",
+          "en": "fuerza"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Literalmente son lo que comen. Síguenos para más datos random.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "flamenco": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 700\">\n<g stroke=\"#e86a88\" stroke-width=\"11\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M215 350 L215 520 L212 680\"/><path d=\"M212 680 L168 692 M212 680 L252 692\"/><path d=\"M195 352 L240 465 L182 440\"/></g>\n<circle cx=\"215\" cy=\"520\" r=\"9\" fill=\"#e86a88\"/><circle cx=\"240\" cy=\"465\" r=\"9\" fill=\"#e86a88\"/>\n<path d=\"M120 285 C55 235 68 168 120 140 C172 112 172 74 140 52\" stroke=\"#f78fa7\" stroke-width=\"28\" fill=\"none\" stroke-linecap=\"round\"/>\n<ellipse cx=\"225\" cy=\"300\" rx=\"128\" ry=\"72\" fill=\"#f78fa7\" transform=\"rotate(-10 225 300)\"/>\n<path d=\"M300 270 C350 280 380 300 372 330 C340 330 310 320 290 305Z\" fill=\"#e2557a\"/>\n<ellipse cx=\"240\" cy=\"290\" rx=\"90\" ry=\"44\" fill=\"#ef6f8e\" transform=\"rotate(-12 240 290)\"/>\n<path d=\"M190 285 C230 300 280 300 320 288\" stroke=\"#e2557a\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"140\" cy=\"52\" r=\"28\" fill=\"#f78fa7\"/>\n<path d=\"M160 40 Q202 42 208 60 L192 68 Q176 63 160 66Z\" fill=\"#f6e6d8\"/>\n<path d=\"M208 60 Q212 82 197 98 Q194 80 192 68Z\" fill=\"#1d1d1d\"/>\n<circle cx=\"138\" cy=\"46\" r=\"7\" fill=\"#f2c230\"/><circle cx=\"139\" cy=\"46\" r=\"3\" fill=\"#1d1d1d\"/>\n</svg>",
+    "camaron": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\">\n<g stroke=\"#e8743c\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M330 120 Q390 60 410 20\"/><path d=\"M335 130 Q400 100 415 70\"/><path d=\"M180 190 L170 235 M220 195 L215 240 M260 190 L262 235 M300 175 L310 220\"/></g>\n<path d=\"M60 150 L10 110 L20 190 Z\" fill=\"#f08a52\"/>\n<path d=\"M60 150 C80 90 170 70 250 85 C310 95 350 120 345 150 C340 180 290 195 230 195 C160 195 100 190 60 150Z\" fill=\"#ff9a62\"/>\n<g stroke=\"#e8743c\" stroke-width=\"5\" fill=\"none\"><path d=\"M120 100 Q130 150 115 185\"/><path d=\"M170 85 Q180 140 165 192\"/><path d=\"M220 82 Q230 140 218 195\"/><path d=\"M270 90 Q280 140 268 190\"/></g>\n<circle cx=\"320\" cy=\"125\" r=\"10\" fill=\"#1d1d1d\"/>\n</svg>",
+    "zanahoria": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 480\">\n<g fill=\"#4caf50\"><path d=\"M110 120 C80 70 60 40 70 5 C95 30 105 70 112 110Z\"/><path d=\"M110 120 C110 70 120 30 140 0 C150 40 130 85 115 118Z\"/><path d=\"M112 125 C140 85 170 70 205 75 C185 100 150 115 118 128Z\"/></g>\n<path d=\"M60 130 C60 110 160 110 160 130 C160 230 130 380 112 470 C100 470 60 230 60 130Z\" fill=\"#f57c1f\"/>\n<path d=\"M130 130 C140 230 125 370 112 470 C150 380 160 230 160 130Z\" fill=\"#e06a12\"/>\n<g stroke=\"#d45f10\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M70 180 L95 185\"/><path d=\"M125 230 L150 226\"/><path d=\"M78 280 L100 284\"/><path d=\"M118 340 L138 336\"/></g>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Los pollos de flamenco nacen con plumón gris o blanco; el color rosado o rojo viene de los carotenoides de su dieta (algas, artemias y otros pequeños crustáceos), que su organismo procesa y deposita en plumas, piel y patas",
+      "fuente": "Smithsonian's National Zoo, «American flamingo»; San Diego Zoo Wildlife Alliance, «Flamingo»"
+    },
+    {
+      "dato": "Los carotenoides son la misma familia de pigmentos que da color a las zanahorias; en cautiverio se añaden a la comida para que no pierdan el color",
+      "fuente": "National Geographic, «Flamingos»; Smithsonian's National Zoo, «American flamingo»"
+    },
+    {
+      "dato": "Al pararse en una pata pueden sostener el cuerpo con muy poca fuerza muscular activa (un mecanismo pasivo), incluso dormidos",
+      "fuente": "Chang y Ting, «Mechanical evidence that flamingos can support their body on one leg with little active muscular force», Biology Letters 13 (2017)"
+    }
+  ],
+  "nota": "Las plumas pierden el color con la muda, no de un día para otro; la voz lo dice como «plumas nuevas». La razón de la pata es la hipótesis del estudio de 2017; hay otras (guardar calor)."
+}

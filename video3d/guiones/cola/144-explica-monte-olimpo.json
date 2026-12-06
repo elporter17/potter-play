@@ -1,0 +1,100 @@
+{
+  "id": "explica-monte-olimpo",
+  "motor": "explica",
+  "titulo": "El volcán que humilla al Everest",
+  "categoria": "numeros",
+  "etiquetas": ["numeros", "marte", "volcanes", "everest", "espacio"],
+  "descripcion": "El Monte Olimpo, en Marte, se eleva unos 22 km: dos veces y media el Everest. Es tan ancho que desde la cima no verías sus bordes.",
+  "musica": "synthwave",
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "El Everest mide 8.849 metros. Pero en Marte hay un volcán dos veces y media más alto.",
+      "voz": "El Everest mide ocho mil ochocientos cuarenta y nueve metros. Pero en Marte hay un volcán dos veces y media más alto.",
+      "clave": "Marte",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.6, 0.55, 1.1] },
+      "capas": [
+        { "svg": "montana", "x": 0.3, "y": 0.72, "ancho": 440, "anim": "pop", "en": 0 },
+        { "numero": "8.849 m", "x": 0.3, "y": 0.5, "color": "#d93427", "tam": 64, "en": "8.849" },
+        { "svg": "marte", "x": 0.7, "y": 0.44, "ancho": 380, "anim": "slideIn", "desde": "derecha", "idle": "flotar", "en": "Marte" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Se llama Monte Olimpo, y se eleva unos 22 kilómetros sobre el suelo de Marte.",
+      "voz": "Se llama Monte Olimpo, y se eleva unos veintidós kilómetros sobre el suelo de Marte.",
+      "clave": "Monte Olimpo",
+      "nota": "altura exagerada en el dibujo",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "olimpo", "x": 0.5, "y": 0.66, "ancho": 1060, "anim": "crecer", "en": 0 },
+        { "numero": "≈ 22 km", "x": 0.5, "y": 0.36, "color": "#d93427", "tam": 90, "en": "22" },
+        { "etiqueta": "Everest", "x": 0.86, "y": 0.6, "color": "#1d1d2b", "a": [0.86, 0.69], "en": "Olimpo" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y mide unos 600 kilómetros de ancho. Si estuvieras en la cima, no verías sus bordes: quedan detrás del horizonte.",
+      "voz": "Y mide unos seiscientos kilómetros de ancho. Si estuvieras en la cima, no verías sus bordes: quedan detrás del horizonte.",
+      "clave": "horizonte",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.5, 0.62, 1.12] },
+      "capas": [
+        { "svg": "olimpo", "x": 0.5, "y": 0.62, "ancho": 1060, "anim": "ninguna", "en": 0 },
+        { "numero": "≈ 600 km", "x": 0.5, "y": 0.8, "color": "#ffcf4d", "tam": 80, "en": "600" },
+        { "svg": "persona_espacio_sin_traje", "x": 0.5, "y": 0.565, "ancho": 90, "anim": "caer", "en": "cima" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "¿Por qué tan enorme? En Marte la gravedad es débil: ahí pesarías poco más de un tercio que en la Tierra.",
+      "clave": "gravedad",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "balanza", "x": 0.5, "y": 0.62, "ancho": 640, "anim": "pop", "idle": "balanceo", "en": 0 },
+        { "numero": "38 %", "x": 0.5, "y": 0.36, "color": "#d93427", "tam": 90, "en": "tercio" },
+        { "svg": "marte", "x": 0.25, "y": 0.84, "ancho": 200, "anim": "pop", "en": "Marte" },
+        { "svg": "tierra", "x": 0.75, "y": 0.84, "ancho": 200, "anim": "pop", "en": "Tierra" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y su corteza no se mueve en placas como la nuestra: la lava salió del mismo lugar por millones de años y se fue apilando.",
+      "clave": "apilando",
+      "camara": { "de": [0.5, 0.7, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "olimpo", "x": 0.5, "y": 0.66, "ancho": 1060, "anim": "ninguna", "en": 0 },
+        { "svg": "fuego", "x": 0.5, "y": 0.61, "ancho": 160, "anim": "pop", "idle": "latido", "en": "lava" },
+        { "svg": "flecha_sube", "x": 0.5, "y": 0.86, "ancho": 160, "anim": "slideIn", "desde": "abajo", "en": "apilando" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En su cima hay un cráter de unos 80 kilómetros de largo. Ahí cabría una ciudad entera, y de sobra.",
+      "voz": "En su cima hay un cráter de unos ochenta kilómetros de largo. Ahí cabría una ciudad entera, y de sobra.",
+      "clave": "cráter",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.25] },
+      "capas": [
+        { "svg": "olimpo", "x": 0.5, "y": 0.66, "ancho": 1060, "anim": "ninguna", "en": 0 },
+        { "marca": true, "x": 0.5, "y": 0.65, "radio": 90, "en": "cráter" },
+        { "numero": "≈ 80 km", "x": 0.5, "y": 0.34, "color": "#ffcf4d", "tam": 80, "en": "80" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más escalas que no caben en la cabeza.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "marte": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 400\"><circle cx='200' cy='200' r='190' fill='#c8552f'/><path d='M200 10 A190 190 0 0 1 200 390 A150 190 0 0 0 200 10 Z' fill='#a5432a'/><ellipse cx='200' cy='26' rx='70' ry='16' fill='#f4ece6'/><g fill='#9a3a22'><ellipse cx='120' cy='160' rx='60' ry='24'/><ellipse cx='240' cy='250' rx='80' ry='22'/><ellipse cx='150' cy='300' rx='40' ry='16'/></g><g fill='#e07a4f'><circle cx='280' cy='130' r='20'/><circle cx='100' cy='240' r='14'/><circle cx='300' cy='320' r='12'/></g><circle cx='140' cy='110' r='18' fill='#d9683e' stroke='#9a3a22' stroke-width='5'/></svg>",
+    "olimpo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1060 420\"><rect x='0' y='380' width='1060' height='40' fill='#9a4a2a'/><path d='M10 382 Q120 360 230 300 Q360 210 450 190 Q470 180 490 190 L530 196 L570 190 Q590 180 610 190 Q700 210 830 300 Q940 360 1050 382 Z' fill='#c8552f'/><path d='M530 196 L570 190 Q590 180 610 190 Q700 210 830 300 Q940 360 1050 382 H530 Z' fill='#a5432a'/><path d='M490 190 L500 206 L560 206 L570 190 L530 196 Z' fill='#7a3020'/><g stroke='#e07a4f' stroke-width='6' fill='none' stroke-linecap='round' opacity='0.7'><path d='M200 330 Q260 300 300 270 M330 290 Q380 250 420 220 M680 230 Q720 250 760 280 M760 320 Q820 340 880 350'/></g><path d='M10 382 L0 420 H1060 L1050 382' fill='#8a3a20'/><path d='M884 382 L912 302 L940 382 Z' fill='#8a8a96'/><path d='M902 330 L912 302 L922 330 L914 326 L908 332 Z' fill='#ffffff'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Monte Olimpo (Olympus Mons): unos 22 km sobre el nivel de referencia de Marte (unos 25 km según otras mediciones), cerca de 2,5 veces la altura del Everest; base de unos 600 km de ancho; caldera de unos 80 × 60 km", "fuente": "NASA Science, «Olympus Mons» (science.nasa.gov); ESA, «Olympus Mons» (Mars Express); datos del altímetro MOLA (Mars Global Surveyor)" },
+    { "dato": "El Everest mide 8.849 m", "fuente": "Medición oficial China-Nepal de 2020 (8.848,86 m); Encyclopaedia Britannica, «Mount Everest»" },
+    { "dato": "La gravedad en Marte es el 38 % de la terrestre", "fuente": "NASA, «Mars Fact Sheet» (nssdc.gsfc.nasa.gov)" },
+    { "dato": "Es tan ancho y su pendiente tan suave que desde la cima los bordes quedan bajo el horizonte; creció tanto por la baja gravedad y porque Marte no tiene tectónica de placas que desplace la corteza sobre el punto caliente", "fuente": "NASA Science, «Olympus Mons»; Encyclopaedia Britannica, «Olympus Mons»" }
+  ],
+  "nota": "22 / 8,849 ≈ 2,5. La altura del Monte Olimpo depende de desde dónde se mida (nivel de referencia: ≈ 21,9 km; desde las llanuras de alrededor: hasta ≈ 26 km); se usa «unos 22». En el dibujo «olimpo» la altura está muy exagerada (a escala real sería casi plano: 22 km de alto por 600 de ancho) y el Everest de la derecha está a escala de altura respecto al volcán (≈ 40 %). Usa el dibujo «persona_espacio_sin_traje» como figura diminuta en la cima."
+}

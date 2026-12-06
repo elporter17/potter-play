@@ -1,0 +1,91 @@
+{
+  "id": "explica-mundo-butan-felicidad",
+  "motor": "explica",
+  "titulo": "Bután mide la felicidad",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "butan", "felicidad", "paises", "curiosidades"],
+  "descripcion": "Bután, un pequeño reino del Himalaya, mide su progreso con la Felicidad Nacional Bruta y obliga por Constitución a conservar sus bosques.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Hay un país que mide su progreso en felicidad, no solo en dinero: Bután.",
+      "clave": "felicidad",
+      "camara": { "de": [0.5, 0.65, 1.12], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "montanas_bosque", "x": 0.5, "y": 0.8, "ancho": 1080, "anim": "fade", "sombra": false, "en": 0 },
+        { "svg": "dzong", "x": 0.5, "y": 0.62, "ancho": 760, "anim": "crecer", "en": "país" },
+        { "etiqueta": "Bután, en el Himalaya", "x": 0.5, "y": 0.9, "color": "#b8452f", "en": "Bután" },
+        { "numero": "felicidad > dinero", "x": 0.5, "y": 0.36, "color": "#e09a17", "tam": 60, "en": "felicidad" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En los años setenta, su rey dijo que la Felicidad Nacional Bruta importa más que el Producto Interno Bruto.",
+      "clave": "Felicidad Nacional Bruta",
+      "nota": "el cuarto rey de Bután",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.1] },
+      "capas": [
+        { "svg": "corona", "x": 0.5, "y": 0.4, "ancho": 300, "anim": "caer", "idle": "flotar", "en": "rey" },
+        { "svg": "balanza", "x": 0.5, "y": 0.66, "ancho": 820, "anim": "pop", "idle": "balanceo", "en": "Felicidad" },
+        { "etiqueta": "felicidad", "x": 0.22, "y": 0.8, "color": "#2fa35a", "en": "Felicidad" },
+        { "etiqueta": "PIB", "x": 0.78, "y": 0.8, "color": "#6b4fe0", "en": "Producto" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Desde 2008 está en su Constitución, y el gobierno la mide con encuestas en 9 áreas: salud, educación, tiempo libre, naturaleza…",
+      "voz": "Desde dos mil ocho está en su Constitución, y el gobierno la mide con encuestas en nueve áreas: salud, educación, tiempo libre, naturaleza…",
+      "clave": "encuestas",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "documento", "x": 0.5, "y": 0.6, "ancho": 520, "anim": "pop", "en": 0 },
+        { "numero": "2008", "x": 0.5, "y": 0.34, "color": "#b8452f", "tam": 80, "en": "2008" },
+        { "numero": "9 áreas", "x": 0.5, "y": 0.86, "color": "#2f7fd2", "tam": 70, "en": "9" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "La misma Constitución exige que al menos el 60 % del país siga siendo bosque.",
+      "voz": "La misma Constitución exige que al menos el sesenta por ciento del país siga siendo bosque.",
+      "clave": "60 %",
+      "nota": "hoy tiene más del 70 %",
+      "camara": { "de": [0.5, 0.7, 1.12], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "montanas_bosque", "x": 0.5, "y": 0.84, "ancho": 1080, "anim": "slideIn", "desde": "abajo", "sombra": false, "en": 0 },
+        { "svg": "arbol", "x": 0.25, "y": 0.62, "ancho": 300, "anim": "crecer", "en": "bosque" },
+        { "svg": "arbol", "x": 0.75, "y": 0.65, "ancho": 260, "anim": "crecer", "en": "bosque" },
+        { "numero": "60 %", "x": 0.5, "y": 0.38, "color": "#2fa35a", "tam": 110, "en": "60" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Por eso sus bosques absorben más dióxido de carbono del que produce todo el país.",
+      "clave": "absorben",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.5, 0.6, 1.1] },
+      "capas": [
+        { "svg": "arbol", "x": 0.5, "y": 0.64, "ancho": 460, "anim": "pop", "idle": "balanceo", "en": 0 },
+        { "svg": "vapor", "x": 0.17, "y": 0.42, "ancho": 260, "anim": "fade", "idle": "flotar", "en": "dióxido" },
+        { "svg": "flecha", "x": 0.32, "y": 0.5, "ancho": 220, "anim": "slideIn", "desde": "izquierda", "en": "absorben" },
+        { "etiqueta": "absorbe más de lo que emite", "x": 0.5, "y": 0.9, "color": "#2fa35a", "en": "produce" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para conocer otro país sorprendente muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "dzong": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 760 520\"><rect x='0' y='500' width='760' height='20' rx='8' fill='#5f8a4a'/><path d='M40 500 L60 270 H700 L720 500 Z' fill='#f7f3ea'/><path d='M560 500 L560 270 H700 L720 500 Z' fill='#e6dfd0'/><rect x='56' y='240' width='648' height='40' fill='#9c3a26'/><g fill='#d9a43a'><circle cx='100' cy='260' r='9'/><circle cx='170' cy='260' r='9'/><circle cx='240' cy='260' r='9'/><circle cx='520' cy='260' r='9'/><circle cx='590' cy='260' r='9'/><circle cx='660' cy='260' r='9'/></g><path d='M30 244 H730 L690 206 H70 Z' fill='#d9a43a'/><path d='M70 206 H690 L670 196 H90 Z' fill='#b8862a'/><path d='M250 500 L262 150 H498 L510 500 Z' fill='#fbf8f0'/><path d='M440 500 L440 150 H498 L510 500 Z' fill='#e9e2d4'/><rect x='254' y='124' width='252' height='40' fill='#9c3a26'/><path d='M226 128 H534 L496 84 H264 Z' fill='#d9a43a'/><rect x='300' y='40' width='160' height='48' fill='#9c3a26'/><path d='M280 44 H480 L440 10 H320 Z' fill='#d9a43a'/><rect x='374' y='0' width='12' height='16' fill='#e09a17'/><g fill='#3a2a20'><rect x='300' y='200' width='30' height='40' rx='4'/><rect x='365' y='200' width='30' height='40' rx='4'/><rect x='430' y='200' width='30' height='40' rx='4'/><rect x='110' y='320' width='34' height='44' rx='4'/><rect x='190' y='320' width='34' height='44' rx='4'/><rect x='536' y='320' width='34' height='44' rx='4'/><rect x='616' y='320' width='34' height='44' rx='4'/></g><path d='M345 500 V420 Q345 380 380 380 Q415 380 415 420 V500 Z' fill='#9c3a26'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "El concepto de Felicidad Nacional Bruta (Gross National Happiness) lo impulsó el cuarto rey, Jigme Singye Wangchuck, en los años setenta", "fuente": "Centre for Bhutan Studies & GNH Research (grossnationalhappiness.com); Encyclopaedia Britannica, «Gross National Happiness»" },
+    { "dato": "La Constitución de Bután (2008), artículo 9.2, pide al Estado promover las condiciones para la Felicidad Nacional Bruta", "fuente": "Constitution of the Kingdom of Bhutan (2008), art. 9" },
+    { "dato": "El índice GNH se mide con encuestas en 9 dominios: bienestar psicológico, salud, educación, uso del tiempo, diversidad cultural, buen gobierno, vitalidad comunitaria, diversidad ecológica y nivel de vida", "fuente": "Centre for Bhutan Studies & GNH Research, «GNH Index»" },
+    { "dato": "La Constitución exige mantener como mínimo el 60 % del territorio con bosque (art. 5.3); la cobertura actual supera el 70 %", "fuente": "Constitution of the Kingdom of Bhutan, art. 5; FAO, Global Forest Resources Assessment (Bután)" },
+    { "dato": "Bután es considerado un país carbono negativo: sus bosques absorben más CO₂ del que emite", "fuente": "UNFCCC, comunicaciones nacionales de Bután; Banco Mundial, reportajes sobre Bután carbono negativo" }
+  ],
+  "nota": "La Felicidad Nacional Bruta no reemplaza al PIB: Bután también lo mide, pero usa el índice GNH para orientar sus políticas. La frase del rey se cita con distintas fechas (1972 o 1979). El dibujo del dzong (fortaleza-monasterio) es genérico."
+}

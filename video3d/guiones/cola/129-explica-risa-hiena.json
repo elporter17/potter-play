@@ -1,0 +1,293 @@
+{
+  "id": "explica-risa-hiena",
+  "motor": "explica",
+  "titulo": "La risa de la hiena no es risa",
+  "categoria": "curiosidad",
+  "etiquetas": [
+    "curiosidades",
+    "animales",
+    "hiena",
+    "africa",
+    "sabiasque"
+  ],
+  "descripcion": "La «carcajada» de la hiena manchada sale cuando está nerviosa o frustrada, y su tono dice su edad y su rango.",
+  "musica": "electro",
+  "paleta": {
+    "a": "#f2d49b",
+    "b": "#c9a26b"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "La hiena manchada parece reírse a carcajadas. Pero cuando suena así, no está de buen humor.",
+      "clave": "carcajadas",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "hiena",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 820,
+          "anim": "pop",
+          "idle": "sacudir",
+          "en": 0
+        },
+        {
+          "numero": "ji ji ji",
+          "x": 0.25,
+          "y": 0.38,
+          "color": "#7a2230",
+          "en": "carcajadas"
+        },
+        {
+          "svg": "tache",
+          "x": 0.8,
+          "y": 0.4,
+          "ancho": 140,
+          "anim": "pop",
+          "sombra": false,
+          "en": "humor"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Esa risita la suelta cuando está nerviosa o frustrada, por ejemplo si otra hiena la ataca o le quita la comida.",
+      "clave": "nerviosa",
+      "capas": [
+        {
+          "svg": "hiena",
+          "x": 0.32,
+          "y": 0.62,
+          "ancho": 520,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "hiena",
+          "x": 0.72,
+          "y": 0.7,
+          "ancho": 440,
+          "anim": "pop",
+          "rot": 0,
+          "en": "otra"
+        },
+        {
+          "svg": "huesos",
+          "x": 0.5,
+          "y": 0.86,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "comida"
+        },
+        {
+          "etiqueta": "nerviosa",
+          "x": 0.3,
+          "y": 0.38,
+          "color": "#c86400",
+          "en": "nerviosa"
+        },
+        {
+          "etiqueta": "frustrada",
+          "x": 0.7,
+          "y": 0.42,
+          "color": "#c86400",
+          "en": "frustrada"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Un estudio encontró que esa risa lleva información: el tono revela la edad de la hiena y su rango en el grupo.",
+      "clave": "edad",
+      "capas": [
+        {
+          "svg": "hiena",
+          "x": 0.42,
+          "y": 0.66,
+          "ancho": 620,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "ondas",
+          "x": 0.85,
+          "y": 0.5,
+          "ancho": 200,
+          "anim": "pop",
+          "sombra": false,
+          "en": "tono"
+        },
+        {
+          "etiqueta": "edad",
+          "x": 0.78,
+          "y": 0.36,
+          "color": "#c86400",
+          "en": "edad"
+        },
+        {
+          "etiqueta": "rango",
+          "x": 0.78,
+          "y": 0.86,
+          "color": "#c86400",
+          "en": "rango"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y en su grupo mandan las hembras: son más grandes y dominan a los machos.",
+      "clave": "hembras",
+      "capas": [
+        {
+          "svg": "hiena",
+          "x": 0.34,
+          "y": 0.62,
+          "ancho": 560,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "corona",
+          "x": 0.3,
+          "y": 0.38,
+          "ancho": 200,
+          "anim": "caer",
+          "en": "mandan"
+        },
+        {
+          "svg": "hiena",
+          "x": 0.78,
+          "y": 0.72,
+          "ancho": 340,
+          "anim": "pop",
+          "colores": {
+            "#c9a26b": "#b8a184"
+          },
+          "en": "machos"
+        },
+        {
+          "etiqueta": "hembra",
+          "x": 0.34,
+          "y": 0.86,
+          "color": "#c86400",
+          "en": "hembras"
+        },
+        {
+          "etiqueta": "macho",
+          "x": 0.78,
+          "y": 0.88,
+          "color": "#6b6b78",
+          "en": "machos"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Su otro sonido, un «uuup» grave, se oye a varios kilómetros y sirve para llamar al clan.",
+      "clave": "kilómetros",
+      "capas": [
+        {
+          "svg": "hiena",
+          "x": 0.3,
+          "y": 0.68,
+          "ancho": 480,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "ondas",
+          "x": 0.68,
+          "y": 0.6,
+          "ancho": 260,
+          "anim": "pop",
+          "sombra": false,
+          "en": "uuup"
+        },
+        {
+          "numero": "≈ 5 km",
+          "x": 0.75,
+          "y": 0.38,
+          "color": "#2f7fd2",
+          "en": "kilómetros"
+        },
+        {
+          "etiqueta": "¡al clan!",
+          "x": 0.75,
+          "y": 0.86,
+          "color": "#1d1d2b",
+          "en": "clan"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Además, sus mandíbulas trituran huesos y su estómago aprovecha hasta eso.",
+      "clave": "huesos",
+      "capas": [
+        {
+          "svg": "hiena",
+          "x": 0.42,
+          "y": 0.6,
+          "ancho": 640,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "huesos",
+          "x": 0.72,
+          "y": 0.82,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "huesos"
+        },
+        {
+          "marca": true,
+          "x": 0.15,
+          "y": 0.6,
+          "radio": 90,
+          "en": "mandíbulas"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que la carcajada de la hiena no es un chiste: es un aviso. Síguenos para más.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "hiena": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 470\">\n<rect x=\"452\" y=\"300\" width=\"36\" height=\"140\" rx=\"16\" fill=\"#a98250\"/><rect x=\"250\" y=\"295\" width=\"36\" height=\"155\" rx=\"16\" fill=\"#a98250\"/>\n<path d=\"M545 255 Q605 295 595 365\" stroke=\"#5b4630\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M170 170 C250 128 420 188 522 228 C575 250 568 330 515 336 L210 332 C150 322 128 200 170 170Z\" fill=\"#c9a26b\"/>\n<path d=\"M205 320 C300 330 430 334 515 330\" stroke=\"#b58d58\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>\n<g fill=\"#7a5a36\"><circle cx=\"250\" cy=\"215\" r=\"14\"/><circle cx=\"300\" cy=\"250\" r=\"12\"/><circle cx=\"350\" cy=\"215\" r=\"13\"/><circle cx=\"405\" cy=\"255\" r=\"14\"/><circle cx=\"455\" cy=\"240\" r=\"12\"/><circle cx=\"215\" cy=\"265\" r=\"12\"/><circle cx=\"270\" cy=\"290\" r=\"10\"/><circle cx=\"360\" cy=\"295\" r=\"11\"/><circle cx=\"490\" cy=\"290\" r=\"12\"/><circle cx=\"440\" cy=\"300\" r=\"9\"/></g>\n<path d=\"M178 158 C240 118 330 140 410 178\" stroke=\"#5b4630\" stroke-width=\"20\" fill=\"none\" stroke-linecap=\"round\"/>\n<rect x=\"195\" y=\"300\" width=\"38\" height=\"155\" rx=\"16\" fill=\"#c9a26b\"/><rect x=\"500\" y=\"300\" width=\"36\" height=\"140\" rx=\"16\" fill=\"#c9a26b\"/>\n<circle cx=\"152\" cy=\"118\" r=\"30\" fill=\"#a98250\"/><circle cx=\"104\" cy=\"114\" r=\"26\" fill=\"#a98250\"/><circle cx=\"152\" cy=\"118\" r=\"15\" fill=\"#7a5a36\"/><circle cx=\"104\" cy=\"114\" r=\"12\" fill=\"#7a5a36\"/>\n<ellipse cx=\"132\" cy=\"190\" rx=\"88\" ry=\"72\" fill=\"#c9a26b\"/>\n<ellipse cx=\"62\" cy=\"212\" rx=\"58\" ry=\"40\" fill=\"#a98250\"/>\n<path d=\"M14 232 Q58 300 128 246 Z\" fill=\"#7a2230\"/>\n<path d=\"M30 240 L38 256 L46 242 M70 252 L78 266 L86 250\" fill=\"#fff\"/>\n<ellipse cx=\"20\" cy=\"198\" rx=\"17\" ry=\"13\" fill=\"#2b2b2b\"/>\n<circle cx=\"118\" cy=\"172\" r=\"11\" fill=\"#2b2b2b\"/><circle cx=\"121\" cy=\"168\" r=\"3.5\" fill=\"#fff\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "La hiena manchada emite la «risa» (giggle) en situaciones de frustración, miedo o subordinación, como cuando la atacan o compiten por comida",
+      "fuente": "Mathevon et al., «What the hyena's laugh tells: sex, age, dominance and individual signature in the giggling call of Crocuta crocuta», BMC Ecology 10:9 (2010); Smithsonian's National Zoo, «Spotted hyena»"
+    },
+    {
+      "dato": "El tono de la risa informa la edad, y sus variaciones el estatus social del animal",
+      "fuente": "Mathevon et al., BMC Ecology 10:9 (2010)"
+    },
+    {
+      "dato": "Las hembras son más grandes que los machos y dominan el clan; su llamada «whoop» se oye a unos 5 km",
+      "fuente": "San Diego Zoo Wildlife Alliance, «Hyena»; Smithsonian's National Zoo, «Spotted hyena»"
+    },
+    {
+      "dato": "Tienen mandíbulas capaces de triturar huesos y digieren gran parte de ellos",
+      "fuente": "Smithsonian's National Zoo, «Spotted hyena»; Encyclopaedia Britannica, «Spotted hyena»"
+    }
+  ],
+  "nota": "El «uuup» es la llamada «whoop». Las fuentes dan hasta 5 km; en la voz queda «varios kilómetros»."
+}

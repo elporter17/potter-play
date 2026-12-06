@@ -1,0 +1,89 @@
+{
+  "id": "explica-mundo-china-un-horario",
+  "motor": "explica",
+  "titulo": "China tiene un solo horario",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "china", "horario", "paises", "curiosidades"],
+  "descripcion": "China mide unos 5.000 km de este a oeste, pero desde 1949 usa una sola hora oficial: la de Pekín. En el oeste, en invierno, amanece cerca de las 10 de la mañana.",
+  "musica": "electro",
+  "escenas": [
+    {
+      "fondo": "plano",
+      "texto": "China mide unos 5.000 kilómetros de este a oeste… y todo el país usa un solo horario.",
+      "voz": "China mide unos cinco mil kilómetros de este a oeste… y todo el país usa un solo horario.",
+      "clave": "un solo horario",
+      "camara": { "de": [0.5, 0.62, 1.12], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "franjas_horarias", "x": 0.5, "y": 0.66, "ancho": 1000, "anim": "fade", "colores": { "#ffcf4d": "#e8483b", "#2fa35a": "#e8483b", "#2f7fd2": "#e8483b", "#6b4fe0": "#e8483b", "#ff8a3d": "#e8483b" }, "en": 0 },
+        { "numero": "≈ 5.000 km", "x": 0.5, "y": 0.36, "color": "#1d1d2b", "tam": 80, "en": "5.000" },
+        { "svg": "reloj", "x": 0.5, "y": 0.66, "ancho": 260, "anim": "pop", "idle": "latido", "en": "horario" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Por su tamaño le tocarían unos cinco husos horarios, pero desde 1949 todo el país usa la hora de Pekín.",
+      "voz": "Por su tamaño le tocarían unos cinco husos horarios, pero desde mil novecientos cuarenta y nueve todo el país usa la hora de Pekín.",
+      "clave": "hora de Pekín",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.5, 0.64, 1.1] },
+      "capas": [
+        { "svg": "franjas_horarias", "x": 0.5, "y": 0.66, "ancho": 1000, "anim": "slideIn", "desde": "izquierda", "en": 0 },
+        { "numero": "5 husos", "x": 0.3, "y": 0.36, "color": "#6b4fe0", "tam": 80, "en": "cinco" },
+        { "numero": "1949", "x": 0.72, "y": 0.36, "color": "#e8483b", "tam": 80, "en": "1949" },
+        { "etiqueta": "Pekín", "x": 0.8, "y": 0.84, "color": "#e8483b", "a": [0.83, 0.645], "en": "Pekín" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Así, en el extremo oeste, en pleno invierno, el sol puede salir cerca de las diez de la mañana.",
+      "clave": "diez de la mañana",
+      "camara": { "de": [0.5, 0.66, 1], "a": [0.5, 0.62, 1.1] },
+      "capas": [
+        { "svg": "colinas", "x": 0.5, "y": 0.92, "ancho": 1080, "anim": "ninguna", "sombra": false, "en": 0 },
+        { "svg": "sol", "x": 0.5, "y": 0.8, "ancho": 340, "anim": "slideIn", "desde": "abajo", "en": "sol" },
+        { "svg": "reloj", "x": 0.5, "y": 0.5, "ancho": 320, "anim": "pop", "en": "salir" },
+        { "numero": "≈ 10:00 a. m.", "x": 0.5, "y": 0.34, "color": "#ffcf4d", "tam": 80, "en": "diez" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y en verano, allá el sol se pone pasadas las diez de la noche.",
+      "clave": "diez de la noche",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.64, 1] },
+      "capas": [
+        { "svg": "colinas", "x": 0.5, "y": 0.92, "ancho": 1080, "anim": "ninguna", "sombra": false, "en": 0 },
+        { "svg": "sol", "x": 0.7, "y": 0.76, "ancho": 300, "anim": "pop", "idle": "latido", "en": "sol" },
+        { "svg": "luna", "x": 0.24, "y": 0.46, "ancho": 200, "anim": "fade", "en": "noche" },
+        { "numero": "después de las 22:00", "x": 0.5, "y": 0.34, "color": "#e8483b", "tam": 60, "en": "pasadas" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Por eso, en Xinjiang mucha gente usa en su día a día una hora local: dos horas menos que Pekín.",
+      "clave": "hora local",
+      "nota": "no es la oficial",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.1] },
+      "capas": [
+        { "svg": "reloj", "x": 0.28, "y": 0.6, "ancho": 340, "anim": "pop", "en": "Xinjiang" },
+        { "svg": "reloj", "x": 0.72, "y": 0.6, "ancho": 340, "anim": "pop", "colores": { "#f7f4ec": "#ffe8b0" }, "en": "local" },
+        { "etiqueta": "Pekín", "x": 0.28, "y": 0.8, "color": "#e8483b", "en": "Xinjiang" },
+        { "etiqueta": "Xinjiang", "x": 0.72, "y": 0.8, "color": "#2f7fd2", "en": "local" },
+        { "numero": "−2 h", "x": 0.5, "y": 0.36, "color": "#2f7fd2", "tam": 100, "en": "dos" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para otro dato del mundo, a la hora que sea.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "franjas_horarias": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1000 520\"><path d='M40 260 Q60 150 180 120 Q300 60 420 110 Q520 40 640 90 Q760 60 860 130 Q960 170 950 260 Q930 340 860 380 Q820 470 700 460 Q600 500 480 450 Q360 470 260 420 Q120 400 70 340 Q30 300 40 260 Z' fill='#ffffff' opacity='0.25'/><g opacity='0.9'><rect x='40' y='60' width='184' height='420' fill='#6b4fe0'/><rect x='224' y='60' width='184' height='420' fill='#2f7fd2'/><rect x='408' y='60' width='184' height='420' fill='#2fa35a'/><rect x='592' y='60' width='184' height='420' fill='#ffcf4d'/><rect x='776' y='60' width='184' height='420' fill='#ff8a3d'/></g><path d='M40 260 Q60 150 180 120 Q300 60 420 110 Q520 40 640 90 Q760 60 860 130 Q960 170 950 260 Q930 340 860 380 Q820 470 700 460 Q600 500 480 450 Q360 470 260 420 Q120 400 70 340 Q30 300 40 260 Z' fill='none' stroke='#ffffff' stroke-width='10' stroke-linejoin='round'/><g stroke='#ffffff' stroke-width='4' stroke-dasharray='12 10'><path d='M224 60 V480 M408 60 V480 M592 60 V480 M776 60 V480'/></g><circle cx='860' cy='220' r='20' fill='#e8483b' stroke='#ffffff' stroke-width='6'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "China se extiende unos 5.000 km de este a oeste y abarca en teoría unos cinco husos horarios, pero usa una sola hora oficial (hora de Pekín, UTC+8) desde 1949", "fuente": "Encyclopaedia Britannica, «China» (Geography); BBC, «China's single time zone»; timeanddate.com, «Time Zones in China»" },
+    { "dato": "En el oeste de Xinjiang (Kashgar) el sol sale en invierno alrededor de las 10 de la mañana y en verano se pone después de las 22:00 (hora de Pekín)", "fuente": "timeanddate.com, «Sunrise and sunset times in Kashgar»" },
+    { "dato": "En Xinjiang se usa extraoficialmente la «hora de Xinjiang» (UTC+6), dos horas menos que la de Pekín", "fuente": "The New York Times / BBC, reportajes sobre Xinjiang Time; timeanddate.com" }
+  ],
+  "nota": "Los horarios exactos de salida y puesta del sol cambian según la ciudad y el día; en Kashgar, a mediados de diciembre, amanece cerca de las 10 (hora de Pekín). El mapa con franjas es un esquema, no el contorno real de China."
+}

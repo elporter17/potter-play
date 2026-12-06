@@ -1,0 +1,321 @@
+{
+  "id": "explica-coober-pedy",
+  "motor": "explica",
+  "titulo": "El pueblo que vive bajo tierra",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "australia",
+    "cooberpedy",
+    "opalo",
+    "curiosidades"
+  ],
+  "descripcion": "En Coober Pedy, en pleno desierto de Australia, mucha gente vive en casas excavadas en la roca para escapar del calor. Y todo empezó con un ópalo.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "En Australia hay un pueblo donde mucha gente vive bajo tierra: Coober Pedy.",
+      "voz": "En Australia hay un pueblo donde mucha gente vive bajo tierra: Cúber Pidi.",
+      "clave": "bajo tierra",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.64,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "dugout",
+          "x": 0.5,
+          "y": 0.66,
+          "ancho": 1060,
+          "anim": "slideIn",
+          "desde": "abajo",
+          "en": 0
+        },
+        {
+          "etiqueta": "Coober Pedy, Australia",
+          "x": 0.5,
+          "y": 0.34,
+          "color": "#1d1d2b",
+          "en": "Coober"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "En verano, afuera se pasa de 40 grados. Pero dentro de la roca la casa se queda en unos 24, sin aire acondicionado.",
+      "voz": "En verano, afuera se pasa de cuarenta grados. Pero dentro de la roca la casa se queda en unos veinticuatro, sin aire acondicionado.",
+      "clave": "dentro de la roca",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1.08
+        ]
+      },
+      "capas": [
+        {
+          "svg": "termometro",
+          "x": 0.3,
+          "y": 0.62,
+          "ancho": 220,
+          "anim": "pop",
+          "idle": "sacudir",
+          "en": 0
+        },
+        {
+          "numero": "+40 °C",
+          "x": 0.3,
+          "y": 0.36,
+          "color": "#d93427",
+          "tam": 80,
+          "en": "40"
+        },
+        {
+          "svg": "termometro",
+          "x": 0.7,
+          "y": 0.66,
+          "ancho": 200,
+          "anim": "pop",
+          "colores": {
+            "#e84a3c": "#2fa35a"
+          },
+          "en": "roca"
+        },
+        {
+          "numero": "≈ 24 °C",
+          "x": 0.7,
+          "y": 0.4,
+          "color": "#2fa35a",
+          "tam": 80,
+          "en": "24"
+        },
+        {
+          "etiqueta": "afuera",
+          "x": 0.3,
+          "y": 0.92,
+          "color": "#d93427",
+          "en": "afuera"
+        },
+        {
+          "etiqueta": "adentro",
+          "x": 0.7,
+          "y": 0.92,
+          "color": "#2fa35a",
+          "en": "dentro"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Por eso excavan sus casas en la colina: sala, cocina, cuartos y baño, todo dentro de la roca.",
+      "clave": "excavan",
+      "nota": "se llaman «dugouts»",
+      "camara": {
+        "de": [
+          0.5,
+          0.66,
+          1
+        ],
+        "a": [
+          0.55,
+          0.72,
+          1.25
+        ]
+      },
+      "capas": [
+        {
+          "svg": "dugout",
+          "x": 0.5,
+          "y": 0.66,
+          "ancho": 1060,
+          "anim": "ninguna",
+          "en": 0
+        },
+        {
+          "marca": true,
+          "x": 0.56,
+          "y": 0.75,
+          "radio": 150,
+          "en": "cuartos"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "También hay iglesias, hoteles y tiendas bajo tierra. Afuera, el paisaje parece de otro planeta.",
+      "clave": "iglesias",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "cueva_interior",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 760,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "etiqueta": "iglesia",
+          "x": 0.3,
+          "y": 0.36,
+          "color": "#6b4fe0",
+          "en": "iglesias"
+        },
+        {
+          "etiqueta": "hotel",
+          "x": 0.5,
+          "y": 0.32,
+          "color": "#2f7fd2",
+          "en": "hoteles"
+        },
+        {
+          "etiqueta": "tienda",
+          "x": 0.7,
+          "y": 0.36,
+          "color": "#2fa35a",
+          "en": "tiendas"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "¿Y por qué alguien vive ahí? Por el ópalo: en 1915, un chico de 14 años encontró el primero.",
+      "voz": "¿Y por qué alguien vive ahí? Por el ópalo: en mil novecientos quince, un chico de catorce años encontró el primero.",
+      "clave": "ópalo",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.58,
+          1.12
+        ]
+      },
+      "capas": [
+        {
+          "svg": "opalo",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 520,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "ópalo"
+        },
+        {
+          "numero": "1915",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#6b4fe0",
+          "tam": 90,
+          "en": "1915"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Desde entonces cavaron miles de minas, y hoy le dicen la capital mundial del ópalo.",
+      "clave": "capital mundial",
+      "camara": {
+        "de": [
+          0.5,
+          0.64,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "cerro_mina",
+          "x": 0.5,
+          "y": 0.7,
+          "ancho": 760,
+          "anim": "slideIn",
+          "desde": "abajo",
+          "en": 0
+        },
+        {
+          "svg": "opalo",
+          "x": 0.75,
+          "y": 0.46,
+          "ancho": 260,
+          "anim": "caer",
+          "idle": "flotar",
+          "en": "capital"
+        },
+        {
+          "svg": "corona",
+          "x": 0.75,
+          "y": 0.34,
+          "ancho": 160,
+          "anim": "pop",
+          "en": "mundial"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más pueblos increíbles del mundo.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "dugout": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1080 760\"><path d='M0 760 V250 Q200 230 320 160 Q460 80 640 110 Q820 140 1080 230 V760 Z' fill='#d9773a'/><path d='M0 250 Q200 230 320 160 Q460 80 640 110 Q820 140 1080 230 V270 Q820 180 640 150 Q460 120 330 200 Q200 270 0 290 Z' fill='#e89656'/><path d='M0 760 V420 H1080 V760 Z' fill='#b85a2a' opacity='0.35'/><g fill='#f4c08a' opacity='0.5'><path d='M80 360 h120 M400 330 h90'/><rect x='70' y='350' width='140' height='8' rx='4'/><rect x='820' y='330' width='160' height='8' rx='4'/><rect x='120' y='640' width='200' height='8' rx='4'/><rect x='760' y='690' width='180' height='8' rx='4'/></g><path d='M300 470 Q300 420 350 420 H880 Q930 420 930 470 V650 H300 Z' fill='#f6e3c4'/><path d='M300 470 Q300 420 350 420 H880 Q930 420 930 470 V480 H300 Z' fill='#e9cfa4'/><path d='M600 430 V650' stroke='#d9b98a' stroke-width='14'/><rect x='300' y='640' width='630' height='14' fill='#c9a070'/><rect x='340' y='560' width='160' height='80' rx='10' fill='#5a8fd0'/><rect x='340' y='540' width='40' height='40' rx='10' fill='#5a8fd0'/><rect x='520' y='520' width='60' height='120' fill='#8a5a3a'/><circle cx='550' cy='500' r='18' fill='#ffd65a'/><path d='M550 420 V482' stroke='#5a4030' stroke-width='4'/><rect x='640' y='580' width='220' height='60' rx='10' fill='#e24b4b'/><rect x='640' y='560' width='70' height='40' rx='14' fill='#ffffff'/><rect x='800' y='490' width='80' height='60' rx='6' fill='#8fc3ff'/><path d='M150 310 Q150 270 190 270 Q230 270 230 310 V420 H150 Z' fill='#5a3a24'/><path d='M150 420 H300' stroke='#c9a070' stroke-width='10'/><path d='M190 420 V470 H300' stroke='#c9a070' stroke-width='40' fill='none'/><g stroke='#8a5a3a' stroke-width='10' stroke-linecap='round'><path d='M760 150 V60 M740 80 H780'/></g><path d='M730 150 Q760 120 790 150 Z' fill='#c9a070'/></svg>",
+    "opalo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 300\"><ellipse cx='200' cy='270' rx='150' ry='18' fill='#000000' opacity='0.18'/><ellipse cx='200' cy='150' rx='170' ry='110' fill='#9fd8f5'/><path d='M40 150 Q120 60 220 70 Q140 140 40 150 Z' fill='#b48cff' opacity='0.8'/><path d='M200 250 Q300 240 360 160 Q280 170 200 250 Z' fill='#4fe0a8' opacity='0.8'/><g opacity='0.85'><path d='M90 120 Q130 80 180 110 Q150 140 90 120 Z' fill='#ffffff'/><path d='M220 180 Q270 150 320 180 Q270 210 220 180 Z' fill='#ffe36a'/><path d='M150 200 Q180 170 210 200 Q180 225 150 200 Z' fill='#ff6aa8'/><path d='M240 90 Q280 70 300 110 Q260 120 240 90 Z' fill='#4f9dff'/><path d='M110 160 Q130 150 140 170 Q120 180 110 160 Z' fill='#5affc0'/></g><ellipse cx='150' cy='90' rx='40' ry='16' fill='#ffffff' opacity='0.7' transform='rotate(-20 150 90)'/><ellipse cx='200' cy='150' rx='170' ry='110' fill='none' stroke='#ffffff' stroke-width='6' opacity='0.6'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Coober Pedy (Australia Meridional) es famoso por sus viviendas subterráneas o «dugouts», que mantienen una temperatura estable mientras afuera el verano supera con frecuencia los 40 °C",
+      "fuente": "Encyclopaedia Britannica, «Coober Pedy»; South Australian Tourism Commission (southaustralia.com, «Coober Pedy»)"
+    },
+    {
+      "dato": "Las casas excavadas se mantienen alrededor de 23–25 °C todo el año",
+      "fuente": "Coober Pedy District Council / Coober Pedy Tourism; BBC Travel, «The town where people live underground» (2015)"
+    },
+    {
+      "dato": "Hay iglesias, hoteles y tiendas bajo tierra (por ejemplo la iglesia ortodoxa serbia de San Elías y la iglesia católica subterránea)",
+      "fuente": "South Australian Tourism Commission; Wikipedia, «Coober Pedy»"
+    },
+    {
+      "dato": "El ópalo se descubrió el 1 de febrero de 1915; lo encontró Willie Hutchison, de 14 años",
+      "fuente": "Coober Pedy District Council, «History»; Wikipedia, «Coober Pedy»"
+    },
+    {
+      "dato": "Se le conoce como «la capital mundial del ópalo» por la cantidad de ópalo precioso que se extrae ahí",
+      "fuente": "Wikipedia, «Coober Pedy»; Geoscience Australia, «Opal»"
+    }
+  ],
+  "nota": "La voz lee «Coober Pedy» como se pronuncia en inglés. Las cifras de cuánta gente vive bajo tierra varían (a menudo se dice «cerca de la mitad»); por eso el guion dice «mucha gente». 24 °C es el centro del rango 23–25 °C. El dibujo es un corte genérico de una casa excavada."
+}

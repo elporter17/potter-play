@@ -1,0 +1,294 @@
+{
+  "id": "explica-mundo-paises-bajos",
+  "motor": "explica",
+  "titulo": "Países Bajos, bajo el mar",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "holanda",
+    "paisesbajos",
+    "molinos",
+    "curiosidades"
+  ],
+  "descripcion": "Cerca de una cuarta parte de los Países Bajos está por debajo del nivel del mar. Diques, pólderes, molinos… y un aeropuerto bajo el nivel del mar.",
+  "musica": "pop",
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "Cerca de una cuarta parte de los Países Bajos está por debajo del nivel del mar.",
+      "clave": "por debajo",
+      "camara": {
+        "de": [
+          0.5,
+          0.7,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.64,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "corte_dique",
+          "x": 0.5,
+          "y": 0.84,
+          "ancho": 1080,
+          "anim": "fade",
+          "sombra": false,
+          "en": 0
+        },
+        {
+          "svg": "molino",
+          "x": 0.72,
+          "y": 0.745,
+          "ancho": 260,
+          "anim": "crecer",
+          "en": "Países"
+        },
+        {
+          "numero": "≈ 1/4",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ff8a3d",
+          "tam": 100,
+          "en": "cuarta"
+        },
+        {
+          "etiqueta": "nivel del mar",
+          "x": 0.2,
+          "y": 0.7,
+          "color": "#1d6fa3",
+          "en": "nivel"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "De ahí viene su nombre: «Países Bajos», es decir, tierras bajas.",
+      "clave": "tierras bajas",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "casa",
+          "x": 0.5,
+          "y": 0.7,
+          "ancho": 440,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "flecha_tunel_tierra",
+          "x": 0.82,
+          "y": 0.64,
+          "ancho": 110,
+          "anim": "slideIn",
+          "desde": "arriba",
+          "en": "bajas"
+        },
+        {
+          "numero": "Países Bajos",
+          "x": 0.5,
+          "y": 0.38,
+          "color": "#ff8a3d",
+          "tam": 80,
+          "en": "Países"
+        },
+        {
+          "etiqueta": "tierras bajas",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#2fa35a",
+          "en": "tierras"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Para ganarle tierra al mar construyeron diques y secaron lagos enteros. A esos terrenos les llaman pólderes.",
+      "clave": "pólderes",
+      "camara": {
+        "de": [
+          0.4,
+          0.72,
+          1.15
+        ],
+        "a": [
+          0.6,
+          0.72,
+          1.15
+        ]
+      },
+      "capas": [
+        {
+          "svg": "corte_dique",
+          "x": 0.5,
+          "y": 0.84,
+          "ancho": 1080,
+          "anim": "ninguna",
+          "sombra": false
+        },
+        {
+          "etiqueta": "dique",
+          "x": 0.4,
+          "y": 0.52,
+          "color": "#8a6d40",
+          "a": [
+            0.46,
+            0.74
+          ],
+          "en": "diques"
+        },
+        {
+          "etiqueta": "pólder",
+          "x": 0.75,
+          "y": 0.6,
+          "color": "#2fa35a",
+          "a": [
+            0.75,
+            0.84
+          ],
+          "en": "pólderes"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y los famosos molinos de viento servían, sobre todo, para bombear esa agua hacia afuera.",
+      "clave": "molinos de viento",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "colinas",
+          "x": 0.5,
+          "y": 0.9,
+          "ancho": 1080,
+          "anim": "ninguna",
+          "sombra": false,
+          "en": 0
+        },
+        {
+          "svg": "molino",
+          "x": 0.3,
+          "y": 0.64,
+          "ancho": 400,
+          "anim": "crecer",
+          "en": "molinos"
+        },
+        {
+          "svg": "molino",
+          "x": 0.76,
+          "y": 0.68,
+          "ancho": 300,
+          "anim": "crecer",
+          "en": "viento"
+        },
+        {
+          "svg": "gotas",
+          "x": 0.55,
+          "y": 0.42,
+          "ancho": 300,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "bombear"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Hasta su aeropuerto principal, Schiphol, está unos 3 metros bajo el nivel del mar.",
+      "voz": "Hasta su aeropuerto principal, Schiphol, está unos tres metros bajo el nivel del mar.",
+      "clave": "aeropuerto",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "avion",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 760,
+          "anim": "slideIn",
+          "desde": "izquierda",
+          "en": "aeropuerto"
+        },
+        {
+          "numero": "−3 m",
+          "x": 0.5,
+          "y": 0.38,
+          "color": "#e8483b",
+          "tam": 110,
+          "en": "3"
+        },
+        {
+          "etiqueta": "Schiphol, Ámsterdam",
+          "x": 0.5,
+          "y": 0.84,
+          "color": "#1d1d2b",
+          "en": "Schiphol"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para conocer otro país sorprendente muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "corte_dique": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1080 620\"><rect x='0' y='160' width='520' height='460' fill='#1d6fa3'/><path d='M0 160 Q90 148 180 160 T360 160 T540 160' stroke='#8fd0f0' stroke-width='10' fill='none'/><path d='M360 620 L440 110 H560 L640 340 H1080 V620 Z' fill='#9c7f4f'/><path d='M440 110 H560 L575 152 H428 Z' fill='#6aa84f'/><rect x='560' y='330' width='520' height='40' fill='#6aa84f'/><rect x='560' y='360' width='520' height='260' fill='#7a6142'/><rect x='700' y='290' width='240' height='14' rx='7' fill='#4aa3df'/><g><rect x='780' y='230' width='90' height='70' fill='#f5ead0'/><path d='M770 232 L825 186 L880 232 Z' fill='#d93427'/><rect x='812' y='262' width='24' height='38' fill='#6b4a2a'/></g><g><path d='M970 300 V230' stroke='#6b4a2a' stroke-width='10'/><circle cx='970' cy='220' r='34' fill='#3fa75a'/></g><path d='M0 160 H1080' stroke='#ffffff' stroke-width='6' stroke-dasharray='18 14' opacity='0.9'/><path d='M1040 172 V322' stroke='#ffcf4d' stroke-width='8'/><path d='M1024 300 L1040 330 L1056 300 Z M1024 192 L1040 162 L1056 192 Z' fill='#ffcf4d'/></svg>",
+    "molino": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 620\"><path d='M130 600 L160 230 H240 L270 600 Z' fill='#7a4f2e'/><path d='M200 600 L200 230 H240 L270 600 Z' fill='#64401f'/><rect x='110' y='590' width='180' height='20' rx='6' fill='#5a3a20'/><path d='M150 240 Q200 170 250 240 Z' fill='#3a2a20'/><rect x='178' y='500' width='44' height='100' rx='20' fill='#3a2a20'/><rect x='184' y='330' width='32' height='40' rx='6' fill='#f5ead0'/><g transform='rotate(20 200 220)'><rect x='192' y='20' width='16' height='400' fill='#d9c08a'/><rect x='0' y='212' width='400' height='16' fill='#d9c08a'/><g fill='#f5f0e4' stroke='#b8a070' stroke-width='4'><rect x='208' y='30' width='56' height='170'/><rect x='136' y='240' width='56' height='170'/><rect x='10' y='156' width='170' height='56'/><rect x='220' y='228' width='170' height='56'/></g></g><circle cx='200' cy='220' r='16' fill='#3a2a20'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Alrededor del 26 % del territorio de los Países Bajos está por debajo del nivel del mar y cerca del 59 % es susceptible de inundarse",
+      "fuente": "PBL Netherlands Environmental Assessment Agency (2010), «Correction wording flood risks for the Netherlands in IPCC report»; Rijkswaterstaat"
+    },
+    {
+      "dato": "«Nederland» significa «tierras bajas»; los pólderes son terrenos ganados al mar o a lagos, rodeados de diques y drenados",
+      "fuente": "Encyclopaedia Britannica, «Netherlands» y «polder»"
+    },
+    {
+      "dato": "Los molinos de viento se usaron durante siglos para drenar el agua de los pólderes (por ejemplo, Kinderdijk, Patrimonio Mundial)",
+      "fuente": "UNESCO, «Mill Network at Kinderdijk-Elshout»"
+    },
+    {
+      "dato": "El aeropuerto de Ámsterdam-Schiphol está a unos 3 metros (−11 pies) bajo el nivel del mar",
+      "fuente": "Royal Schiphol Group (schiphol.nl), historia del aeropuerto; datos de la OACI/AIP (elevación −11 ft)"
+    }
+  ],
+  "nota": "«Cerca de una cuarta parte» corresponde al ≈ 26 % del PBL; a veces se cita «un tercio» de forma imprecisa. Muchos molinos también molían grano o aserraban madera; los de drenaje fueron clave para los pólderes. El corte del dique es un esquema simplificado (las alturas no están a escala)."
+}

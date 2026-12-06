@@ -1,0 +1,278 @@
+{
+  "id": "explica-pez-globo-veneno",
+  "motor": "explica",
+  "titulo": "El pez globo y su veneno",
+  "categoria": "curiosidad",
+  "etiquetas": [
+    "curiosidades",
+    "animales",
+    "oceano",
+    "pezglobo",
+    "sabiasque"
+  ],
+  "descripcion": "Se infla con agua y guarda un veneno hasta 1.200 veces más fuerte que el cianuro. Y aun así hay quien lo come.",
+  "musica": "electro",
+  "paleta": {
+    "a": "#ffe7a3",
+    "b": "#e9c46a"
+  },
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "Ves un pez flaco y tranquilo… y de pronto se infla como una pelota llena de espinas.",
+      "clave": "se infla",
+      "capas": [
+        {
+          "svg": "pez_globo_flaco",
+          "x": 0.5,
+          "y": 0.48,
+          "ancho": 460,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": 0
+        },
+        {
+          "svg": "pez_globo",
+          "x": 0.5,
+          "y": 0.7,
+          "ancho": 560,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "infla"
+        },
+        {
+          "etiqueta": "¡espinas!",
+          "x": 0.84,
+          "y": 0.86,
+          "color": "#d93427",
+          "en": "espinas"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Se infla tragando agua muy rápido, y así queda demasiado grande y espinoso para que se lo coman.",
+      "clave": "tragando agua",
+      "capas": [
+        {
+          "svg": "pez_globo",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 560,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "gota",
+          "x": 0.84,
+          "y": 0.42,
+          "ancho": 120,
+          "anim": "pop",
+          "en": "agua"
+        },
+        {
+          "svg": "gota",
+          "x": 0.9,
+          "y": 0.52,
+          "ancho": 90,
+          "anim": "pop",
+          "en": "agua"
+        },
+        {
+          "presion": true,
+          "x": 0.5,
+          "y": 0.6,
+          "radio": 290,
+          "n": 10,
+          "en": "grande"
+        },
+        {
+          "etiqueta": "no cabe en la boca",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "coman"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Pero su mejor defensa es otra: la tetrodotoxina, un veneno hasta 1.200 veces más fuerte que el cianuro.",
+      "voz": "Pero su mejor defensa es otra: la tetrodotoxina, un veneno hasta mil doscientas veces más fuerte que el cianuro.",
+      "clave": "tetrodotoxina",
+      "capas": [
+        {
+          "svg": "pez_globo_flaco",
+          "x": 0.5,
+          "y": 0.52,
+          "ancho": 520,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "calavera",
+          "x": 0.5,
+          "y": 0.76,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "veneno"
+        },
+        {
+          "numero": "×1.200",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#3f8f1f",
+          "tam": 70,
+          "en": "1.200"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Un solo pez globo tiene veneno suficiente para matar a 30 adultos. Y no existe un antídoto.",
+      "voz": "Un solo pez globo tiene veneno suficiente para matar a treinta adultos. Y no existe un antídoto.",
+      "clave": "antídoto",
+      "capas": [
+        {
+          "svg": "pez_globo",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 440,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "30",
+          "x": 0.22,
+          "y": 0.38,
+          "color": "#d93427",
+          "tam": 76,
+          "en": "30"
+        },
+        {
+          "svg": "tache",
+          "x": 0.8,
+          "y": 0.82,
+          "ancho": 150,
+          "anim": "pop",
+          "sombra": false,
+          "en": "antídoto"
+        },
+        {
+          "etiqueta": "sin antídoto",
+          "x": 0.4,
+          "y": 0.86,
+          "color": "#d93427",
+          "en": "antídoto"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Lo curioso: el pez no fabrica el veneno. Lo obtiene de bacterias que vienen en lo que come.",
+      "clave": "bacterias",
+      "capas": [
+        {
+          "svg": "pez_globo_flaco",
+          "x": 0.36,
+          "y": 0.6,
+          "ancho": 460,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "plancton",
+          "x": 0.8,
+          "y": 0.58,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "bacterias"
+        },
+        {
+          "svg": "flecha",
+          "x": 0.62,
+          "y": 0.6,
+          "ancho": 120,
+          "anim": "pop",
+          "rot": 180,
+          "sombra": false,
+          "en": "come"
+        },
+        {
+          "etiqueta": "bacterias",
+          "x": 0.8,
+          "y": 0.38,
+          "color": "#c86400",
+          "en": "bacterias"
+        }
+      ]
+    },
+    {
+      "fondo": "cocina",
+      "texto": "Aun así, en Japón se come: se llama fugu y solo pueden prepararlo cocineros con una licencia especial.",
+      "clave": "fugu",
+      "capas": [
+        {
+          "svg": "plato",
+          "x": 0.5,
+          "y": 0.72,
+          "ancho": 520,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "pez_globo_flaco",
+          "x": 0.5,
+          "y": 0.66,
+          "ancho": 360,
+          "anim": "pop",
+          "en": "fugu"
+        },
+        {
+          "svg": "cuchillo",
+          "x": 0.82,
+          "y": 0.5,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "cocineros"
+        },
+        {
+          "numero": "licencia",
+          "x": 0.3,
+          "y": 0.42,
+          "color": "#7b4fe0",
+          "en": "licencia"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Moraleja: si no eres chef con licencia, mejor admíralo de lejos. Síguenos para más.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "pez_globo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 420\">\n<path d=\"M70 210 L10 150 L18 270Z\" fill=\"#d1a94e\"/>\n<g fill=\"#c9a04a\"><path d=\"M365.8 191.6 L411 210 L365.8 228.4Z\"/><path d=\"M364.6 236 L401.9 267.5 L353.2 271Z\"/><path d=\"M349.7 277.9 L375.5 319.3 L328.1 307.7Z\"/><path d=\"M322.7 313.1 L334.3 360.5 L292.9 334.7Z\"/><path d=\"M286 338.2 L282.5 386.9 L251 349.6Z\"/><path d=\"M243.4 350.8 L225 396 L206.6 350.8Z\"/><path d=\"M199 349.6 L167.5 386.9 L164 338.2Z\"/><path d=\"M157.1 334.7 L115.7 360.5 L127.3 313.1Z\"/><path d=\"M121.9 307.7 L74.5 319.3 L100.3 277.9Z\"/><path d=\"M96.8 271 L48.1 267.5 L85.4 236Z\"/><path d=\"M84.2 228.4 L39 210 L84.2 191.6Z\"/><path d=\"M85.4 184 L48.1 152.5 L96.8 149Z\"/><path d=\"M100.3 142.1 L74.5 100.7 L121.9 112.3Z\"/><path d=\"M127.3 106.9 L115.7 59.5 L157.1 85.3Z\"/><path d=\"M164 81.8 L167.5 33.1 L199 70.4Z\"/><path d=\"M206.6 69.2 L225 24 L243.4 69.2Z\"/><path d=\"M251 70.4 L282.5 33.1 L286 81.8Z\"/><path d=\"M292.9 85.3 L334.3 59.5 L322.7 106.9Z\"/><path d=\"M328.1 112.3 L375.5 100.7 L349.7 142.1Z\"/><path d=\"M353.2 149 L401.9 152.5 L364.6 184Z\"/></g>\n<circle cx=\"225\" cy=\"210\" r=\"150\" fill=\"#e9c46a\"/>\n<ellipse cx=\"235\" cy=\"285\" rx=\"115\" ry=\"62\" fill=\"#f6e4b0\"/>\n<g fill=\"#a77f33\"><circle cx=\"150\" cy=\"140\" r=\"10\"/><circle cx=\"200\" cy=\"110\" r=\"9\"/><circle cx=\"130\" cy=\"200\" r=\"9\"/><circle cx=\"250\" cy=\"125\" r=\"8\"/><circle cx=\"170\" cy=\"180\" r=\"8\"/></g>\n<circle cx=\"305\" cy=\"165\" r=\"34\" fill=\"#fff\"/><circle cx=\"315\" cy=\"168\" r=\"18\" fill=\"#1d1d1d\"/><circle cx=\"320\" cy=\"162\" r=\"6\" fill=\"#fff\"/>\n<circle cx=\"365\" cy=\"232\" r=\"14\" fill=\"#7a3b2a\"/>\n<path d=\"M245 230 Q285 250 262 285 Q240 262 245 230Z\" fill=\"#d1a94e\"/>\n</svg>",
+    "pez_globo_flaco": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 250\">\n<path d=\"M80 125 L12 70 L18 180Z\" fill=\"#d1a94e\"/>\n<path d=\"M200 50 Q245 20 285 52Z\" fill=\"#d1a94e\"/>\n<ellipse cx=\"235\" cy=\"128\" rx=\"170\" ry=\"78\" fill=\"#e9c46a\"/>\n<ellipse cx=\"245\" cy=\"165\" rx=\"130\" ry=\"36\" fill=\"#f6e4b0\"/>\n<g fill=\"#a77f33\"><circle cx=\"150\" cy=\"100\" r=\"9\"/><circle cx=\"200\" cy=\"85\" r=\"8\"/><circle cx=\"135\" cy=\"135\" r=\"8\"/><circle cx=\"250\" cy=\"95\" r=\"7\"/></g>\n<circle cx=\"330\" cy=\"105\" r=\"24\" fill=\"#fff\"/><circle cx=\"337\" cy=\"107\" r=\"13\" fill=\"#1d1d1d\"/>\n<path d=\"M395 140 Q408 146 398 154\" stroke=\"#7a3b2a\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M240 140 Q275 155 258 182 Q238 165 240 140Z\" fill=\"#d1a94e\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "El pez globo se infla tragando grandes cantidades de agua; muchas especies tienen espinas",
+      "fuente": "National Geographic, «Pufferfish»"
+    },
+    {
+      "dato": "La tetrodotoxina es hasta 1.200 veces más tóxica que el cianuro; un pez globo tiene suficiente para matar a 30 humanos adultos y no hay antídoto conocido",
+      "fuente": "National Geographic, «Pufferfish»"
+    },
+    {
+      "dato": "La tetrodotoxina la producen bacterias y el pez la acumula por la dieta (los criados en granja con alimento controlado no son tóxicos)",
+      "fuente": "Noguchi y Arakawa, «Tetrodotoxin: distribution and accumulation in aquatic organisms», Marine Drugs 6 (2008)"
+    },
+    {
+      "dato": "En Japón el fugu solo lo pueden preparar cocineros con licencia tras un entrenamiento y examen",
+      "fuente": "National Geographic, «Pufferfish»; Encyclopaedia Britannica, «Fugu»"
+    }
+  ],
+  "nota": "No todas las especies tienen espinas ni la misma toxicidad; se habla en general. La calavera es de la biblioteca (sin gore)."
+}

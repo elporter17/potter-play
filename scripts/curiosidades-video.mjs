@@ -201,9 +201,9 @@ function banderas(hist) {
   const elegir = (lista, n, ya) => mezclar(lista.filter((c) => !ya.has(c) && !recientes.has(c))).concat(mezclar(lista.filter((c) => !ya.has(c)))).filter((c, i, a) => a.indexOf(c) === i).slice(0, n);
   const ya = new Set();
   const paises = [];
-  // 2026-11-10: «muy fáciles», decían en los comentarios → 2 fáciles, 3 medias, 3 difíciles y 2 GOD (de países que casi
+  // 2026-12-05: siempre difíciles → 2 medias, 4 difíciles y 4 GOD. Antes (2026-11-10): «muy fáciles», decían en los comentarios → 2 fáciles, 3 medias, 3 difíciles y 2 GOD (de países que casi
   // nadie conoce), menos tiempo al final y la 9 pixelada
-  for (const [lista, n] of [[GEO.MEDIOS.filter((c) => TODOS.includes(c)), 3], [GEO.DIFICILES.filter((c) => TODOS.includes(c)), 4], [GEO.GOD.filter((c) => TODOS.includes(c)), 3]]) {
+  for (const [lista, n] of [[GEO.MEDIOS.filter((c) => TODOS.includes(c)), 2], [GEO.DIFICILES.filter((c) => TODOS.includes(c)), 4], [GEO.GOD.filter((c) => TODOS.includes(c)), 4]]) {
     for (const c of elegir(lista, n, ya)) { ya.add(c); paises.push(c); }
   }
   const escenas = [
@@ -215,7 +215,7 @@ function banderas(hist) {
       const gem = mezclar((GEO.GEMELAS.find((g) => g.includes(c)) || []).filter((x) => x !== c && TODOS.includes(x)));
       const otros = [...gem, ...mezclar(CONTINENTES[continente(c)].split(' ').filter((x) => x !== c && !gem.includes(x)))].slice(0, 2);
       const ops = mezclar([c, ...otros]), piensa = [3.5, 3.5, 3.5, 3.5, 3.5, 3, 3, 3, 3.5, 2.5][i];
-      return { tipo: 'opciones', dur: piensa + 1.6, piensa, idx: i, total: 10, tema: 'historia', etiqueta: i < 2 ? 'FÁCIL 🟢' : i < 5 ? 'MEDIO 🟡' : i < 8 ? 'DIFÍCIL 🟠' : i === 8 ? 'IMPOSIBLE 🔴 · PIXELADA' : 'GOD 💀 · 2 SEGUNDOS',
+      return { tipo: 'opciones', dur: piensa + 1.6, piensa, idx: i, total: 10, tema: 'historia', etiqueta: i < 2 ? 'MEDIO 🟡' : i < 6 ? 'DIFÍCIL 🟠' : i < 8 ? 'GOD 💀' : i === 8 ? 'IMPOSIBLE 🔴 · PIXELADA' : 'GOD 💀 · 2 SEGUNDOS',
         geo: { c, modo: i === 8 ? 'pixel' : 'bandera' }, opciones: ops.map(nombrePais), respuesta: ops.indexOf(c), sonidos: cuenta(piensa, 'bien') };
     }),
     { tipo: 'cierre', dur: CIERRE, tema: 'historia', sonidos: [[0, 'final']],
@@ -477,7 +477,7 @@ function escenaNueva(mod, r, i, n) {
 const usadosDe = (hist, id) => new Set((hist.retosNuevos || {})[id] || []);
 const portada = (f) => f.lineas.map((l) => ({ ...l, color: l.color === 'acento' ? TEMAS[f.tema].acento : l.color }));
 function videoReto(mod, hist) {
-  const f = mod.formato, n = f.n || 8, usados = usadosDe(hist, mod.id), nuevos = [];
+  const f = { ...mod.formato, ...(mod.variante ? mod.variante(AZAR) : {}) }, n = f.n || 8, usados = usadosDe(hist, mod.id), nuevos = [];
   const rondas = Array.from({ length: n }, (_, i) => {
     const r = mod.crear(Math.min(4, Math.floor((i * 5) / n)), usados, AZAR);
     if (r.id) { usados.add(r.id); nuevos.push(r.id); }

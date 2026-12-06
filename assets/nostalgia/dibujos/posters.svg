@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<rect x="70" y="90" width="660" height="620" rx="30" fill="#f3e3c6"/>
+<path d="M70 600 H730 V680 Q730 710 700 710 H100 Q70 710 70 680 Z" fill="#c9a77a"/>
+<rect x="70" y="90" width="660" height="620" rx="30" fill="none"/>
+<g transform="rotate(-6 250 290)"><rect x="130" y="150" width="240" height="300" fill="#7b4bb7"/><circle cx="250" cy="260" r="50" fill="#2a1f4a" stroke="none"/><path d="M160 450 Q250 300 340 450 Z" fill="#2a1f4a" stroke="none"/><polygon points="180.0,168.0 185.8,182.0 200.9,183.2 189.4,193.1 192.9,207.8 180.0,199.9 167.1,207.8 170.6,193.1 159.1,183.2 174.2,182.0" fill="#ffe14d" stroke-width="5"/><polygon points="330.0,206.0 333.7,214.9 343.3,215.7 336.0,221.9 338.2,231.3 330.0,226.3 321.8,231.3 324.0,221.9 316.7,215.7 326.3,214.9" fill="#ffe14d" stroke-width="4"/><rect x="130" y="150" width="240" height="300" fill="none"/></g>
+<g transform="rotate(5 545 260)"><rect x="440" y="130" width="210" height="260" fill="#3fb6e8"/><path d="M440 330 L520 250 L580 300 L650 230 V390 H440 Z" fill="#2a8fc0" stroke="none"/><circle cx="600" cy="190" r="26" fill="#ffd23f" stroke-width="6"/><circle cx="510" cy="230" r="34" fill="#1d4b78" stroke="none"/><path d="M470 390 Q510 280 550 390 Z" fill="#1d4b78" stroke="none"/><rect x="440" y="130" width="210" height="260" fill="none"/></g>
+<g transform="rotate(3 470 500)"><rect x="350" y="420" width="260" height="160" fill="#ff8fb1"/><path transform="translate(430 510) scale(0.9)" d="M0 30 C-60 -10 -45 -60 -15 -55 C-5 -53 0 -45 0 -38 C0 -45 5 -53 15 -55 C45 -60 60 -10 0 30 Z" fill="#ff4d6d" stroke-width="8.88888888888889"/><path transform="translate(530 490) scale(0.6)" d="M0 30 C-60 -10 -45 -60 -15 -55 C-5 -53 0 -45 0 -38 C0 -45 5 -53 15 -55 C45 -60 60 -10 0 30 Z" fill="#fff" stroke-width="13.333333333333334"/><rect x="350" y="420" width="260" height="160" fill="none"/></g>
+<g fill="#f6e7a6" opacity=".9" stroke-width="5">
+<rect x="110" y="135" width="60" height="26" transform="rotate(-40 140 148)"/><rect x="335" y="125" width="60" height="26" transform="rotate(35 365 138)"/>
+<rect x="420" y="115" width="60" height="26" transform="rotate(-30 450 128)"/><rect x="615" y="130" width="60" height="26" transform="rotate(40 645 143)"/>
+<rect x="330" y="410" width="60" height="26" transform="rotate(-35 360 423)"/><rect x="580" y="420" width="60" height="26" transform="rotate(35 610 433)"/></g>
+<rect x="110" y="480" width="200" height="110" fill="#7ed957" transform="rotate(-4 210 535)"/>
+<path d="M140 520 h120 M140 550 h90" stroke="#fff" stroke-width="12" fill="none" transform="rotate(-4 210 535)"/>
+</g>
+</svg>

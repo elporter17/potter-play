@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="715" rx="290" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<path d="M100 170 L700 150 L720 650 L120 680 Z" fill="#fffaf0"/>
+<g fill="none" stroke="#d9cfb8" stroke-width="4"><path d="M110 330 L710 310 M115 500 L715 480 M300 165 L310 670 M500 158 L512 664"/></g>
+<path d="M210 250 Q260 220 300 250 Q340 240 360 280 Q340 320 300 330 Q320 380 280 420 Q300 470 270 530 Q240 560 230 520 Q220 470 240 420 Q200 380 220 330 Q180 300 210 250 Z" fill="#c8f08f" stroke-dasharray="1 18"/>
+<path d="M210 250 Q260 220 300 250 Q340 240 360 280 Q340 320 300 330 Q320 380 280 420 Q300 470 270 530 Q240 560 230 520 Q220 470 240 420 Q200 380 220 330 Q180 300 210 250 Z" fill="none" stroke-width="7"/>
+<path d="M440 230 Q500 200 560 230 Q620 220 640 270 Q620 320 580 320 Q600 380 560 430 Q520 460 500 420 Q470 380 480 330 Q430 300 440 230 Z" fill="#ffd9a0"/>
+<path d="M560 500 Q610 490 630 530 Q620 570 580 570 Q540 550 560 500 Z" fill="#ffb3c7"/>
+<g fill="none" stroke="#8ac6ff" stroke-width="6"><path d="M380 450 q20 -10 40 0 q20 10 40 0"/><path d="M160 600 q20 -10 40 0 q20 10 40 0"/><path d="M390 600 q20 -10 40 0"/></g>
+<g transform="translate(560 700) rotate(-34.992020198558656)"><rect x="0" y="-18" width="174.13111231467406" height="36" fill="#3fb6e8"/><rect x="-20" y="-18" width="26" height="36" rx="6" fill="#ff9aa2"/><path d="M174.13111231467406 -18 L244.13111231467406 0 L174.13111231467406 18 Z" fill="#f4d9a8"/><path d="M222.13111231467406 -6 L244.13111231467406 0 L222.13111231467406 6 Z" fill="#3fb6e8" stroke-width="5"/><path d="M10 -6 H164.13111231467406" stroke="#fff" stroke-width="6" opacity="0.6" fill="none"/></g>
+<g transform="translate(520 660) rotate(-42.27368900609373)"><rect x="0" y="-18" width="227.3213749463701" height="36" fill="#ff5d7a"/><rect x="-20" y="-18" width="26" height="36" rx="6" fill="#ff9aa2"/><path d="M227.3213749463701 -18 L297.3213749463701 0 L227.3213749463701 18 Z" fill="#f4d9a8"/><path d="M275.3213749463701 -6 L297.3213749463701 0 L275.3213749463701 6 Z" fill="#ff5d7a" stroke-width="5"/><path d="M10 -6 H217.3213749463701" stroke="#fff" stroke-width="6" opacity="0.6" fill="none"/></g>
+</g>
+</svg>

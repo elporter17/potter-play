@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="690" rx="280" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<path d="M90 470 Q250 300 400 420 Q550 540 710 330 L740 400 Q560 640 390 510 Q250 400 120 540 Z" fill="#ff5fa2" opacity="0.85"/>
+<path d="M90 470 Q250 300 400 420 Q550 540 710 330" fill="none" stroke="#fff" stroke-width="10" opacity="0.7"/>
+<g fill="none" stroke="#7a1a4a" stroke-width="6">
+
+</g>
+<path d="M90 470 Q250 300 400 420 Q550 540 710 330 L740 400 Q560 640 390 510 Q250 400 120 540 Z" fill="none"/>
+<g stroke="#7a1a4a" stroke-width="6">
+<path d="M140 450 l12 22 M180 412 l10 18 M220 390 l14 26 M260 384 l8 18 M300 390 l12 24 M340 400 l8 18 M380 414 l12 26 M420 432 l8 18 M460 456 l12 26 M500 474 l8 18 M540 478 l12 26 M580 466 l8 18 M620 438 l12 26 M660 400 l8 18"/>
+</g>
+<g fill="none" stroke="#fff" stroke-width="9"><path d="M370 230 q30 -20 60 0 M330 280 q-30 -10 -40 -40"/></g>
+<path d="M620 170 L627.8 192.2 L650 200 L627.8 207.8 L620 230 L612.2 207.8 L590 200 L612.2 192.2 Z" fill="#ffe14d" stroke-width="6"/>
+</g>
+</svg>

@@ -1,0 +1,90 @@
+{
+  "id": "explica-mundo-brasil-vecinos",
+  "motor": "explica",
+  "titulo": "Brasil, vecino de 10 países",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "brasil", "sudamerica", "paises", "curiosidades"],
+  "descripcion": "Brasil tiene frontera con 10 países: todos los de Sudamérica menos Chile y Ecuador… y también con Francia, por la Guayana Francesa.",
+  "musica": "dembow",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Brasil tiene frontera con 10 países.",
+      "voz": "Brasil tiene frontera con diez países.",
+      "clave": "10 países",
+      "camara": { "de": [0.5, 0.62, 1.12], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "sudamerica_brasil", "x": 0.5, "y": 0.64, "ancho": 620, "anim": "pop", "en": 0 },
+        { "numero": "10", "x": 0.5, "y": 0.34, "color": "#009c3b", "tam": 130, "en": "10" },
+        { "etiqueta": "Brasil", "x": 0.62, "y": 0.58, "color": "#009c3b", "en": "Brasil" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En Sudamérica, solo dos países no lo tocan: Chile y Ecuador.",
+      "clave": "Chile y Ecuador",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.42, 0.64, 1.1] },
+      "capas": [
+        { "svg": "sudamerica_brasil", "x": 0.5, "y": 0.64, "ancho": 620, "anim": "ninguna" },
+        { "numero": "solo 2 no", "x": 0.5, "y": 0.34, "color": "#e8483b", "tam": 80, "en": "dos" },
+        { "etiqueta": "Chile", "x": 0.18, "y": 0.82, "color": "#d52b1e", "a": [0.37, 0.8], "en": "Chile" },
+        { "etiqueta": "Ecuador", "x": 0.15, "y": 0.46, "color": "#e09a17", "a": [0.27, 0.49], "en": "Ecuador" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Su frontera terrestre mide más de 16.000 kilómetros: cerca del 40 % de una vuelta a la Tierra.",
+      "voz": "Su frontera terrestre mide más de dieciséis mil kilómetros: cerca del cuarenta por ciento de una vuelta a la Tierra.",
+      "clave": "frontera terrestre",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "tierra", "x": 0.5, "y": 0.64, "ancho": 560, "anim": "pop", "idle": "flotar", "en": 0 },
+        { "numero": "+16.000 km", "x": 0.5, "y": 0.36, "color": "#009c3b", "tam": 90, "en": "16.000" },
+        { "etiqueta": "≈ 40 % de la vuelta", "x": 0.5, "y": 0.88, "color": "#2f7fd2", "en": "40" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y uno de esos vecinos es… Francia, gracias a la Guayana Francesa.",
+      "clave": "Francia",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.55, 0.55, 1.12] },
+      "capas": [
+        { "svg": "sudamerica_brasil", "x": 0.5, "y": 0.66, "ancho": 620, "anim": "ninguna" },
+        { "svg": "bandera_francia", "x": 0.78, "y": 0.4, "ancho": 260, "anim": "caer", "idle": "balanceo", "en": "Francia" },
+        { "marca": true, "x": 0.6, "y": 0.5, "radio": 70, "en": "Guayana" },
+        { "etiqueta": "Guayana Francesa", "x": 0.36, "y": 0.4, "color": "#0055a4", "a": [0.58, 0.5], "en": "Guayana" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Esa frontera, de unos 700 kilómetros, es la frontera terrestre más larga que tiene Francia.",
+      "voz": "Esa frontera, de unos setecientos kilómetros, es la frontera terrestre más larga que tiene Francia.",
+      "clave": "más larga",
+      "nota": "más que con España",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "bandera_brasil", "x": 0.28, "y": 0.6, "ancho": 380, "anim": "slideIn", "desde": "izquierda", "idle": "balanceo", "en": 0 },
+        { "svg": "bandera_francia", "x": 0.72, "y": 0.6, "ancho": 380, "anim": "slideIn", "desde": "derecha", "idle": "balanceo", "en": "Francia" },
+        { "numero": "≈ 700 km", "x": 0.5, "y": 0.36, "color": "#e8483b", "tam": 90, "en": "700" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para cruzar otra frontera curiosa muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "sudamerica_brasil": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 600 820\"><path d='M180 60 Q260 30 330 70 Q400 90 440 140 Q520 200 580 260 Q560 360 520 400 Q480 470 440 520 Q380 560 340 600 Q300 650 280 700 Q262 760 244 800 Q210 770 210 700 Q200 600 190 500 Q170 400 150 330 Q100 280 90 220 Q100 140 180 60 Z' fill='#f0d9a8' stroke='#ffffff' stroke-width='8' stroke-linejoin='round'/><path d='M330 72 Q400 92 440 140 Q520 200 580 260 Q560 360 520 400 Q480 470 432 520 Q392 520 368 484 Q344 436 300 404 Q300 344 262 304 Q204 284 192 242 Q222 182 262 150 Q300 124 330 72 Z' fill='#2fa35a' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'/><path d='M190 500 Q200 600 210 700 Q212 760 244 800 L256 770 Q238 700 236 620 Q234 560 226 500 Z' fill='#d52b1e' stroke='#ffffff' stroke-width='4'/><path d='M92 222 Q98 190 128 178 L150 232 Q128 252 100 252 Z' fill='#ffcf4d' stroke='#ffffff' stroke-width='4'/><path d='M402 104 Q430 118 444 142 L424 160 Q404 140 396 120 Z' fill='#0055a4' stroke='#ffffff' stroke-width='4'/><g fill='#ffffff'><circle cx='420' cy='300' r='10'/></g><g stroke='#ffffff' stroke-width='3' fill='none' opacity='0.6'><path d='M180 60 L230 170 M262 304 L200 330 M300 404 L250 430 M368 484 L330 520 M226 500 L300 480'/></g></svg>",
+    "bandera_francia": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 320\"><rect x='0' y='20' width='14' height='300' rx='7' fill='#6b5a4a'/><rect x='14' y='20' width='140' height='230' fill='#0055a4'/><rect x='154' y='20' width='140' height='230' fill='#ffffff'/><rect x='294' y='20' width='140' height='230' fill='#ef4135'/></svg>",
+    "bandera_brasil": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 320\"><rect x='0' y='20' width='14' height='300' rx='7' fill='#6b5a4a'/><rect x='14' y='20' width='420' height='230' fill='#009c3b'/><path d='M224 40 L414 135 L224 230 L34 135 Z' fill='#ffdf00'/><circle cx='224' cy='135' r='58' fill='#002776'/><path d='M168 124 Q224 110 280 146' stroke='#ffffff' stroke-width='12' fill='none'/><g fill='#ffffff'><circle cx='200' cy='160' r='4'/><circle cx='226' cy='170' r='4'/><circle cx='250' cy='158' r='4'/><circle cx='214' cy='180' r='3'/><circle cx='240' cy='182' r='3'/></g></svg>"
+  },
+  "fuentes": [
+    { "dato": "Brasil limita con 10 países: Uruguay, Argentina, Paraguay, Bolivia, Perú, Colombia, Venezuela, Guyana, Surinam y Francia (Guayana Francesa); solo Chile y Ecuador no limitan con Brasil", "fuente": "CIA World Factbook, «Brazil» (land boundaries); Encyclopaedia Britannica, «Brazil»" },
+    { "dato": "La frontera terrestre de Brasil mide 16.145 km según el CIA World Factbook (16.886 km según el IBGE)", "fuente": "CIA World Factbook, «Brazil»; IBGE (Instituto Brasileiro de Geografia e Estatística)" },
+    { "dato": "La circunferencia de la Tierra en el ecuador es ≈ 40.075 km; 16.145 / 40.075 ≈ 40 %", "fuente": "NASA, «Earth Fact Sheet»; cálculo propio" },
+    { "dato": "La frontera Brasil-Francia (≈ 650 a 730 km según la fuente) es la frontera terrestre más larga de Francia, por encima de la de España (≈ 620 a 650 km)", "fuente": "CIA World Factbook, «France» (Brazil 649 km, Spain 646 km); Wikipedia, «Brazil–France border» (730 km)" }
+  ],
+  "nota": "Las longitudes de frontera varían según cómo se midan; por eso «más de 16.000» y «unos 700 km». La Guayana Francesa es un departamento de ultramar de Francia, parte de la Unión Europea. El mapa de Sudamérica es un esquema simplificado, no un mapa a escala."
+}

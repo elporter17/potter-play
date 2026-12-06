@@ -1,0 +1,343 @@
+{
+  "id": "explica-tierra-canica",
+  "motor": "explica",
+  "titulo": "Si la Tierra fuera una canica",
+  "categoria": "numeros",
+  "etiquetas": [
+    "numeros",
+    "escalas",
+    "tierra",
+    "sistemasolar",
+    "curiosidades"
+  ],
+  "descripcion": "Encogemos la Tierra hasta que mida 1 centímetro: la Luna queda a 30 cm, el Sol es una bola de un metro a 117 metros y el Everest es más fino que un pelo.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "¿Y si encogiéramos la Tierra hasta que fuera una canica de 1 centímetro?",
+      "voz": "¿Y si encogiéramos la Tierra hasta que fuera una canica de un centímetro?",
+      "clave": "canica",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1.15
+        ]
+      },
+      "capas": [
+        {
+          "svg": "tierra",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 560,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": 0
+        },
+        {
+          "numero": "1 cm",
+          "x": 0.5,
+          "y": 0.34,
+          "color": "#2f7fd2",
+          "tam": 90,
+          "en": "centímetro"
+        },
+        {
+          "etiqueta": "12.742 km = 1 cm",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#1d1d2b",
+          "en": "encogiéramos"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "La Luna sería un granito de menos de 3 milímetros, a unos 30 centímetros: el largo de una regla escolar.",
+      "voz": "La Luna sería un granito de menos de tres milímetros, a unos treinta centímetros: el largo de una regla escolar.",
+      "clave": "30 centímetros",
+      "camara": {
+        "de": [
+          0.3,
+          0.6,
+          1.2
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "regla_luna",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 1000,
+          "anim": "slideIn",
+          "desde": "izquierda",
+          "en": 0
+        },
+        {
+          "etiqueta": "Luna: 2,7 mm",
+          "x": 0.82,
+          "y": 0.44,
+          "color": "#6b4fe0",
+          "a": [
+            0.88,
+            0.55
+          ],
+          "en": "Luna"
+        },
+        {
+          "numero": "30 cm",
+          "x": 0.5,
+          "y": 0.76,
+          "color": "#d93427",
+          "tam": 80,
+          "en": "30"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "El Sol sería una bola de un metro, a 117 metros de distancia: más que el largo de una cancha de fútbol.",
+      "voz": "El Sol sería una bola de un metro, a ciento diecisiete metros de distancia: más que el largo de una cancha de fútbol.",
+      "clave": "117 metros",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.08
+        ]
+      },
+      "capas": [
+        {
+          "svg": "cancha_sol",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 700,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "numero": "117 m",
+          "x": 0.5,
+          "y": 0.3,
+          "color": "#d93427",
+          "tam": 80,
+          "en": "117"
+        },
+        {
+          "etiqueta": "Sol: 1 m",
+          "x": 0.82,
+          "y": 0.4,
+          "color": "#e09a17",
+          "a": [
+            0.53,
+            0.39
+          ],
+          "en": "Sol"
+        },
+        {
+          "etiqueta": "Tierra",
+          "x": 0.2,
+          "y": 0.86,
+          "color": "#2f7fd2",
+          "a": [
+            0.49,
+            0.85
+          ],
+          "en": "cancha"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "¿Y el Everest? Un bultito de 7 milésimas de milímetro: diez veces más delgado que un pelo.",
+      "voz": "¿Y el Everest? Un bultito de siete milésimas de milímetro: diez veces más delgado que un pelo.",
+      "clave": "más delgado que un pelo",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1.12
+        ]
+      },
+      "capas": [
+        {
+          "svg": "lupa",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 620,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "montana",
+          "x": 0.46,
+          "y": 0.555,
+          "ancho": 160,
+          "anim": "crecer",
+          "en": "bultito"
+        },
+        {
+          "numero": "0,007 mm",
+          "x": 0.5,
+          "y": 0.3,
+          "color": "#6b4fe0",
+          "tam": 80,
+          "en": "7"
+        },
+        {
+          "etiqueta": "pelo ≈ 0,07 mm",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "pelo"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y casi todo el aire que respiras sería una capa más fina que una hoja de papel.",
+      "clave": "hoja de papel",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.5,
+          1.35
+        ]
+      },
+      "capas": [
+        {
+          "svg": "tierra_capa",
+          "x": 0.5,
+          "y": 0.66,
+          "ancho": 800,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "el aire: esta rayita",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "a": [
+            0.5,
+            0.455
+          ],
+          "en": "aire"
+        },
+        {
+          "etiqueta": "papel ≈ 0,1 mm",
+          "x": 0.5,
+          "y": 0.92,
+          "color": "#1d1d2b",
+          "en": "papel"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "¿Y la estrella más cercana? Quedaría a unos 31.000 kilómetros: casi una vuelta entera a la Tierra de verdad.",
+      "voz": "¿Y la estrella más cercana? Quedaría a unos treinta y un mil kilómetros: casi una vuelta entera a la Tierra de verdad.",
+      "clave": "31.000 kilómetros",
+      "nota": "Próxima Centauri",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "tierra",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 560,
+          "anim": "ninguna",
+          "idle": "flotar",
+          "en": 0
+        },
+        {
+          "svg": "orbita",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 760,
+          "anim": "fade",
+          "en": "vuelta"
+        },
+        {
+          "numero": "≈ 31.000 km",
+          "x": 0.5,
+          "y": 0.32,
+          "color": "#ffcf4d",
+          "tam": 76,
+          "en": "31.000"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más escalas que te vuelan la cabeza.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "regla_luna": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1000 260\"><rect x='20' y='120' width='960' height='110' rx='14' fill='#ffd65a'/><rect x='20' y='120' width='960' height='24' rx='12' fill='#ffe58f'/><g stroke='#7a5a10' stroke-width='4'><path d='M60 230 V190 M152 230 V200 M244 230 V190 M336 230 V200 M428 230 V190 M520 230 V200 M612 230 V190 M704 230 V200 M796 230 V190 M888 230 V200 M940 230 V190'/></g><circle cx='60' cy='70' r='34' fill='#2f7fd2'/><path d='M40 56 Q56 40 72 52 Q66 70 48 74 Z M70 82 Q84 74 90 88 Q80 100 70 96 Z' fill='#3fb26a'/><circle cx='940' cy='86' r='10' fill='#d9dde4'/><circle cx='937' cy='83' r='3' fill='#aab1bc'/><path d='M100 70 H900' stroke='#ffffff' stroke-width='4' stroke-dasharray='12 10'/></svg>",
+    "cancha_sol": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 700 1000\"><rect x='60' y='40' width='580' height='920' rx='10' fill='#3fa75a'/><g fill='#4bb867'><rect x='60' y='40' width='580' height='92'/><rect x='60' y='224' width='580' height='92'/><rect x='60' y='408' width='580' height='92'/><rect x='60' y='592' width='580' height='92'/><rect x='60' y='776' width='580' height='92'/></g><g fill='none' stroke='#ffffff' stroke-width='6'><rect x='80' y='60' width='540' height='880'/><path d='M80 500 H620'/><circle cx='350' cy='500' r='80'/><rect x='200' y='60' width='300' height='130'/><rect x='200' y='810' width='300' height='130'/></g><circle cx='350' cy='60' r='26' fill='#ffcf4d'/><circle cx='350' cy='60' r='34' fill='#ffcf4d' opacity='0.35'/><circle cx='350' cy='940' r='5' fill='#2f7fd2' stroke='#ffffff' stroke-width='2'/></svg>",
+    "tierra_capa": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 800 800\"><circle cx='400' cy='400' r='386' fill='#9fdcff' opacity='0.9'/><circle cx='400' cy='400' r='380' fill='#2f7fd2'/><path d='M180 200 Q260 140 330 190 Q320 280 230 300 Q160 280 180 200 Z M470 420 Q560 380 610 450 Q600 560 520 600 Q450 560 470 420 Z M420 120 Q480 110 520 150 Q480 190 430 170 Z' fill='#3fb26a'/><path d='M400 20 A380 380 0 0 1 400 780 A320 380 0 0 0 400 20 Z' fill='#1f5fa8' opacity='0.35'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Diámetro de la Tierra 12.742 km; Luna 3.474 km a 384.400 km; Sol 1.392.700 km a 149,6 millones de km; Everest 8,85 km",
+      "fuente": "NASA, «Earth Fact Sheet», «Moon Fact Sheet» y «Sun Fact Sheet» (nssdc.gsfc.nasa.gov); medición China-Nepal 2020 del Everest"
+    },
+    {
+      "dato": "A escala 1 cm = 12.742 km: Luna 2,7 mm a 30 cm; Sol 1,09 m a 117 m; Everest 0,007 mm; Próxima Centauri (4,24 años luz ≈ 40 billones de km) a unos 31.500 km",
+      "fuente": "Cálculo: cada distancia dividida entre 1.274.200.000"
+    },
+    {
+      "dato": "Un cabello humano mide unos 0,02–0,18 mm de grosor (típico ≈ 0,07 mm); una hoja de papel, unos 0,1 mm",
+      "fuente": "Ley, B., «Diameter of a Human Hair», The Physics Factbook (hypertextbook.com); ISO 216 / papel de 80 g/m² ≈ 0,1 mm"
+    },
+    {
+      "dato": "La mitad del aire está por debajo de unos 5,5 km y casi todo por debajo de unos 30 km; incluso hasta los 100 km (línea de Kármán) la capa a escala mediría 0,08 mm",
+      "fuente": "NOAA / NASA, «Earth's Atmosphere: A Multi-layered Cake»; cálculo a escala"
+    },
+    {
+      "dato": "Circunferencia de la Tierra ≈ 40.075 km",
+      "fuente": "NASA, «Earth Fact Sheet»"
+    }
+  ],
+  "nota": "Escala: 1 cm por cada 12.742 km. La Luna da 2,73 mm («menos de 3 mm») y 30,2 cm. El Sol da 1,09 m y 117,4 m; una cancha de fútbol mide 100–110 m de largo. Everest: 8,85 km → 0,0069 mm. Próxima Centauri: 4,0 × 10¹³ km → ≈ 31.500 km, casi la circunferencia de la Tierra (40.075 km). El dibujo «cancha_sol» no está a escala en los tamaños (la Tierra sería invisible)."
+}

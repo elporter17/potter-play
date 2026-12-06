@@ -1,0 +1,93 @@
+{
+  "id": "explica-mundo-australia-emus",
+  "motor": "explica",
+  "titulo": "La guerra que ganaron los emús",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "australia", "emu", "historia", "curiosidades"],
+  "descripcion": "En 1932 Australia mandó soldados con ametralladoras contra unos 20.000 emús que se comían el trigo. Los emús ganaron.",
+  "musica": "synthwave",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En 1932, Australia le declaró la guerra… a los emús. Y perdió.",
+      "voz": "En mil novecientos treinta y dos, Australia le declaró la guerra… a los emús. Y perdió.",
+      "clave": "emús",
+      "camara": { "de": [0.5, 0.62, 1.12], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "colinas", "x": 0.5, "y": 0.88, "ancho": 1080, "anim": "ninguna", "sombra": false, "colores": { "#5cb85c": "#d9b25a", "#43a047": "#c29440", "#2e7d32": "#a87a30" }, "en": 0 },
+        { "svg": "emu", "x": 0.5, "y": 0.64, "ancho": 440, "anim": "slideIn", "desde": "derecha", "idle": "balanceo", "en": "emús" },
+        { "numero": "1932", "x": 0.5, "y": 0.36, "color": "#d93427", "tam": 100, "en": "1932" },
+        { "etiqueta": "¡perdió!", "x": 0.8, "y": 0.46, "color": "#e09a17", "en": "perdió" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Unos 20.000 emús llegaron a los campos de trigo del oeste del país y se comían las cosechas.",
+      "voz": "Unos veinte mil emús llegaron a los campos de trigo del oeste del país y se comían las cosechas.",
+      "clave": "trigo",
+      "camara": { "de": [0.4, 0.65, 1.1], "a": [0.6, 0.65, 1.1] },
+      "capas": [
+        { "svg": "trigo", "x": 0.5, "y": 0.8, "ancho": 1080, "anim": "fade", "sombra": false, "en": 0 },
+        { "svg": "emu", "x": 0.25, "y": 0.62, "ancho": 300, "anim": "slideIn", "desde": "izquierda", "en": "emús" },
+        { "svg": "emu", "x": 0.55, "y": 0.6, "ancho": 260, "anim": "slideIn", "desde": "izquierda", "en": "llegaron" },
+        { "svg": "emu", "x": 0.82, "y": 0.63, "ancho": 300, "anim": "slideIn", "desde": "derecha", "idle": "sacudir", "en": "comían" },
+        { "numero": "≈ 20.000", "x": 0.5, "y": 0.34, "color": "#a0522d", "tam": 90, "en": "20.000" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "El gobierno mandó soldados con dos ametralladoras y unas 10.000 balas.",
+      "voz": "El gobierno mandó soldados con dos ametralladoras y unas diez mil balas.",
+      "clave": "soldados",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.1] },
+      "capas": [
+        { "svg": "camion_ejercito", "x": 0.5, "y": 0.64, "ancho": 820, "anim": "slideIn", "desde": "izquierda", "en": "soldados" },
+        { "numero": "10.000", "x": 0.5, "y": 0.36, "color": "#e8483b", "tam": 100, "en": "10.000" },
+        { "etiqueta": "balas", "x": 0.5, "y": 0.44, "color": "#1d1d2b", "en": "balas" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Pero los emús corren a unos 50 km/h y se separaban en grupos pequeños. Era casi imposible atinarles.",
+      "voz": "Pero los emús corren a unos cincuenta kilómetros por hora y se separaban en grupos pequeños. Era casi imposible atinarles.",
+      "clave": "grupos pequeños",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "colinas", "x": 0.5, "y": 0.88, "ancho": 1080, "anim": "ninguna", "sombra": false, "colores": { "#5cb85c": "#d9b25a", "#43a047": "#c29440", "#2e7d32": "#a87a30" }, "en": 0 },
+        { "svg": "emu", "x": 0.3, "y": 0.64, "ancho": 340, "anim": "slideIn", "desde": "derecha", "idle": "balanceo", "en": 0 },
+        { "svg": "emu", "x": 0.72, "y": 0.6, "ancho": 240, "anim": "slideIn", "desde": "derecha", "idle": "balanceo", "en": "separaban" },
+        { "numero": "50 km/h", "x": 0.5, "y": 0.36, "color": "#2f7fd2", "tam": 90, "en": "50" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Tras unas semanas, el ejército se retiró. Un ornitólogo lo resumió así: los emús ganaron.",
+      "clave": "emús ganaron",
+      "nota": "la Guerra de los Emús",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.5, 0.58, 1.12] },
+      "capas": [
+        { "svg": "emu", "x": 0.5, "y": 0.66, "ancho": 440, "anim": "pop", "idle": "latido", "en": 0 },
+        { "svg": "medalla", "x": 0.5, "y": 0.4, "ancho": 220, "anim": "caer", "idle": "flotar", "en": "ganaron" },
+        { "etiqueta": "ganadores", "x": 0.5, "y": 0.9, "color": "#e09a17", "en": "ganaron" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para otra historia increíble del mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "emu": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 360 540\"><ellipse cx='170' cy='526' rx='110' ry='12' fill='#000000' opacity='0.18'/><g stroke='#8a6a4a' stroke-width='14' stroke-linecap='round' fill='none'><path d='M140 330 L120 430 L130 516'/><path d='M200 330 L215 430 L200 516'/></g><g stroke='#8a6a4a' stroke-width='9' stroke-linecap='round'><path d='M130 516 L100 520 M130 516 L150 522 M200 516 L176 522 M200 516 L226 520'/></g><path d='M50 250 Q60 160 170 160 Q290 160 300 260 Q300 350 170 350 Q50 350 50 250 Z' fill='#6b5442'/><path d='M60 260 Q90 300 120 270 Q150 310 180 276 Q210 314 240 278 Q270 306 296 266' stroke='#4e3b2e' stroke-width='10' fill='none' stroke-linecap='round'/><path d='M80 210 Q120 240 150 214 Q180 244 220 214' stroke='#86705c' stroke-width='9' fill='none' stroke-linecap='round'/><path d='M240 190 Q250 120 262 70' stroke='#6b5442' stroke-width='40' stroke-linecap='round' fill='none'/><path d='M248 150 Q256 110 264 76' stroke='#7a92b8' stroke-width='18' stroke-linecap='round' fill='none'/><ellipse cx='272' cy='56' rx='34' ry='28' fill='#5a4636'/><ellipse cx='282' cy='60' rx='18' ry='16' fill='#7a92b8'/><path d='M300 54 L346 64 L300 74 Z' fill='#3a2a20'/><circle cx='284' cy='50' r='9' fill='#ffffff'/><circle cx='286' cy='50' r='5' fill='#1d1d2b'/></svg>",
+    "trigo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1080 420\"><rect x='0' y='120' width='1080' height='300' fill='#d9a43a'/><path d='M0 120 Q270 90 540 120 T1080 120 V160 H0 Z' fill='#e8b84a'/><g stroke='#b8862a' stroke-width='6' stroke-linecap='round'><path d='M40 420 V140 M100 420 V130 M160 420 V145 M220 420 V128 M280 420 V140 M340 420 V132 M400 420 V146 M460 420 V130 M520 420 V140 M580 420 V128 M640 420 V144 M700 420 V130 M760 420 V140 M820 420 V126 M880 420 V142 M940 420 V130 M1000 420 V140 M1060 420 V132'/></g><g fill='#f2cc6a'><ellipse cx='40' cy='120' rx='10' ry='26'/><ellipse cx='100' cy='110' rx='10' ry='26'/><ellipse cx='160' cy='124' rx='10' ry='26'/><ellipse cx='220' cy='108' rx='10' ry='26'/><ellipse cx='280' cy='120' rx='10' ry='26'/><ellipse cx='340' cy='112' rx='10' ry='26'/><ellipse cx='400' cy='126' rx='10' ry='26'/><ellipse cx='460' cy='110' rx='10' ry='26'/><ellipse cx='520' cy='120' rx='10' ry='26'/><ellipse cx='580' cy='108' rx='10' ry='26'/><ellipse cx='640' cy='124' rx='10' ry='26'/><ellipse cx='700' cy='110' rx='10' ry='26'/><ellipse cx='760' cy='120' rx='10' ry='26'/><ellipse cx='820' cy='106' rx='10' ry='26'/><ellipse cx='880' cy='122' rx='10' ry='26'/><ellipse cx='940' cy='110' rx='10' ry='26'/><ellipse cx='1000' cy='120' rx='10' ry='26'/><ellipse cx='1060' cy='112' rx='10' ry='26'/></g><path d='M0 260 Q270 240 540 260 T1080 260' stroke='#c2902e' stroke-width='8' fill='none' opacity='0.6'/></svg>",
+    "camion_ejercito": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 800 420\"><ellipse cx='400' cy='400' rx='370' ry='16' fill='#000000' opacity='0.18'/><rect x='40' y='140' width='470' height='200' rx='16' fill='#5f6e3a'/><path d='M40 160 Q275 60 510 160 Z' fill='#6f7f44'/><path d='M120 150 V120 M275 150 V100 M430 150 V120' stroke='#55632f' stroke-width='10'/><path d='M510 190 H650 Q690 190 710 240 L740 280 V340 H510 Z' fill='#55632f'/><path d='M540 210 H640 Q660 210 676 250 H540 Z' fill='#bfe3f2'/><rect x='40' y='300' width='700' height='40' rx='10' fill='#3f4a26'/><g><circle cx='160' cy='350' r='52' fill='#2a2a3a'/><circle cx='160' cy='350' r='22' fill='#9aa4ae'/><circle cx='380' cy='350' r='52' fill='#2a2a3a'/><circle cx='380' cy='350' r='22' fill='#9aa4ae'/><circle cx='630' cy='350' r='52' fill='#2a2a3a'/><circle cx='630' cy='350' r='22' fill='#9aa4ae'/></g><circle cx='275' cy='230' r='40' fill='#f5ead0' opacity='0.9'/><path d='M275 200 L284 222 L308 222 L289 236 L296 260 L275 246 L254 260 L261 236 L242 222 L266 222 Z' fill='#5f6e3a'/><rect x='720' y='250' width='26' height='22' rx='6' fill='#ffcf4d'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "La «Guerra de los Emús» (Emu War) ocurrió entre noviembre y diciembre de 1932 en el distrito de Campion, Australia Occidental, contra unos 20.000 emús que dañaban los cultivos de trigo", "fuente": "Encyclopaedia Britannica, «Emu War»; National Archives of Australia; Wikipedia, «Emu War» (con referencias)" },
+    { "dato": "Se enviaron soldados de la Royal Australian Artillery al mando del mayor G. P. W. Meredith, con dos ametralladoras Lewis y 10.000 cartuchos", "fuente": "Encyclopaedia Britannica, «Emu War»; Australian War Memorial" },
+    { "dato": "El emú puede correr a cerca de 50 km/h", "fuente": "Australian Museum, «Emu»; San Diego Zoo Wildlife Alliance, «Emu»" },
+    { "dato": "La operación se retiró sin controlar la plaga; el ornitólogo Dominic Serventy comentó que los emús habían ganado todas las rondas", "fuente": "Encyclopaedia Britannica, «Emu War»; Wikipedia, «Emu War» (cita de D. L. Serventy)" }
+  ],
+  "nota": "Se informaron cerca de 1.000 emús abatidos con casi todas las balas, lejos del objetivo. El nombre «guerra» lo puso la prensa; fue una operación militar contra una plaga. El camión es un dibujo genérico sin armas a la vista."
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="715" rx="230" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<g transform="rotate(-14 330 470)">
+<path d="M200 300 L460 300 L480 680 L180 680 Z" fill="#a66cff"/>
+<path d="M200 300 L215 280 L230 300 L245 280 L260 300 L275 280 L290 300 L305 280 L320 300 L335 280 L350 300 L365 280 L380 300 L395 280 L410 300 L425 280 L440 300 L455 280 L460 300" fill="#a66cff"/>
+<polygon points="330.0,370.0 359.4,439.5 434.6,446.0 377.6,495.5 394.7,569.0 330.0,530.0 265.3,569.0 282.4,495.5 225.4,446.0 300.6,439.5" fill="#ffd23f" stroke-width="8"/>
+<path d="M190 600 H470" stroke="#7a45d6" stroke-width="40" fill="none"/>
+<path d="M200 300 L460 300 L480 680 L180 680 Z" fill="none"/>
+<path d="M215 330 L205 560" fill="none" stroke="#fff" stroke-width="12"/>
+</g>
+<g stroke-width="6"><path d="M470 240 l20 -20 l10 26 z" fill="#ff5fa2"/><path d="M540 200 l26 -6 l-6 26 z" fill="#3fb6e8"/><path d="M520 300 l24 6 l-18 18 z" fill="#ffd23f"/><path d="M600 260 l18 -16 l6 22 z" fill="#7ed957"/><path d="M450 170 l10 -24 l14 20 z" fill="#ff7a59"/></g>
+<g fill="none" stroke="#ffe14d" stroke-width="10">
+<path d="M640 140 l20 -40 M680 180 l40 -16 M690 240 l40 6"/>
+<path d="M560 100 l-6 -40 M600 110 l14 -36"/>
+</g>
+<polygon points="640.0,334.0 651.8,363.8 683.7,365.8 659.0,386.2 667.0,417.2 640.0,400.0 613.0,417.2 621.0,386.2 596.3,365.8 628.2,363.8" fill="#fff" stroke-width="7"/><polygon points="700.0,272.0 707.1,290.3 726.6,291.3 711.4,303.7 716.5,322.7 700.0,312.0 683.5,322.7 688.6,303.7 673.4,291.3 692.9,290.3" fill="#ff5fa2" stroke-width="6"/>
+</g>
+</svg>

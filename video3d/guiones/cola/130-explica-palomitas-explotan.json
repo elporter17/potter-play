@@ -1,0 +1,359 @@
+{
+  "id": "explica-palomitas-explotan",
+  "motor": "explica",
+  "titulo": "¿Por qué explotan las palomitas?",
+  "categoria": "porque",
+  "etiquetas": [
+    "porque",
+    "comida",
+    "palomitas",
+    "ciencia",
+    "cocina"
+  ],
+  "descripcion": "Agua atrapada, una cáscara que no deja salir el vapor y a unos 180 °C… ¡pop! Y el ruido no es la cáscara.",
+  "musica": "pop",
+  "paleta": {
+    "a": "#fff1b8",
+    "b": "#f4b733"
+  },
+  "escenas": [
+    {
+      "fondo": "cocina",
+      "texto": "Un grano duro de maíz entra a la olla y sale convertido en una nube blanca. ¿Cómo?",
+      "clave": "nube blanca",
+      "capas": [
+        {
+          "svg": "olla",
+          "x": 0.5,
+          "y": 0.78,
+          "ancho": 640,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "grano_maiz",
+          "x": 0.3,
+          "y": 0.46,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "grano"
+        },
+        {
+          "svg": "flecha",
+          "x": 0.5,
+          "y": 0.46,
+          "ancho": 160,
+          "anim": "pop",
+          "sombra": false,
+          "en": "convertido"
+        },
+        {
+          "svg": "palomita",
+          "x": 0.72,
+          "y": 0.46,
+          "ancho": 300,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "nube"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Dentro de cada grano hay almidón y un poquito de agua, cerca del 14 por ciento.",
+      "voz": "Dentro de cada grano hay almidón y un poquito de agua, cerca del catorce por ciento.",
+      "clave": "agua",
+      "camara": {
+        "de": [
+          0.5,
+          0.58,
+          1
+        ],
+        "a": [
+          0.5,
+          0.58,
+          1.12
+        ]
+      },
+      "capas": [
+        {
+          "svg": "maiz_corte",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 460,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "almidón",
+          "x": 0.18,
+          "y": 0.4,
+          "a": [
+            0.4,
+            0.5
+          ],
+          "color": "#1d1d2b",
+          "en": "almidón"
+        },
+        {
+          "etiqueta": "agua",
+          "x": 0.84,
+          "y": 0.44,
+          "a": [
+            0.6,
+            0.52
+          ],
+          "color": "#2f7fd2",
+          "en": "agua"
+        },
+        {
+          "numero": "≈ 14 %",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#2f7fd2",
+          "en": "14"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Al calentarse, esa agua se vuelve vapor, pero la cáscara es tan dura que no lo deja salir.",
+      "clave": "vapor",
+      "capas": [
+        {
+          "svg": "maiz_corte",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 440,
+          "anim": "pop",
+          "idle": "sacudir",
+          "en": 0
+        },
+        {
+          "presion": true,
+          "x": 0.5,
+          "y": 0.56,
+          "radio": 150,
+          "n": 10,
+          "en": "vapor"
+        },
+        {
+          "svg": "fuego",
+          "x": 0.5,
+          "y": 0.84,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "calentarse"
+        },
+        {
+          "etiqueta": "cáscara dura",
+          "x": 0.82,
+          "y": 0.36,
+          "a": [
+            0.64,
+            0.46
+          ],
+          "color": "#1d1d2b",
+          "en": "cáscara"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "La presión sube a unas nueve veces la del aire, y cerca de 180 grados… ¡pum! La cáscara revienta.",
+      "voz": "La presión sube a unas nueve veces la del aire, y cerca de ciento ochenta grados… ¡pum! La cáscara revienta.",
+      "clave": "revienta",
+      "capas": [
+        {
+          "svg": "termometro",
+          "x": 0.2,
+          "y": 0.6,
+          "ancho": 160,
+          "anim": "pop",
+          "en": "grados"
+        },
+        {
+          "numero": "180 °C",
+          "x": 0.2,
+          "y": 0.36,
+          "color": "#d93427",
+          "en": "180"
+        },
+        {
+          "svg": "chispa",
+          "x": 0.6,
+          "y": 0.58,
+          "ancho": 420,
+          "anim": "pop",
+          "sombra": false,
+          "en": "pum"
+        },
+        {
+          "svg": "palomita",
+          "x": 0.6,
+          "y": 0.58,
+          "ancho": 380,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "revienta"
+        },
+        {
+          "numero": "×9",
+          "x": 0.82,
+          "y": 0.86,
+          "color": "#c86400",
+          "en": "nueve"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "El almidón se infla de golpe como una espuma y se enfría así: esponjoso y mucho más grande.",
+      "clave": "espuma",
+      "capas": [
+        {
+          "svg": "grano_maiz",
+          "x": 0.22,
+          "y": 0.6,
+          "ancho": 150,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "palomita",
+          "x": 0.62,
+          "y": 0.6,
+          "ancho": 560,
+          "anim": "crecer",
+          "en": "infla"
+        },
+        {
+          "etiqueta": "espuma de almidón",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#1d1d2b",
+          "en": "espuma"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y el sonido «pop» no es la cáscara rompiéndose: es el vapor que escapa de golpe.",
+      "clave": "vapor",
+      "capas": [
+        {
+          "svg": "palomita",
+          "x": 0.45,
+          "y": 0.62,
+          "ancho": 440,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "vapor",
+          "x": 0.45,
+          "y": 0.36,
+          "ancho": 200,
+          "anim": "fade",
+          "idle": "flotar",
+          "en": "vapor"
+        },
+        {
+          "svg": "ondas",
+          "x": 0.84,
+          "y": 0.6,
+          "ancho": 180,
+          "anim": "pop",
+          "sombra": false,
+          "en": "sonido"
+        },
+        {
+          "numero": "pop",
+          "x": 0.84,
+          "y": 0.4,
+          "color": "#c86400",
+          "en": "pop"
+        }
+      ]
+    },
+    {
+      "fondo": "cocina",
+      "texto": "¿Y los que no revientan? Su cáscara tiene grietas o están muy secos, y el vapor se escapa sin hacer presión.",
+      "clave": "no revientan",
+      "capas": [
+        {
+          "svg": "olla",
+          "x": 0.5,
+          "y": 0.82,
+          "ancho": 560,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "grano_maiz",
+          "x": 0.4,
+          "y": 0.5,
+          "ancho": 170,
+          "anim": "pop",
+          "en": "revientan"
+        },
+        {
+          "svg": "grano_maiz",
+          "x": 0.6,
+          "y": 0.54,
+          "ancho": 150,
+          "anim": "pop",
+          "en": "revientan"
+        },
+        {
+          "etiqueta": "grietas",
+          "x": 0.2,
+          "y": 0.38,
+          "a": [
+            0.36,
+            0.46
+          ],
+          "color": "#1d1d2b",
+          "en": "grietas"
+        },
+        {
+          "etiqueta": "muy secos",
+          "x": 0.8,
+          "y": 0.4,
+          "a": [
+            0.64,
+            0.5
+          ],
+          "color": "#1d1d2b",
+          "en": "secos"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "¿Dulces o saladas? Defiende a tu equipo en los comentarios y síguenos.",
+      "clave": "síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "grano_maiz": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 360\">\n<path d=\"M150 20 C240 20 280 120 270 220 C260 310 210 345 150 345 C90 345 40 310 30 220 C20 120 60 20 150 20Z\" fill=\"#f4b733\"/>\n<path d=\"M150 20 C240 20 280 120 270 220 C260 310 210 345 150 345 C220 300 245 150 150 20Z\" fill=\"#e29c1f\"/>\n<path d=\"M150 190 C192 190 208 255 192 305 C178 332 122 332 108 305 C92 255 108 190 150 190Z\" fill=\"#fde39a\"/>\n<path d=\"M95 70 C110 50 130 42 150 42\" stroke=\"#fff3c4\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>",
+    "maiz_corte": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 360\">\n<path d=\"M150 20 C240 20 280 120 270 220 C260 310 210 345 150 345 C90 345 40 310 30 220 C20 120 60 20 150 20Z\" fill=\"#c9821c\"/>\n<path d=\"M150 46 C222 46 250 130 244 215 C238 290 200 318 150 318 C100 318 62 290 56 215 C50 130 78 46 150 46Z\" fill=\"#fff4d6\"/>\n<path d=\"M150 215 C185 215 196 262 184 298 C172 316 128 316 116 298 C104 262 115 215 150 215Z\" fill=\"#f4c64f\"/>\n<g fill=\"#3aa0e8\"><circle cx=\"110\" cy=\"110\" r=\"10\"/><circle cx=\"180\" cy=\"95\" r=\"9\"/><circle cx=\"150\" cy=\"150\" r=\"10\"/><circle cx=\"95\" cy=\"185\" r=\"9\"/><circle cx=\"205\" cy=\"165\" r=\"10\"/><circle cx=\"125\" cy=\"235\" r=\"8\"/><circle cx=\"195\" cy=\"230\" r=\"9\"/><circle cx=\"150\" cy=\"80\" r=\"8\"/></g>\n</svg>",
+    "palomita": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 360\">\n<g fill=\"#fffaf0\" stroke=\"#e5d3a6\" stroke-width=\"8\"><circle cx=\"120\" cy=\"268\" r=\"66\"/><circle cx=\"292\" cy=\"250\" r=\"72\"/><circle cx=\"150\" cy=\"188\" r=\"90\"/><circle cx=\"252\" cy=\"168\" r=\"96\"/><circle cx=\"200\" cy=\"100\" r=\"80\"/></g>\n<path d=\"M172 282 C190 334 262 334 282 290 L238 268Z\" fill=\"#f4b733\"/>\n<path d=\"M200 60 C215 52 232 54 244 62\" stroke=\"#fff\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "El grano de maíz palomero tiene unos 14 % de humedad dentro de una cáscara (pericarpio) dura; al calentarse el agua se vuelve vapor, la presión llega a unos 9 atmósferas (≈ 135 psi) y el grano revienta cerca de 180 °C; el almidón gelatinizado se expande y se solidifica como espuma",
+      "fuente": "Virot y Ponomarenko, «Popcorn: critical temperature, jump and sound», Journal of the Royal Society Interface 12 (2015); Popcorn Board, «What makes popcorn pop?»"
+    },
+    {
+      "dato": "El «pop» se produce por la liberación del vapor de agua, no por la fractura de la cáscara",
+      "fuente": "Virot y Ponomarenko, J. R. Soc. Interface 12 (2015)"
+    },
+    {
+      "dato": "Los granos que no revientan suelen tener poca humedad o un pericarpio que deja escapar el vapor",
+      "fuente": "Purdue University, «Researchers find the secret to fewer unpopped kernels» (2005); Popcorn Board"
+    }
+  ],
+  "nota": "Los dibujos de grano y palomita son propios. La chispa marca el «pum» de forma simbólica."
+}

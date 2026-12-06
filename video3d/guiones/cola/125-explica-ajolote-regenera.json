@@ -1,0 +1,305 @@
+{
+  "id": "explica-ajolote-regenera",
+  "motor": "explica",
+  "titulo": "El ajolote: se regenera solo",
+  "categoria": "ciencia",
+  "etiquetas": [
+    "ciencia",
+    "animales",
+    "ajolote",
+    "mexico",
+    "curiosidades"
+  ],
+  "descripcion": "Le vuelve a crecer una pata entera, se queda «bebé» toda la vida y solo vive libre en Xochimilco.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#ffd6e0",
+    "b": "#f48fb1"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Este es el ajolote: parece que siempre sonríe y puede regenerar partes de su cuerpo.",
+      "clave": "regenerar",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "ajolote",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 900,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": 0
+        },
+        {
+          "numero": "¡hola!",
+          "x": 0.78,
+          "y": 0.4,
+          "color": "#e0567a",
+          "en": "sonríe"
+        },
+        {
+          "etiqueta": "se regenera",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#b84a68",
+          "en": "regenerar"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Si pierde una pata, le vuelve a crecer completa: con huesos, músculos y nervios. Y sin cicatriz.",
+      "clave": "crecer",
+      "capas": [
+        {
+          "svg": "ajolote",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 860,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "marca": true,
+          "x": 0.37,
+          "y": 0.67,
+          "radio": 80,
+          "en": "pata"
+        },
+        {
+          "etiqueta": "huesos",
+          "x": 0.2,
+          "y": 0.82,
+          "a": [
+            0.34,
+            0.69
+          ],
+          "color": "#1d1d2b",
+          "en": "huesos"
+        },
+        {
+          "etiqueta": "nervios",
+          "x": 0.55,
+          "y": 0.84,
+          "a": [
+            0.4,
+            0.7
+          ],
+          "color": "#1d1d2b",
+          "en": "nervios"
+        },
+        {
+          "numero": "sin cicatriz",
+          "x": 0.5,
+          "y": 0.38,
+          "color": "#2e8b3e",
+          "en": "cicatriz"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y no solo patas: también repara la cola, la médula espinal, partes del corazón y hasta del cerebro.",
+      "clave": "cerebro",
+      "capas": [
+        {
+          "svg": "ajolote",
+          "x": 0.5,
+          "y": 0.42,
+          "ancho": 640,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "corazon",
+          "x": 0.3,
+          "y": 0.7,
+          "ancho": 230,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "corazón"
+        },
+        {
+          "svg": "cerebro",
+          "x": 0.72,
+          "y": 0.7,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "cerebro"
+        },
+        {
+          "etiqueta": "médula",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#c2416f",
+          "en": "médula"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Otra rareza: se queda como un bebé toda la vida. Es adulto, pero con branquias de renacuajo.",
+      "clave": "bebé",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.62,
+          0.52,
+          1.25
+        ]
+      },
+      "capas": [
+        {
+          "svg": "ajolote",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 880,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "branquias",
+          "x": 0.82,
+          "y": 0.36,
+          "a": [
+            0.76,
+            0.47
+          ],
+          "color": "#b84a68",
+          "en": "branquias"
+        },
+        {
+          "numero": "eterno bebé",
+          "x": 0.3,
+          "y": 0.38,
+          "color": "#7b4fe0",
+          "en": "bebé"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "En libertad vive en un solo lugar del mundo: los canales de Xochimilco, en Ciudad de México.",
+      "clave": "Xochimilco",
+      "capas": [
+        {
+          "svg": "lago",
+          "x": 0.5,
+          "y": 0.66,
+          "ancho": 900,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "pin",
+          "x": 0.5,
+          "y": 0.5,
+          "ancho": 180,
+          "anim": "caer",
+          "en": "Xochimilco"
+        },
+        {
+          "svg": "ajolote",
+          "x": 0.5,
+          "y": 0.78,
+          "ancho": 360,
+          "anim": "pop",
+          "en": "canales"
+        },
+        {
+          "etiqueta": "Xochimilco",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#d93427",
+          "en": "Xochimilco"
+        },
+        {
+          "etiqueta": "Ciudad de México",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "Ciudad"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y ahí está en peligro crítico de extinción, por la contaminación y peces que llegaron de fuera.",
+      "clave": "peligro crítico",
+      "capas": [
+        {
+          "svg": "ajolote",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 760,
+          "anim": "pop",
+          "idle": "sacudir",
+          "en": 0
+        },
+        {
+          "numero": "¡SOS!",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#d93427",
+          "en": "peligro"
+        },
+        {
+          "etiqueta": "contaminación",
+          "x": 0.28,
+          "y": 0.82,
+          "color": "#9a6f1a",
+          "en": "contaminación"
+        },
+        {
+          "etiqueta": "peces invasores",
+          "x": 0.72,
+          "y": 0.86,
+          "color": "#9a6f1a",
+          "en": "peces"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Los científicos lo estudian para entender cómo regenerar tejidos. Síguenos para más.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "ajolote": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 420\">\n<path d=\"M300 250 C200 225 110 255 20 215 C95 300 220 320 320 300Z\" fill=\"#f4a6b8\"/>\n<path d=\"M60 240 C130 262 220 268 300 262\" stroke=\"#ee8fa6\" stroke-width=\"6\" fill=\"none\"/>\n<ellipse cx=\"290\" cy=\"340\" rx=\"20\" ry=\"46\" fill=\"#ee93aa\" transform=\"rotate(18 290 340)\"/>\n<ellipse cx=\"455\" cy=\"345\" rx=\"20\" ry=\"46\" fill=\"#ee93aa\" transform=\"rotate(-12 455 345)\"/>\n<ellipse cx=\"370\" cy=\"270\" rx=\"150\" ry=\"72\" fill=\"#f8b9c8\"/>\n<ellipse cx=\"380\" cy=\"300\" rx=\"110\" ry=\"34\" fill=\"#fcd6df\"/>\n<g stroke=\"#e0567a\" stroke-width=\"16\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M455 175 L385 100\"/><path d=\"M445 212 L362 180\"/><path d=\"M448 250 L370 262\"/><path d=\"M545 132 L535 50\"/><path d=\"M590 135 L625 62\"/></g>\n<g fill=\"#ee7393\"><circle cx=\"410\" cy=\"128\" r=\"13\"/><circle cx=\"392\" cy=\"106\" r=\"12\"/><circle cx=\"430\" cy=\"150\" r=\"12\"/><circle cx=\"388\" cy=\"190\" r=\"13\"/><circle cx=\"366\" cy=\"182\" r=\"12\"/><circle cx=\"412\" cy=\"200\" r=\"12\"/><circle cx=\"395\" cy=\"258\" r=\"13\"/><circle cx=\"372\" cy=\"262\" r=\"12\"/><circle cx=\"420\" cy=\"254\" r=\"12\"/><circle cx=\"538\" cy=\"80\" r=\"12\"/><circle cx=\"536\" cy=\"56\" r=\"11\"/><circle cx=\"541\" cy=\"104\" r=\"11\"/><circle cx=\"612\" cy=\"88\" r=\"12\"/><circle cx=\"622\" cy=\"66\" r=\"11\"/><circle cx=\"600\" cy=\"110\" r=\"11\"/></g>\n<ellipse cx=\"560\" cy=\"235\" rx=\"132\" ry=\"104\" fill=\"#f8b9c8\"/>\n<ellipse cx=\"590\" cy=\"290\" rx=\"80\" ry=\"34\" fill=\"#fcd6df\"/>\n<circle cx=\"560\" cy=\"212\" r=\"13\" fill=\"#2b2b2b\"/><circle cx=\"632\" cy=\"214\" r=\"13\" fill=\"#2b2b2b\"/>\n<circle cx=\"564\" cy=\"208\" r=\"4\" fill=\"#fff\"/><circle cx=\"636\" cy=\"210\" r=\"4\" fill=\"#fff\"/>\n<path d=\"M560 268 Q600 298 650 266\" stroke=\"#b84a68\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"535\" cy=\"255\" r=\"16\" fill=\"#f59ab0\" opacity=\"0.7\"/><circle cx=\"668\" cy=\"250\" r=\"14\" fill=\"#f59ab0\" opacity=\"0.7\"/>\n</svg>",
+    "corazon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 270\">\n<path d=\"M150 255 C60 190 10 140 10 85 C10 40 45 10 85 10 C115 10 138 28 150 52 C162 28 185 10 215 10 C255 10 290 40 290 85 C290 140 240 190 150 255Z\" fill=\"#e8394d\"/>\n<path d=\"M150 255 C200 220 290 150 290 85 C290 50 270 25 245 15 C270 60 250 150 150 255Z\" fill=\"#c92a3e\"/>\n<path d=\"M55 75 C62 48 88 36 112 44\" stroke=\"#ff8a95\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "El ajolote (Ambystoma mexicanum) regenera extremidades completas con hueso, músculo y nervios sin dejar cicatriz, además de cola, médula espinal y partes del corazón",
+      "fuente": "Smithsonian's National Zoo, «Axolotl»; Nowoshilow et al., «The axolotl genome and the evolution of key tissue formation regulators», Nature 554 (2018)"
+    },
+    {
+      "dato": "Los ajolotes adultos pueden regenerar tejido cerebral tras una lesión",
+      "fuente": "Amamoto et al., «Adult axolotls can regenerate original neuronal diversity in response to brain injury», eLife 5:e13998 (2016)"
+    },
+    {
+      "dato": "Es neoténico (conserva branquias y rasgos larvarios de adulto); en estado silvestre solo vive en los canales de Xochimilco y está en peligro crítico por contaminación, urbanización y especies introducidas (carpa, tilapia)",
+      "fuente": "Lista Roja de la UICN, «Ambystoma mexicanum» (en peligro crítico); Smithsonian's National Zoo, «Axolotl»"
+    }
+  ],
+  "nota": "Antes también vivía en el lago de Chalco, hoy desecado; por eso «un solo lugar» en libertad. El lago de la biblioteca es genérico."
+}

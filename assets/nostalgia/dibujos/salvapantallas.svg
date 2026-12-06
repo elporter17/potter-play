@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="712" rx="250" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<path d="M300 560 L280 640 H520 L500 560 Z" fill="#d8cba6"/>
+<rect x="230" y="630" width="340" height="60" rx="18" fill="#e8dcb8"/>
+<path d="M240 670 H560" fill="none" stroke="#c4b48a" stroke-width="6"/>
+<rect x="140" y="110" width="520" height="460" rx="34" fill="#efe3c4"/>
+<path d="M144 520 H656 V536 Q656 566 626 566 H174 Q144 566 144 536 Z" fill="#d8c9a0" stroke="none"/>
+<rect x="140" y="110" width="520" height="460" rx="34" fill="none"/>
+<rect x="190" y="160" width="420" height="320" rx="20" fill="#101225"/>
+<clipPath id="cs"><rect x="195" y="165" width="410" height="310" rx="16"/></clipPath>
+<g clip-path="url(#cs)"><rect x="190" y="160" width="420" height="320" fill="#101225"/>
+<g fill="#ffffff" stroke="none"><circle cx="230" cy="200" r="3"/><circle cx="560" cy="190" r="4"/><circle cx="480" cy="440" r="3"/><circle cx="260" cy="430" r="4"/><circle cx="420" cy="230" r="3"/></g>
+<path d="M210 450 L330 260 L470 440 L580 300" fill="none" stroke="#5a5e75" stroke-width="5" stroke-dasharray="10 12"/>
+<rect x="260" y="290" width="70" height="44" rx="8" fill="#7b4bb7" stroke="none" opacity="0.35"/>
+<rect x="390" y="350" width="70" height="44" rx="8" fill="#ff5fa2" stroke="none" opacity="0.55"/>
+<rect x="520" y="300" width="80" height="50" rx="8" fill="#3fd16b" stroke-width="6"/>
+<rect x="540" y="312" width="40" height="10" rx="4" fill="#ffffff" stroke="none"/>
+<path d="M598 154 L603.04 166.96 L616 172 L603.04 177.04 L598 190 L592.96 177.04 L580 172 L592.96 166.96 Z" fill="#ffe14d" stroke-width="5"/></g>
+<rect x="190" y="160" width="420" height="320" rx="20" fill="none"/>
+<path d="M215 190 Q220 175 240 172" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.7"/>
+<circle cx="600" cy="525" r="12" fill="#3fd16b" stroke-width="6"/>
+<rect x="200" y="512" width="120" height="22" rx="8" fill="#d8c9a0" stroke-width="6"/>
+</g>
+</svg>

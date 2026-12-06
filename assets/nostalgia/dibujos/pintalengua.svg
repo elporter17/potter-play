@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="720" rx="240" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<path d="M120 380 Q200 300 300 330 Q330 340 360 330 Q400 320 420 360 Q430 460 300 520 Q170 520 120 380 Z" fill="#ff9e8a"/>
+<path d="M150 390 Q260 380 400 370 Q380 450 300 490 Q190 480 150 390 Z" fill="#7a2030"/>
+<path d="M200 400 Q240 400 280 398 Q320 396 340 398 L330 420 L210 425 Z" fill="#fff" stroke-width="6"/>
+<path d="M210 450 Q260 520 320 470 Q300 430 260 428 Q220 430 210 450 Z" fill="#3fa9f5"/>
+<path d="M265 440 V490" stroke="#1f7cc4" stroke-width="7" fill="none"/>
+<rect x="580" y="430" width="28" height="270" rx="12" fill="#f4ecd8"/>
+<circle cx="594" cy="320" r="140" fill="#3fa9f5"/>
+<path d="M594 320 m-100 0 a100 100 0 1 1 100 100 a70 70 0 1 1 -70 -70 a40 40 0 1 1 40 40" fill="none" stroke="#bfe8fb" stroke-width="14"/>
+<circle cx="594" cy="320" r="140" fill="none"/>
+<path d="M490 270 Q505 220 550 200" fill="none" stroke="#fff" stroke-width="14"/>
+<path d="M700 110 L707.8 132.2 L730 140 L707.8 147.8 L700 170 L692.2 147.8 L670 140 L692.2 132.2 Z" fill="#ffe14d" stroke-width="6"/><path d="M140 194 L146.76 213.24 L166 220 L146.76 226.76 L140 246 L133.24 226.76 L114 220 L133.24 213.24 Z" fill="#ffe14d" stroke-width="6"/>
+</g>
+</svg>

@@ -1,0 +1,86 @@
+{
+  "id": "explica-mundo-noruega-salmon",
+  "motor": "explica",
+  "titulo": "El sushi de salmón es noruego",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "noruega", "japon", "sushi", "curiosidades"],
+  "descripcion": "El nigiri de salmón parece una tradición japonesa antigua, pero se popularizó en los años noventa gracias a una campaña de Noruega: el «Proyecto Japón».",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "El sushi de salmón parece una tradición japonesa de siglos… pero se hizo popular en los años noventa.",
+      "clave": "años noventa",
+      "camara": { "de": [0.5, 0.62, 1.12], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "sushi_salmon", "x": 0.5, "y": 0.62, "ancho": 760, "anim": "pop", "idle": "flotar", "en": 0 },
+        { "etiqueta": "¿tradición de siglos?", "x": 0.5, "y": 0.36, "color": "#d93427", "en": "tradición" },
+        { "numero": "años 90", "x": 0.5, "y": 0.86, "color": "#ff8a3d", "tam": 80, "en": "noventa" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En Japón casi no se comía salmón crudo: el salmón salvaje del Pacífico podía traer parásitos.",
+      "clave": "parásitos",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.55, 0.6, 1.1] },
+      "capas": [
+        { "svg": "pez", "x": 0.42, "y": 0.62, "ancho": 680, "anim": "slideIn", "desde": "izquierda", "idle": "balanceo", "en": 0 },
+        { "svg": "lupa", "x": 0.72, "y": 0.5, "ancho": 300, "anim": "pop", "en": "parásitos" },
+        { "etiqueta": "salmón del Pacífico", "x": 0.42, "y": 0.8, "color": "#2f7fd2", "en": "Pacífico" },
+        { "etiqueta": "¡parásitos!", "x": 0.72, "y": 0.34, "color": "#e0332b", "en": "parásitos" }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Noruega, en cambio, criaba salmón del Atlántico en granjas en el mar, más seguro para comer crudo.",
+      "clave": "granjas",
+      "camara": { "de": [0.5, 0.65, 1.1], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "granja_salmon", "x": 0.5, "y": 0.68, "ancho": 1080, "anim": "fade", "sombra": false, "en": 0 },
+        { "svg": "bandera_noruega", "x": 0.5, "y": 0.4, "ancho": 340, "anim": "caer", "idle": "balanceo", "en": "Noruega" },
+        { "etiqueta": "salmón de granja", "x": 0.5, "y": 0.9, "color": "#ff8a3d", "en": "granjas" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "A mediados de los ochenta lanzó el «Proyecto Japón» para convencer a los japoneses de probarlo.",
+      "clave": "Proyecto Japón",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "bandera_noruega", "x": 0.25, "y": 0.52, "ancho": 380, "anim": "slideIn", "desde": "izquierda", "en": 0 },
+        { "svg": "flecha", "x": 0.5, "y": 0.53, "ancho": 180, "anim": "pop", "en": "Proyecto" },
+        { "svg": "sushi_salmon", "x": 0.76, "y": 0.54, "ancho": 400, "anim": "pop", "en": "convencer" },
+        { "etiqueta": "«Proyecto Japón»", "x": 0.5, "y": 0.72, "color": "#d93427", "en": "Proyecto" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "En 1992 una empresa japonesa aceptó venderlo para sushi… y hoy es de los favoritos en todo el mundo.",
+      "voz": "En mil novecientos noventa y dos una empresa japonesa aceptó venderlo para sushi… y hoy es de los favoritos en todo el mundo.",
+      "clave": "favoritos",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.1] },
+      "capas": [
+        { "numero": "1992", "x": 0.5, "y": 0.36, "color": "#d93427", "tam": 100, "en": "1992" },
+        { "svg": "tierra", "x": 0.5, "y": 0.72, "ancho": 560, "anim": "fade", "idle": "flotar", "en": "mundo" },
+        { "svg": "sushi_salmon", "x": 0.5, "y": 0.5, "ancho": 460, "anim": "pop", "idle": "latido", "en": "sushi" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para otra historia sabrosa del mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "sushi_salmon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 600 360\"><ellipse cx='300' cy='330' rx='270' ry='24' fill='#000000' opacity='0.15'/><rect x='60' y='300' width='480' height='40' rx='18' fill='#2a2a3a'/><path d='M110 300 Q100 200 170 190 H430 Q500 200 490 300 Z' fill='#fbfbf6'/><g fill='#e6e6dc'><ellipse cx='170' cy='260' rx='14' ry='8'/><ellipse cx='240' cy='280' rx='14' ry='8'/><ellipse cx='330' cy='266' rx='14' ry='8'/><ellipse cx='420' cy='280' rx='14' ry='8'/></g><path d='M70 220 Q90 120 300 100 Q510 90 540 200 Q500 250 300 240 Q120 250 70 220 Z' fill='#ff8a5c'/><path d='M300 100 Q510 90 540 200 Q500 250 300 240 Z' fill='#f2754a'/><g stroke='#ffd9c4' stroke-width='12' fill='none' stroke-linecap='round'><path d='M140 130 Q180 180 150 232'/><path d='M230 108 Q270 170 240 240'/><path d='M330 102 Q370 170 340 240'/><path d='M430 112 Q470 170 440 238'/></g></svg>",
+    "granja_salmon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1080 700\"><path d='M0 260 L160 60 L300 220 L420 100 L560 260 Z' fill='#5a7d6a'/><path d='M560 260 L700 120 L820 220 L960 40 L1080 200 V260 Z' fill='#4b6b5a'/><g fill='#ffffff'><path d='M160 60 L190 98 L130 98 Z'/><path d='M960 40 L995 86 L925 86 Z'/><path d='M420 100 L446 132 L394 132 Z'/></g><rect x='0' y='250' width='1080' height='450' fill='#1d6fa3'/><path d='M0 250 Q135 236 270 250 T540 250 T810 250 T1080 250' stroke='#8fd0f0' stroke-width='10' fill='none'/><g><ellipse cx='260' cy='420' rx='170' ry='60' fill='#15557f'/><ellipse cx='260' cy='420' rx='170' ry='60' fill='none' stroke='#ffcf4d' stroke-width='16'/><ellipse cx='780' cy='420' rx='170' ry='60' fill='#15557f'/><ellipse cx='780' cy='420' rx='170' ry='60' fill='none' stroke='#ffcf4d' stroke-width='16'/><ellipse cx='520' cy='580' rx='170' ry='60' fill='#15557f'/><ellipse cx='520' cy='580' rx='170' ry='60' fill='none' stroke='#ffcf4d' stroke-width='16'/></g><g fill='#ff8a5c'><path d='M200 420 q30 -16 60 0 q-30 16 -60 0 z M260 420 l14 -10 v20 z'/><path d='M240 440 q30 -16 60 0 q-30 16 -60 0 z M300 440 l14 -10 v20 z'/><path d='M720 410 q30 -16 60 0 q-30 16 -60 0 z M780 410 l14 -10 v20 z'/><path d='M770 436 q30 -16 60 0 q-30 16 -60 0 z M830 436 l14 -10 v20 z'/><path d='M470 572 q30 -16 60 0 q-30 16 -60 0 z M530 572 l14 -10 v20 z'/><path d='M510 596 q30 -16 60 0 q-30 16 -60 0 z M570 596 l14 -10 v20 z'/></g><path d='M430 420 H610 M690 500 Q600 540 680 580' stroke='#ffcf4d' stroke-width='8' fill='none' opacity='0.6'/></svg>",
+    "bandera_noruega": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 320\"><rect x='0' y='20' width='14' height='300' rx='7' fill='#6b5a4a'/><rect x='14' y='20' width='420' height='230' fill='#ba0c2f'/><rect x='134' y='20' width='60' height='230' fill='#ffffff'/><rect x='14' y='105' width='420' height='60' fill='#ffffff'/><rect x='149' y='20' width='30' height='230' fill='#00205b'/><rect x='14' y='120' width='420' height='30' fill='#00205b'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Tradicionalmente en Japón el salmón no se comía crudo por el riesgo de parásitos (como el anisakis) en el salmón silvestre del Pacífico", "fuente": "Norwegian Seafood Council, historia del «Project Japan»; NPR, «How Norway Turned Japan On To Salmon Sushi» (2017)" },
+    { "dato": "Noruega lanzó el «Project Japan» a mediados de los años ochenta (delegación de 1985) para vender en Japón salmón atlántico de granja para comer crudo", "fuente": "Norwegian Seafood Council (seafood.no); BBC Future / NPR, reportajes sobre Bjørn Eirik Olsen y el Project Japan" },
+    { "dato": "En 1992 la empresa japonesa Nichirei acordó comprar y distribuir salmón noruego, que empezó a usarse en sushi", "fuente": "NPR, «How Norway Turned Japan On To Salmon Sushi»; Norwegian Seafood Council" }
+  ],
+  "nota": "El salmón de granja se cría en jaulas en el mar y se alimenta con pienso, por eso tiene mucho menos riesgo de parásitos. Algunas fuentes ubican el inicio del proyecto en 1985 y otras en 1986. El dibujo de la granja es genérico."
+}

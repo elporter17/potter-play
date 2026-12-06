@@ -1,0 +1,273 @@
+{
+  "id": "explica-dedos-arrugados",
+  "motor": "explica",
+  "titulo": "¿Por qué se arrugan los dedos?",
+  "categoria": "cuerpo",
+  "etiquetas": [
+    "cuerpo",
+    "porque",
+    "agua",
+    "ciencia",
+    "curiosidades"
+  ],
+  "descripcion": "No es agua que entra: es tu sistema nervioso, que encoge los vasos de la yema. Y podría ayudarte a agarrar mejor.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#b8e6ff",
+    "b": "#3aa0e8"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Te quedas un rato en el agua y tus dedos parecen pasas. ¿Será que absorbieron agua?",
+      "clave": "pasas",
+      "camara": {
+        "de": [
+          0.5,
+          0.56,
+          1.25
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "mano_arrugada",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 480,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "gota",
+          "x": 0.18,
+          "y": 0.42,
+          "ancho": 110,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "agua"
+        },
+        {
+          "svg": "gota",
+          "x": 0.84,
+          "y": 0.48,
+          "ancho": 90,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "agua"
+        },
+        {
+          "numero": "¿?",
+          "x": 0.82,
+          "y": 0.36,
+          "color": "#7b4fe0",
+          "en": "absorbieron"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Eso creíamos. Pero si una persona tiene dañado un nervio de la mano, sus dedos no se arrugan.",
+      "clave": "nervio",
+      "capas": [
+        {
+          "svg": "mano_lisa",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 460,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "nervio dañado",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#c86400",
+          "en": "nervio"
+        },
+        {
+          "numero": "lisos",
+          "x": 0.82,
+          "y": 0.48,
+          "color": "#1d1d2b",
+          "en": "arrugan"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Es tu sistema nervioso el que lo ordena: los vasos de la yema se encogen y la piel se pliega.",
+      "clave": "sistema nervioso",
+      "capas": [
+        {
+          "svg": "cerebro",
+          "x": 0.26,
+          "y": 0.42,
+          "ancho": 300,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "flecha",
+          "x": 0.5,
+          "y": 0.48,
+          "ancho": 150,
+          "anim": "pop",
+          "rot": 30,
+          "sombra": false,
+          "en": "ordena"
+        },
+        {
+          "svg": "mano_arrugada",
+          "x": 0.68,
+          "y": 0.66,
+          "ancho": 420,
+          "anim": "pop",
+          "en": "yema"
+        },
+        {
+          "marca": true,
+          "x": 0.66,
+          "y": 0.5,
+          "radio": 90,
+          "en": "pliega"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Tarda unos cinco minutos en agua tibia, y solo pasa en los dedos de las manos y los pies.",
+      "clave": "cinco minutos",
+      "capas": [
+        {
+          "svg": "reloj",
+          "x": 0.3,
+          "y": 0.52,
+          "ancho": 280,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "≈ 5 min",
+          "x": 0.3,
+          "y": 0.76,
+          "color": "#2f7fd2",
+          "en": "cinco"
+        },
+        {
+          "svg": "mano_arrugada",
+          "x": 0.72,
+          "y": 0.6,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "manos"
+        },
+        {
+          "etiqueta": "y los pies",
+          "x": 0.72,
+          "y": 0.88,
+          "color": "#1d1d2b",
+          "en": "pies"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "¿Para qué sirve? En un experimento, con dedos arrugados la gente movía más rápido objetos mojados.",
+      "clave": "mojados",
+      "capas": [
+        {
+          "svg": "mano_arrugada",
+          "x": 0.38,
+          "y": 0.6,
+          "ancho": 400,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "piedra",
+          "x": 0.78,
+          "y": 0.66,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "objetos"
+        },
+        {
+          "svg": "gotas",
+          "x": 0.78,
+          "y": 0.5,
+          "ancho": 200,
+          "anim": "pop",
+          "sombra": false,
+          "en": "mojados"
+        },
+        {
+          "numero": "más rápido",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#c86400",
+          "en": "rápido"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Las arrugas funcionarían como el dibujo de una llanta: abren canales por donde se escurre el agua.",
+      "clave": "llanta",
+      "capas": [
+        {
+          "svg": "auto",
+          "x": 0.32,
+          "y": 0.56,
+          "ancho": 420,
+          "anim": "pop",
+          "en": "llanta"
+        },
+        {
+          "svg": "mano_arrugada",
+          "x": 0.74,
+          "y": 0.62,
+          "ancho": 360,
+          "anim": "pop",
+          "en": "arrugas"
+        },
+        {
+          "etiqueta": "canales",
+          "x": 0.74,
+          "y": 0.88,
+          "color": "#1d1d2b",
+          "en": "canales"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Tus dedos arrugados no están dañados: están en modo lluvia. Síguenos para más.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "mano_arrugada": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 540\">\n<rect x=\"110\" y=\"430\" width=\"170\" height=\"110\" fill=\"#e8b48a\"/>\n<rect x=\"278\" y=\"250\" width=\"60\" height=\"175\" rx=\"30\" fill=\"#f2c39b\" transform=\"rotate(32 320 400)\"/>\n<rect x=\"72\" y=\"92\" width=\"56\" height=\"238\" rx=\"28\" fill=\"#f2c39b\"/><path d=\"M84 242 Q100 250 116 242\" stroke=\"#d99a72\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"132\" y=\"52\" width=\"56\" height=\"278\" rx=\"28\" fill=\"#f2c39b\"/><path d=\"M144 202 Q160 210 176 202\" stroke=\"#d99a72\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"192\" y=\"40\" width=\"56\" height=\"290\" rx=\"28\" fill=\"#f2c39b\"/><path d=\"M204 190 Q220 198 236 190\" stroke=\"#d99a72\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"252\" y=\"70\" width=\"56\" height=\"260\" rx=\"28\" fill=\"#f2c39b\"/><path d=\"M264 220 Q280 228 296 220\" stroke=\"#d99a72\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/>\n<rect x=\"66\" y=\"250\" width=\"252\" height=\"250\" rx=\"90\" fill=\"#f2c39b\"/>\n<path d=\"M110 360 Q190 400 290 330\" stroke=\"#d99a72\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M120 420 Q200 440 270 410\" stroke=\"#d99a72\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M86 110 q7 9 0 18 t0 18 t0 18 t0 18\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M100 110 q7 9 0 18 t0 18 t0 18 t0 18\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M114 110 q7 9 0 18 t0 18 t0 18 t0 18\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M146 70 q7 9 0 18 t0 18 t0 18 t0 18\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M160 70 q7 9 0 18 t0 18 t0 18 t0 18\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M174 70 q7 9 0 18 t0 18 t0 18 t0 18\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M206 58 q7 9 0 18 t0 18 t0 18 t0 18\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M220 58 q7 9 0 18 t0 18 t0 18 t0 18\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M234 58 q7 9 0 18 t0 18 t0 18 t0 18\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M266 88 q7 9 0 18 t0 18 t0 18 t0 18\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M280 88 q7 9 0 18 t0 18 t0 18 t0 18\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M294 88 q7 9 0 18 t0 18 t0 18 t0 18\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M314 278 q-8 8 0 16 t0 16 t0 16 M300 290 q-8 8 0 16 t0 16\" stroke=\"#c98a64\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" transform=\"rotate(32 320 400)\"/>\n</svg>",
+    "mano_lisa": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 540\">\n<rect x=\"110\" y=\"430\" width=\"170\" height=\"110\" fill=\"#e8b48a\"/>\n<rect x=\"278\" y=\"250\" width=\"60\" height=\"175\" rx=\"30\" fill=\"#f2c39b\" transform=\"rotate(32 320 400)\"/>\n<rect x=\"72\" y=\"92\" width=\"56\" height=\"238\" rx=\"28\" fill=\"#f2c39b\"/><path d=\"M84 242 Q100 250 116 242\" stroke=\"#d99a72\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"132\" y=\"52\" width=\"56\" height=\"278\" rx=\"28\" fill=\"#f2c39b\"/><path d=\"M144 202 Q160 210 176 202\" stroke=\"#d99a72\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"192\" y=\"40\" width=\"56\" height=\"290\" rx=\"28\" fill=\"#f2c39b\"/><path d=\"M204 190 Q220 198 236 190\" stroke=\"#d99a72\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"252\" y=\"70\" width=\"56\" height=\"260\" rx=\"28\" fill=\"#f2c39b\"/><path d=\"M264 220 Q280 228 296 220\" stroke=\"#d99a72\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/>\n<rect x=\"66\" y=\"250\" width=\"252\" height=\"250\" rx=\"90\" fill=\"#f2c39b\"/>\n<path d=\"M110 360 Q190 400 290 330\" stroke=\"#d99a72\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M120 420 Q200 440 270 410\" stroke=\"#d99a72\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/>\n\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Las arrugas por inmersión dependen del sistema nervioso simpático: los dedos con el nervio dañado no se arrugan; el mecanismo es una vasoconstricción de los vasos de la yema",
+      "fuente": "Wilder-Smith y Chow, «Water immersion and EMLA cause similar digit skin wrinkling and vasoconstriction», Microvascular Research 66 (2003); Lewis y Pickering, Clinical Science 2 (1936)"
+    },
+    {
+      "dato": "Aparecen tras unos 5 minutos en agua tibia y solo en las palmas y los dedos de manos y pies",
+      "fuente": "Wikipedia, «Water immersion wrinkling» (con referencias clínicas); Kareklas et al. (2013)"
+    },
+    {
+      "dato": "Con dedos arrugados se manipulan más rápido objetos mojados; se propuso que las arrugas drenan el agua como el dibujo de una llanta",
+      "fuente": "Kareklas, Nettle y Smulders, «Water-induced finger wrinkles improve handling of wet objects», Biology Letters 9 (2013); Changizi et al., «Are wet-induced wrinkled fingers primate rain treads?», Brain, Behavior and Evolution 77 (2011)"
+    }
+  ],
+  "nota": "Un estudio de 2014 (Haseleu et al., PLoS ONE) no encontró la ventaja de agarre; por eso la voz usa «funcionarían» y «en un experimento». El tiempo de aparición varía con la temperatura del agua."
+}

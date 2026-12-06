@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="715" rx="230" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<rect x="240" y="240" width="44" height="220" fill="#e8434f"/><path d="M240 240 L262 200 L284 240 Z" fill="#e8434f"/><path d="M240 280 H284 M240 292 H284" stroke="#1d1d2b" stroke-width="5" fill="none"/><rect x="296" y="200" width="44" height="260" fill="#ff8a3d"/><path d="M296 200 L318 160 L340 200 Z" fill="#ff8a3d"/><path d="M296 240 H340 M296 252 H340" stroke="#1d1d2b" stroke-width="5" fill="none"/><rect x="352" y="250" width="44" height="210" fill="#ffd23f"/><path d="M352 250 L374 210 L396 250 Z" fill="#ffd23f"/><path d="M352 290 H396 M352 302 H396" stroke="#1d1d2b" stroke-width="5" fill="none"/><rect x="408" y="210" width="44" height="250" fill="#7ed957"/><path d="M408 210 L430 170 L452 210 Z" fill="#7ed957"/><path d="M408 250 H452 M408 262 H452" stroke="#1d1d2b" stroke-width="5" fill="none"/><rect x="464" y="260" width="44" height="200" fill="#3fb6e8"/><path d="M464 260 L486 220 L508 260 Z" fill="#3fb6e8"/><path d="M464 300 H508 M464 312 H508" stroke="#1d1d2b" stroke-width="5" fill="none"/><rect x="520" y="400" width="44" height="60" fill="#a66cff"/><path d="M520 400 L542 360 L564 400 Z" fill="#a66cff"/><path d="M520 440 H564 M520 452 H564" stroke="#1d1d2b" stroke-width="5" fill="none"/>
+<path d="M200 420 H600 L570 690 H230 Z" fill="#ffd23f"/>
+<path d="M200 420 H600 L590 520 H210 Z" fill="#3fa34d"/>
+<path d="M260 470 L400 450 L540 470" fill="none" stroke="#c8f08f" stroke-width="12"/>
+<polygon points="400.0,550.0 412.9,582.2 447.6,584.5 420.9,606.8 429.4,640.5 400.0,622.0 370.6,640.5 379.1,606.8 352.4,584.5 387.1,582.2" fill="#e8434f" stroke-width="8"/>
+<path d="M200 420 H600 L570 690 H230 Z" fill="none"/>
+<g transform="rotate(30 640 600)"><rect x="610" y="560" width="50" height="70" rx="8" fill="#5ab0ff"/><path d="M610 560 Q635 540 660 560" fill="#5ab0ff"/><path d="M610 595 H660" stroke="#1d1d2b" stroke-width="5" fill="none"/></g>
+<g fill="none" stroke="#fff" stroke-width="8"><path d="M690 520 l20 -16 M700 570 l26 0"/></g>
+<path d="M150 220 L157.8 242.2 L180 250 L157.8 257.8 L150 280 L142.2 257.8 L120 250 L142.2 242.2 Z" fill="#ffe14d" stroke-width="6"/>
+</g>
+</svg>

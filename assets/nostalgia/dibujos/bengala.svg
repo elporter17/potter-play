@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M560 660 Q680 560 620 450 Q560 360 460 420 Q380 470 460 520 Q540 560 560 450" fill="none" stroke="#ffe14d" stroke-width="12" opacity=".75"/>
+<path d="M560 660 Q680 560 620 450 Q560 360 460 420 Q380 470 460 520 Q540 560 560 450" fill="none" stroke="#fff" stroke-width="4" opacity=".9"/>
+<path d="M150 690 L330 360" stroke-width="22" fill="none"/><path d="M150 690 L330 360" stroke="#9aa0b0" stroke-width="10" fill="none"/>
+<path d="M150 690 L215 570" stroke-width="28" fill="none"/><path d="M150 690 L215 570" stroke="#7a5a3f" stroke-width="16" fill="none"/>
+<g stroke-width="8" fill="none"><path d="M360 330 L490 330" stroke="#ff9f1c"/><path d="M358 341 L432 372" stroke="#ffd23f"/><path d="M351 351 L443 443" stroke="#ffd23f"/><path d="M341 358 L372 432" stroke="#ff9f1c"/><path d="M330 360 L330 490" stroke="#ffd23f"/><path d="M319 358 L288 432" stroke="#ffd23f"/><path d="M309 351 L217 443" stroke="#ff9f1c"/><path d="M302 341 L228 372" stroke="#ffd23f"/><path d="M300 330 L170 330" stroke="#ffd23f"/><path d="M302 319 L228 288" stroke="#ff9f1c"/><path d="M309 309 L217 217" stroke="#ffd23f"/><path d="M319 302 L288 228" stroke="#ffd23f"/><path d="M330 300 L330 170" stroke="#ff9f1c"/><path d="M341 302 L372 228" stroke="#ffd23f"/><path d="M351 309 L443 217" stroke="#ffd23f"/><path d="M358 319 L432 288" stroke="#ff9f1c"/></g>
+<circle cx="330" cy="330" r="48" fill="#fff4b0"/>
+<path d="M330 296 L339.52 320.48 L364 330 L339.52 339.52 L330 364 L320.48 339.52 L296 330 L320.48 320.48 Z" fill="#fff" stroke-width="5"/>
+<path d="M170 196 L176.72 213.28 L194 220 L176.72 226.72 L170 244 L163.28 226.72 L146 220 L163.28 213.28 Z" fill="#ffe14d" stroke-width="6"/><path d="M520 160 L525.6 174.4 L540 180 L525.6 185.6 L520 200 L514.4 185.6 L500 180 L514.4 174.4 Z" fill="#ffe14d" stroke-width="6"/><path d="M470 276 L473.92 286.08 L484 290 L473.92 293.92 L470 304 L466.08 293.92 L456 290 L466.08 286.08 Z" fill="#fff" stroke-width="5"/><path d="M210 404 L214.48 415.52 L226 420 L214.48 424.48 L210 436 L205.52 424.48 L194 420 L205.52 415.52 Z" fill="#ff9f1c" stroke-width="6"/><path d="M600 284 L604.48 295.52 L616 300 L604.48 304.48 L600 316 L595.52 304.48 L584 300 L595.52 295.52 Z" fill="#fff" stroke-width="5"/>
+</g>
+</svg>

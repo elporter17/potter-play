@@ -1,0 +1,100 @@
+{
+  "id": "explica-ciudad-mas-alta",
+  "motor": "explica",
+  "titulo": "La ciudad más alta del mundo",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "peru", "larinconada", "records", "curiosidades"],
+  "descripcion": "La Rinconada, en los Andes de Perú, está a unos 5.100 metros: la ciudad más alta del planeta. Poco oxígeno, frío todo el año y una fiebre del oro que no para.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "La ciudad más alta del mundo está en Perú, a más de 5.000 metros de altura.",
+      "voz": "La ciudad más alta del mundo está en Perú, a más de cinco mil metros de altura.",
+      "clave": "5.000 metros",
+      "camara": { "de": [0.5, 0.62, 1.12], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "rinconada", "x": 0.5, "y": 0.66, "ancho": 1000, "anim": "slideIn", "desde": "abajo", "en": 0 },
+        { "numero": "+5.000 m", "x": 0.5, "y": 0.34, "color": "#d93427", "tam": 90, "en": "5.000" },
+        { "etiqueta": "Perú", "x": 0.5, "y": 0.92, "color": "#1d1d2b", "en": "Perú" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Se llama La Rinconada, y ahí viven decenas de miles de personas, casi todas buscando oro.",
+      "clave": "oro",
+      "nota": "Andes del sur de Perú",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.64, 1.1] },
+      "capas": [
+        { "svg": "rinconada", "x": 0.5, "y": 0.6, "ancho": 860, "anim": "ninguna", "en": 0 },
+        { "etiqueta": "La Rinconada", "x": 0.5, "y": 0.34, "color": "#1d1d2b", "en": "Rinconada" },
+        { "svg": "lingote", "x": 0.72, "y": 0.82, "ancho": 300, "anim": "caer", "idle": "latido", "en": "oro" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "La Paz, en Bolivia, está a 3.640 metros. La Rinconada, casi 1.500 metros más arriba.",
+      "voz": "La Paz, en Bolivia, está a tres mil seiscientos cuarenta metros. La Rinconada, casi mil quinientos metros más arriba.",
+      "clave": "más arriba",
+      "camara": { "de": [0.5, 0.7, 1.1], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "montana", "x": 0.5, "y": 0.66, "ancho": 1000, "anim": "crecer", "en": 0 },
+        { "etiqueta": "La Paz: 3.640 m", "x": 0.28, "y": 0.78, "color": "#2f7fd2", "a": [0.42, 0.72], "en": "Paz" },
+        { "etiqueta": "La Rinconada: ≈ 5.100 m", "x": 0.7, "y": 0.58, "color": "#d93427", "a": [0.56, 0.66], "en": "Rinconada" },
+        { "etiqueta": "Everest: 8.849 m", "x": 0.5, "y": 0.36, "color": "#1d1d2b", "a": [0.5, 0.5], "en": "arriba" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "A esa altura, cada respiro trae casi la mitad del oxígeno que a nivel del mar. Caminar rápido ya te deja sin aire.",
+      "clave": "la mitad",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.12] },
+      "capas": [
+        { "svg": "pulmones", "x": 0.5, "y": 0.64, "ancho": 560, "anim": "pop", "idle": "latido", "en": 0 },
+        { "numero": "≈ 50 %", "x": 0.5, "y": 0.36, "color": "#6b4fe0", "tam": 90, "en": "mitad" },
+        { "etiqueta": "menos oxígeno", "x": 0.5, "y": 0.9, "color": "#1d1d2b", "en": "oxígeno" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y hace frío todo el año: casi todas las noches la temperatura baja de cero grados.",
+      "clave": "cero grados",
+      "camara": { "de": [0.45, 0.6, 1.1], "a": [0.55, 0.6, 1] },
+      "capas": [
+        { "svg": "termometro", "x": 0.32, "y": 0.64, "ancho": 240, "anim": "slideIn", "desde": "izquierda", "en": 0 },
+        { "svg": "copo", "x": 0.68, "y": 0.6, "ancho": 340, "anim": "pop", "idle": "balanceo", "en": "frío" },
+        { "numero": "< 0 °C", "x": 0.68, "y": 0.36, "color": "#7cc4f2", "tam": 80, "en": "cero" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "No tiene agua por tubería ni drenaje. Aun así, la gente sigue llegando por las minas de oro.",
+      "clave": "minas",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "grifo", "x": 0.32, "y": 0.52, "ancho": 380, "anim": "pop", "en": 0 },
+        { "svg": "tache", "x": 0.3, "y": 0.5, "ancho": 300, "anim": "pop", "en": "drenaje" },
+        { "svg": "cerro_mina", "x": 0.66, "y": 0.74, "ancho": 520, "anim": "slideIn", "desde": "derecha", "en": "gente" },
+        { "svg": "lingote", "x": 0.8, "y": 0.52, "ancho": 220, "anim": "caer", "idle": "flotar", "en": "oro" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más lugares increíbles del planeta.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "rinconada": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1000 720\"><path d='M0 720 L0 460 L170 300 L300 360 L470 120 L560 200 L640 150 L820 330 L1000 260 V720 Z' fill='#8a8a96'/><path d='M470 120 L560 200 L640 150 L820 330 L1000 260 V720 H560 Z' fill='#6f6f7c'/><path d='M400 220 L470 120 L560 200 L640 150 L720 230 Q660 250 620 220 Q580 260 540 230 Q500 270 460 240 Q430 260 400 220 Z' fill='#ffffff'/><path d='M560 200 L640 150 L720 230 Q660 250 620 220 Q590 240 560 200 Z' fill='#dfe8f2'/><path d='M0 720 V560 Q250 470 500 520 Q760 470 1000 540 V720 Z' fill='#7a6a58'/><g><rect x='120' y='560' width='70' height='40' fill='#b9a68e'/><path d='M112 562 H198 L180 540 H130 Z' fill='#c9ced6'/><rect x='220' y='540' width='80' height='44' fill='#a8957c'/><path d='M212 542 H308 L290 518 H230 Z' fill='#aeb5bf'/><rect x='330' y='570' width='60' height='36' fill='#c2ae94'/><path d='M322 572 H398 L382 552 H338 Z' fill='#d4d9e0'/><rect x='420' y='530' width='90' height='48' fill='#b09a80'/><path d='M412 532 H518 L498 506 H432 Z' fill='#bfc5ce'/><rect x='540' y='556' width='70' height='40' fill='#bda98f'/><path d='M532 558 H618 L600 536 H550 Z' fill='#cdd3db'/><rect x='640' y='530' width='80' height='46' fill='#a8957c'/><path d='M632 532 H728 L708 508 H652 Z' fill='#b6bdc7'/><rect x='750' y='560' width='70' height='40' fill='#c2ae94'/><path d='M742 562 H828 L810 540 H760 Z' fill='#d4d9e0'/><rect x='170' y='620' width='80' height='44' fill='#a8957c'/><path d='M162 622 H258 L240 598 H180 Z' fill='#c9ced6'/><rect x='300' y='630' width='70' height='40' fill='#b9a68e'/><path d='M292 632 H378 L360 610 H310 Z' fill='#aeb5bf'/><rect x='470' y='610' width='90' height='46' fill='#bda98f'/><path d='M462 612 H568 L548 588 H482 Z' fill='#d4d9e0'/><rect x='610' y='626' width='70' height='40' fill='#b09a80'/><path d='M602 628 H688 L670 606 H620 Z' fill='#c9ced6'/><rect x='730' y='616' width='80' height='44' fill='#a8957c'/><path d='M722 618 H818 L798 594 H742 Z' fill='#bfc5ce'/></g><g fill='#3a3040'><rect x='140' y='574' width='12' height='14'/><rect x='250' y='556' width='12' height='14'/><rect x='455' y='548' width='12' height='14'/><rect x='670' y='548' width='12' height='14'/><rect x='500' y='626' width='12' height='14'/><rect x='760' y='632' width='12' height='14'/></g></svg>",
+    "lingote": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 170\"><ellipse cx='150' cy='150' rx='130' ry='14' fill='#000000' opacity='0.18'/><path d='M20 140 L70 40 H230 L280 140 Z' fill='#e0a91f'/><path d='M70 40 H230 L210 80 H90 Z' fill='#ffd65a'/><path d='M230 40 L280 140 H240 L210 80 Z' fill='#b98510'/><path d='M90 80 H210 L240 140 H60 Z' fill='#f2bd2c'/><path d='M100 60 L120 50' stroke='#fff6c8' stroke-width='10' stroke-linecap='round'/><path d='M250 20 l8 16 l16 8 l-16 8 l-8 16 l-8 -16 l-16 -8 l16 -8 z' fill='#fff6c8'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "La Rinconada (Puno, Perú), a unos 5.100 m de altitud, es considerada el asentamiento permanente más alto del mundo; vive de la minería de oro y no tiene agua potable por tubería ni sistema de drenaje", "fuente": "National Geographic, «The Highest City» (Michael Finkel, febrero de 2009); Wikipedia, «La Rinconada, Peru»" },
+    { "dato": "Población estimada de decenas de miles de personas (las cifras varían entre unos 30.000 y más de 50.000 según la fuente y la época de la fiebre del oro)", "fuente": "Wikipedia, «La Rinconada, Peru»; National Geographic (2009)" },
+    { "dato": "La Paz (sede de gobierno de Bolivia) está a unos 3.640 m; el Everest mide 8.849 m", "fuente": "Encyclopaedia Britannica, «La Paz»; medición oficial China-Nepal de 2020 (8.848,86 m)" },
+    { "dato": "A unos 5.000 m la presión del aire es cerca de la mitad de la del nivel del mar, así que cada respiro trae aproximadamente la mitad de oxígeno", "fuente": "West, J. B., «High Life: A History of High-Altitude Physiology»; tabla de atmósfera estándar (a 5.000 m ≈ 54 kPa frente a 101 kPa)" },
+    { "dato": "Clima frío de alta montaña: temperatura media anual cercana a 1 °C, con heladas casi todas las noches", "fuente": "Wikipedia, «La Rinconada, Peru» (sección de clima)" }
+  ],
+  "nota": "La altitud de La Rinconada se cita entre 5.000 y 5.300 m según el barrio; «más de 5.000» y «≈ 5.100» son prudentes. 5.100 − 3.640 = 1.460 m, por eso «casi 1.500». La población es incierta porque mucha gente va y viene según las minas. El dibujo es genérico, no un plano fiel del lugar."
+}

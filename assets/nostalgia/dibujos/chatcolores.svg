@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="700" rx="280" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<rect x="110" y="120" width="580" height="540" rx="16" fill="#ffffff"/>
+<path d="M110 136 Q110 120 126 120 H674 Q690 120 690 136 V172 H110 Z" fill="#3f6fe0"/>
+<rect x="110" y="120" width="580" height="540" rx="16" fill="none"/>
+<path d="M110 172 H690" fill="none"/>
+<rect x="646" y="132" width="30" height="28" rx="6" fill="#ff5d5d" stroke-width="6"/><path d="M654 139 l14 14 m0 -14 l-14 14" stroke="#fff" stroke-width="5" fill="none"/>
+<rect x="608" y="132" width="30" height="28" rx="6" fill="#d6dce8" stroke-width="6"/>
+<path d="M130 146 H250" stroke="#ffffff" stroke-width="10" opacity="0.8" fill="none"/>
+<rect x="140" y="200" width="380" height="120" rx="24" fill="#eef3ff" stroke-width="7"/>
+<g fill="none" stroke-width="12"><path d="M170 240 q15 -18 30 0 t30 0" stroke="#e8434f"/><path d="M265 240 q15 -18 30 0 t30 0 t30 0" stroke="#2f80ed"/><path d="M390 240 q15 -18 30 0 t30 0" stroke="#7ed957"/><path d="M170 285 q15 -18 30 0 t30 0 t30 0" stroke="#ff8a3d"/><path d="M295 285 q15 -18 30 0 t30 0 t30 0" stroke="#b44be0"/></g>
+<rect x="280" y="350" width="380" height="120" rx="24" fill="#fff0f6" stroke-width="7"/>
+<g fill="none" stroke-width="12"><path d="M310 390 q15 -18 30 0 t30 0 t30 0" stroke="#ff5fa2"/><path d="M435 390 q15 -18 30 0 t30 0" stroke="#00a6a6"/><path d="M530 390 q15 -18 30 0 t30 0" stroke="#e8434f"/><path d="M310 435 q15 -18 30 0 t30 0" stroke="#2f80ed"/><path d="M405 435 q15 -18 30 0 t30 0 t30 0 t30 0" stroke="#ffb000"/></g>
+<path d="M620 451.6 C581.6 432.4 598.4 403.6 620 421.6 C641.6 403.6 658.4 432.4 620 451.6 Z" fill="#ff5fa2" stroke-width="6"/>
+<rect x="140" y="520" width="520" height="110" rx="14" fill="#f2f4fa" stroke-width="7"/>
+<path d="M170 570 q15 -18 30 0 t30 0" fill="none" stroke="#7ed957" stroke-width="12"/><path d="M265 555 V590" fill="none" stroke-width="6"/>
+<rect x="430" y="545" width="28" height="28" rx="6" fill="#e8434f" stroke-width="5"/><rect x="470" y="545" width="28" height="28" rx="6" fill="#2f80ed" stroke-width="5"/><rect x="510" y="545" width="28" height="28" rx="6" fill="#7ed957" stroke-width="5"/><rect x="550" y="545" width="28" height="28" rx="6" fill="#ffd23f" stroke-width="5"/><rect x="590" y="545" width="28" height="28" rx="6" fill="#b44be0" stroke-width="5"/>
+</g>
+</svg>

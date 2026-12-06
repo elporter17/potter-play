@@ -1,0 +1,95 @@
+{
+  "id": "explica-isla-serpientes",
+  "motor": "explica",
+  "titulo": "La isla de las serpientes",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "brasil", "serpientes", "islas", "curiosidades"],
+  "descripcion": "Frente a São Paulo hay una isla donde viven miles de serpientes que no existen en ningún otro lugar. Por eso nadie puede desembarcar sin permiso.",
+  "musica": "synthwave",
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "Frente a la costa de Brasil hay una isla donde nadie puede desembarcar sin permiso.",
+      "clave": "sin permiso",
+      "camara": { "de": [0.5, 0.64, 1.12], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "isla_queimada", "x": 0.5, "y": 0.66, "ancho": 1000, "anim": "slideIn", "desde": "abajo", "idle": "flotar", "en": 0 },
+        { "etiqueta": "Ilha da Queimada Grande", "x": 0.5, "y": 0.34, "color": "#1d1d2b", "en": "isla" },
+        { "svg": "tache", "x": 0.82, "y": 0.46, "ancho": 160, "anim": "pop", "idle": "latido", "en": "permiso" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Ahí viven unas 2.000 a 4.000 serpientes muy venenosas, en una isla de apenas 43 hectáreas.",
+      "voz": "Ahí viven unas dos mil a cuatro mil serpientes muy venenosas, en una isla de apenas cuarenta y tres hectáreas.",
+      "clave": "venenosas",
+      "nota": "como 60 canchas de fútbol",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.1] },
+      "capas": [
+        { "svg": "serpiente", "x": 0.5, "y": 0.64, "ancho": 760, "anim": "pop", "idle": "balanceo", "en": 0 },
+        { "numero": "2.000 – 4.000", "x": 0.5, "y": 0.36, "color": "#e09a17", "tam": 78, "en": "2.000" },
+        { "etiqueta": "43 hectáreas", "x": 0.5, "y": 0.9, "color": "#1d1d2b", "en": "43" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Es la cabeza de lanza dorada, y no vive en ningún otro lugar del planeta.",
+      "clave": "ningún otro lugar",
+      "camara": { "de": [0.45, 0.62, 1.15], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "serpiente", "x": 0.5, "y": 0.62, "ancho": 860, "anim": "fade", "idle": "balanceo", "en": 0 },
+        { "etiqueta": "cabeza de lanza dorada", "x": 0.5, "y": 0.36, "color": "#e09a17", "a": [0.7, 0.55], "en": "lanza" },
+        { "etiqueta": "solo aquí", "x": 0.5, "y": 0.88, "color": "#d93427", "en": "lugar" }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Hace unos 11.000 años, el mar subió, la isla quedó separada del continente y las serpientes quedaron atrapadas.",
+      "voz": "Hace unos once mil años, el mar subió, la isla quedó separada del continente y las serpientes quedaron atrapadas.",
+      "clave": "el mar subió",
+      "camara": { "de": [0.5, 0.66, 1], "a": [0.5, 0.64, 1.1] },
+      "capas": [
+        { "svg": "isla_queimada", "x": 0.5, "y": 0.68, "ancho": 860, "anim": "ninguna", "idle": "flotar", "en": 0 },
+        { "svg": "ola", "x": 0.5, "y": 0.86, "ancho": 1080, "anim": "slideIn", "desde": "abajo", "en": "subió" },
+        { "numero": "11.000 años", "x": 0.5, "y": 0.36, "color": "#1d1d2b", "tam": 72, "en": "11.000" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Sin ratones que cazar en el suelo, aprendieron a comer aves que paran en la isla durante su viaje.",
+      "clave": "aves",
+      "camara": { "de": [0.5, 0.55, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "aves", "x": 0.5, "y": 0.38, "ancho": 800, "anim": "slideIn", "desde": "izquierda", "idle": "flotar", "en": "aves" },
+        { "svg": "serpiente", "x": 0.5, "y": 0.72, "ancho": 680, "anim": "pop", "idle": "balanceo", "en": 0 }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Hoy solo pueden ir la Marina de Brasil y científicos autorizados. Y la serpiente está en peligro crítico.",
+      "clave": "peligro crítico",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.5, 0.64, 1.1] },
+      "capas": [
+        { "svg": "isla_queimada", "x": 0.5, "y": 0.62, "ancho": 860, "anim": "ninguna", "en": 0 },
+        { "svg": "barco", "x": 0.25, "y": 0.8, "ancho": 340, "anim": "slideIn", "desde": "izquierda", "idle": "flotar", "en": "Marina" },
+        { "etiqueta": "en peligro crítico", "x": 0.5, "y": 0.36, "color": "#d93427", "en": "peligro" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más lugares a los que no conviene ir.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "isla_queimada": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1000 560\"><ellipse cx='500' cy='500' rx='490' ry='56' fill='#1a6e9a' opacity='0.55'/><path d='M60 500 Q120 420 220 400 Q300 300 420 260 Q520 220 600 270 Q700 300 780 380 Q900 420 950 500 Z' fill='#4f8a3a'/><path d='M600 270 Q700 300 780 380 Q900 420 950 500 H640 Q620 400 600 270 Z' fill='#3f7530'/><path d='M60 500 Q200 470 500 480 Q800 470 950 500 Q800 530 500 530 Q200 530 60 500 Z' fill='#8a7a68'/><g fill='#6f6050'><path d='M150 480 q30 -40 60 0 z'/><path d='M760 470 q40 -50 80 0 z'/><path d='M420 485 q20 -26 40 0 z'/></g><g fill='#5fa04a'><circle cx='320' cy='330' r='34'/><circle cx='380' cy='300' r='30'/><circle cx='470' cy='290' r='36'/><circle cx='560' cy='300' r='30'/><circle cx='650' cy='340' r='32'/><circle cx='260' cy='380' r='28'/><circle cx='740' cy='390' r='30'/></g><rect x='520' y='170' width='34' height='110' fill='#ffffff'/><rect x='520' y='200' width='34' height='22' fill='#d93427'/><rect x='520' y='244' width='34' height='22' fill='#d93427'/><rect x='512' y='150' width='50' height='26' rx='6' fill='#3a3a48'/><path d='M508 152 L537 120 L566 152 Z' fill='#d93427'/><path d='M562 160 L700 120 L700 196 Z' fill='#ffe36a' opacity='0.45'/></svg>",
+    "serpiente": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 800 420\"><ellipse cx='400' cy='395' rx='330' ry='20' fill='#000000' opacity='0.15'/><path d='M90 360 Q60 300 140 290 Q260 280 300 340 Q340 400 460 380 Q600 350 560 270 Q530 210 600 170 Q650 140 690 150' stroke='#c9901a' stroke-width='64' fill='none' stroke-linecap='round'/><path d='M90 360 Q60 300 140 290 Q260 280 300 340 Q340 400 460 380 Q600 350 560 270 Q530 210 600 170 Q650 140 690 150' stroke='#e8b43a' stroke-width='44' fill='none' stroke-linecap='round'/><g fill='#8a5a10' opacity='0.85'><path d='M150 280 l20 18 l-20 18 l-20 -18 z'/><path d='M250 300 l20 18 l-20 18 l-20 -18 z'/><path d='M330 365 l20 18 l-20 18 l-20 -18 z'/><path d='M430 375 l20 18 l-20 18 l-20 -18 z'/><path d='M530 330 l20 18 l-20 18 l-20 -18 z'/><path d='M555 240 l20 18 l-20 18 l-20 -18 z'/><path d='M610 160 l18 16 l-18 16 l-18 -16 z'/></g><path d='M650 110 Q720 100 760 140 Q740 190 670 190 Q630 180 650 110 Z' fill='#d9a12a'/><path d='M650 110 Q720 100 760 140 L700 150 Z' fill='#b9851a'/><circle cx='712' cy='136' r='10' fill='#1d1d2b'/><circle cx='715' cy='133' r='3' fill='#ffffff'/><path d='M758 150 L790 156 M790 156 L800 146 M790 156 L800 166' stroke='#e0332b' stroke-width='6' stroke-linecap='round' fill='none'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Ilha da Queimada Grande, a unos 33 km de la costa de São Paulo, de unas 43 hectáreas; el acceso está restringido y solo lo autorizan la Marina de Brasil y el ICMBio (con fines científicos)", "fuente": "Encyclopaedia Britannica, «Queimada Grande Island»; ICMBio (Instituto Chico Mendes de Conservação da Biodiversidade), ARIE Ilhas da Queimada Grande e Queimada Pequena" },
+    { "dato": "La cabeza de lanza dorada (Bothrops insularis) es endémica de la isla; población estimada de unos 2.000 a 4.000 individuos; especie en peligro crítico", "fuente": "Martins, M. et al. (2008), estimaciones de población de Bothrops insularis; Lista Roja de la UICN, «Bothrops insularis» (Critically Endangered)" },
+    { "dato": "La isla quedó separada del continente por la subida del nivel del mar hace unos 11.000 años; sin presas en el suelo, la especie se adaptó a cazar aves migratorias", "fuente": "Smithsonian Magazine, «The Deadliest Snake Island» / National Geographic, «Snake Island» (documental y artículo); Marques, O. A. V. et al., estudios sobre la dieta de B. insularis" }
+  ],
+  "nota": "La cifra antigua de «una serpiente por metro cuadrado» es exagerada; los estudios modernos dan unos 2.000 a 4.000 ejemplares, y el guion usa ese rango. 43 hectáreas = 430.000 m², unas 60 canchas de fútbol de 7.140 m² (105 × 68 m). El faro del dibujo existe (automatizado); el dibujo es genérico."
+}

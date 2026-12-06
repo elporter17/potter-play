@@ -1,0 +1,91 @@
+{
+  "id": "explica-mundo-bolivia-armada",
+  "motor": "explica",
+  "titulo": "Bolivia tiene marina sin mar",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "bolivia", "titicaca", "paises", "curiosidades"],
+  "descripcion": "Bolivia perdió su costa en la Guerra del Pacífico, pero mantiene una Armada que patrulla el lago Titicaca y los ríos amazónicos. Y cada 23 de marzo celebra el Día del Mar.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Bolivia no tiene salida al mar… pero sí tiene una Armada.",
+      "clave": "Armada",
+      "camara": { "de": [0.5, 0.62, 1.12], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "lago_andino", "x": 0.5, "y": 0.84, "ancho": 1080, "anim": "fade", "sombra": false, "en": 0 },
+        { "svg": "barco_patrulla", "x": 0.5, "y": 0.8, "ancho": 560, "anim": "slideIn", "desde": "izquierda", "idle": "flotar", "en": "Armada" },
+        { "etiqueta": "¿y el mar?", "x": 0.5, "y": 0.36, "color": "#d93427", "en": "mar" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Perdió su costa en la Guerra del Pacífico, entre 1879 y 1884.",
+      "voz": "Perdió su costa en la Guerra del Pacífico, entre mil ochocientos setenta y nueve y mil ochocientos ochenta y cuatro.",
+      "clave": "costa",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.1] },
+      "capas": [
+        { "svg": "playa", "x": 0.5, "y": 0.66, "ancho": 900, "anim": "fade", "en": 0 },
+        { "svg": "tache", "x": 0.5, "y": 0.66, "ancho": 300, "anim": "pop", "en": "Perdió" },
+        { "numero": "1879 – 1884", "x": 0.5, "y": 0.38, "color": "#d93427", "tam": 80, "en": "1879" },
+        { "etiqueta": "Guerra del Pacífico", "x": 0.5, "y": 0.88, "color": "#1d1d2b", "en": "Guerra" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Hoy su Armada patrulla el lago Titicaca, a unos 3.800 metros de altura, y los ríos de la Amazonía.",
+      "voz": "Hoy su Armada patrulla el lago Titicaca, a unos tres mil ochocientos metros de altura, y los ríos de la Amazonía.",
+      "clave": "Titicaca",
+      "camara": { "de": [0.5, 0.66, 1], "a": [0.5, 0.66, 1.12] },
+      "capas": [
+        { "svg": "lago_andino", "x": 0.5, "y": 0.84, "ancho": 1080, "anim": "ninguna", "sombra": false },
+        { "svg": "barco_patrulla", "x": 0.35, "y": 0.81, "ancho": 380, "anim": "slideIn", "desde": "derecha", "idle": "flotar", "en": "patrulla" },
+        { "numero": "≈ 3.800 m", "x": 0.5, "y": 0.36, "color": "#2f7fd2", "tam": 90, "en": "3.800" },
+        { "etiqueta": "lago Titicaca", "x": 0.7, "y": 0.92, "color": "#1b7f86", "en": "Titicaca" }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "El Titicaca, que comparte con Perú, es considerado el lago navegable más alto del mundo.",
+      "clave": "más alto",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "lago_andino", "x": 0.5, "y": 0.84, "ancho": 1080, "anim": "fade", "sombra": false, "en": 0 },
+        { "svg": "barco_patrulla", "x": 0.5, "y": 0.81, "ancho": 380, "anim": "pop", "idle": "flotar", "en": "navegable" },
+        { "etiqueta": "Bolivia", "x": 0.22, "y": 0.5, "color": "#2fa35a", "en": "Titicaca" },
+        { "etiqueta": "Perú", "x": 0.78, "y": 0.5, "color": "#d93427", "en": "Perú" },
+        { "numero": "el más alto", "x": 0.5, "y": 0.36, "color": "#e09a17", "tam": 70, "en": "alto" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y cada 23 de marzo, Bolivia celebra el Día del Mar, para no olvidar su reclamo.",
+      "voz": "Y cada veintitrés de marzo, Bolivia celebra el Día del Mar, para no olvidar su reclamo.",
+      "clave": "Día del Mar",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "calendario", "x": 0.32, "y": 0.62, "ancho": 380, "anim": "pop", "en": 0 },
+        { "svg": "ancla", "x": 0.72, "y": 0.62, "ancho": 300, "anim": "caer", "idle": "balanceo", "en": "Mar" },
+        { "numero": "23 de marzo", "x": 0.5, "y": 0.36, "color": "#2f7fd2", "tam": 80, "en": "23" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para navegar por otro país muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "lago_andino": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1080 640\"><path d='M0 260 L180 60 L320 200 L470 30 L640 230 L780 90 L940 220 L1080 110 V300 H0 Z' fill='#8a7a6a'/><path d='M470 30 L640 230 L560 230 Z M180 60 L320 200 L240 200 Z M780 90 L940 220 L860 220 Z' fill='#76685a'/><g fill='#ffffff'><path d='M470 30 L510 78 L430 78 Z'/><path d='M180 60 L214 98 L146 98 Z'/><path d='M780 90 L812 126 L748 126 Z'/></g><path d='M0 280 Q540 240 1080 280 V320 H0 Z' fill='#a9c46a'/><rect x='0' y='300' width='1080' height='340' fill='#2a7bbf'/><path d='M0 300 Q135 288 270 300 T540 300 T810 300 T1080 300' stroke='#9fd6f5' stroke-width='10' fill='none'/><g stroke='#9fd6f5' stroke-width='7' fill='none' opacity='0.5'><path d='M120 420 q40 -14 80 0 t80 0'/><path d='M700 470 q40 -14 80 0 t80 0'/><path d='M380 560 q40 -14 80 0 t80 0'/></g><g fill='#c9a24a'><path d='M880 300 q30 -60 60 0 z'/><path d='M920 300 q20 -50 40 0 z'/></g></svg>",
+    "barco_patrulla": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 600 280\"><path d='M20 170 H580 L530 250 H70 Z' fill='#5d6873'/><path d='M20 170 H580 L570 186 H30 Z' fill='#ffffff'/><rect x='170' y='100' width='240' height='70' rx='8' fill='#d9dee3'/><rect x='330' y='100' width='80' height='70' rx='8' fill='#c2c9d0'/><g fill='#3a6fb0'><rect x='190' y='116' width='40' height='26' rx='4'/><rect x='246' y='116' width='40' height='26' rx='4'/><rect x='302' y='116' width='40' height='26' rx='4'/></g><rect x='240' y='54' width='100' height='46' rx='6' fill='#e8ecef'/><rect x='284' y='10' width='10' height='44' fill='#5d6873'/><path d='M294 12 H340 L328 24 L340 36 H294 Z' fill='#2fa35a'/><path d='M294 12 H340 L336 16 H294 Z' fill='#d93427'/><path d='M294 24 H332 L328 28 H294 Z' fill='#ffcf4d'/><g fill='#ffffff'><circle cx='110' cy='210' r='9'/><circle cx='150' cy='210' r='9'/></g><text x='420' y='222' font-family='sans-serif' font-weight='bold' font-size='34' fill='#ffffff'>A-1</text></svg>",
+    "ancla": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 360\"><circle cx='150' cy='46' r='30' fill='none' stroke='#f2c94c' stroke-width='18'/><rect x='138' y='72' width='24' height='240' rx='12' fill='#f2c94c'/><rect x='70' y='110' width='160' height='24' rx='12' fill='#f2c94c'/><path d='M30 220 Q40 330 150 330 Q260 330 270 220' fill='none' stroke='#f2c94c' stroke-width='24' stroke-linecap='round'/><path d='M10 240 L30 200 L56 236 Z M290 240 L270 200 L244 236 Z' fill='#f2c94c'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Bolivia perdió su litoral en la Guerra del Pacífico (1879-1884); el Tratado de Paz y Amistad de 1904 con Chile fijó la pérdida", "fuente": "Encyclopaedia Britannica, «War of the Pacific»; Corte Internacional de Justicia, caso Bolivia c. Chile (fallo de 2018)" },
+    { "dato": "Bolivia mantiene una Armada (Armada Boliviana) que opera en el lago Titicaca y en ríos de las cuencas amazónica y del Plata", "fuente": "Armada Boliviana (armada.mil.bo); BBC Mundo, «Por qué Bolivia tiene Armada si no tiene mar»" },
+    { "dato": "El lago Titicaca está a unos 3.810 m sobre el nivel del mar, lo comparten Bolivia y Perú, y se le considera el lago navegable (por barcos grandes) más alto del mundo", "fuente": "Encyclopaedia Britannica, «Lake Titicaca»" },
+    { "dato": "El 23 de marzo se conmemora en Bolivia el Día del Mar (en recuerdo de Eduardo Abaroa, caído en 1879)", "fuente": "Gobierno de Bolivia / Ministerio de Relaciones Exteriores; Encyclopaedia Britannica, «Eduardo Abaroa»" }
+  ],
+  "nota": "La altitud del Titicaca varía con el nivel del agua (≈ 3.810 a 3.812 m); por eso «unos 3.800 metros». El título de «lago navegable más alto» se refiere a navegación comercial con barcos grandes; hay lagos más altos con botes pequeños. El barco patrulla es un dibujo genérico."
+}

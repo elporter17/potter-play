@@ -1,0 +1,329 @@
+{
+  "id": "explica-betelgeuse",
+  "motor": "explica",
+  "titulo": "Si Betelgeuse fuera nuestro Sol",
+  "categoria": "numeros",
+  "etiquetas": [
+    "numeros",
+    "espacio",
+    "estrellas",
+    "betelgeuse",
+    "escalas"
+  ],
+  "descripcion": "Betelgeuse, la estrella roja de Orión, es unas 760 veces más ancha que el Sol. Puesta en su lugar, se tragaría a la Tierra y a Marte.",
+  "musica": "synthwave",
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "En la constelación de Orión brilla una estrella rojiza: Betelgeuse. Y es descomunal.",
+      "voz": "En la constelación de Orión brilla una estrella rojiza: Betelyús. Y es descomunal.",
+      "clave": "Betelgeuse",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.4,
+          0.52,
+          1.2
+        ]
+      },
+      "capas": [
+        {
+          "svg": "orion",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 700,
+          "anim": "fade",
+          "en": "Orión"
+        },
+        {
+          "marca": true,
+          "x": 0.352,
+          "y": 0.495,
+          "radio": 70,
+          "en": "rojiza"
+        },
+        {
+          "etiqueta": "Betelgeuse",
+          "x": 0.352,
+          "y": 0.4,
+          "color": "#d93427",
+          "en": "Betelgeuse"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Su tamaño es unas 760 veces el del Sol. Al lado, nuestro Sol sería un puntito.",
+      "voz": "Su tamaño es unas setecientas sesenta veces el del Sol. Al lado, nuestro Sol sería un puntito.",
+      "clave": "760 veces",
+      "nota": "de ancho",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1.08
+        ]
+      },
+      "capas": [
+        {
+          "svg": "gigante_roja",
+          "x": 0.5,
+          "y": 0.66,
+          "ancho": 1000,
+          "anim": "crecer",
+          "idle": "latido",
+          "en": 0
+        },
+        {
+          "numero": "≈ 760 ×",
+          "x": 0.5,
+          "y": 0.34,
+          "color": "#d93427",
+          "tam": 90,
+          "en": "760"
+        },
+        {
+          "svg": "sol",
+          "x": 0.86,
+          "y": 0.42,
+          "ancho": 40,
+          "anim": "pop",
+          "en": "puntito"
+        },
+        {
+          "etiqueta": "Sol",
+          "x": 0.86,
+          "y": 0.48,
+          "color": "#e09a17",
+          "en": "Sol"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Si la pusiéramos donde está el Sol, se tragaría a Mercurio, Venus, la Tierra y Marte.",
+      "clave": "se tragaría",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.3
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "orbitas_betel",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 1000,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "etiqueta": "Tierra",
+          "x": 0.75,
+          "y": 0.4,
+          "color": "#2f7fd2",
+          "a": [
+            0.6,
+            0.54
+          ],
+          "en": "Tierra"
+        },
+        {
+          "etiqueta": "Marte",
+          "x": 0.25,
+          "y": 0.4,
+          "color": "#d93427",
+          "a": [
+            0.36,
+            0.53
+          ],
+          "en": "Marte"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Si el Sol fuera una pelotita de 1 centímetro, Betelgeuse sería una bola de casi 8 metros: como cinco personas, una sobre otra.",
+      "voz": "Si el Sol fuera una pelotita de un centímetro, Betelgeuse sería una bola de casi ocho metros: como cinco personas, una sobre otra.",
+      "clave": "8 metros",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.06
+        ]
+      },
+      "capas": [
+        {
+          "svg": "gigante_roja",
+          "x": 0.42,
+          "y": 0.58,
+          "ancho": 820,
+          "anim": "crecer",
+          "en": "Betelgeuse"
+        },
+        {
+          "svg": "persona",
+          "x": 0.86,
+          "y": 0.729,
+          "ancho": 79,
+          "anim": "pop",
+          "en": "personas"
+        },
+        {
+          "svg": "sol",
+          "x": 0.86,
+          "y": 0.47,
+          "ancho": 30,
+          "anim": "pop",
+          "en": "Sol"
+        },
+        {
+          "numero": "1 cm",
+          "x": 0.86,
+          "y": 0.42,
+          "color": "#e09a17",
+          "tam": 44,
+          "en": "centímetro"
+        },
+        {
+          "numero": "≈ 8 m",
+          "x": 0.42,
+          "y": 0.58,
+          "color": "#1d1d2b",
+          "tam": 90,
+          "en": "8"
+        },
+        {
+          "etiqueta": "1,7 m",
+          "x": 0.86,
+          "y": 0.8,
+          "color": "#1d1d2b",
+          "en": "otra"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Dentro de ella cabrían más de 400 millones de soles.",
+      "voz": "Dentro de ella cabrían más de cuatrocientos millones de soles.",
+      "clave": "400 millones",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "gigante_roja",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 900,
+          "anim": "ninguna",
+          "idle": "latido",
+          "en": 0
+        },
+        {
+          "numero": "+400.000.000",
+          "x": 0.5,
+          "y": 0.34,
+          "color": "#ffcf4d",
+          "tam": 76,
+          "en": "400"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Está a unos 550 años luz, por eso la vemos como un punto. Y algún día explotará como supernova.",
+      "voz": "Está a unos quinientos cincuenta años luz, por eso la vemos como un punto. Y algún día explotará como supernova.",
+      "clave": "supernova",
+      "nota": "dentro de unos 100.000 años",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1.15
+        ]
+      },
+      "capas": [
+        {
+          "numero": "≈ 550 años luz",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#6b4fe0",
+          "tam": 70,
+          "en": "550"
+        },
+        {
+          "svg": "chispa",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 520,
+          "anim": "crecer",
+          "idle": "latido",
+          "en": "explotará"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más escalas del universo.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "orion": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 700 900\"><g stroke='#8fa8ff' stroke-width='4' opacity='0.6' fill='none'><path d='M190 210 L330 120 L500 230 L420 430 L370 450 L320 470 L240 450 L190 210'/><path d='M240 450 L200 760'/><path d='M420 430 L520 740'/><path d='M500 230 L600 130'/></g><circle cx='190' cy='210' r='36' fill='#ff6a3d'/><circle cx='190' cy='210' r='54' fill='#ff6a3d' opacity='0.3'/><g fill='#cfe0ff'><circle cx='330' cy='120' r='12'/><circle cx='500' cy='230' r='18'/><circle cx='420' cy='430' r='14'/><circle cx='370' cy='450' r='14'/><circle cx='320' cy='470' r='14'/><circle cx='200' cy='760' r='16'/><circle cx='600' cy='130' r='10'/></g><circle cx='520' cy='740' r='26' fill='#9cc8ff'/><circle cx='520' cy='740' r='42' fill='#9cc8ff' opacity='0.3'/></svg>",
+    "gigante_roja": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1000 1000\"><circle cx='500' cy='500' r='490' fill='#ff7a3d' opacity='0.25'/><circle cx='500' cy='500' r='450' fill='#e8502c'/><circle cx='470' cy='470' r='390' fill='#f2683a'/><circle cx='430' cy='420' r='280' fill='#ff8a4d'/><g fill='#c63a22' opacity='0.6'><ellipse cx='640' cy='640' rx='90' ry='60'/><ellipse cx='300' cy='700' rx='70' ry='44'/><ellipse cx='700' cy='330' rx='60' ry='40'/></g><g fill='#ffb27a' opacity='0.6'><ellipse cx='360' cy='330' rx='80' ry='50'/><ellipse cx='520' cy='560' rx='60' ry='36'/></g></svg>",
+    "orbitas_betel": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 800 800\"><circle cx='400' cy='400' r='380' fill='#e8502c' opacity='0.85'/><circle cx='400' cy='400' r='380' fill='none' stroke='#ff9a6a' stroke-width='8'/><g fill='none' stroke='#ffffff' stroke-width='3' stroke-dasharray='10 8' opacity='0.85'><circle cx='400' cy='400' r='42'/><circle cx='400' cy='400' r='78'/><circle cx='400' cy='400' r='109'/><circle cx='400' cy='400' r='165'/></g><circle cx='400' cy='400' r='6' fill='#ffe36a'/><circle cx='442' cy='400' r='6' fill='#c9b9a6'/><circle cx='345' cy='345' r='8' fill='#ffd08a'/><circle cx='477' cy='323' r='9' fill='#3f8ee8'/><circle cx='283' cy='283' r='8' fill='#c8552f' stroke='#ffffff' stroke-width='2'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Radio de Betelgeuse ≈ 764 radios solares (rango publicado ≈ 750–890); distancia ≈ 548 años luz; se espera que explote como supernova dentro de unos 100.000 años",
+      "fuente": "Joyce, M. et al. (2020), «Standing on the Shoulders of Giants», The Astrophysical Journal 902:63; NASA, «Betelgeuse» (science.nasa.gov)"
+    },
+    {
+      "dato": "Puesta en el lugar del Sol, su superficie llegaría a unas 3,5 unidades astronómicas: más allá de la órbita de Marte (1,52 UA) y del cinturón de asteroides, pero antes de Júpiter (5,2 UA)",
+      "fuente": "Cálculo: 764 × 696.000 km ≈ 532 millones de km ≈ 3,5 UA; órbitas de NASA, «Planetary Fact Sheet»"
+    },
+    {
+      "dato": "Escala: si el Sol midiera 1 cm, Betelgeuse mediría unos 7,6 m; por volumen cabrían unos 760³ ≈ 440 millones de soles",
+      "fuente": "Cálculo a partir del radio de Joyce et al. (2020)"
+    }
+  ],
+  "nota": "«760 veces» se refiere al diámetro (ancho), no al volumen. El tamaño de Betelgeuse es difícil de medir porque no tiene un borde nítido y varía; por eso «unas 760». No es la estrella más grande conocida (UY Scuti o Stephenson 2-18 serían mayores, con más incertidumbre); el guion no dice que lo sea. El dibujo «orbitas_betel» está a escala: 1 UA = 109 px y el disco rojo llega a 3,5 UA. La voz lee «Betelyús», como se suele decir en español."
+}

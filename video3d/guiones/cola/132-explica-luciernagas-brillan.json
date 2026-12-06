@@ -1,0 +1,343 @@
+{
+  "id": "explica-luciernagas-brillan",
+  "motor": "explica",
+  "titulo": "¿Por qué brillan las luciérnagas?",
+  "categoria": "porque",
+  "etiquetas": [
+    "porque",
+    "animales",
+    "insectos",
+    "luciernagas",
+    "ciencia"
+  ],
+  "descripcion": "Luciferina, oxígeno y una enzima: luz fría para ligar con código de destellos. Y hay hembras tramposas.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#3b4a8a",
+    "b": "#141a3a"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "En noches de verano, cientos de lucecitas se prenden y se apagan en el pasto. Son luciérnagas.",
+      "clave": "luciérnagas",
+      "capas": [
+        {
+          "svg": "luciernaga",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 560,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "luciérnagas"
+        },
+        {
+          "svg": "luciernaga",
+          "x": 0.2,
+          "y": 0.4,
+          "ancho": 180,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "lucecitas"
+        },
+        {
+          "svg": "luciernaga",
+          "x": 0.82,
+          "y": 0.36,
+          "ancho": 160,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "prenden"
+        },
+        {
+          "svg": "luciernaga",
+          "x": 0.8,
+          "y": 0.82,
+          "ancho": 200,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "apagan"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En la cola tienen luciferina: al mezclarse con oxígeno y una enzima, produce luz.",
+      "clave": "luciferina",
+      "camara": {
+        "de": [
+          0.5,
+          0.58,
+          1
+        ],
+        "a": [
+          0.62,
+          0.6,
+          1.15
+        ]
+      },
+      "capas": [
+        {
+          "svg": "luciernaga",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 760,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "luciferina",
+          "x": 0.82,
+          "y": 0.38,
+          "a": [
+            0.66,
+            0.55
+          ],
+          "color": "#c86400",
+          "en": "luciferina"
+        },
+        {
+          "etiqueta": "+ oxígeno",
+          "x": 0.22,
+          "y": 0.82,
+          "color": "#1d1d2b",
+          "en": "oxígeno"
+        },
+        {
+          "etiqueta": "+ enzima",
+          "x": 0.72,
+          "y": 0.84,
+          "color": "#1d1d2b",
+          "en": "enzima"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Es luz fría: casi no se calienta, a diferencia de un foco viejo, que se pone hirviendo.",
+      "clave": "luz fría",
+      "capas": [
+        {
+          "svg": "luciernaga",
+          "x": 0.3,
+          "y": 0.56,
+          "ancho": 520,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "termometro",
+          "x": 0.3,
+          "y": 0.82,
+          "ancho": 140,
+          "anim": "pop",
+          "colores": {
+            "#e84a3c": "#2f7fd2"
+          },
+          "en": "fría"
+        },
+        {
+          "svg": "fuego",
+          "x": 0.76,
+          "y": 0.58,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "hirviendo"
+        },
+        {
+          "etiqueta": "foco viejo",
+          "x": 0.76,
+          "y": 0.82,
+          "color": "#d93427",
+          "en": "foco"
+        },
+        {
+          "numero": "fría",
+          "x": 0.3,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "en": "fría"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y la usan para ligar: cada especie tiene su propio código de destellos, como un mensaje en morse.",
+      "clave": "código",
+      "capas": [
+        {
+          "svg": "luciernaga",
+          "x": 0.3,
+          "y": 0.6,
+          "ancho": 360,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": 0
+        },
+        {
+          "svg": "luciernaga",
+          "x": 0.74,
+          "y": 0.7,
+          "ancho": 320,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "especie"
+        },
+        {
+          "numero": "· – ·",
+          "x": 0.3,
+          "y": 0.38,
+          "color": "#c86400",
+          "tam": 64,
+          "en": "destellos"
+        },
+        {
+          "numero": "· · –",
+          "x": 0.74,
+          "y": 0.48,
+          "color": "#c86400",
+          "tam": 64,
+          "en": "morse"
+        },
+        {
+          "svg": "corazon",
+          "x": 0.52,
+          "y": 0.84,
+          "ancho": 120,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "ligar"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Hay hembras tramposas que imitan el código de otra especie… y cuando llega el macho, se lo comen.",
+      "clave": "tramposas",
+      "capas": [
+        {
+          "svg": "luciernaga",
+          "x": 0.36,
+          "y": 0.64,
+          "ancho": 480,
+          "anim": "pop",
+          "colores": {
+            "#e2573b": "#8a2be2"
+          },
+          "en": 0
+        },
+        {
+          "svg": "luciernaga",
+          "x": 0.8,
+          "y": 0.42,
+          "ancho": 220,
+          "anim": "slideIn",
+          "desde": "derecha",
+          "en": "macho"
+        },
+        {
+          "numero": "¡trampa!",
+          "x": 0.36,
+          "y": 0.38,
+          "color": "#d93427",
+          "en": "tramposas"
+        },
+        {
+          "etiqueta": "se lo comen",
+          "x": 0.6,
+          "y": 0.88,
+          "color": "#d93427",
+          "en": "comen"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Hay unas dos mil especies, y en algunos bosques miles se encienden al mismo tiempo.",
+      "clave": "mismo tiempo",
+      "capas": [
+        {
+          "svg": "luciernaga",
+          "x": 0.2,
+          "y": 0.5,
+          "ancho": 200,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": 0
+        },
+        {
+          "svg": "luciernaga",
+          "x": 0.5,
+          "y": 0.46,
+          "ancho": 220,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "miles"
+        },
+        {
+          "svg": "luciernaga",
+          "x": 0.8,
+          "y": 0.52,
+          "ancho": 200,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "miles"
+        },
+        {
+          "svg": "luciernaga",
+          "x": 0.35,
+          "y": 0.7,
+          "ancho": 200,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "encienden"
+        },
+        {
+          "svg": "luciernaga",
+          "x": 0.68,
+          "y": 0.72,
+          "ancho": 200,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "encienden"
+        },
+        {
+          "numero": "≈ 2.000 especies",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#c86400",
+          "en": "especies"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Si ves una, no la encierres: la luz artificial y los pesticidas ya las tienen en problemas. Síguenos.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "luciernaga": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 420\">\n<defs><radialGradient id=\"lg\" cx=\"50%\" cy=\"50%\" r=\"50%\"><stop offset=\"0\" stop-color=\"#fff7a8\"/><stop offset=\"0.45\" stop-color=\"#ffe14d\" stop-opacity=\"0.65\"/><stop offset=\"1\" stop-color=\"#ffe14d\" stop-opacity=\"0\"/></radialGradient></defs>\n<circle cx=\"375\" cy=\"255\" r=\"150\" fill=\"url(#lg)\"/>\n<g stroke=\"#2b2420\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M170 270 L150 330\"/><path d=\"M220 280 L215 345\"/><path d=\"M270 280 L290 340\"/></g>\n<path d=\"M80 205 Q40 140 60 90\" stroke=\"#2b2420\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M95 200 Q90 130 125 85\" stroke=\"#2b2420\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<ellipse cx=\"255\" cy=\"235\" rx=\"150\" ry=\"58\" fill=\"#3b2f2a\"/>\n<ellipse cx=\"365\" cy=\"250\" rx=\"72\" ry=\"48\" fill=\"#fff16a\"/>\n<ellipse cx=\"250\" cy=\"130\" rx=\"115\" ry=\"42\" fill=\"#d9eef7\" opacity=\"0.65\" transform=\"rotate(-22 250 130)\"/>\n<ellipse cx=\"230\" cy=\"195\" rx=\"125\" ry=\"40\" fill=\"#5b4a40\" transform=\"rotate(-8 230 195)\"/>\n<path d=\"M120 200 C180 180 270 175 345 190\" stroke=\"#3b2f2a\" stroke-width=\"4\" fill=\"none\"/>\n<ellipse cx=\"118\" cy=\"218\" rx=\"50\" ry=\"45\" fill=\"#e2573b\"/><circle cx=\"118\" cy=\"214\" r=\"14\" fill=\"#2b2420\"/>\n<circle cx=\"78\" cy=\"232\" r=\"30\" fill=\"#2b2420\"/><circle cx=\"70\" cy=\"226\" r=\"7\" fill=\"#fff\"/>\n</svg>",
+    "corazon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 270\">\n<path d=\"M150 255 C60 190 10 140 10 85 C10 40 45 10 85 10 C115 10 138 28 150 52 C162 28 185 10 215 10 C255 10 290 40 290 85 C290 140 240 190 150 255Z\" fill=\"#e8394d\"/>\n<path d=\"M150 255 C200 220 290 150 290 85 C290 50 270 25 245 15 C270 60 250 150 150 255Z\" fill=\"#c92a3e\"/>\n<path d=\"M55 75 C62 48 88 36 112 44\" stroke=\"#ff8a95\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "La luz de las luciérnagas es bioluminiscencia: la luciferina reacciona con oxígeno (y ATP) gracias a la enzima luciferasa; casi no produce calor («luz fría»)",
+      "fuente": "Smithsonian Ocean / Smithsonian Magazine, «How do fireflies glow?»; Encyclopaedia Britannica, «Firefly»"
+    },
+    {
+      "dato": "Cada especie tiene su propio patrón de destellos para el cortejo; hembras del género Photuris imitan las señales de otras especies para atraer y comerse a los machos",
+      "fuente": "Lloyd, «Aggressive mimicry in Photuris: firefly femmes fatales», Science 149 (1965); Encyclopaedia Britannica, «Firefly»"
+    },
+    {
+      "dato": "Hay unas 2.000 especies o más; algunas (como Photinus carolinus en EE. UU. o Pteroptyx en el sudeste asiático) sincronizan sus destellos",
+      "fuente": "National Park Service, «Synchronous fireflies» (Great Smoky Mountains); Encyclopaedia Britannica, «Firefly»"
+    },
+    {
+      "dato": "La pérdida de hábitat, la contaminación lumínica y los pesticidas son las mayores amenazas para las luciérnagas",
+      "fuente": "Lewis et al., «A global perspective on firefly extinction threats», BioScience 70 (2020)"
+    }
+  ],
+  "nota": "Los códigos «· – ·» son ilustrativos, no el patrón real de una especie. La luciérnaga morada de la escena 5 es la misma recoloreada para distinguir a la tramposa."
+}

@@ -1,0 +1,90 @@
+{
+  "id": "explica-mundo-canada-maple",
+  "motor": "explica",
+  "titulo": "La reserva secreta de maple",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "canada", "maple", "paises", "curiosidades"],
+  "descripcion": "Quebec, en Canadá, guarda una reserva estratégica de jarabe de arce (miel de maple). Y entre 2011 y 2012 le robaron 18,7 millones de dólares canadienses en jarabe.",
+  "musica": "pop",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Canadá tiene una reserva estratégica… de miel de maple.",
+      "clave": "reserva estratégica",
+      "camara": { "de": [0.5, 0.62, 1.12], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "hoja_maple", "x": 0.5, "y": 0.5, "ancho": 520, "anim": "caer", "idle": "balanceo", "en": "Canadá" },
+        { "svg": "barril_maple", "x": 0.5, "y": 0.76, "ancho": 300, "anim": "pop", "en": "reserva" },
+        { "etiqueta": "jarabe de arce", "x": 0.5, "y": 0.92, "color": "#a8692f", "en": "maple" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "La provincia de Quebec produce cerca del 70 % del jarabe de arce del mundo.",
+      "voz": "La provincia de Quebec produce cerca del setenta por ciento del jarabe de arce del mundo.",
+      "clave": "70 %",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.1] },
+      "capas": [
+        { "svg": "tierra", "x": 0.68, "y": 0.62, "ancho": 440, "anim": "fade", "idle": "flotar", "en": 0 },
+        { "svg": "botella_maple", "x": 0.3, "y": 0.64, "ancho": 280, "anim": "slideIn", "desde": "izquierda", "en": "Quebec" },
+        { "numero": "≈ 70 %", "x": 0.5, "y": 0.36, "color": "#e09a17", "tam": 100, "en": "70" },
+        { "etiqueta": "Quebec, Canadá", "x": 0.3, "y": 0.9, "color": "#d93427", "en": "Quebec" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Sus productores guardan miles de barriles en bodegas, por si un año la cosecha sale mala.",
+      "clave": "miles de barriles",
+      "nota": "como un ahorro",
+      "camara": { "de": [0.4, 0.62, 1.12], "a": [0.6, 0.62, 1.12] },
+      "capas": [
+        { "svg": "bodega_barriles", "x": 0.5, "y": 0.64, "ancho": 1000, "anim": "fade", "en": 0 },
+        { "etiqueta": "por si hay mala cosecha", "x": 0.5, "y": 0.36, "color": "#2f7fd2", "en": "cosecha" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Pero entre 2011 y 2012, unos ladrones vaciaron 9.571 barriles… y los rellenaron con agua.",
+      "voz": "Pero entre dos mil once y dos mil doce, unos ladrones vaciaron nueve mil quinientos setenta y un barriles… y los rellenaron con agua.",
+      "clave": "ladrones",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.64, 1.12] },
+      "capas": [
+        { "svg": "barril_maple", "x": 0.5, "y": 0.66, "ancho": 380, "anim": "pop", "idle": "sacudir", "en": "vaciaron" },
+        { "numero": "9.571", "x": 0.5, "y": 0.36, "color": "#e8483b", "tam": 100, "en": "9.571" },
+        { "svg": "gota", "x": 0.78, "y": 0.5, "ancho": 130, "anim": "caer", "en": "agua" },
+        { "etiqueta": "¡era agua!", "x": 0.78, "y": 0.62, "color": "#2f7fd2", "en": "agua" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Valía 18,7 millones de dólares canadienses. Lo llamaron el Gran Robo del Jarabe de Arce.",
+      "voz": "Valía dieciocho coma siete millones de dólares canadienses. Lo llamaron el Gran Robo del Jarabe de Arce.",
+      "clave": "Gran Robo",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "barril_maple", "x": 0.35, "y": 0.66, "ancho": 300, "anim": "pop", "en": 0 },
+        { "svg": "lupa", "x": 0.66, "y": 0.6, "ancho": 300, "anim": "slideIn", "desde": "derecha", "idle": "balanceo", "en": "Robo" },
+        { "numero": "18,7 millones", "x": 0.5, "y": 0.36, "color": "#2fa35a", "tam": 80, "en": "18,7" },
+        { "etiqueta": "dólares canadienses", "x": 0.5, "y": 0.44, "color": "#1d1d2b", "en": "canadienses" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para otro dato dulce del mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "hoja_maple": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 420\"><path d='M200 20 L230 80 L260 70 L250 150 L310 100 L320 130 L370 120 L350 180 L380 195 L290 260 L305 300 L215 285 L215 400 H185 L185 285 L95 300 L110 260 L20 195 L50 180 L30 120 L80 130 L90 100 L150 150 L140 70 L170 80 Z' fill='#e0332b' stroke-linejoin='round'/><path d='M200 20 L230 80 L260 70 L250 150 L310 100 L320 130 L370 120 L350 180 L380 195 L290 260 L305 300 L215 285 L215 400 H200 Z' fill='#c22a23'/><path d='M200 380 V120 M200 230 L120 180 M200 230 L280 180' stroke='#ffffff' stroke-width='6' opacity='0.35' fill='none' stroke-linecap='round'/></svg>",
+    "barril_maple": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 380\"><ellipse cx='150' cy='364' rx='120' ry='14' fill='#000000' opacity='0.18'/><path d='M50 20 H250 Q290 190 250 360 H50 Q10 190 50 20 Z' fill='#b0773a'/><path d='M150 20 H250 Q290 190 250 360 H150 Z' fill='#97612c'/><g stroke='#4a3426' stroke-width='16' fill='none'><path d='M42 70 Q150 82 258 70'/><path d='M38 310 Q150 322 262 310'/></g><g stroke='#7a4f24' stroke-width='5'><path d='M95 20 Q80 190 95 360'/><path d='M205 20 Q220 190 205 360'/></g><circle cx='150' cy='190' r='62' fill='#f5ead0'/><path d='M150 142 L160 162 L172 158 L168 184 L188 168 L192 178 L176 194 L184 204 L158 202 L158 230 H142 L142 202 L116 204 L124 194 L108 178 L112 168 L132 184 L128 158 L140 162 Z' fill='#e0332b'/></svg>",
+    "botella_maple": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 240 420\"><rect x='92' y='10' width='56' height='40' rx='8' fill='#e0332b'/><path d='M96 50 H144 V110 Q210 140 210 220 V380 Q210 410 180 410 H60 Q30 410 30 380 V220 Q30 140 96 110 Z' fill='#d98a1f'/><path d='M120 50 H144 V110 Q210 140 210 220 V380 Q210 410 180 410 H120 Z' fill='#bf7416'/><rect x='30' y='230' width='180' height='110' fill='#f5ead0'/><path d='M120 248 L128 264 L138 260 L134 282 L150 270 L154 278 L140 290 L146 298 L126 296 L124 322 H116 L114 296 L94 298 L100 290 L86 278 L90 270 L106 282 L102 260 L112 264 Z' fill='#e0332b'/><path d='M56 150 Q48 200 50 380' stroke='#ffffff' stroke-width='12' opacity='0.35' fill='none' stroke-linecap='round'/></svg>",
+    "bodega_barriles": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1000 620\"><rect x='0' y='590' width='1000' height='30' rx='8' fill='#3a4656'/><path d='M20 590 V150 L500 30 L980 150 V590 Z' fill='#5b6b7e'/><path d='M500 30 L980 150 V590 H500 Z' fill='#4e5d6f'/><rect x='60' y='190' width='880' height='400' fill='#2b3442'/><g id='fila'><g transform='translate(90 230)'><path d='M14 0 H126 Q148 80 126 160 H14 Q-8 80 14 0 Z' fill='#b0773a'/><path d='M4 34 Q70 42 136 34 M4 126 Q70 134 136 126' stroke='#4a3426' stroke-width='10' fill='none'/></g><g transform='translate(260 230)'><path d='M14 0 H126 Q148 80 126 160 H14 Q-8 80 14 0 Z' fill='#a86e33'/><path d='M4 34 Q70 42 136 34 M4 126 Q70 134 136 126' stroke='#4a3426' stroke-width='10' fill='none'/></g><g transform='translate(430 230)'><path d='M14 0 H126 Q148 80 126 160 H14 Q-8 80 14 0 Z' fill='#b0773a'/><path d='M4 34 Q70 42 136 34 M4 126 Q70 134 136 126' stroke='#4a3426' stroke-width='10' fill='none'/></g><g transform='translate(600 230)'><path d='M14 0 H126 Q148 80 126 160 H14 Q-8 80 14 0 Z' fill='#a86e33'/><path d='M4 34 Q70 42 136 34 M4 126 Q70 134 136 126' stroke='#4a3426' stroke-width='10' fill='none'/></g><g transform='translate(770 230)'><path d='M14 0 H126 Q148 80 126 160 H14 Q-8 80 14 0 Z' fill='#b0773a'/><path d='M4 34 Q70 42 136 34 M4 126 Q70 134 136 126' stroke='#4a3426' stroke-width='10' fill='none'/></g></g><g transform='translate(0 190)'><g transform='translate(90 230)'><path d='M14 0 H126 Q148 80 126 160 H14 Q-8 80 14 0 Z' fill='#a86e33'/><path d='M4 34 Q70 42 136 34 M4 126 Q70 134 136 126' stroke='#4a3426' stroke-width='10' fill='none'/></g><g transform='translate(260 230)'><path d='M14 0 H126 Q148 80 126 160 H14 Q-8 80 14 0 Z' fill='#b0773a'/><path d='M4 34 Q70 42 136 34 M4 126 Q70 134 136 126' stroke='#4a3426' stroke-width='10' fill='none'/></g><g transform='translate(430 230)'><path d='M14 0 H126 Q148 80 126 160 H14 Q-8 80 14 0 Z' fill='#a86e33'/><path d='M4 34 Q70 42 136 34 M4 126 Q70 134 136 126' stroke='#4a3426' stroke-width='10' fill='none'/></g><g transform='translate(600 230)'><path d='M14 0 H126 Q148 80 126 160 H14 Q-8 80 14 0 Z' fill='#b0773a'/><path d='M4 34 Q70 42 136 34 M4 126 Q70 134 136 126' stroke='#4a3426' stroke-width='10' fill='none'/></g><g transform='translate(770 230)'><path d='M14 0 H126 Q148 80 126 160 H14 Q-8 80 14 0 Z' fill='#a86e33'/><path d='M4 34 Q70 42 136 34 M4 126 Q70 134 136 126' stroke='#4a3426' stroke-width='10' fill='none'/></g></g><rect x='60' y='396' width='880' height='14' fill='#8a97a8'/><rect x='420' y='110' width='160' height='60' rx='10' fill='#f5ead0'/><path d='M500 118 L506 130 L514 127 L511 142 L522 134 L525 140 L515 148 L520 154 L504 153 L504 166 H496 L496 153 L480 154 L485 148 L475 140 L478 134 L489 142 L486 127 L494 130 Z' fill='#e0332b'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Los Productores y Productoras de Arce de Quebec (PPAQ) administran la Reserva Estratégica Mundial de jarabe de arce para estabilizar la oferta en años de mala cosecha", "fuente": "Producteurs et productrices acéricoles du Québec (ppaq.ca), «Réserve stratégique»; The Canadian Encyclopedia, «Great Canadian Maple Syrup Heist»" },
+    { "dato": "Quebec produce alrededor del 70 % del jarabe de arce del mundo", "fuente": "PPAQ; Agriculture and Agri-Food Canada, «Statistical Overview of the Canadian Maple Industry»" },
+    { "dato": "Entre 2011 y 2012 se robó el contenido de 9.571 barriles de la reserva, valuado en 18,7 millones de dólares canadienses; los barriles se rellenaron con agua", "fuente": "Wikipedia, «Great Canadian Maple Syrup Heist» (con referencias); The Canadian Encyclopedia, «Great Canadian Maple Syrup Heist»; Bloomberg Businessweek, «The Great Canadian Maple Syrup Heist» (2013)" }
+  ],
+  "nota": "«Miel de maple» es como se le dice en buena parte de Latinoamérica al jarabe de arce; no es miel de abeja. La reserva es privada (de los productores de Quebec), aunque se le llama «estratégica». El porcentaje de Quebec varía cada año (≈ 70 a 72 %). Parte del jarabe robado se recuperó; los responsables fueron condenados."
+}

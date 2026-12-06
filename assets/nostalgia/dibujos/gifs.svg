@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<defs><linearGradient id="gh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7ac0"/><stop offset="1" stop-color="#b44be0"/></linearGradient></defs>
+<ellipse cx="400" cy="700" rx="220" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<path d="M400 609 C64 441 211 188.99999999999997 400 346.5 C589 188.99999999999997 736 441 400 609 Z" fill="url(#gh)" stroke-width="12"/>
+<path d="M250 300 Q260 240 320 230" fill="none" stroke="#ffffff" stroke-width="16"/>
+<g fill="#ffffff" stroke="none" opacity="0.9"><circle cx="330" cy="400" r="9"/><circle cx="450" cy="350" r="7"/><circle cx="400" cy="480" r="10"/><circle cx="500" cy="440" r="6"/><circle cx="300" cy="330" r="6"/><circle cx="360" cy="560" r="7"/><circle cx="460" cy="520" r="8"/><circle cx="540" cy="370" r="9"/></g>
+<g fill="#ffe0f2" stroke="none"><circle cx="380" cy="420" r="5"/><circle cx="420" cy="300" r="5"/><circle cx="520" cy="500" r="4"/><circle cx="280" cy="380" r="5"/></g>
+<path d="M150 130 L164 166 L200 180 L164 194 L150 230 L136 194 L100 180 L136 166 Z" fill="#ffe14d" stroke-width="6"/><path d="M650 130 L661.2 158.8 L690 170 L661.2 181.2 L650 210 L638.8 181.2 L610 170 L638.8 158.8 Z" fill="#ffffff" stroke-width="6"/><path d="M660 510 L674 546 L710 560 L674 574 L660 610 L646 574 L610 560 L646 546 Z" fill="#ffe14d" stroke-width="6"/><path d="M140 526 L149.52 550.48 L174 560 L149.52 569.52 L140 594 L130.48 569.52 L106 560 L130.48 550.48 Z" fill="#ffffff" stroke-width="6"/><path d="M400 84 L407.28 102.72 L426 110 L407.28 117.28 L400 136 L392.72 117.28 L374 110 L392.72 102.72 Z" fill="#ff9ad5" stroke-width="6"/><path d="M560 268 L566.16 283.84 L582 290 L566.16 296.16 L560 312 L553.84 296.16 L538 290 L553.84 283.84 Z" fill="#ffffff" stroke-width="5"/><path d="M250 450 L255.6 464.4 L270 470 L255.6 475.6 L250 490 L244.4 475.6 L230 470 L244.4 464.4 Z" fill="#ffe14d" stroke-width="5"/>
+</g>
+</svg>

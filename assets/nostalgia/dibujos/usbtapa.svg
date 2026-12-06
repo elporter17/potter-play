@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="690" rx="280" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<g transform="rotate(-25 400 400)">
+<path d="M150 400 Q60 400 70 300 Q90 220 170 250" fill="none" stroke="#1d1d2b" stroke-width="24"/>
+<path d="M150 400 Q60 400 70 300 Q90 220 170 250" fill="none" stroke="#ff5fa2" stroke-width="11"/>
+<rect x="140" y="320" width="340" height="160" rx="34" fill="#7b4bb7"/>
+<path d="M440 326 Q476 330 476 370 V430 Q476 474 440 476 Z" fill="#5c3591" stroke="none"/>
+<rect x="140" y="320" width="340" height="160" rx="34" fill="none"/>
+<circle cx="178" cy="400" r="16" fill="#e8e3f3"/>
+<rect x="230" y="365" width="170" height="70" rx="10" fill="#ffffff" stroke-width="6"/>
+<path d="M250 388 H380 M250 412 H340" fill="none" stroke="#c4b5e0" stroke-width="7"/>
+<circle cx="440" cy="345" r="9" fill="#3fd16b" stroke-width="5"/>
+<rect x="480" y="345" width="130" height="110" rx="6" fill="#d6dce8"/>
+<rect x="520" y="370" width="26" height="20" fill="#1d1d2b" stroke="none"/><rect x="565" y="370" width="26" height="20" fill="#1d1d2b" stroke="none"/>
+<path d="M490 440 H600" fill="none" stroke="#ffffff" stroke-width="7"/>
+<path d="M165 340 Q170 330 185 328" fill="none" stroke="#fff" stroke-width="8"/>
+</g>
+<g transform="rotate(-25 560 600)">
+<rect x="470" y="530" width="190" height="140" rx="30" fill="#7b4bb7"/>
+<path d="M520 534 V666" fill="none" stroke="#5c3591" stroke-width="8"/>
+<rect x="545" y="565" width="90" height="70" rx="10" fill="#1d1d2b" stroke="none"/>
+</g>
+<path d="M660 198 L668.96 221.04 L692 230 L668.96 238.96 L660 262 L651.04 238.96 L628 230 L651.04 221.04 Z" fill="#ffe14d" stroke-width="6"/><path d="M620 122 L625.04 134.96 L638 140 L625.04 145.04 L620 158 L614.96 145.04 L602 140 L614.96 134.96 Z" fill="#ffffff" stroke-width="6"/><path d="M170 580 L175.6 594.4 L190 600 L175.6 605.6 L170 620 L164.4 605.6 L150 600 L164.4 594.4 Z" fill="#ffffff" stroke-width="6"/>
+</g>
+</svg>

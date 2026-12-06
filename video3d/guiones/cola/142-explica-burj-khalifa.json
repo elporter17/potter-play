@@ -1,0 +1,104 @@
+{
+  "id": "explica-burj-khalifa",
+  "motor": "explica",
+  "titulo": "El edificio más alto del mundo",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "records", "burjkhalifa", "dubai", "curiosidades"],
+  "descripcion": "El Burj Khalifa, en Dubái, mide 828 metros: dos veces y media la Torre Eiffel. Lleva desde 2010 como el edificio más alto del planeta.",
+  "musica": "electro",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "El edificio más alto del mundo mide 828 metros: el Burj Khalifa, en Dubái.",
+      "voz": "El edificio más alto del mundo mide ochocientos veintiocho metros: el Burj Jalifa, en Dubái.",
+      "clave": "828 metros",
+      "camara": { "de": [0.5, 0.75, 1.3], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "burj", "x": 0.42, "y": 0.6, "ancho": 300, "anim": "crecer", "en": 0 },
+        { "numero": "828 m", "x": 0.74, "y": 0.4, "color": "#d93427", "tam": 90, "en": "828" },
+        { "etiqueta": "Dubái", "x": 0.74, "y": 0.52, "color": "#1d1d2b", "en": "Dubái" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Es dos veces y media más alto que la Torre Eiffel, que mide 330 metros.",
+      "voz": "Es dos veces y media más alto que la Torre Eiffel, que mide trescientos treinta metros.",
+      "clave": "dos veces y media",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.66, 1.1] },
+      "capas": [
+        { "svg": "burj", "x": 0.3, "y": 0.6, "ancho": 300, "anim": "ninguna", "en": 0 },
+        { "svg": "eiffel", "x": 0.7, "y": 0.772, "ancho": 260, "anim": "slideIn", "desde": "derecha", "en": "Eiffel" },
+        { "numero": "828 m", "x": 0.3, "y": 0.27, "color": "#ffcf4d", "tam": 60, "en": 0 },
+        { "numero": "330 m", "x": 0.7, "y": 0.62, "color": "#ffcf4d", "tam": 60, "en": "330" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Tiene 163 pisos y se inauguró en 2010. Desde entonces ningún edificio lo ha superado.",
+      "voz": "Tiene ciento sesenta y tres pisos y se inauguró en dos mil diez. Desde entonces ningún edificio lo ha superado.",
+      "clave": "163 pisos",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "burj", "x": 0.3, "y": 0.6, "ancho": 300, "anim": "ninguna", "en": 0 },
+        { "numero": "163 pisos", "x": 0.68, "y": 0.42, "color": "#6b4fe0", "tam": 80, "en": "163" },
+        { "numero": "2010", "x": 0.68, "y": 0.6, "color": "#d93427", "tam": 80, "en": "2010" },
+        { "svg": "corona", "x": 0.68, "y": 0.76, "ancho": 220, "anim": "pop", "idle": "latido", "en": "superado" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Su punta se alcanza a ver desde unos 95 kilómetros en un día despejado.",
+      "voz": "Su punta se alcanza a ver desde unos noventa y cinco kilómetros en un día despejado.",
+      "clave": "95 kilómetros",
+      "camara": { "de": [0.3, 0.45, 1.2], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "burj", "x": 0.2, "y": 0.6, "ancho": 300, "anim": "ninguna", "en": 0 },
+        { "svg": "binoculares", "x": 0.75, "y": 0.66, "ancho": 300, "anim": "pop", "idle": "balanceo", "en": "ver" },
+        { "numero": "95 km", "x": 0.68, "y": 0.4, "color": "#2f7fd2", "tam": 90, "en": "95" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Allá arriba puede hacer unos 6 grados menos que abajo, en la calle.",
+      "voz": "Allá arriba puede hacer unos seis grados menos que abajo, en la calle.",
+      "clave": "6 grados menos",
+      "camara": { "de": [0.5, 0.5, 1.15], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "burj", "x": 0.3, "y": 0.6, "ancho": 300, "anim": "ninguna", "en": 0 },
+        { "svg": "flecha_frio", "x": 0.6, "y": 0.4, "ancho": 160, "anim": "pop", "en": "arriba" },
+        { "numero": "−6 °C", "x": 0.75, "y": 0.34, "color": "#7cc4f2", "tam": 80, "en": "6" },
+        { "etiqueta": "calle", "x": 0.68, "y": 0.92, "color": "#d93427", "en": "calle" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Pero ya hay uno en obra para quitarle el récord: la Torre Jeddah, en Arabia Saudita, busca pasar de 1.000 metros.",
+      "voz": "Pero ya hay uno en obra para quitarle el récord: la Torre Yeda, en Arabia Saudita, busca pasar de mil metros.",
+      "clave": "récord",
+      "nota": "aún sin terminar",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.5, 0.58, 1.08] },
+      "capas": [
+        { "svg": "burj", "x": 0.28, "y": 0.666, "ancho": 230, "anim": "ninguna", "en": 0 },
+        { "svg": "burj", "x": 0.7, "y": 0.62, "ancho": 278, "anim": "crecer", "colores": { "#cfd8e3": "#8a93a3", "#a9b6c6": "#6b7485", "#eef3f8": "#b4bccb" }, "en": "Jeddah" },
+        { "numero": "+1.000 m", "x": 0.7, "y": 0.3, "color": "#ffcf4d", "tam": 64, "en": "1.000" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más récords que dan vértigo.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "burj": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 1100\"><rect x='20' y='1080' width='260' height='20' rx='8' fill='#6b7485'/><path d='M146 0 H154 V200 H146 Z' fill='#a9b6c6'/><path d='M138 200 H162 L166 320 H134 Z' fill='#cfd8e3'/><path d='M126 320 H174 L180 460 H120 Z' fill='#cfd8e3'/><path d='M150 320 H174 L180 460 H150 Z' fill='#a9b6c6'/><path d='M108 460 H192 L200 620 H100 Z' fill='#cfd8e3'/><path d='M150 460 H192 L200 620 H150 Z' fill='#a9b6c6'/><path d='M88 620 H212 L222 800 H78 Z' fill='#cfd8e3'/><path d='M150 620 H212 L222 800 H150 Z' fill='#a9b6c6'/><path d='M60 800 H240 L254 1080 H46 Z' fill='#cfd8e3'/><path d='M150 800 H240 L254 1080 H150 Z' fill='#a9b6c6'/><g fill='#eef3f8'><rect x='140' y='220' width='6' height='90'/><rect x='132' y='340' width='8' height='110'/><rect x='118' y='480' width='10' height='130'/><rect x='100' y='640' width='12' height='150'/><rect x='76' y='820' width='14' height='250'/></g><g stroke='#8fa2b8' stroke-width='3'><path d='M110 520 H190 M104 580 H196 M92 680 H208 M86 740 H214 M70 860 H230 M66 920 H234 M60 980 H240 M56 1040 H244'/></g></svg>",
+    "eiffel": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 260 440\"><rect x='0' y='428' width='260' height='12' rx='5' fill='#6b4a2a'/><path d='M126 0 H134 V40 H126 Z' fill='#8a5a3a'/><path d='M120 40 H140 L150 150 H110 Z' fill='#9a6a42'/><rect x='100' y='150' width='60' height='14' fill='#7a4f2e'/><path d='M104 164 H156 L190 280 H70 Z' fill='#9a6a42'/><rect x='60' y='280' width='140' height='16' fill='#7a4f2e'/><path d='M66 296 H194 L250 428 H200 Q130 330 60 428 H10 Z' fill='#9a6a42'/><path d='M120 190 L140 270 M140 190 L120 270 M118 60 L142 140 M142 60 L118 140' stroke='#7a4f2e' stroke-width='4'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Burj Khalifa: 828 m de altura, 163 pisos, inaugurado el 4 de enero de 2010; es el edificio más alto del mundo", "fuente": "Council on Tall Buildings and Urban Habitat (CTBUH), base de datos Skyscraper Center, «Burj Khalifa»; burjkhalifa.ae, «Facts & figures»" },
+    { "dato": "La Torre Eiffel mide hoy 330 m (con antenas)", "fuente": "Société d'Exploitation de la Tour Eiffel, toureiffel.paris, «La tour Eiffel en chiffres»" },
+    { "dato": "La punta del Burj Khalifa se ve desde unos 95 km de distancia; en la cima la temperatura puede ser unos 6 °C más baja que en la base", "fuente": "burjkhalifa.ae, «Facts & figures» (sitio oficial de Emaar)" },
+    { "dato": "La Torre Jeddah (Arabia Saudita) está en construcción y su diseño supera los 1.000 m", "fuente": "CTBUH Skyscraper Center, «Jeddah Tower»; Jeddah Economic Company (reanudación de obras en 2025)" }
+  ],
+  "nota": "828 / 330 = 2,51, por eso «dos veces y media». La voz lee «Jalifa» y «Yeda» para acercarse a la pronunciación. La Torre Jeddah no tiene altura final anunciada oficialmente; se dice «más de 1.000 m» y está sin terminar (nota en pantalla). Los dibujos son siluetas sencillas y no están a escala exacta entre sí salvo en la escena 2 (Eiffel ≈ 40 % del Burj)."
+}

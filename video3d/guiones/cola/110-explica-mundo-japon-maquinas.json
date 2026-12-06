@@ -1,0 +1,94 @@
+{
+  "id": "explica-mundo-japon-maquinas",
+  "motor": "explica",
+  "titulo": "Japón y sus 4 millones de máquinas",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "japon", "paises", "sabiasque", "curiosidades"],
+  "descripcion": "En Japón hay casi 4 millones de máquinas expendedoras: una por cada 31 personas. Te contamos por qué hay tantas y qué cosas raras venden.",
+  "musica": "pop",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En Japón hay casi 4 millones de máquinas expendedoras.",
+      "voz": "En Japón hay casi cuatro millones de máquinas expendedoras.",
+      "clave": "máquinas expendedoras",
+      "camara": { "de": [0.5, 0.62, 1.12], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "edificio", "x": 0.14, "y": 0.7, "ancho": 300, "anim": "fade", "en": 0 },
+        { "svg": "edificio", "x": 0.86, "y": 0.7, "ancho": 300, "anim": "fade", "en": 0 },
+        { "svg": "maquina_expendedora", "x": 0.5, "y": 0.66, "ancho": 420, "anim": "pop", "idle": "latido", "en": "Japón" },
+        { "numero": "≈ 4 millones", "x": 0.5, "y": 0.36, "color": "#e8483b", "tam": 80, "en": "4" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Es más o menos una por cada 31 personas. Las hay en calles, estaciones y hasta en pueblos pequeños.",
+      "voz": "Es más o menos una por cada treinta y una personas. Las hay en calles, estaciones y hasta en pueblos pequeños.",
+      "clave": "31 personas",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.1] },
+      "capas": [
+        { "svg": "maquina_expendedora", "x": 0.3, "y": 0.64, "ancho": 300, "anim": "pop", "en": 0 },
+        { "svg": "cien_personas", "x": 0.7, "y": 0.64, "ancho": 380, "anim": "fade", "en": "cada" },
+        { "numero": "1", "x": 0.3, "y": 0.38, "color": "#e8483b", "tam": 90, "en": "una" },
+        { "numero": "31", "x": 0.7, "y": 0.38, "color": "#2f7fd2", "tam": 90, "en": "31" },
+        { "etiqueta": "calles, estaciones, pueblos", "x": 0.5, "y": 0.9, "color": "#1d1d2b", "en": "calles" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "¿Por qué tantas? Primero, porque casi no hay robos: una máquina puede quedarse sola en la calle sin que nadie la rompa.",
+      "clave": "casi no hay robos",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "maquina_expendedora", "x": 0.5, "y": 0.64, "ancho": 400, "anim": "slideIn", "desde": "derecha", "en": 0 },
+        { "etiqueta": "casi no hay robos", "x": 0.5, "y": 0.36, "color": "#2fa35a", "en": "robos" },
+        { "marca": true, "x": 0.5, "y": 0.64, "radio": 260, "en": "sola" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Segundo, el terreno es caro y faltan trabajadores: la máquina ocupa poco espacio y vende las 24 horas.",
+      "voz": "Segundo, el terreno es caro y faltan trabajadores: la máquina ocupa poco espacio y vende las veinticuatro horas.",
+      "clave": "24 horas",
+      "camara": { "de": [0.45, 0.6, 1], "a": [0.55, 0.6, 1.1] },
+      "capas": [
+        { "svg": "maquina_expendedora", "x": 0.32, "y": 0.66, "ancho": 360, "anim": "pop", "en": 0 },
+        { "svg": "reloj", "x": 0.72, "y": 0.56, "ancho": 300, "anim": "pop", "idle": "latido", "en": "vende" },
+        { "numero": "24 h", "x": 0.72, "y": 0.36, "color": "#ffcf4d", "tam": 90, "en": "24" },
+        { "etiqueta": "poco espacio", "x": 0.32, "y": 0.9, "color": "#6b4fe0", "en": "espacio" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y venden de todo: té caliente, sopa, helado, paraguas… y algunas regalan bebidas cuando hay un desastre.",
+      "clave": "de todo",
+      "nota": "como un terremoto",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "lata_te", "x": 0.2, "y": 0.43, "ancho": 200, "anim": "pop", "idle": "balanceo", "en": "té" },
+        { "svg": "taza", "x": 0.5, "y": 0.43, "ancho": 300, "anim": "pop", "en": "sopa" },
+        { "svg": "paraguas", "x": 0.8, "y": 0.43, "ancho": 260, "anim": "pop", "idle": "balanceo", "en": "paraguas" },
+        { "svg": "maquina_expendedora", "x": 0.5, "y": 0.74, "ancho": 300, "anim": "fade", "en": "regalan" },
+        { "etiqueta": "¡gratis!", "x": 0.78, "y": 0.72, "color": "#2fa35a", "a": [0.6, 0.74], "en": "regalan" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "maquina_expendedora": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 700\"><rect x='20' y='20' width='360' height='660' rx='26' fill='#e8483b'/><path d='M300 20 H354 Q380 20 380 46 V654 Q380 680 354 680 H300 Z' fill='#c93a2f'/><rect x='46' y='56' width='236' height='392' rx='14' fill='#e3f4ff'/><g><rect x='62' y='76' width='34' height='66' rx='9' fill='#2f7fd2'/><rect x='106' y='76' width='34' height='66' rx='9' fill='#ffcf4d'/><rect x='150' y='76' width='34' height='66' rx='9' fill='#2fa35a'/><rect x='194' y='76' width='34' height='66' rx='9' fill='#e8483b'/><rect x='238' y='76' width='34' height='66' rx='9' fill='#ffffff' stroke='#9aa4ae' stroke-width='3'/><rect x='62' y='172' width='34' height='66' rx='9' fill='#8a5a3a'/><rect x='106' y='172' width='34' height='66' rx='9' fill='#ff8a3d'/><rect x='150' y='172' width='34' height='66' rx='9' fill='#6b4fe0'/><rect x='194' y='172' width='34' height='66' rx='9' fill='#2f7fd2'/><rect x='238' y='172' width='34' height='66' rx='9' fill='#2fa35a'/><rect x='62' y='268' width='34' height='66' rx='9' fill='#e8483b'/><rect x='106' y='268' width='34' height='66' rx='9' fill='#ffffff' stroke='#9aa4ae' stroke-width='3'/><rect x='150' y='268' width='34' height='66' rx='9' fill='#ffcf4d'/><rect x='194' y='268' width='34' height='66' rx='9' fill='#8a5a3a'/><rect x='238' y='268' width='34' height='66' rx='9' fill='#ff8a3d'/><rect x='62' y='364' width='34' height='66' rx='9' fill='#2fa35a'/><rect x='106' y='364' width='34' height='66' rx='9' fill='#2f7fd2'/><rect x='150' y='364' width='34' height='66' rx='9' fill='#e8483b'/><rect x='194' y='364' width='34' height='66' rx='9' fill='#6b4fe0'/><rect x='238' y='364' width='34' height='66' rx='9' fill='#ffcf4d'/></g><g fill='#2a2a3a'><rect x='64' y='148' width='30' height='10' rx='5'/><rect x='108' y='148' width='30' height='10' rx='5'/><rect x='152' y='148' width='30' height='10' rx='5'/><rect x='196' y='148' width='30' height='10' rx='5'/><rect x='240' y='148' width='30' height='10' rx='5'/><rect x='64' y='244' width='30' height='10' rx='5'/><rect x='108' y='244' width='30' height='10' rx='5'/><rect x='152' y='244' width='30' height='10' rx='5'/><rect x='196' y='244' width='30' height='10' rx='5'/><rect x='240' y='244' width='30' height='10' rx='5'/><rect x='64' y='340' width='30' height='10' rx='5'/><rect x='108' y='340' width='30' height='10' rx='5'/><rect x='152' y='340' width='30' height='10' rx='5'/><rect x='196' y='340' width='30' height='10' rx='5'/><rect x='240' y='340' width='30' height='10' rx='5'/></g><path d='M60 70 L90 440' stroke='#ffffff' stroke-width='12' opacity='0.45' stroke-linecap='round'/><rect x='46' y='474' width='236' height='70' rx='12' fill='#1d1d2b'/><rect x='64' y='494' width='120' height='30' rx='6' fill='#4fe08a' opacity='0.85'/><circle cx='240' cy='509' r='16' fill='#ffcf4d'/><rect x='318' y='190' width='44' height='96' rx='10' fill='#f2f2f2'/><rect x='336' y='206' width='8' height='64' rx='4' fill='#333344'/><rect x='318' y='310' width='44' height='44' rx='10' fill='#f2f2f2'/><rect x='46' y='580' width='236' height='70' rx='14' fill='#2a2a3a'/><rect x='62' y='594' width='204' height='42' rx='8' fill='#111118'/></svg>",
+    "lata_te": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 200 340\"><rect x='30' y='30' width='140' height='290' rx='22' fill='#2fa35a'/><rect x='110' y='30' width='60' height='290' rx='22' fill='#25864a'/><rect x='40' y='14' width='120' height='30' rx='12' fill='#c9d2da'/><rect x='30' y='120' width='140' height='110' fill='#f5ead0'/><path d='M70 200 Q100 130 130 200 Q100 186 70 200 Z' fill='#2fa35a'/><path d='M100 196 V160' stroke='#1f6a42' stroke-width='5'/><g stroke='#ffffff' stroke-width='6' stroke-linecap='round' fill='none' opacity='0.9'><path d='M80 100 q8 -14 0 -28 M100 104 q8 -16 0 -32 M120 100 q8 -14 0 -28'/></g></svg>",
+    "paraguas": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 320 360\"><path d='M20 160 Q160 -40 300 160 Q265 140 230 160 Q195 140 160 160 Q125 140 90 160 Q55 140 20 160 Z' fill='#6b4fe0'/><path d='M160 30 Q120 80 90 160 Q125 140 160 160 Z' fill='#8a74f0'/><path d='M160 30 Q200 80 230 160 Q195 140 160 160 Z' fill='#5640c0'/><rect x='153' y='10' width='14' height='26' rx='7' fill='#2a2a3a'/><path d='M160 160 V300 Q160 340 125 340 Q95 340 95 310' stroke='#2a2a3a' stroke-width='14' fill='none' stroke-linecap='round'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Japón tenía unos 3,93 millones de máquinas expendedoras a fines de 2023 (unos 2,2 millones de bebidas)", "fuente": "Japan Vending Machine Manufacturers Association (JVMA), datos recogidos por Statista, «Number of vending machines in Japan»; nippon.com, «Vending Machines in Losing Battle Against Convenience Stores»" },
+    { "dato": "Población de Japón ≈ 124 millones: 124 / 3,93 ≈ 31 personas por máquina", "fuente": "Statistics Bureau of Japan (stat.go.jp), estimación de población; cálculo propio" },
+    { "dato": "Razones citadas: baja delincuencia y vandalismo, alto costo del suelo y de la mano de obra, y venta las 24 horas", "fuente": "nippon.com, «Vending Machines in Losing Battle Against Convenience Stores»; BBC, «Why does Japan have so many vending machines?»" },
+    { "dato": "Existen «máquinas de apoyo en desastres» que entregan bebidas gratis durante emergencias", "fuente": "nippon.com y Japan Times, reportajes sobre disaster-support vending machines (saigai shien jidōhanbaiki)" }
+  ],
+  "nota": "El total incluye máquinas de bebidas, comida, boletos y servicios; viene bajando año con año. «Una por cada 31» redondea 124 millones entre 3,93 millones. La sopa, el té caliente y los paraguas son productos conocidos de máquinas japonesas, aunque no estén en todas."
+}

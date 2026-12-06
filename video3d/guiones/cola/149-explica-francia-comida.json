@@ -1,0 +1,271 @@
+{
+  "id": "explica-francia-comida",
+  "motor": "explica",
+  "titulo": "Prohibido tirar comida en Francia",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "francia",
+    "leyesraras",
+    "comida",
+    "curiosidades"
+  ],
+  "descripcion": "Desde 2016, en Francia los supermercados grandes no pueden tirar comida que todavía sirve: tienen que donarla. Fue el primer país en hacerlo.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "plano",
+      "texto": "En Francia, un supermercado grande no puede tirar a la basura la comida que todavía sirve.",
+      "clave": "no puede tirar",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "carrito",
+          "x": 0.3,
+          "y": 0.62,
+          "ancho": 420,
+          "anim": "slideIn",
+          "desde": "izquierda",
+          "en": "supermercado"
+        },
+        {
+          "svg": "basurero",
+          "x": 0.72,
+          "y": 0.66,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "basura"
+        },
+        {
+          "svg": "tache",
+          "x": 0.72,
+          "y": 0.66,
+          "ancho": 340,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "sirve"
+        },
+        {
+          "etiqueta": "Francia",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "en": "Francia"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Lo dice una ley de 2016, y Francia fue el primer país del mundo en aprobar algo así.",
+      "voz": "Lo dice una ley de dos mil dieciséis, y Francia fue el primer país del mundo en aprobar algo así.",
+      "clave": "primer país",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "documento",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 440,
+          "anim": "slideIn",
+          "desde": "abajo",
+          "en": "ley"
+        },
+        {
+          "numero": "2016",
+          "x": 0.5,
+          "y": 0.34,
+          "color": "#d93427",
+          "tam": 90,
+          "en": "2016"
+        },
+        {
+          "svg": "medalla",
+          "x": 0.78,
+          "y": 0.8,
+          "ancho": 200,
+          "anim": "pop",
+          "idle": "balanceo",
+          "en": "primer"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Las tiendas de más de 400 metros cuadrados deben donar lo que no venden a bancos de comida y albergues.",
+      "voz": "Las tiendas de más de cuatrocientos metros cuadrados deben donar lo que no venden a bancos de comida y albergues.",
+      "clave": "donar",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "caja_comida",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 560,
+          "anim": "pop",
+          "en": "donar"
+        },
+        {
+          "numero": "+400 m²",
+          "x": 0.5,
+          "y": 0.34,
+          "color": "#6b4fe0",
+          "tam": 80,
+          "en": "400"
+        },
+        {
+          "svg": "corazon_rojo",
+          "x": 0.78,
+          "y": 0.48,
+          "ancho": 160,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "albergues"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Antes, algunos le echaban cloro a la comida que botaban, para que nadie pudiera aprovecharla. Ahora eso se multa.",
+      "clave": "cloro",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "basurero",
+          "x": 0.4,
+          "y": 0.66,
+          "ancho": 340,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "botella_agua",
+          "x": 0.72,
+          "y": 0.56,
+          "ancho": 160,
+          "anim": "caer",
+          "colores": {
+            "#5fb6ea": "#e6e86a"
+          },
+          "en": "cloro"
+        },
+        {
+          "svg": "monedas",
+          "x": 0.6,
+          "y": 0.86,
+          "ancho": 380,
+          "anim": "caer",
+          "idle": "balanceo",
+          "en": "multa"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Importa mucho: en el mundo se pierde o se desperdicia cerca de un tercio de toda la comida que se produce.",
+      "clave": "un tercio",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1.12
+        ]
+      },
+      "capas": [
+        {
+          "svg": "tercio_comida",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 600,
+          "anim": "crecer",
+          "en": 0
+        },
+        {
+          "numero": "≈ 1/3",
+          "x": 0.5,
+          "y": 0.34,
+          "color": "#d93427",
+          "tam": 90,
+          "en": "tercio"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más leyes del mundo que dan ideas.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "carrito": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 360\"><path d='M10 40 H70 L110 240 H350' stroke='#5a6878' stroke-width='16' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M80 80 H400 L370 210 H105 Z' fill='#e8edf2' stroke='#5a6878' stroke-width='12' stroke-linejoin='round'/><g stroke='#9aa4ae' stroke-width='6'><path d='M150 85 L160 205 M220 85 L222 205 M290 85 L284 205 M350 85 L340 205 M90 145 H385'/></g><circle cx='140' cy='300' r='30' fill='#2a2a36'/><circle cx='320' cy='300' r='30' fill='#2a2a36'/><circle cx='140' cy='300' r='10' fill='#9aa4ae'/><circle cx='320' cy='300' r='10' fill='#9aa4ae'/><circle cx='180' cy='60' r='34' fill='#e84a3c'/><path d='M180 28 Q190 14 200 20' stroke='#3f9a4d' stroke-width='6' fill='none'/><rect x='240' y='20' width='50' height='70' rx='10' fill='#ffd65a'/><path d='M300 70 Q330 30 360 70 Z' fill='#f2b35a'/></svg>",
+    "basurero": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 380\"><rect x='20' y='50' width='260' height='34' rx='12' fill='#4a5866'/><rect x='110' y='26' width='80' height='30' rx='10' fill='#4a5866'/><path d='M40 84 H260 L240 370 H60 Z' fill='#6b7a8a'/><path d='M150 84 H260 L240 370 H150 Z' fill='#5a6878'/><g stroke='#8b9aaa' stroke-width='10' stroke-linecap='round'><path d='M100 120 L110 330 M150 120 V330 M200 120 L190 330'/></g></svg>",
+    "caja_comida": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 440\"><circle cx='170' cy='150' r='70' fill='#e84a3c'/><path d='M170 80 Q186 56 204 64' stroke='#3f9a4d' stroke-width='8' fill='none'/><rect x='250' y='40' width='90' height='150' rx='14' fill='#ffffff' stroke='#2f7fd2' stroke-width='8'/><rect x='250' y='90' width='90' height='40' fill='#2f7fd2'/><path d='M360 190 Q380 60 470 70 Q440 140 420 200 Z' fill='#f2b35a'/><ellipse cx='460' cy='150' rx='16' ry='40' fill='#ffe36a' transform='rotate(30 460 150)'/><path d='M40 180 H520 L490 420 H70 Z' fill='#c99a5a'/><path d='M40 180 H520 L510 230 H50 Z' fill='#b5854a'/><path d='M280 180 V420' stroke='#a87a40' stroke-width='6'/><path d='M200 300 Q230 270 260 300 Q290 270 320 300 Q320 340 260 380 Q200 340 200 300 Z' fill='#e0437f'/></svg>",
+    "tercio_comida": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 600 600\"><circle cx='300' cy='300' r='280' fill='#2fa35a'/><path d='M300 300 L300 20 A280 280 0 0 1 542.5 440 Z' fill='#e84a3c'/><circle cx='300' cy='300' r='280' fill='none' stroke='#ffffff' stroke-width='12'/><path d='M300 300 L300 20 M300 300 L542.5 440' stroke='#ffffff' stroke-width='12'/><g fill='#ffffff' opacity='0.9'><circle cx='400' cy='220' r='30'/><rect x='380' y='290' width='40' height='50' rx='8'/></g><g fill='#ffffff' opacity='0.5'><circle cx='200' cy='300' r='34'/><circle cx='260' cy='420' r='26'/></g></svg>",
+    "corazon_rojo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 200 180\"><path d='M100 170 Q20 110 14 64 Q10 20 52 14 Q86 10 100 44 Q114 10 148 14 Q190 20 186 64 Q180 110 100 170 Z' fill='#e0437f'/><ellipse cx='58' cy='50' rx='18' ry='12' fill='#ffffff' opacity='0.5' transform='rotate(-30 58 50)'/></svg>",
+    "monedas": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 500 300\"><ellipse cx='250' cy='282' rx='220' ry='14' fill='#000000' opacity='0.15'/><g><rect x='40' y='170' width='160' height='100' fill='#c9901a'/><ellipse cx='120' cy='270' rx='80' ry='22' fill='#b9851a'/><ellipse cx='120' cy='170' rx='80' ry='22' fill='#ffd65a'/><path d='M40 200 Q120 222 200 200 M40 230 Q120 252 200 230' stroke='#a8780f' stroke-width='5' fill='none'/></g><g><rect x='220' y='110' width='160' height='160' fill='#c9901a'/><ellipse cx='300' cy='270' rx='80' ry='22' fill='#b9851a'/><ellipse cx='300' cy='110' rx='80' ry='22' fill='#ffd65a'/><path d='M220 140 Q300 162 380 140 M220 170 Q300 192 380 170 M220 200 Q300 222 380 200 M220 230 Q300 252 380 230' stroke='#a8780f' stroke-width='5' fill='none'/></g><circle cx='420' cy='200' r='60' fill='#ffd65a' stroke='#c9901a' stroke-width='10'/><circle cx='420' cy='200' r='40' fill='none' stroke='#e0a91f' stroke-width='5'/><path d='M408 180 Q420 172 432 180 Q420 200 432 214 Q420 228 408 220' stroke='#a8780f' stroke-width='7' fill='none' stroke-linecap='round'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Ley n.º 2016-138 del 11 de febrero de 2016 (ley Garot): los supermercados de más de 400 m² no pueden destruir alimentos aún consumibles y deben firmar convenios para donarlos a asociaciones; Francia fue el primer país con una ley así",
+      "fuente": "Légifrance, «LOI n° 2016-138 du 11 février 2016 relative à la lutte contre le gaspillage alimentaire»; Ministère de l'Agriculture et de la Souveraineté alimentaire (agriculture.gouv.fr)"
+    },
+    {
+      "dato": "La ley prohíbe volver inconsumibles los alimentos (por ejemplo, echarles cloro), práctica que hacían algunas tiendas; se sanciona con multa",
+      "fuente": "Légifrance (ley 2016-138, art. 1); The Guardian, «French law forbids food waste by supermarkets» (4 de febrero de 2016)"
+    },
+    {
+      "dato": "Cerca de un tercio de los alimentos producidos para consumo humano se pierde o desperdicia en el mundo",
+      "fuente": "FAO, «Global food losses and food waste» (2011)"
+    }
+  ],
+  "nota": "La multa de la ley 2016 era de hasta 3.750 € por infracción (luego se endureció); el guion solo dice «se multa». El cálculo de un tercio es de la FAO (2011); estimaciones más recientes de la ONU (PNUMA 2024) separan pérdida y desperdicio con cifras distintas, pero la idea general se mantiene. El gráfico «tercio_comida» marca 1/3 en rojo."
+}

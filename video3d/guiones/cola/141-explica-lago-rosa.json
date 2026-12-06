@@ -1,0 +1,95 @@
+{
+  "id": "explica-lago-rosa",
+  "motor": "explica",
+  "titulo": "El lago que es rosa de verdad",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "australia", "lagorosa", "naturaleza", "curiosidades"],
+  "descripcion": "El lago Hillier, en una isla de Australia, es rosa chicle aunque saques el agua en un vaso. El responsable es un alga diminuta que ama la sal.",
+  "musica": "pop",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En una isla de Australia hay un lago de color rosa chicle: el lago Hillier.",
+      "clave": "rosa chicle",
+      "camara": { "de": [0.5, 0.62, 1.15], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "lago_rosa", "x": 0.5, "y": 0.64, "ancho": 1060, "anim": "fade", "en": 0 },
+        { "etiqueta": "lago Hillier, Australia", "x": 0.5, "y": 0.34, "color": "#e0437f", "en": "Hillier" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Mide unos 600 metros de largo, y lo separa del mar azul solo una franja de arena y bosque.",
+      "voz": "Mide unos seiscientos metros de largo, y lo separa del mar azul solo una franja de arena y bosque.",
+      "clave": "600 metros",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.5, 0.66, 1.15] },
+      "capas": [
+        { "svg": "lago_rosa", "x": 0.5, "y": 0.64, "ancho": 1060, "anim": "ninguna", "en": 0 },
+        { "numero": "≈ 600 m", "x": 0.5, "y": 0.36, "color": "#e0437f", "tam": 90, "en": "600" },
+        { "etiqueta": "mar", "x": 0.5, "y": 0.9, "color": "#2f7fd2", "en": "mar" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "No es pintura ni el reflejo del cielo: si sacas agua en un vaso, sigue siendo rosa.",
+      "clave": "en un vaso",
+      "camara": { "de": [0.5, 0.6, 1.1], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "vaso_mar", "x": 0.5, "y": 0.62, "ancho": 420, "anim": "pop", "idle": "balanceo", "colores": { "#5fd6c8": "#ff7fb4", "#c9fff6": "#ffd0e4" }, "en": "vaso" },
+        { "svg": "tache", "x": 0.2, "y": 0.4, "ancho": 150, "anim": "pop", "en": "pintura" },
+        { "etiqueta": "sigue rosa", "x": 0.5, "y": 0.9, "color": "#e0437f", "en": "siendo" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "El color viene de un alga diminuta, la Dunaliella salina, que fabrica un pigmento rojizo.",
+      "voz": "El color viene de un alga diminuta, la Dunaliela salina, que fabrica un pigmento rojizo.",
+      "clave": "alga",
+      "nota": "el mismo tipo de pigmento de la zanahoria",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.55, 0.6, 1.15] },
+      "capas": [
+        { "svg": "algas_rosas", "x": 0.5, "y": 0.62, "ancho": 760, "anim": "pop", "idle": "flotar", "en": "alga" },
+        { "svg": "lupa", "x": 0.78, "y": 0.42, "ancho": 260, "anim": "slideIn", "desde": "derecha", "en": "diminuta" },
+        { "etiqueta": "Dunaliella salina", "x": 0.5, "y": 0.88, "color": "#e0437f", "en": "Dunaliella" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Vive en agua saladísima, junto con bacterias que también la tiñen de rosa.",
+      "clave": "saladísima",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "cristales_sal", "x": 0.5, "y": 0.72, "ancho": 620, "anim": "crecer", "en": 0 },
+        { "svg": "algas_rosas", "x": 0.5, "y": 0.46, "ancho": 520, "anim": "fade", "idle": "flotar", "en": "bacterias" },
+        { "etiqueta": "mucha sal", "x": 0.5, "y": 0.9, "color": "#1d1d2b", "en": "saladísima" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Hay otros lagos rosas, como el Retba en Senegal. Pero el Hillier se mantiene rosa todo el año.",
+      "clave": "todo el año",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.5, 0.62, 1.08] },
+      "capas": [
+        { "svg": "lago_rosa", "x": 0.5, "y": 0.66, "ancho": 900, "anim": "ninguna", "idle": "latido", "en": 0 },
+        { "etiqueta": "lago Retba, Senegal", "x": 0.5, "y": 0.34, "color": "#6b4fe0", "en": "Retba" },
+        { "svg": "calendario", "x": 0.82, "y": 0.86, "ancho": 200, "anim": "pop", "en": "año" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más lugares que parecen de mentira.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "lago_rosa": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1060 760\"><rect x='0' y='520' width='1060' height='240' fill='#2f8fd2'/><path d='M0 540 Q260 520 530 540 T1060 540' stroke='#8fd0ff' stroke-width='10' fill='none'/><path d='M0 560 Q265 548 530 560 T1060 560' stroke='#5fb0ea' stroke-width='6' fill='none'/><path d='M0 0 H1060 V500 Q800 540 530 520 Q260 500 0 520 Z' fill='#2f7a3a'/><g fill='#3f9a4d'><circle cx='60' cy='60' r='50'/><circle cx='180' cy='40' r='44'/><circle cx='900' cy='50' r='54'/><circle cx='1010' cy='90' r='46'/><circle cx='40' cy='300' r='40'/><circle cx='1030' cy='300' r='44'/><circle cx='120' cy='430' r='42'/><circle cx='960' cy='440' r='44'/><circle cx='520' cy='40' r='40'/><circle cx='700' cy='30' r='36'/><circle cx='330' cy='30' r='38'/></g><path d='M0 520 Q260 498 530 518 Q800 538 1060 498 V530 Q800 560 530 540 Q260 520 0 545 Z' fill='#f1e2b8'/><path d='M190 250 Q200 120 380 110 Q560 90 760 130 Q900 170 880 300 Q860 420 640 430 Q420 440 260 400 Q180 360 190 250 Z' fill='#ff7fb4'/><path d='M240 260 Q260 160 400 150 Q560 135 740 165 Q840 200 830 290 Q810 380 630 390 Q440 400 300 370 Q235 330 240 260 Z' fill='#ff9cc6'/><path d='M190 250 Q200 120 380 110 Q560 90 760 130 Q900 170 880 300 Q860 420 640 430 Q420 440 260 400 Q180 360 190 250 Z' fill='none' stroke='#f6e8d0' stroke-width='14'/><g stroke='#ffd0e4' stroke-width='8' stroke-linecap='round' opacity='0.8'><path d='M380 220 h90 M560 280 h120 M420 330 h70'/></g></svg>",
+    "algas_rosas": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 760 480\"><g><ellipse cx='160' cy='180' rx='90' ry='70' fill='#ff6fa8'/><ellipse cx='150' cy='170' rx='54' ry='40' fill='#ff9cc6'/><circle cx='130' cy='150' r='14' fill='#ffffff' opacity='0.7'/><path d='M250 170 Q300 120 330 150 M250 190 Q300 240 330 210' stroke='#e0437f' stroke-width='6' fill='none' stroke-linecap='round'/></g><g><ellipse cx='470' cy='130' rx='80' ry='60' fill='#ff5a96'/><ellipse cx='460' cy='120' rx='46' ry='34' fill='#ff8fbc'/><circle cx='445' cy='102' r='12' fill='#ffffff' opacity='0.7'/><path d='M550 120 Q600 70 630 100 M550 140 Q600 190 630 160' stroke='#e0437f' stroke-width='6' fill='none' stroke-linecap='round'/></g><g><ellipse cx='360' cy='340' rx='100' ry='76' fill='#ff7fb4'/><ellipse cx='350' cy='330' rx='60' ry='44' fill='#ffa8cf'/><circle cx='326' cy='306' r='15' fill='#ffffff' opacity='0.7'/><path d='M460 330 Q510 280 540 310 M460 350 Q510 400 540 370' stroke='#e0437f' stroke-width='6' fill='none' stroke-linecap='round'/></g><g fill='#ff9cc6' opacity='0.8'><circle cx='620' cy='330' r='26'/><circle cx='680' cy='260' r='18'/><circle cx='90' cy='380' r='22'/><circle cx='620' cy='420' r='14'/></g></svg>"
+  },
+  "fuentes": [
+    { "dato": "El lago Hillier está en Middle Island (archipiélago de La Recherche, Australia Occidental); mide unos 600 m de largo y lo separa del océano una franja de arena y vegetación; su color rosa se mantiene aunque se saque el agua en un recipiente", "fuente": "Tourism Western Australia (westernaustralia.com, «Lake Hillier»); Encyclopaedia Britannica / Australian Geographic, «Why is Lake Hillier pink?»" },
+    { "dato": "El color se debe sobre todo al alga Dunaliella salina, que produce carotenoides (pigmentos rojizos), y a bacterias y arqueas halófilas que viven en el agua muy salada", "fuente": "Extreme Microbiome Project (2016), análisis genético del lago Hillier; Australian Geographic, «Lake Hillier»" },
+    { "dato": "El lago Retba (Lac Rose), en Senegal, también es rosa por Dunaliella salina, pero su color cambia con la estación", "fuente": "UNESCO, lista indicativa «Lac Rose» (Senegal); Encyclopaedia Britannica" }
+  ],
+  "nota": "El lago Hillier se suele describir como rosa todo el año, a diferencia de otros que cambian según la lluvia y la luz; en algunas fotos se ve más pálido según el ángulo del sol. La voz escribe «Dunaliela» para que la pronuncie bien. El caroteno es el mismo tipo de pigmento de las zanahorias (por eso la nota). Los dibujos son genéricos."
+}

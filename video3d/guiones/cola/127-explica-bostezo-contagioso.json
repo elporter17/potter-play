@@ -1,0 +1,281 @@
+{
+  "id": "explica-bostezo-contagioso",
+  "motor": "explica",
+  "titulo": "¿Por qué bostezar se contagia?",
+  "categoria": "cuerpo",
+  "etiquetas": [
+    "cuerpo",
+    "porque",
+    "bostezo",
+    "cerebro",
+    "curiosidades"
+  ],
+  "descripcion": "Casi la mitad de los adultos bosteza al ver a otro, más con familia y amigos, y hasta los perros se contagian.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#c9b8ff",
+    "b": "#7b6bd6"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Si ves a alguien bostezar, es muy probable que tú también bosteces. Quizás ya te pasó leyendo esto.",
+      "clave": "bostezar",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.58,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "cara_bostezo",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 600,
+          "anim": "pop",
+          "idle": "latido",
+          "en": 0
+        },
+        {
+          "numero": "ahhh…",
+          "x": 0.82,
+          "y": 0.38,
+          "color": "#7b4fe0",
+          "en": "bosteces"
+        },
+        {
+          "etiqueta": "¿ya bostezaste?",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "leyendo"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En estudios, cerca de la mitad de los adultos bosteza al ver un video de otras personas bostezando.",
+      "clave": "mitad",
+      "capas": [
+        {
+          "svg": "persona",
+          "x": 0.3,
+          "y": 0.62,
+          "ancho": 300,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "persona",
+          "x": 0.7,
+          "y": 0.62,
+          "ancho": 300,
+          "anim": "pop",
+          "colores": {
+            "#f2a33a": "#3fa75a"
+          },
+          "en": "adultos"
+        },
+        {
+          "numero": "≈ 50 %",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#c86400",
+          "tam": 70,
+          "en": "mitad"
+        },
+        {
+          "svg": "celular",
+          "x": 0.5,
+          "y": 0.86,
+          "ancho": 140,
+          "anim": "pop",
+          "en": "video"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y se contagia más entre familiares y amigos que entre desconocidos.",
+      "clave": "familiares",
+      "capas": [
+        {
+          "svg": "persona",
+          "x": 0.25,
+          "y": 0.64,
+          "ancho": 280,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "persona",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 280,
+          "anim": "pop",
+          "colores": {
+            "#f2a33a": "#e0567a"
+          },
+          "en": "familiares"
+        },
+        {
+          "svg": "persona",
+          "x": 0.78,
+          "y": 0.66,
+          "ancho": 260,
+          "anim": "pop",
+          "colores": {
+            "#f2a33a": "#8a8a9a"
+          },
+          "en": "desconocidos"
+        },
+        {
+          "svg": "corazon",
+          "x": 0.375,
+          "y": 0.42,
+          "ancho": 130,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "amigos"
+        },
+        {
+          "etiqueta": "desconocido",
+          "x": 0.78,
+          "y": 0.88,
+          "color": "#555",
+          "en": "desconocidos"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Por eso muchos científicos creen que tiene que ver con la empatía: conectar con lo que siente el otro.",
+      "clave": "empatía",
+      "capas": [
+        {
+          "svg": "cerebro",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 520,
+          "anim": "pop",
+          "idle": "latido",
+          "en": 0
+        },
+        {
+          "svg": "corazon",
+          "x": 0.5,
+          "y": 0.8,
+          "ancho": 170,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "empatía"
+        },
+        {
+          "etiqueta": "empatía",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#c86400",
+          "en": "empatía"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Los niños muy pequeños casi no se contagian: suele empezar hacia los cuatro o cinco años.",
+      "clave": "niños",
+      "capas": [
+        {
+          "svg": "bebe",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 420,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "4-5 años",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#7b4fe0",
+          "en": "cuatro"
+        },
+        {
+          "svg": "tache",
+          "x": 0.8,
+          "y": 0.5,
+          "ancho": 130,
+          "anim": "pop",
+          "sombra": false,
+          "en": "casi"
+        }
+      ]
+    },
+    {
+      "fondo": "cocina",
+      "texto": "Y hasta los perros pueden contagiarse de un bostezo humano, sobre todo si es el de su dueño.",
+      "clave": "perros",
+      "capas": [
+        {
+          "svg": "perro",
+          "x": 0.38,
+          "y": 0.7,
+          "ancho": 560,
+          "anim": "pop",
+          "en": "perros"
+        },
+        {
+          "svg": "cara_bostezo",
+          "x": 0.8,
+          "y": 0.46,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "dueño"
+        },
+        {
+          "etiqueta": "su dueño",
+          "x": 0.8,
+          "y": 0.32,
+          "color": "#1d1d2b",
+          "en": "dueño"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "¿Cuántas veces bostezaste viendo este video? Confiésalo en los comentarios y síguenos.",
+      "clave": "síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "cara_bostezo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 560\">\n<ellipse cx=\"52\" cy=\"320\" rx=\"32\" ry=\"48\" fill=\"#e8ad84\"/><ellipse cx=\"448\" cy=\"320\" rx=\"32\" ry=\"48\" fill=\"#e8ad84\"/>\n<ellipse cx=\"250\" cy=\"300\" rx=\"200\" ry=\"232\" fill=\"#f2c39b\"/>\n<path d=\"M52 265 C35 110 150 38 260 42 C385 48 470 130 448 265 C420 175 345 128 250 138 C160 145 92 182 52 265Z\" fill=\"#4a3022\"/>\n<path d=\"M135 215 Q175 195 215 212\" stroke=\"#4a3022\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M285 212 Q325 195 365 215\" stroke=\"#4a3022\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M140 270 Q177 296 214 270\" stroke=\"#3a2a20\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M286 270 Q323 296 360 270\" stroke=\"#3a2a20\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M372 285 C362 305 360 318 372 326 C384 318 382 305 372 285Z\" fill=\"#5fb7f2\"/>\n<circle cx=\"140\" cy=\"350\" r=\"30\" fill=\"#f19a8a\" opacity=\"0.55\"/><circle cx=\"360\" cy=\"350\" r=\"30\" fill=\"#f19a8a\" opacity=\"0.55\"/>\n<ellipse cx=\"250\" cy=\"420\" rx=\"72\" ry=\"92\" fill=\"#6b1f2a\"/>\n<ellipse cx=\"250\" cy=\"478\" rx=\"46\" ry=\"26\" fill=\"#e8687a\"/>\n<path d=\"M200 345 Q250 330 300 345\" stroke=\"#fff\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>",
+    "perro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 400\">\n<path d=\"M415 200 Q470 150 480 100\" stroke=\"#a96e38\" stroke-width=\"20\" fill=\"none\" stroke-linecap=\"round\"/>\n<rect x=\"190\" y=\"250\" width=\"34\" height=\"120\" rx=\"15\" fill=\"#a96e38\"/><rect x=\"380\" y=\"250\" width=\"34\" height=\"120\" rx=\"15\" fill=\"#a96e38\"/>\n<ellipse cx=\"300\" cy=\"225\" rx=\"150\" ry=\"72\" fill=\"#c98b4f\"/>\n<ellipse cx=\"300\" cy=\"262\" rx=\"110\" ry=\"30\" fill=\"#e8b884\"/>\n<rect x=\"225\" y=\"255\" width=\"36\" height=\"125\" rx=\"15\" fill=\"#c98b4f\"/><rect x=\"345\" y=\"255\" width=\"36\" height=\"125\" rx=\"15\" fill=\"#c98b4f\"/>\n<circle cx=\"140\" cy=\"160\" r=\"78\" fill=\"#c98b4f\"/>\n<ellipse cx=\"170\" cy=\"120\" rx=\"34\" ry=\"58\" fill=\"#7a4e26\" transform=\"rotate(-20 170 120)\"/>\n<ellipse cx=\"75\" cy=\"190\" rx=\"62\" ry=\"46\" fill=\"#e8b884\"/>\n<ellipse cx=\"62\" cy=\"210\" rx=\"30\" ry=\"40\" fill=\"#6b1f2a\"/><ellipse cx=\"62\" cy=\"234\" rx=\"18\" ry=\"12\" fill=\"#e8687a\"/>\n<ellipse cx=\"38\" cy=\"160\" rx=\"20\" ry=\"14\" fill=\"#2b2b2b\"/>\n<path d=\"M112 130 Q128 142 146 130\" stroke=\"#2b2b2b\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>",
+    "corazon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 270\">\n<path d=\"M150 255 C60 190 10 140 10 85 C10 40 45 10 85 10 C115 10 138 28 150 52 C162 28 185 10 215 10 C255 10 290 40 290 85 C290 140 240 190 150 255Z\" fill=\"#e8394d\"/>\n<path d=\"M150 255 C200 220 290 150 290 85 C290 50 270 25 245 15 C270 60 250 150 150 255Z\" fill=\"#c92a3e\"/>\n<path d=\"M55 75 C62 48 88 36 112 44\" stroke=\"#ff8a95\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Alrededor del 40 al 60 % de los adultos bosteza al ver, oír o leer sobre bostezos (en el estudio clásico de Provine, el 55 % bostezó viendo un video)",
+      "fuente": "Provine, «Yawning as a stereotyped action pattern and releasing stimulus», Ethology 72 (1986); Platek et al., Cognitive Brain Research 17 (2003)"
+    },
+    {
+      "dato": "El contagio es mayor entre familiares y amigos que entre conocidos y desconocidos, lo que apoya la relación con la empatía",
+      "fuente": "Norscia y Palagi, «Yawn contagion and empathy in Homo sapiens», PLoS ONE 6(12) (2011)"
+    },
+    {
+      "dato": "Los niños pequeños casi no muestran bostezo contagioso; aparece hacia los 4-5 años",
+      "fuente": "Anderson y Meno, «Psychological influences on yawning in children», Current Psychology Letters 11 (2003)"
+    },
+    {
+      "dato": "Los perros se contagian de bostezos humanos, más con el de su dueño",
+      "fuente": "Joly-Mascheroni et al., Biology Letters 4 (2008); Romero et al., PLoS ONE 8(8) (2013)"
+    }
+  ],
+  "nota": "La relación con la empatía es la hipótesis más citada, pero no está cerrada; por eso «muchos científicos creen». El perro y la cara son dibujos propios."
+}

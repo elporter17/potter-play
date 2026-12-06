@@ -1,0 +1,332 @@
+{
+  "id": "explica-pez-payaso-cambia",
+  "motor": "explica",
+  "titulo": "El pez payaso que cambia de sexo",
+  "categoria": "curiosidad",
+  "etiquetas": [
+    "curiosidades",
+    "animales",
+    "oceano",
+    "pezpayaso",
+    "sabiasque"
+  ],
+  "descripcion": "Todos nacen machos, manda la hembra más grande y, si ella falta, el macho se convierte en hembra.",
+  "musica": "pop",
+  "paleta": {
+    "a": "#ffd1a8",
+    "b": "#f47a20"
+  },
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "El pez payaso vive entre los tentáculos de una anémona, que pican a casi cualquier otro pez.",
+      "clave": "anémona",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "anemona",
+          "x": 0.5,
+          "y": 0.72,
+          "ancho": 640,
+          "anim": "crecer",
+          "idle": "balanceo",
+          "en": 0
+        },
+        {
+          "svg": "pez_payaso",
+          "x": 0.42,
+          "y": 0.48,
+          "ancho": 380,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "payaso"
+        },
+        {
+          "etiqueta": "¡pican!",
+          "x": 0.82,
+          "y": 0.4,
+          "color": "#d93427",
+          "en": "pican"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "A él no le pasa nada porque lo protege una capa de moco especial en la piel.",
+      "clave": "moco",
+      "capas": [
+        {
+          "svg": "pez_payaso",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 680,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "marca": true,
+          "x": 0.5,
+          "y": 0.58,
+          "radio": 330,
+          "en": "capa"
+        },
+        {
+          "etiqueta": "capa de moco",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#c86400",
+          "en": "moco"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Todos nacen machos. En cada anémona manda una pareja: la hembra, que es la más grande, y un macho.",
+      "clave": "nacen machos",
+      "capas": [
+        {
+          "svg": "anemona",
+          "x": 0.5,
+          "y": 0.8,
+          "ancho": 520,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "pez_payaso",
+          "x": 0.35,
+          "y": 0.5,
+          "ancho": 420,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "hembra"
+        },
+        {
+          "svg": "pez_payaso",
+          "x": 0.75,
+          "y": 0.6,
+          "ancho": 290,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "macho"
+        },
+        {
+          "svg": "corona",
+          "x": 0.35,
+          "y": 0.37,
+          "ancho": 140,
+          "anim": "caer",
+          "en": "manda"
+        },
+        {
+          "etiqueta": "hembra",
+          "x": 0.2,
+          "y": 0.62,
+          "color": "#1d1d2b",
+          "en": "hembra"
+        },
+        {
+          "etiqueta": "macho",
+          "x": 0.8,
+          "y": 0.7,
+          "color": "#1d1d2b",
+          "en": "macho"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "El resto son machos jóvenes que esperan su turno, ordenados por tamaño.",
+      "clave": "turno",
+      "capas": [
+        {
+          "svg": "pez_payaso",
+          "x": 0.22,
+          "y": 0.5,
+          "ancho": 300,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "pez_payaso",
+          "x": 0.55,
+          "y": 0.56,
+          "ancho": 230,
+          "anim": "pop",
+          "en": "resto"
+        },
+        {
+          "svg": "pez_payaso",
+          "x": 0.8,
+          "y": 0.62,
+          "ancho": 170,
+          "anim": "pop",
+          "en": "jóvenes"
+        },
+        {
+          "svg": "pez_payaso",
+          "x": 0.4,
+          "y": 0.74,
+          "ancho": 130,
+          "anim": "pop",
+          "en": "turno"
+        },
+        {
+          "svg": "pez_payaso",
+          "x": 0.65,
+          "y": 0.8,
+          "ancho": 100,
+          "anim": "pop",
+          "en": "tamaño"
+        },
+        {
+          "etiqueta": "ordenados por tamaño",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#1d1d2b",
+          "en": "tamaño"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Si la hembra desaparece, el macho de la pareja se convierte en hembra, y el joven más grande pasa a ser el nuevo macho.",
+      "clave": "se convierte",
+      "capas": [
+        {
+          "svg": "pez_payaso",
+          "x": 0.3,
+          "y": 0.5,
+          "ancho": 340,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "macho"
+        },
+        {
+          "svg": "flecha",
+          "x": 0.58,
+          "y": 0.5,
+          "ancho": 160,
+          "anim": "pop",
+          "sombra": false,
+          "en": "convierte"
+        },
+        {
+          "svg": "pez_payaso",
+          "x": 0.8,
+          "y": 0.5,
+          "ancho": 300,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "hembra"
+        },
+        {
+          "svg": "corona",
+          "x": 0.8,
+          "y": 0.38,
+          "ancho": 120,
+          "anim": "caer",
+          "en": "hembra"
+        },
+        {
+          "svg": "pez_payaso",
+          "x": 0.5,
+          "y": 0.78,
+          "ancho": 260,
+          "anim": "slideIn",
+          "desde": "izquierda",
+          "en": "joven"
+        },
+        {
+          "etiqueta": "nuevo macho",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "nuevo"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Se llama hermafroditismo secuencial, y una vez que el cambio pasa, no tiene marcha atrás.",
+      "clave": "hermafroditismo",
+      "capas": [
+        {
+          "svg": "pez_payaso",
+          "x": 0.3,
+          "y": 0.6,
+          "ancho": 320,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "flecha",
+          "x": 0.52,
+          "y": 0.6,
+          "ancho": 140,
+          "anim": "pop",
+          "sombra": false,
+          "en": "cambio"
+        },
+        {
+          "svg": "pez_payaso",
+          "x": 0.76,
+          "y": 0.6,
+          "ancho": 360,
+          "anim": "pop",
+          "en": "cambio"
+        },
+        {
+          "etiqueta": "macho → hembra",
+          "x": 0.5,
+          "y": 0.38,
+          "color": "#c86400",
+          "en": "secuencial"
+        },
+        {
+          "numero": "sin vuelta",
+          "x": 0.5,
+          "y": 0.84,
+          "color": "#d93427",
+          "en": "atrás"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "En la vida real, la historia del papá pez buscando a su hijo sería muy distinta. Síguenos.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "pez_payaso": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 340\">\n<defs><clipPath id=\"ppc\"><ellipse cx=\"250\" cy=\"170\" rx=\"176\" ry=\"91\"/></clipPath></defs>\n<path d=\"M400 170 L505 88 Q482 170 505 252Z\" fill=\"#f47a20\" stroke=\"#1d1d1d\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<path d=\"M165 92 Q260 18 362 98Z\" fill=\"#f47a20\" stroke=\"#1d1d1d\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<path d=\"M200 252 Q250 320 310 250Z\" fill=\"#f47a20\" stroke=\"#1d1d1d\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n<ellipse cx=\"250\" cy=\"170\" rx=\"180\" ry=\"95\" fill=\"#f47a20\" stroke=\"#1d1d1d\" stroke-width=\"8\"/>\n<g clip-path=\"url(#ppc)\" fill=\"#fff\" stroke=\"#1d1d1d\" stroke-width=\"8\"><path d=\"M140 60 Q118 170 140 290 L184 290 Q162 170 184 60Z\"/><path d=\"M245 60 Q270 170 245 290 L292 290 Q317 170 292 60Z\"/><rect x=\"372\" y=\"60\" width=\"40\" height=\"230\"/></g>\n<path d=\"M210 185 Q240 225 205 245\" fill=\"#f9a24f\" stroke=\"#1d1d1d\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<circle cx=\"108\" cy=\"150\" r=\"22\" fill=\"#fff\" stroke=\"#1d1d1d\" stroke-width=\"5\"/><circle cx=\"104\" cy=\"152\" r=\"11\" fill=\"#1d1d1d\"/>\n<path d=\"M75 200 Q90 210 105 202\" stroke=\"#1d1d1d\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>",
+    "anemona": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 470\">\n<path d=\"M140 470 C150 380 170 320 185 268 L315 268 C330 320 350 380 360 470Z\" fill=\"#8a4fbf\"/>\n<path d=\"M175 470 C185 400 195 340 205 280\" stroke=\"#a46fd6\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/>\n<g fill=\"none\" stroke=\"#f48fb1\" stroke-width=\"26\" stroke-linecap=\"round\"><path d=\"M212.4 268.8 Q133.7 280.4 82.3 216.9\"/><path d=\"M219.4 263.4 Q120.5 229.2 73 133.6\"/><path d=\"M230 259.4 Q154.2 202.8 147.6 106.1\"/><path d=\"M243.1 257.3 Q191.6 189.4 219 107.6\"/><path d=\"M256.9 257.3 Q234.1 150.9 290.1 58.3\"/><path d=\"M270 259.4 Q276.5 162.8 352.4 106.1\"/><path d=\"M280.6 263.4 Q308 183.9 386.7 165.7\"/><path d=\"M287.6 268.8 Q363.6 196.7 467.1 199.8\"/></g><g fill=\"none\" stroke=\"#f7a8c6\" stroke-width=\"24\" stroke-linecap=\"round\"><circle cx=\"82.3\" cy=\"216.9\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><path d=\"M215.4 266 Q164 187.1 72.7 177.5\"/><circle cx=\"72.7\" cy=\"177.5\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><circle cx=\"73\" cy=\"133.6\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><path d=\"M224.3 261.2 Q210.4 177.3 135.3 144.8\"/><circle cx=\"135.3\" cy=\"144.8\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><circle cx=\"147.6\" cy=\"106.1\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><path d=\"M236.3 258.1 Q241.2 149.5 171 68.3\"/><circle cx=\"171\" cy=\"68.3\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><circle cx=\"219\" cy=\"107.6\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><path d=\"M250 257 Q290 168.5 250 80\"/><circle cx=\"250\" cy=\"80\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><circle cx=\"290.1\" cy=\"58.3\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><path d=\"M263.7 258.1 Q325 200.3 311.1 115.3\"/><circle cx=\"311.1\" cy=\"115.3\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><circle cx=\"352.4\" cy=\"106.1\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><path d=\"M275.7 261.2 Q367.7 209.6 398.5 106.5\"/><circle cx=\"398.5\" cy=\"106.5\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><circle cx=\"386.7\" cy=\"165.7\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><path d=\"M284.6 266 Q376 256.4 427.3 177.5\"/><circle cx=\"427.3\" cy=\"177.5\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/><circle cx=\"467.1\" cy=\"199.8\" r=\"15\" fill=\"#ffd3e2\" stroke=\"none\"/></g>\n<ellipse cx=\"250\" cy=\"275\" rx=\"70\" ry=\"22\" fill=\"#6e3aa3\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "El pez payaso vive en anémonas sin ser picado gracias a una capa de moco en la piel",
+      "fuente": "NOAA Ocean Service / National Geographic, «Clownfish»; Australian Museum, «Clownfish»"
+    },
+    {
+      "dato": "Son hermafroditas protándricos: nacen machos; en cada anémona hay una hembra dominante (la más grande), un macho reproductor y machos más pequeños ordenados por tamaño",
+      "fuente": "Fricke y Fricke, «Monogamy and sex change by aggressive dominance in coral reef fish», Nature 266 (1977); Buston, «Size and growth modification in clownfish», Nature 424 (2003)"
+    },
+    {
+      "dato": "Si la hembra muere, el macho reproductor se vuelve hembra y el siguiente en tamaño pasa a macho reproductor; el cambio es irreversible",
+      "fuente": "Fricke y Fricke, Nature 266 (1977); National Geographic, «Clownfish»"
+    }
+  ],
+  "nota": "El cierre alude en general a la película famosa sin nombrarla ni usar personajes. La protección del moco tiene varias hipótesis; se dice en simple."
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="715" rx="270" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<g transform="rotate(-12 330 400)"><rect x="140" y="200" width="330" height="420" rx="6" fill="#3fb6e8"/><path d="M170 230 L440 590" fill="none" stroke="#fff" stroke-width="18"/></g>
+<g transform="rotate(6 400 420)"><rect x="230" y="190" width="330" height="430" rx="6" fill="#ff4d8a"/><path d="M260 220 L520 560" fill="none" stroke="#fff" stroke-width="22"/><path d="M280 600 L540 260" stroke="#ff9cc0" stroke-width="12" fill="none"/></g>
+<g transform="rotate(18 470 440)"><rect x="330" y="230" width="300" height="400" rx="6" fill="#ffc61a"/><path d="M360 260 L600 600" fill="none" stroke="#fff" stroke-width="20"/></g>
+<polygon points="250.0,450.0 278.2,521.2 354.6,526.0 295.7,574.8 314.7,649.0 250.0,608.0 185.3,649.0 204.3,574.8 145.4,526.0 221.8,521.2" fill="#7ed957" stroke-width="10"/>
+<path d="M250 470 L262 520" stroke="#c8f5a0" stroke-width="10" fill="none"/>
+<g transform="rotate(25 620 470)">
+<rect x="585" y="420" width="80" height="230" rx="14" fill="#fff"/>
+<rect x="585" y="580" width="80" height="70" rx="10" fill="#a66cff"/>
+<rect x="595" y="380" width="60" height="50" rx="8" fill="#a66cff"/>
+<rect x="608" y="350" width="34" height="40" rx="6" fill="#f4ecd8"/>
+</g>
+</g>
+</svg>

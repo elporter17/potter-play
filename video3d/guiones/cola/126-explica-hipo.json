@@ -1,0 +1,277 @@
+{
+  "id": "explica-hipo",
+  "motor": "explica",
+  "titulo": "¿Por qué nos da hipo?",
+  "categoria": "porque",
+  "etiquetas": [
+    "porque",
+    "cuerpo",
+    "hipo",
+    "salud",
+    "curiosidades"
+  ],
+  "descripcion": "El diafragma se contrae solo, las cuerdas vocales se cierran de golpe y suena el «¡hic!». Y un hombre lo tuvo 68 años.",
+  "musica": "pop",
+  "paleta": {
+    "a": "#ffe08a",
+    "b": "#ff9f5a"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Estás tranquilo y de repente: ¡hic! El hipo no avisa. ¿Qué está pasando ahí dentro?",
+      "clave": "hipo",
+      "capas": [
+        {
+          "svg": "persona",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 420,
+          "anim": "pop",
+          "idle": "sacudir",
+          "en": 0
+        },
+        {
+          "numero": "¡hic!",
+          "x": 0.78,
+          "y": 0.38,
+          "color": "#d93427",
+          "tam": 64,
+          "en": "hic"
+        },
+        {
+          "numero": "¿?",
+          "x": 0.22,
+          "y": 0.44,
+          "color": "#7b4fe0",
+          "en": "pasando"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Debajo de tus pulmones está el diafragma, el músculo que usas para respirar.",
+      "clave": "diafragma",
+      "camara": {
+        "de": [
+          0.5,
+          0.58,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "pulmones",
+          "x": 0.5,
+          "y": 0.5,
+          "ancho": 520,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "diafragma",
+          "x": 0.5,
+          "y": 0.75,
+          "ancho": 760,
+          "anim": "pop",
+          "en": "diafragma"
+        },
+        {
+          "etiqueta": "diafragma",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#e0605a",
+          "en": "diafragma"
+        },
+        {
+          "etiqueta": "pulmones",
+          "x": 0.18,
+          "y": 0.34,
+          "a": [
+            0.33,
+            0.45
+          ],
+          "color": "#1d1d2b",
+          "en": "pulmones"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "En el hipo, el diafragma se contrae de golpe, sin que tú lo mandes, y jalas aire de repente.",
+      "clave": "de golpe",
+      "capas": [
+        {
+          "svg": "pulmones",
+          "x": 0.5,
+          "y": 0.48,
+          "ancho": 480,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "diafragma",
+          "x": 0.5,
+          "y": 0.73,
+          "ancho": 720,
+          "anim": "pop",
+          "idle": "sacudir",
+          "en": "diafragma"
+        },
+        {
+          "svg": "flecha",
+          "x": 0.5,
+          "y": 0.86,
+          "ancho": 160,
+          "anim": "pop",
+          "rot": 90,
+          "sombra": false,
+          "en": "golpe"
+        },
+        {
+          "numero": "¡zas!",
+          "x": 0.82,
+          "y": 0.62,
+          "color": "#d93427",
+          "en": "golpe"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Justo después se cierran las cuerdas vocales, el aire choca contra ellas y suena el famoso ¡hic!",
+      "clave": "cuerdas vocales",
+      "capas": [
+        {
+          "svg": "cara",
+          "x": 0.45,
+          "y": 0.58,
+          "ancho": 520,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "marca": true,
+          "x": 0.45,
+          "y": 0.75,
+          "radio": 70,
+          "en": "cuerdas"
+        },
+        {
+          "svg": "ondas",
+          "x": 0.82,
+          "y": 0.62,
+          "ancho": 200,
+          "anim": "pop",
+          "sombra": false,
+          "en": "suena"
+        },
+        {
+          "numero": "¡hic!",
+          "x": 0.78,
+          "y": 0.38,
+          "color": "#c86400",
+          "tam": 64,
+          "en": "hic"
+        }
+      ]
+    },
+    {
+      "fondo": "cocina",
+      "texto": "Se dispara por comer muy rápido, tomar bebidas con gas o pasar por una emoción fuerte.",
+      "clave": "bebidas con gas",
+      "capas": [
+        {
+          "svg": "plato",
+          "x": 0.3,
+          "y": 0.72,
+          "ancho": 380,
+          "anim": "pop",
+          "en": "comer"
+        },
+        {
+          "svg": "vaso",
+          "x": 0.72,
+          "y": 0.64,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "gas"
+        },
+        {
+          "burbujas": true,
+          "x": 0.72,
+          "y": 0.64,
+          "ancho": 200,
+          "alto": 300,
+          "n": 12,
+          "en": "gas"
+        },
+        {
+          "etiqueta": "emoción",
+          "x": 0.5,
+          "y": 0.4,
+          "color": "#7b4fe0",
+          "en": "emoción"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Casi siempre dura unos minutos. Pero un hombre en Estados Unidos tuvo hipo durante 68 años.",
+      "voz": "Casi siempre dura unos minutos. Pero un hombre en Estados Unidos tuvo hipo durante sesenta y ocho años.",
+      "clave": "68 años",
+      "nota": "récord Guinness",
+      "capas": [
+        {
+          "svg": "reloj",
+          "x": 0.28,
+          "y": 0.5,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "minutos"
+        },
+        {
+          "svg": "calendario",
+          "x": 0.7,
+          "y": 0.56,
+          "ancho": 440,
+          "anim": "pop",
+          "en": "hombre"
+        },
+        {
+          "numero": "68 años",
+          "x": 0.5,
+          "y": 0.82,
+          "color": "#d93427",
+          "tam": 70,
+          "en": "68"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "¿Tienes un truco infalible contra el hipo? Cuéntalo en los comentarios y síguenos.",
+      "clave": "síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "diafragma": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 260\">\n<path d=\"M30 235 Q300 -25 570 235\" stroke=\"#e0605a\" stroke-width=\"44\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M70 215 Q300 -5 530 215\" stroke=\"#f08c86\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\" stroke-dasharray=\"26 18\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "El hipo es una contracción involuntaria del diafragma seguida del cierre repentino de las cuerdas vocales, que produce el «hic»; se desencadena por comer mucho o rápido, bebidas con gas, alcohol o emociones fuertes",
+      "fuente": "Mayo Clinic, «Hiccups: symptoms and causes» (mayoclinic.org)"
+    },
+    {
+      "dato": "Charles Osborne (EE. UU.) tuvo hipo de 1922 a 1990, unos 68 años, récord del ataque de hipo más largo",
+      "fuente": "Guinness World Records, «Longest attack of hiccups»"
+    }
+  ],
+  "nota": "Mayo Clinic recomienda consultar al médico si el hipo dura más de 48 horas; no lo meto en la voz para no alargar. La cara de la biblioteca solo ilustra; las cuerdas vocales se señalan en la garganta."
+}

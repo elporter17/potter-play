@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800"><defs><linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a6b"/><stop offset="0.6" stop-color="#b4508a"/><stop offset="1" stop-color="#ff9f68"/></linearGradient><clipPath id="marco"><rect x="90" y="90" width="620" height="620" rx="60"/></clipPath></defs>
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+
+<rect x="90" y="90" width="620" height="620" rx="60" fill="url(#cielo)"/>
+<circle cx="560" cy="210" r="55" fill="#fff4d6"/><circle cx="585" cy="195" r="48" fill="#5a3f8a" stroke="none"/>
+<path d="M220 164 L224.48 175.52 L236 180 L224.48 184.48 L220 196 L215.52 184.48 L204 180 L215.52 175.52 Z" fill="#fff" stroke-width="5"/><path d="M380 138 L383.36 146.64 L392 150 L383.36 153.36 L380 162 L376.64 153.36 L368 150 L376.64 146.64 Z" fill="#fff" stroke-width="4"/><path d="M470 280 L472.8 287.2 L480 290 L472.8 292.8 L470 300 L467.2 292.8 L460 290 L467.2 287.2 Z" fill="#fff" stroke-width="4"/>
+<path d="M95 470 H200 V380 H290 V430 H380 V350 H470 V420 H560 V390 H705 V600 H95 Z" fill="#3b2e5a" stroke-width="8"/>
+<rect x="320" y="390" width="26" height="30" fill="#ffd23f" stroke-width="5"/><rect x="420" y="380" width="26" height="30" fill="#ffd23f" stroke-width="5"/><rect x="230" y="420" width="26" height="30" fill="#ffd23f" stroke-width="5"/>
+<rect x="95" y="560" width="610" height="146" fill="#5d5470" stroke-width="8"/>
+<path d="M150 630 H230 M330 630 H410 M510 630 H590" stroke="#fff4d6" stroke-width="10" fill="none"/>
+<path d="M640 560 V250 Q640 220 610 220 H590" fill="none" stroke-width="16"/>
+<path d="M640 560 V250 Q640 220 610 220 H590" fill="none" stroke="#7a8296" stroke-width="6"/>
+<path d="M560 222 H620 L610 245 H570 Z" fill="#c9ccd6" stroke-width="7"/>
+<path d="M572 245 L520 380 H660 L608 245 Z" fill="#ffe14d" opacity="0.35" stroke="none"/>
+<circle cx="270" cy="600" r="45" fill="#fff"/><path d="M240 570 L300 630 M300 570 L240 630 M225 600 H315" stroke-width="7" fill="none"/>
+<circle cx="270" cy="600" r="45" fill="none"/>
+<circle cx="430" cy="610" r="40" fill="none" stroke-width="12"/><circle cx="560" cy="610" r="40" fill="none" stroke-width="12"/>
+<path d="M430 610 L480 540 H540 L560 610 M480 540 L500 610 H430 M540 540 L530 520 H550" fill="none" stroke="#ff4d5e" stroke-width="10"/>
+<rect x="90" y="90" width="620" height="620" rx="60" fill="none" stroke-width="12"/>
+</g>
+</svg>

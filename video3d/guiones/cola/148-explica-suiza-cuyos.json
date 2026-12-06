@@ -1,0 +1,86 @@
+{
+  "id": "explica-suiza-cuyos",
+  "motor": "explica",
+  "titulo": "Prohibido tener un solo cuyo",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "suiza", "leyesraras", "mascotas", "curiosidades"],
+  "descripcion": "En Suiza la ley no deja tener un cuyo solo: tienen que ser al menos dos, porque son animales sociables. Hasta hay quien alquila cuyos de compañía.",
+  "musica": "pop",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En Suiza no puedes tener un solo cuyo, o conejillo de Indias. Tienen que ser al menos dos.",
+      "clave": "al menos dos",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "cuyo", "x": 0.32, "y": 0.66, "ancho": 420, "anim": "pop", "idle": "balanceo", "en": "cuyo" },
+        { "svg": "cuyo", "x": 0.7, "y": 0.68, "ancho": 400, "anim": "pop", "idle": "balanceo", "colores": { "#c98a4a": "#f2f0ea", "#a86a32": "#d9d4c8" }, "en": "dos" },
+        { "numero": "mínimo 2", "x": 0.5, "y": 0.36, "color": "#d93427", "tam": 80, "en": "dos" },
+        { "etiqueta": "Suiza", "x": 0.5, "y": 0.9, "color": "#1d1d2b", "en": "Suiza" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Desde 2008, su ley de protección animal dice que los animales sociables deben tener compañía de su especie.",
+      "voz": "Desde dos mil ocho, su ley de protección animal dice que los animales sociables deben tener compañía de su especie.",
+      "clave": "compañía",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.6, 1.1] },
+      "capas": [
+        { "svg": "documento", "x": 0.5, "y": 0.62, "ancho": 460, "anim": "slideIn", "desde": "abajo", "en": "ley" },
+        { "numero": "2008", "x": 0.5, "y": 0.34, "color": "#6b4fe0", "tam": 90, "en": "2008" },
+        { "svg": "corazon_rojo", "x": 0.74, "y": 0.78, "ancho": 180, "anim": "pop", "idle": "latido", "en": "compañía" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "En la naturaleza los cuyos viven en grupo y se comunican con chillidos. Solos se estresan y se aburren.",
+      "clave": "en grupo",
+      "camara": { "de": [0.5, 0.62, 1], "a": [0.5, 0.62, 1.08] },
+      "capas": [
+        { "svg": "cuyo", "x": 0.25, "y": 0.7, "ancho": 300, "anim": "slideIn", "desde": "izquierda", "en": "grupo" },
+        { "svg": "cuyo", "x": 0.52, "y": 0.66, "ancho": 320, "anim": "slideIn", "desde": "izquierda", "colores": { "#c98a4a": "#f2f0ea", "#a86a32": "#d9d4c8" }, "en": "grupo" },
+        { "svg": "cuyo", "x": 0.78, "y": 0.71, "ancho": 290, "anim": "slideIn", "desde": "derecha", "colores": { "#c98a4a": "#5a3a24", "#a86a32": "#3e2716" }, "en": "grupo" },
+        { "svg": "notas", "x": 0.52, "y": 0.44, "ancho": 220, "anim": "pop", "idle": "flotar", "en": "chillidos" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "¿Y si uno de los dos muere? Hay quien alquila cuyos de compañía para que el otro no se quede solo.",
+      "clave": "alquila",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.62, 1] },
+      "capas": [
+        { "svg": "cuyo", "x": 0.3, "y": 0.68, "ancho": 380, "anim": "fade", "en": 0 },
+        { "svg": "cuyo", "x": 0.72, "y": 0.68, "ancho": 380, "anim": "slideIn", "desde": "derecha", "colores": { "#c98a4a": "#f2f0ea", "#a86a32": "#d9d4c8" }, "en": "alquila" },
+        { "etiqueta": "en alquiler", "x": 0.72, "y": 0.44, "color": "#2fa35a", "a": [0.72, 0.58], "en": "compañía" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y la regla no es solo para cuyos: también vale para otros animales sociables, como los periquitos.",
+      "clave": "periquitos",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.58, 1.1] },
+      "capas": [
+        { "svg": "jaula", "x": 0.5, "y": 0.62, "ancho": 480, "anim": "pop", "en": 0 },
+        { "svg": "guara_posada", "x": 0.42, "y": 0.64, "ancho": 150, "anim": "pop", "colores": { "#e0312b": "#5fc24a", "#b5221d": "#3f9a32" }, "en": "periquitos" },
+        { "svg": "guara_posada", "x": 0.58, "y": 0.64, "ancho": 150, "anim": "pop", "colores": { "#e0312b": "#ffd34d", "#b5221d": "#e0b030" }, "en": "periquitos" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más leyes raras de otros países.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "cuyo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 280\"><ellipse cx='210' cy='262' rx='180' ry='14' fill='#000000' opacity='0.15'/><path d='M40 190 Q30 100 130 70 Q230 40 320 80 Q400 110 395 180 Q392 250 300 255 H110 Q45 250 40 190 Z' fill='#c98a4a'/><path d='M150 75 Q210 55 260 70 Q240 140 180 150 Q140 120 150 75 Z' fill='#f2f0ea'/><path d='M40 190 Q60 240 110 255 H200 Q120 220 100 170 Q70 160 40 190 Z' fill='#a86a32'/><circle cx='330' cy='150' r='14' fill='#1d1d2b'/><circle cx='334' cy='146' r='4' fill='#ffffff'/><ellipse cx='390' cy='186' rx='12' ry='9' fill='#e88a8a'/><path d='M260 95 Q270 60 300 70 Q300 100 280 110 Z' fill='#e8a8a0'/><g stroke='#5a3a24' stroke-width='3' stroke-linecap='round'><path d='M380 196 L418 190 M380 200 L416 206'/></g><g fill='#e8b8a0'><ellipse cx='130' cy='255' rx='22' ry='10'/><ellipse cx='300' cy='255' rx='22' ry='10'/></g></svg>",
+    "corazon_rojo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 200 180\"><path d='M100 170 Q20 110 14 64 Q10 20 52 14 Q86 10 100 44 Q114 10 148 14 Q190 20 186 64 Q180 110 100 170 Z' fill='#e0437f'/><ellipse cx='58' cy='50' rx='18' ry='12' fill='#ffffff' opacity='0.5' transform='rotate(-30 58 50)'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "La Ordenanza suiza de protección de los animales (Tierschutzverordnung, TSchV, de 2008) exige que los animales de especies sociables tengan contacto con otros de su especie; para los cuyos (cobayas) esto significa no tenerlos solos", "fuente": "Ordenanza de Protección de los Animales de Suiza, TSchV 455.1 (fedlex.admin.ch), art. 13 y anexo 1; Oficina Federal de Seguridad Alimentaria y Veterinaria (OSAV/BLV), ficha «Cobayas»" },
+    { "dato": "Los cuyos viven en grupo en la naturaleza y se comunican con chillidos y otros sonidos", "fuente": "OSAV/BLV, ficha «Mantener cobayas de forma adecuada»; Encyclopaedia Britannica, «Guinea pig»" },
+    { "dato": "Existe en Suiza un servicio de alquiler de cuyos para acompañar a un cuyo que quedó solo", "fuente": "Reportajes de The Local Switzerland y Swissinfo (swissinfo.ch) sobre el servicio de Priska Küng" },
+    { "dato": "La misma regla de compañía aplica a otros animales sociables, como los periquitos (aves que viven en grupo)", "fuente": "OSAV/BLV, fichas de mantenimiento de aves de compañía; TSchV, anexo 2" }
+  ],
+  "nota": "La ley no dice literalmente «prohibido un cuyo», sino que los animales sociables deben tener compañía de su especie; en la práctica significa que no se puede tener un cuyo solo. Los periquitos de la escena 5 se dibujan recoloreando la guara de la biblioteca."
+}

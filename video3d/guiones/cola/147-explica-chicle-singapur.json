@@ -1,0 +1,349 @@
+{
+  "id": "explica-chicle-singapur",
+  "motor": "explica",
+  "titulo": "El país donde no venden chicle",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "singapur",
+    "leyesraras",
+    "chicle",
+    "curiosidades"
+  ],
+  "descripcion": "En Singapur está prohibido vender chicle desde 1992. La culpa la tuvieron los chicles pegados en las puertas del metro.",
+  "musica": "pop",
+  "escenas": [
+    {
+      "fondo": "plano",
+      "texto": "En Singapur no puedes comprar chicle en ninguna tienda. Está prohibido desde 1992.",
+      "voz": "En Singapur no puedes comprar chicle en ninguna tienda. Está prohibido desde mil novecientos noventa y dos.",
+      "clave": "prohibido",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "chicle",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 520,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "chicle"
+        },
+        {
+          "svg": "tache",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 560,
+          "anim": "pop",
+          "en": "prohibido"
+        },
+        {
+          "numero": "1992",
+          "x": 0.5,
+          "y": 0.34,
+          "color": "#d93427",
+          "tam": 90,
+          "en": "1992"
+        },
+        {
+          "etiqueta": "Singapur",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "Singapur"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Mascarlo no es delito. Lo prohibido es venderlo o meterlo al país, y las multas son altísimas.",
+      "clave": "multas",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "pin_ok",
+          "x": 0.3,
+          "y": 0.52,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "Mascarlo"
+        },
+        {
+          "svg": "pin_mal",
+          "x": 0.7,
+          "y": 0.52,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "venderlo"
+        },
+        {
+          "svg": "monedas",
+          "x": 0.5,
+          "y": 0.8,
+          "ancho": 520,
+          "anim": "caer",
+          "idle": "balanceo",
+          "en": "multas"
+        },
+        {
+          "etiqueta": "mascar",
+          "x": 0.3,
+          "y": 0.36,
+          "color": "#2fa35a",
+          "en": "Mascarlo"
+        },
+        {
+          "etiqueta": "vender",
+          "x": 0.7,
+          "y": 0.36,
+          "color": "#d93427",
+          "en": "venderlo"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "¿Por qué? Había chicles pegados por todos lados: en aceras, ascensores, buzones y asientos de bus.",
+      "clave": "pegados",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "edificio",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 440,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "chicle",
+          "x": 0.28,
+          "y": 0.84,
+          "ancho": 130,
+          "anim": "pop",
+          "en": "aceras"
+        },
+        {
+          "svg": "chicle",
+          "x": 0.62,
+          "y": 0.5,
+          "ancho": 110,
+          "anim": "pop",
+          "en": "ascensores"
+        },
+        {
+          "svg": "chicle",
+          "x": 0.4,
+          "y": 0.66,
+          "ancho": 120,
+          "anim": "pop",
+          "en": "buzones"
+        },
+        {
+          "svg": "chicle",
+          "x": 0.75,
+          "y": 0.8,
+          "ancho": 140,
+          "anim": "pop",
+          "en": "bus"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Lo peor: lo pegaban en los sensores de las puertas del metro. Las puertas fallaban y los trenes se atrasaban.",
+      "clave": "metro",
+      "nota": "el metro abrió en 1987",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1
+        ],
+        "a": [
+          0.42,
+          0.62,
+          1.2
+        ]
+      },
+      "capas": [
+        {
+          "svg": "tren_metro",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 1000,
+          "anim": "slideIn",
+          "desde": "derecha",
+          "en": 0
+        },
+        {
+          "svg": "chicle",
+          "x": 0.4,
+          "y": 0.6,
+          "ancho": 90,
+          "anim": "pop",
+          "en": "sensores"
+        },
+        {
+          "marca": true,
+          "x": 0.4,
+          "y": 0.6,
+          "radio": 90,
+          "en": "fallaban"
+        },
+        {
+          "svg": "reloj",
+          "x": 0.8,
+          "y": 0.36,
+          "ancho": 180,
+          "anim": "pop",
+          "idle": "sacudir",
+          "en": "atrasaban"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Desde 2004 hay una excepción: el chicle con nicotina o el que cuida los dientes, pero solo en farmacia.",
+      "voz": "Desde dos mil cuatro hay una excepción: el chicle con nicotina o el que cuida los dientes, pero solo en farmacia.",
+      "clave": "farmacia",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "farmacia",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 440,
+          "anim": "pop",
+          "en": "farmacia"
+        },
+        {
+          "numero": "2004",
+          "x": 0.5,
+          "y": 0.34,
+          "color": "#2fa35a",
+          "tam": 90,
+          "en": "2004"
+        },
+        {
+          "svg": "chicle",
+          "x": 0.78,
+          "y": 0.8,
+          "ancho": 180,
+          "anim": "caer",
+          "en": "dientes"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y sí: hoy Singapur es famosa por ser una de las ciudades más limpias del mundo.",
+      "clave": "más limpias",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.08
+        ]
+      },
+      "capas": [
+        {
+          "svg": "valle_ciudad",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 900,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "brillo",
+          "x": 0.7,
+          "y": 0.46,
+          "ancho": 200,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "limpias"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para más leyes raras del mundo.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "tren_metro": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1000 460\"><rect x='0' y='420' width='1000' height='40' fill='#3a3a48'/><rect x='0' y='414' width='1000' height='8' fill='#9aa4ae'/><path d='M40 120 Q40 60 100 60 H960 V400 H70 Q40 400 40 370 Z' fill='#e8edf2'/><rect x='40' y='300' width='920' height='30' fill='#d93427'/><rect x='40' y='336' width='920' height='10' fill='#2f7fd2'/><g fill='#3f5d7a'><rect x='90' y='110' width='120' height='120' rx='12'/><rect x='560' y='110' width='120' height='120' rx='12'/><rect x='720' y='110' width='120' height='120' rx='12'/><rect x='880' y='110' width='80' height='120' rx='12'/></g><rect x='300' y='90' width='200' height='310' fill='#cfd8e2'/><rect x='310' y='100' width='86' height='300' fill='#b9c6d3'/><rect x='404' y='100' width='86' height='300' fill='#b9c6d3'/><rect x='320' y='120' width='66' height='140' rx='8' fill='#3f5d7a'/><rect x='414' y='120' width='66' height='140' rx='8' fill='#3f5d7a'/><path d='M400 100 V400' stroke='#5a6878' stroke-width='6'/><circle cx='400' cy='280' r='10' fill='#ffcf4d'/><g fill='#ffffff' opacity='0.35'><path d='M100 120 L150 120 L110 220 L100 220 Z'/><path d='M570 120 L620 120 L580 220 L570 220 Z'/></g><g fill='#2a2a36'><circle cx='160' cy='420' r='26'/><circle cx='240' cy='420' r='26'/><circle cx='760' cy='420' r='26'/><circle cx='840' cy='420' r='26'/></g></svg>",
+    "farmacia": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 440\"><rect x='20' y='20' width='400' height='400' rx='60' fill='#ffffff'/><rect x='20' y='20' width='400' height='400' rx='60' fill='none' stroke='#2fa35a' stroke-width='16'/><path d='M170 80 H270 V170 H360 V270 H270 V360 H170 V270 H80 V170 H170 Z' fill='#2fa35a'/><path d='M170 80 H270 V110 H170 Z' fill='#4fc27a'/></svg>",
+    "monedas": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 500 300\"><ellipse cx='250' cy='282' rx='220' ry='14' fill='#000000' opacity='0.15'/><g><rect x='40' y='170' width='160' height='100' fill='#c9901a'/><ellipse cx='120' cy='270' rx='80' ry='22' fill='#b9851a'/><ellipse cx='120' cy='170' rx='80' ry='22' fill='#ffd65a'/><path d='M40 200 Q120 222 200 200 M40 230 Q120 252 200 230' stroke='#a8780f' stroke-width='5' fill='none'/></g><g><rect x='220' y='110' width='160' height='160' fill='#c9901a'/><ellipse cx='300' cy='270' rx='80' ry='22' fill='#b9851a'/><ellipse cx='300' cy='110' rx='80' ry='22' fill='#ffd65a'/><path d='M220 140 Q300 162 380 140 M220 170 Q300 192 380 170 M220 200 Q300 222 380 200 M220 230 Q300 252 380 230' stroke='#a8780f' stroke-width='5' fill='none'/></g><circle cx='420' cy='200' r='60' fill='#ffd65a' stroke='#c9901a' stroke-width='10'/><circle cx='420' cy='200' r='40' fill='none' stroke='#e0a91f' stroke-width='5'/><path d='M408 180 Q420 172 432 180 Q420 200 432 214 Q420 228 408 220' stroke='#a8780f' stroke-width='7' fill='none' stroke-linecap='round'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Singapur prohibió la importación y venta de chicle desde el 1 de enero de 1992; mascarlo no es delito",
+      "fuente": "Singapore Infopedia (National Library Board), «Ban on chewing gum»; Singapore Customs, lista de productos prohibidos"
+    },
+    {
+      "dato": "Motivos: chicles pegados en aceras, ascensores, buzones, cerraduras y asientos de bus, y sobre todo en los sensores de las puertas del metro (MRT, inaugurado en 1987), que causaban fallas y retrasos",
+      "fuente": "Singapore Infopedia, «Ban on chewing gum»; BBC News, «Singapore's chewing gum ban» (2004)"
+    },
+    {
+      "dato": "Desde 2004, por el tratado de libre comercio con EE. UU., se permite vender chicle terapéutico (con nicotina o dental) en farmacias",
+      "fuente": "Health Sciences Authority de Singapur; BBC News, «Singapore lifts gum ban — partially» (2004)"
+    },
+    {
+      "dato": "Singapur suele aparecer entre las ciudades más limpias del mundo",
+      "fuente": "Mercer, «Quality of Living City Ranking» (indicadores de higiene y limpieza); Singapore National Environment Agency"
+    }
+  ],
+  "nota": "Las multas por vender o importar chicle varían según la ley aplicada y si es reincidencia; por eso se dice «altísimas» sin una cifra. Los viajeros que traen un poco para uso propio suelen no ser sancionados, pero oficialmente la importación está prohibida. El dibujo del tren es genérico, no un modelo real del MRT."
+}

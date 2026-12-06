@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="720" rx="180" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<ellipse cx="400" cy="560" rx="150" ry="120" fill="none" stroke="#1d1d2b" stroke-width="58"/>
+<ellipse cx="400" cy="560" rx="150" ry="120" fill="none" stroke="#3fb6e8" stroke-width="38"/>
+<path d="M280 520 Q300 470 350 450" fill="none" stroke="#fff" stroke-width="10"/>
+<path d="M320 430 H480 L500 470 H300 Z" fill="#2a8fc0"/>
+<path d="M260 280 L330 170 H470 L540 280 L400 470 Z" fill="#ff3b5c"/>
+<path d="M260 280 H540 M330 170 L370 280 L400 470 M470 170 L430 280 L400 470 M370 280 L400 170 L430 280" fill="none" stroke="#1d1d2b" stroke-width="8"/>
+<path d="M330 170 L370 280 H260 Z" fill="#ff7a90" stroke="none"/>
+<path d="M370 280 L400 470 L260 280 Z" fill="#d41f42" stroke="none" opacity="0.6"/>
+<path d="M260 280 L330 170 H470 L540 280 L400 470 Z" fill="none"/>
+<path d="M310 210 L335 180" fill="none" stroke="#fff" stroke-width="12"/>
+<path d="M600 120 L610.4 149.6 L640 160 L610.4 170.4 L600 200 L589.6 170.4 L560 160 L589.6 149.6 Z" fill="#fff" stroke-width="6"/><path d="M190 164 L196.76 183.24 L216 190 L196.76 196.76 L190 216 L183.24 196.76 L164 190 L183.24 183.24 Z" fill="#fff" stroke-width="6"/><path d="M620 358 L625.72 374.28 L642 380 L625.72 385.72 L620 402 L614.28 385.72 L598 380 L614.28 374.28 Z" fill="#ffe14d" stroke-width="6"/>
+</g>
+</svg>

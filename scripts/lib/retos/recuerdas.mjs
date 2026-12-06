@@ -34,6 +34,33 @@ const corto = (s, n) => (s.length > n ? `${s.slice(0, n - 1)}…` : s);
 // Licencia abreviada para la pantalla: «CC BY-SA 4.0», «Dominio público»…
 const lic = (l) => (/public domain|^pd/i.test(l) ? 'Dominio público' : l);
 
+// Intro y cierre en broma, distintos en cada video (2026-12-05): [intro en pantalla, voz de la intro, cierre en pantalla, voz del cierre]
+const CHISTES = [
+  ['Si recuerdas esto, ya te duele la rodilla 🦵', 'Si recuerdas esto, ya te duele la rodilla.', 'Envíaselo a quien ya le duele la rodilla 🦵', 'Envíaselo a quien ya le duele la rodilla.'],
+  ['Si te acuerdas de esto, ya se te empezó a caer el pelo 👨‍🦲', 'Si te acuerdas de esto, es porque ya se te empezó a caer el pelo.', 'Mándaselo a tu amigo que ya se está quedando pelón 👨‍🦲', 'Mándaselo a tu amigo que ya se está quedando pelón.'],
+  ['Si sabes qué es esto, ya dices «en mis tiempos» 👴', 'Si sabes qué es esto, ya dices en mis tiempos.', 'Envíaselo a quien todavía dice «en mis tiempos» 👴', 'Envíaselo a quien todavía dice en mis tiempos.'],
+  ['Si recuerdas esto, ya te truena la espalda al levantarte 🔧', 'Si recuerdas esto, ya te truena la espalda al levantarte.', 'Mándaselo a quien le truena la espalda 🔧', 'Mándaselo a quien le truena todo al levantarse.'],
+  ['Si te acuerdas de esto, ya te duermes viendo tele 😴', 'Si te acuerdas de esto, ya te duermes viendo la tele.', 'Envíaselo a quien se duerme viendo una película 😴', 'Envíaselo a quien se duerme a los diez minutos de la película.'],
+  ['Si reconoces esto, en la tienda ya te dicen «señor» o «señora» 🙃', 'Si reconoces esto, en la tienda ya te dicen señor o señora.', 'Mándaselo a quien ya le dicen «señor» o «señora» 🙃', 'Mándaselo a quien ya le dicen señor o señora.'],
+  ['Si recuerdas esto, ya te emociona más una olla que una fiesta 🍲', 'Si recuerdas esto, ya te emociona más una olla nueva que una fiesta.', 'Envíaselo a quien prefiere dormir que salir de fiesta 🍲', 'Envíaselo a quien ya prefiere dormir que salir de fiesta.'],
+  ['Si te acuerdas de esto, una desvelada ya te dura tres días 🥱', 'Si te acuerdas de esto, una desvelada ya te dura tres días.', 'Mándaselo a quien se desvela una vez y sufre toda la semana 🥱', 'Mándaselo a quien se desvela una noche y sufre toda la semana.'],
+  ['Si sabes qué es esto, ya tienes una silla favorita 🪑', 'Si sabes qué es esto, ya tienes tu silla favorita.', 'Envíaselo a quien ya tiene su silla favorita 🪑', 'Envíaselo a quien ya tiene su silla favorita y nadie se la puede quitar.'],
+  ['Si recuerdas esto, ya haces ruido al sentarte 😮‍💨', 'Si recuerdas esto, ya haces ruido al sentarte.', 'Mándaselo a quien hace «ay» cada vez que se sienta 😮‍💨', 'Mándaselo a quien dice ay cada vez que se sienta.'],
+  ['Si te acuerdas de esto, ya te acuestas a las 9 y feliz 🛌', 'Si te acuerdas de esto, ya te acuestas a las nueve y feliz.', 'Envíaselo a quien ya se duerme a las 9 🛌', 'Envíaselo a quien ya se duerme a las nueve de la noche.'],
+  ['Si recuerdas esto, ya lees con el celular lejos 👓', 'Si recuerdas esto, ya lees con el celular bien lejos de la cara.', 'Mándaselo a quien ya aleja el celular para leer 👓', 'Mándaselo a quien ya aleja el celular para poder leer.'],
+  ['Si sabes qué es esto, ya no aguantas la música a todo volumen 🔉', 'Si sabes qué es esto, ya le pides a todos que bajen la música.', 'Envíaselo a quien ya pide que le bajen a la música 🔉', 'Envíaselo a quien ya pide que le bajen a la música.'],
+  ['Si te acuerdas de esto, ya te cuesta adivinar la edad de los jóvenes 🤷', 'Si te acuerdas de esto, para ti todos los jóvenes ya tienen doce años.', 'Mándaselo a quien ya ve a todos los jóvenes como niños 🤷', 'Mándaselo a quien ya ve a todos los jóvenes como niños.']
+];
+export function variante(h) {
+  const [intro, vozIntro, cierre, vozCierre] = h.azar(CHISTES);
+  return {
+    lineas: [formato.lineas[0], formato.lineas[1], { texto: intro, size: 54, color: 'rgba(255,255,255,0.9)' }],
+    voz: vozIntro,
+    cierre: ['¿CUÁL EXTRAÑAS MÁS?', cierre, vozCierre],
+    descripcion: `📼 ${intro} ¿Cuál extrañas más? ${cierre}`
+  };
+}
+
 let ultimas = [];
 export function crear(nivel, usados, h) {
   // Con imagen, sin repetir (del historial ni del mismo video) y sin dos seguidas de la misma categoría
@@ -45,7 +72,7 @@ export function crear(nivel, usados, h) {
   const img = imagenDe(o), c = img.foto ? CREDITOS[o.id] : null;
   return {
     id: o.id, cat: o.cat, piensa: 4, sinReloj: true, etiqueta: CAT[o.cat] || '📼 LOS 2000',
-    voz: o.linea, nombre: o.nombre, linea: o.linea, imagenObj: img.archivo, esFoto: img.foto,
+    voz: `${o.nombre.replace(/[«»]/g, "")}. ${o.linea}`, nombre: o.nombre, linea: o.linea, imagenObj: img.archivo, esFoto: img.foto,
     credito: c ? `Foto sin derechos (${c.licencia})${c.autor && c.autor !== 'desconocido' ? ` · ${corto(c.autor, 30)}` : ''}` : '',
     creditoLargo: c ? `${o.nombre}: ${c.autor} (${c.licencia}), ${c.fuente}` : '',
     sonidos: [[0, 'whoosh'], [2.6, 'pop']]

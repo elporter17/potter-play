@@ -1,0 +1,89 @@
+{
+  "id": "explica-mundo-samoa-dia-perdido",
+  "motor": "explica",
+  "titulo": "Samoa se saltó un día entero",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "samoa", "oceania", "calendario", "curiosidades"],
+  "descripcion": "En 2011 Samoa pasó del jueves 29 de diciembre al sábado 31: el viernes 30 nunca existió. Cambió de lado de la línea internacional de cambio de fecha.",
+  "musica": "synthwave",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En 2011, Samoa se saltó un día completo: ahí, el viernes 30 de diciembre nunca existió.",
+      "voz": "En dos mil once, Samoa se saltó un día completo: ahí, el viernes treinta de diciembre nunca existió.",
+      "clave": "nunca existió",
+      "camara": { "de": [0.5, 0.62, 1.12], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "isla", "x": 0.5, "y": 0.8, "ancho": 700, "anim": "slideIn", "desde": "abajo", "idle": "flotar", "en": 0 },
+        { "svg": "calendario_salto", "x": 0.5, "y": 0.54, "ancho": 860, "anim": "pop", "en": "viernes" },
+        { "numero": "2011", "x": 0.5, "y": 0.34, "color": "#d93427", "tam": 90, "en": "2011" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Pasaron del jueves 29 directo al sábado 31.",
+      "voz": "Pasaron del jueves veintinueve directo al sábado treinta y uno.",
+      "clave": "directo",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.6, 1.12] },
+      "capas": [
+        { "svg": "calendario_salto", "x": 0.5, "y": 0.6, "ancho": 1000, "anim": "ninguna" },
+        { "etiqueta": "jueves 29", "x": 0.2, "y": 0.4, "color": "#2fa35a", "en": "jueves" },
+        { "etiqueta": "sábado 31", "x": 0.8, "y": 0.4, "color": "#2f7fd2", "en": "sábado" },
+        { "marca": true, "x": 0.5, "y": 0.6, "radio": 170, "en": "directo" }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "¿Por qué? Se pasó al otro lado de la línea internacional de cambio de fecha.",
+      "clave": "línea internacional",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "linea_fecha", "x": 0.5, "y": 0.64, "ancho": 1000, "anim": "fade", "sombra": false, "en": 0 },
+        { "svg": "isla", "x": 0.7, "y": 0.66, "ancho": 300, "anim": "slideIn", "desde": "izquierda", "idle": "flotar", "en": "otro" },
+        { "etiqueta": "un día antes", "x": 0.27, "y": 0.42, "color": "#6b4fe0", "en": "lado" },
+        { "etiqueta": "un día después", "x": 0.73, "y": 0.42, "color": "#e09a17", "en": "fecha" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Sus grandes socios, Australia y Nueva Zelanda, iban un día adelante: perdían dos días hábiles por semana para hacer negocios.",
+      "clave": "dos días hábiles",
+      "camara": { "de": [0.5, 0.62, 1.1], "a": [0.5, 0.6, 1] },
+      "capas": [
+        { "svg": "barco", "x": 0.5, "y": 0.62, "ancho": 680, "anim": "slideIn", "desde": "derecha", "idle": "flotar", "en": "socios" },
+        { "numero": "−2 días", "x": 0.5, "y": 0.38, "color": "#e8483b", "tam": 90, "en": "perdían" },
+        { "etiqueta": "Australia y Nueva Zelanda", "x": 0.5, "y": 0.82, "color": "#1d1d2b", "en": "Australia" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Lo curioso: en 1892 había hecho lo contrario… y ese año vivió dos veces el 4 de julio.",
+      "voz": "Lo curioso: en mil ochocientos noventa y dos había hecho lo contrario… y ese año vivió dos veces el cuatro de julio.",
+      "clave": "dos veces",
+      "nota": "para acercarse a EE. UU.",
+      "camara": { "de": [0.5, 0.6, 1], "a": [0.5, 0.62, 1.1] },
+      "capas": [
+        { "numero": "1892", "x": 0.5, "y": 0.36, "color": "#6b4fe0", "tam": 90, "en": "1892" },
+        { "svg": "calendario_hn_tiburon_ballena_utila", "x": 0.32, "y": 0.62, "ancho": 340, "anim": "pop", "en": "dos" },
+        { "svg": "calendario_hn_tiburon_ballena_utila", "x": 0.68, "y": 0.62, "ancho": 340, "anim": "pop", "en": "veces" },
+        { "etiqueta": "4 de julio × 2", "x": 0.5, "y": 0.84, "color": "#d93427", "en": "julio" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos, que mañana… o pasado, te traemos otro dato.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "calendario_salto": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 900 420\"><g><rect x='20' y='60' width='260' height='320' rx='24' fill='#ffffff'/><path d='M20 84 Q20 60 44 60 H256 Q280 60 280 84 V140 H20 Z' fill='#2fa35a'/><text x='150' y='118' font-family='sans-serif' font-weight='bold' font-size='44' fill='#ffffff' text-anchor='middle'>JUE</text><text x='150' y='300' font-family='sans-serif' font-weight='bold' font-size='130' fill='#1d1d2b' text-anchor='middle'>29</text></g><g opacity='0.85'><rect x='320' y='60' width='260' height='320' rx='24' fill='#dfe3e8'/><path d='M320 84 Q320 60 344 60 H556 Q580 60 580 84 V140 H320 Z' fill='#9aa4ae'/><text x='450' y='118' font-family='sans-serif' font-weight='bold' font-size='44' fill='#ffffff' text-anchor='middle'>VIE</text><text x='450' y='300' font-family='sans-serif' font-weight='bold' font-size='130' fill='#9aa4ae' text-anchor='middle'>30</text></g><path d='M340 90 L560 360 M560 90 L340 360' stroke='#e0332b' stroke-width='30' stroke-linecap='round'/><g><rect x='620' y='60' width='260' height='320' rx='24' fill='#ffffff'/><path d='M620 84 Q620 60 644 60 H856 Q880 60 880 84 V140 H620 Z' fill='#2f7fd2'/><text x='750' y='118' font-family='sans-serif' font-weight='bold' font-size='44' fill='#ffffff' text-anchor='middle'>SÁB</text><text x='750' y='300' font-family='sans-serif' font-weight='bold' font-size='130' fill='#1d1d2b' text-anchor='middle'>31</text></g><path d='M160 40 Q450 -30 740 40' stroke='#ffcf4d' stroke-width='12' fill='none' stroke-linecap='round'/><path d='M712 22 L748 44 L708 58 Z' fill='#ffcf4d'/></svg>",
+    "linea_fecha": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1000 560\"><rect x='0' y='0' width='500' height='560' rx='30' fill='#6b4fe0' opacity='0.25'/><rect x='500' y='0' width='500' height='560' rx='30' fill='#e09a17' opacity='0.25'/><path d='M500 0 V140 L540 200 V360 L470 420 V560' stroke='#ffffff' stroke-width='12' stroke-dasharray='26 18' fill='none'/><path d='M210 300 Q330 200 450 280' stroke='#ffcf4d' stroke-width='14' fill='none' stroke-linecap='round'/><path d='M560 330 L640 300 L590 370 Z' fill='#ffcf4d'/><path d='M450 280 Q520 330 590 340' stroke='#ffcf4d' stroke-width='14' fill='none' stroke-linecap='round' stroke-dasharray='4 22'/><g fill='#ffffff' opacity='0.5'><path d='M60 480 q30 -12 60 0 t60 0'/><path d='M780 120 q30 -12 60 0 t60 0'/></g></svg>"
+  },
+  "fuentes": [
+    { "dato": "Samoa pasó del jueves 29 de diciembre de 2011 al sábado 31 de diciembre, saltándose el viernes 30, al cambiar de lado de la línea internacional de cambio de fecha", "fuente": "BBC News, «Samoa and Tokelau skip a day for dateline change» (30/12/2011); Encyclopaedia Britannica, «International Date Line»" },
+    { "dato": "El cambio buscaba alinearse con Australia y Nueva Zelanda, principales socios comerciales, con quienes se perdían dos días hábiles por semana (viernes y lunes)", "fuente": "BBC News (2011); declaraciones del primer ministro Tuilaepa Sailele Malielegaoi recogidas por The Guardian" },
+    { "dato": "En 1892 Samoa había hecho el cambio contrario para acercarse al comercio con Estados Unidos, y repitió el lunes 4 de julio", "fuente": "BBC News (2011); The Guardian, «Samoa to jump forward in time» (2011)" }
+  ],
+  "nota": "Tokelau (territorio de Nueva Zelanda) hizo el mismo cambio en 2011. Samoa Americana, territorio de EE. UU., quedó del otro lado: las dos Samoas están cerca pero con un día de diferencia. El calendario de la última escena es un dibujo genérico de la biblioteca."
+}

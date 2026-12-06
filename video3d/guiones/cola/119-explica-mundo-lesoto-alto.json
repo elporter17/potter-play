@@ -1,0 +1,296 @@
+{
+  "id": "explica-mundo-lesoto-alto",
+  "motor": "explica",
+  "titulo": "El país que está todo en lo alto",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "lesoto",
+    "africa",
+    "paises",
+    "curiosidades"
+  ],
+  "descripcion": "Lesoto, en el sur de África, no tiene ni un punto por debajo de 1.000 metros: su punto más bajo está a unos 1.400. Y está rodeado por completo por Sudáfrica.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Hay un país donde ningún punto está por debajo de 1.000 metros de altura: Lesoto.",
+      "voz": "Hay un país donde ningún punto está por debajo de mil metros de altura: Lesoto.",
+      "clave": "Lesoto",
+      "camara": {
+        "de": [
+          0.5,
+          0.72,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.64,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "perfil_altura",
+          "x": 0.5,
+          "y": 0.84,
+          "ancho": 1080,
+          "anim": "slideIn",
+          "desde": "abajo",
+          "sombra": false,
+          "en": 0
+        },
+        {
+          "numero": "más de 1.000 m",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 80,
+          "en": "1.000"
+        },
+        {
+          "etiqueta": "Lesoto",
+          "x": 0.5,
+          "y": 0.44,
+          "color": "#009543",
+          "en": "Lesoto"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Su punto más bajo está a unos 1.400 metros: es el «punto más bajo» más alto del mundo.",
+      "voz": "Su punto más bajo está a unos mil cuatrocientos metros: es el punto más bajo más alto del mundo.",
+      "clave": "más alto",
+      "camara": {
+        "de": [
+          0.5,
+          0.7,
+          1
+        ],
+        "a": [
+          0.6,
+          0.76,
+          1.15
+        ]
+      },
+      "capas": [
+        {
+          "svg": "perfil_altura",
+          "x": 0.5,
+          "y": 0.84,
+          "ancho": 1080,
+          "anim": "ninguna",
+          "sombra": false
+        },
+        {
+          "numero": "≈ 1.400 m",
+          "x": 0.6,
+          "y": 0.46,
+          "color": "#e09a17",
+          "tam": 90,
+          "en": "1.400"
+        },
+        {
+          "etiqueta": "punto más bajo",
+          "x": 0.6,
+          "y": 0.56,
+          "color": "#d93427",
+          "a": [
+            0.65,
+            0.84
+          ],
+          "en": "bajo"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Además, está rodeado por completo por otro país: Sudáfrica.",
+      "clave": "rodeado",
+      "nota": "como una isla en tierra",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.15
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "enclave_lesoto",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 900,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "etiqueta": "Lesoto",
+          "x": 0.66,
+          "y": 0.5,
+          "color": "#009543",
+          "a": [
+            0.625,
+            0.645
+          ],
+          "en": "rodeado"
+        },
+        {
+          "etiqueta": "Sudáfrica",
+          "x": 0.35,
+          "y": 0.78,
+          "color": "#6b4fe0",
+          "en": "Sudáfrica"
+        },
+        {
+          "marca": true,
+          "x": 0.625,
+          "y": 0.648,
+          "radio": 120,
+          "en": "completo"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Le dicen «el Reino en el Cielo», y en invierno nieva tanto que hasta se puede esquiar.",
+      "clave": "Reino en el Cielo",
+      "camara": {
+        "de": [
+          0.5,
+          0.64,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "montana",
+          "x": 0.5,
+          "y": 0.68,
+          "ancho": 860,
+          "anim": "crecer",
+          "colores": {
+            "#8c8178": "#e3ebf1",
+            "#70665f": "#c4d2dd"
+          },
+          "en": 0
+        },
+        {
+          "svg": "corona",
+          "x": 0.5,
+          "y": 0.4,
+          "ancho": 240,
+          "anim": "caer",
+          "idle": "flotar",
+          "en": "Reino"
+        },
+        {
+          "svg": "copo",
+          "x": 0.18,
+          "y": 0.5,
+          "ancho": 150,
+          "anim": "caer",
+          "idle": "flotar",
+          "en": "nieva"
+        },
+        {
+          "svg": "copo",
+          "x": 0.84,
+          "y": 0.56,
+          "ancho": 120,
+          "anim": "caer",
+          "idle": "flotar",
+          "en": "esquiar"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Su sombrero tradicional de paja, el mokorotlo, es tan querido que aparece en la bandera.",
+      "clave": "mokorotlo",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "mokorotlo",
+          "x": 0.3,
+          "y": 0.58,
+          "ancho": 420,
+          "anim": "pop",
+          "idle": "balanceo",
+          "en": "sombrero"
+        },
+        {
+          "svg": "bandera_lesoto",
+          "x": 0.72,
+          "y": 0.62,
+          "ancho": 440,
+          "anim": "slideIn",
+          "desde": "derecha",
+          "idle": "balanceo",
+          "en": "bandera"
+        },
+        {
+          "etiqueta": "mokorotlo",
+          "x": 0.3,
+          "y": 0.8,
+          "color": "#a8692f",
+          "en": "mokorotlo"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para subir a otro país sorprendente muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "perfil_altura": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1080 640\"><rect x='0' y='560' width='1080' height='80' fill='#2a7bbf'/><path d='M0 560 Q135 548 270 560 T540 560 T810 560 T1080 560' stroke='#9fd6f5' stroke-width='8' fill='none'/><path d='M0 560 V250 L120 120 L230 230 L330 60 L450 200 L560 110 L700 330 L780 250 L900 90 L1000 200 L1080 160 V560 Z' fill='#6f8a5a'/><path d='M330 60 L450 200 L400 200 Z M900 90 L1000 200 L950 200 Z M120 120 L230 230 L180 230 Z' fill='#5d7a4a'/><g fill='#ffffff'><path d='M330 60 L362 98 L298 98 Z'/><path d='M900 90 L930 124 L870 124 Z'/></g><path d='M0 400 H1080' stroke='#ffcf4d' stroke-width='6' stroke-dasharray='20 14'/><text x='20' y='390' font-family='sans-serif' font-weight='bold' font-size='34' fill='#ffcf4d'>1.000 m</text><text x='20' y='610' font-family='sans-serif' font-weight='bold' font-size='30' fill='#ffffff'>nivel del mar: 0 m</text><circle cx='700' cy='330' r='16' fill='#d93427' stroke='#ffffff' stroke-width='5'/></svg>",
+    "enclave_lesoto": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 900 700\"><path d='M60 120 Q200 40 420 70 Q620 40 780 120 Q870 220 820 360 Q780 520 640 620 Q480 690 300 640 Q140 590 80 440 Q20 280 60 120 Z' fill='#e2c792'/><path d='M60 120 Q200 40 420 70 Q620 40 780 120 Q870 220 820 360 Q780 520 640 620 Q480 690 300 640 Q140 590 80 440 Q20 280 60 120 Z' fill='none' stroke='#b8955a' stroke-width='10'/><path d='M500 300 Q560 250 640 280 Q700 320 680 390 Q650 450 580 450 Q510 440 490 380 Q480 330 500 300 Z' fill='#4caf50' stroke='#ffffff' stroke-width='10'/><g fill='#c9ab74'><circle cx='240' cy='220' r='14'/><circle cx='330' cy='460' r='12'/><circle cx='700' cy='520' r='12'/><circle cx='620' cy='160' r='10'/></g></svg>",
+    "mokorotlo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 360\"><ellipse cx='200' cy='320' rx='170' ry='30' fill='#c79a4a'/><path d='M40 310 Q200 340 360 310 L216 60 H184 Z' fill='#d9b25a'/><path d='M200 60 H216 L360 310 Q280 330 200 332 Z' fill='#c29440'/><g stroke='#a8792a' stroke-width='6' fill='none'><path d='M90 270 Q200 296 310 270'/><path d='M130 200 Q200 218 270 200'/><path d='M160 140 Q200 152 240 140'/></g><rect x='184' y='20' width='32' height='44' rx='8' fill='#c29440'/><circle cx='200' cy='20' r='18' fill='#d9b25a'/><circle cx='186' cy='34' r='12' fill='#d9b25a'/><circle cx='214' cy='34' r='12' fill='#d9b25a'/></svg>",
+    "bandera_lesoto": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 320\"><rect x='0' y='20' width='14' height='300' rx='7' fill='#6b5a4a'/><rect x='14' y='20' width='420' height='70' fill='#00209f'/><rect x='14' y='90' width='420' height='90' fill='#ffffff'/><rect x='14' y='180' width='420' height='70' fill='#009543'/><path d='M180 166 Q224 176 268 166 L226 104 H222 Z' fill='#000000'/><rect x='218' y='94' width='12' height='14' rx='3' fill='#000000'/><path d='M176 168 Q224 182 272 168' stroke='#000000' stroke-width='8' fill='none' stroke-linecap='round'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Todo el territorio de Lesoto está por encima de 1.000 m; su punto más bajo (unión de los ríos Orange/Senqu y Makhaleng) está a unos 1.400 m, el punto más bajo más alto de cualquier país",
+      "fuente": "CIA World Factbook, «Lesotho» (Geography: elevation extremes); Encyclopaedia Britannica, «Lesotho»"
+    },
+    {
+      "dato": "Lesoto es un enclave: está completamente rodeado por Sudáfrica (junto con San Marino y el Vaticano, uno de los tres países enclavados)",
+      "fuente": "Encyclopaedia Britannica, «Lesotho»; CIA World Factbook"
+    },
+    {
+      "dato": "Se le conoce como «Kingdom in the Sky»; en invierno nieva en las montañas y hay una estación de esquí (Afriski)",
+      "fuente": "Lesotho Tourism Development Corporation (visitlesotho.travel); Encyclopaedia Britannica"
+    },
+    {
+      "dato": "El mokorotlo, sombrero cónico de paja, es símbolo nacional y aparece en la bandera desde 2006",
+      "fuente": "Encyclopaedia Britannica, «Flag of Lesotho»; Gobierno de Lesoto, símbolos nacionales"
+    }
+  ],
+  "nota": "El dato del «punto más bajo más alto» suele citarse como ≈ 1.400 m (algunas fuentes dan 1.388 m o 1.400 m según la medición). El mapa del enclave es un esquema: no muestra las fronteras reales con precisión."
+}

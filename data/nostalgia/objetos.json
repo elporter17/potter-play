@@ -474,5 +474,775 @@
   "cat": "internet",
   "linea": "Se veía pixelada, pero era como estar en el futuro.",
   "dibujo": "a round ball-shaped webcam on a small stand clipped to a CRT monitor, with a pixelated face on screen"
+ },
+ {
+  "id": "cubocolores",
+  "nombre": "El cubo de colores",
+  "cat": "juguete",
+  "linea": "Le despegabas las calcomanías para decir que lo habías armado.",
+  "dibujo": "a 3x3 puzzle cube with colored squares, one face slightly twisted"
+ },
+ {
+  "id": "burbujas",
+  "nombre": "La pistola de burbujas",
+  "cat": "juguete",
+  "linea": "Disparabas burbujas por todo el patio y parecía de caricatura.",
+  "dibujo": "a colorful plastic bubble gun shooting many round shiny bubbles"
+ },
+ {
+  "id": "carritocuerda",
+  "nombre": "El carrito de cuerda",
+  "cat": "juguete",
+  "linea": "Le dabas vueltas a la llave y salía disparado debajo del sillón.",
+  "dibujo": "a small tin toy car with a big wind-up key on top and speed lines"
+ },
+ {
+  "id": "munecoaccion",
+  "nombre": "El muñeco de acción",
+  "cat": "juguete",
+  "linea": "Brazos que se movían y armas chiquitas que siempre se perdían.",
+  "dibujo": "a generic muscular action figure with mask and cape, articulated joints; no known character"
+ },
+ {
+  "id": "plastilina",
+  "nombre": "La plastilina",
+  "cat": "juguete",
+  "linea": "Al final todos los colores terminaban en una bola café.",
+  "dibujo": "sticks of colored modeling clay, a small snake and a brownish mixed ball"
+ },
+ {
+  "id": "cartas",
+  "nombre": "Las cartas coleccionables",
+  "cat": "juguete",
+  "linea": "Las cambiabas en el recreo y la brillante valía por diez.",
+  "dibujo": "a fan of generic trading cards with abstract symbols, one holographic shiny card"
+ },
+ {
+  "id": "liga",
+  "nombre": "Saltar la liga",
+  "cat": "juguete",
+  "linea": "Liga, elástico, resorte… cada vez más alto, hasta el cuello.",
+  "dibujo": "a loop of elastic band stretched around two pairs of legs, a sneaker jumping in the middle"
+ },
+ {
+  "id": "rayuela",
+  "nombre": "La rayuela",
+  "cat": "juguete",
+  "linea": "Rayuela, avión, golosa, peregrina… pintada con tiza en la banqueta.",
+  "dibujo": "a hopscotch drawn with chalk with numbers, a small stone and a piece of chalk"
+ },
+ {
+  "id": "escondite",
+  "nombre": "Jugar al escondite",
+  "cat": "juguete",
+  "linea": "Contabas hasta cien con los ojos tapados… y hacías trampa.",
+  "dibujo": "a tree trunk with two hands covering eyes, and a kid peeking from a bush"
+ },
+ {
+  "id": "avionpapel",
+  "nombre": "El avioncito de papel",
+  "cat": "juguete",
+  "linea": "El que volaba más lejos en el salón se ganaba el respeto de todos.",
+  "dibujo": "a folded paper airplane from notebook paper flying with a dashed trail line"
+ },
+ {
+  "id": "cuerda",
+  "nombre": "Saltar la cuerda",
+  "cat": "juguete",
+  "linea": "Una, dos y tres… y al que pisaba la cuerda le tocaba darle.",
+  "dibujo": "a jump rope with wooden handles in an arc, motion lines"
+ },
+ {
+  "id": "patines",
+  "nombre": "Los patines de cuatro ruedas",
+  "cat": "juguete",
+  "linea": "Con las rodilleras que nunca te querías poner.",
+  "dibujo": "a retro quad roller skate with four colorful wheels and laces"
+ },
+ {
+  "id": "matatena",
+  "nombre": "La matatena",
+  "cat": "juguete",
+  "linea": "Matatena, payana, cinco marías… y una pelotita que rebotaba.",
+  "dibujo": "metal jacks and a small red rubber ball"
+ },
+ {
+  "id": "perinola",
+  "nombre": "La perinola",
+  "cat": "juguete",
+  "linea": "«Toma todo», «pon dos»… y alguien siempre se enojaba.",
+  "dibujo": "a hexagonal spinning top (teetotum) with dot symbols on faces, spinning"
+ },
+ {
+  "id": "walkietalkie",
+  "nombre": "Los walkie-talkies",
+  "cat": "juguete",
+  "linea": "«Cambio y fuera», aunque tu amigo estuviera en el cuarto de al lado.",
+  "dibujo": "two chunky toy walkie-talkies with antennas and sound waves"
+ },
+ {
+  "id": "globosagua",
+  "nombre": "Los globos de agua",
+  "cat": "juguete",
+  "linea": "Guerra de globos de agua, y alguien siempre terminaba llorando.",
+  "dibujo": "colorful water balloons, one bursting with a splash"
+ },
+ {
+  "id": "caleidoscopio",
+  "nombre": "El caleidoscopio",
+  "cat": "juguete",
+  "linea": "Le dabas vueltas y cada figura era más bonita que la anterior.",
+  "dibujo": "a decorated kaleidoscope tube with a circular kaleidoscope pattern next to it"
+ },
+ {
+  "id": "resorte",
+  "nombre": "El resorte de colores",
+  "cat": "juguete",
+  "linea": "Lo ponías a bajar escaleras y se enredaba para siempre.",
+  "dibujo": "a rainbow plastic coil spring toy arching down steps"
+ },
+ {
+  "id": "pizarramagica",
+  "nombre": "La pizarra mágica",
+  "cat": "juguete",
+  "linea": "Dibujabas con el lápiz imantado y con una pasada se borraba todo.",
+  "dibujo": "a magnetic drawing board with a pen on a string, a doodled house and sun, and a slider"
+ },
+ {
+  "id": "controlgordo",
+  "nombre": "El control remoto gordo",
+  "cat": "tecnologia",
+  "linea": "Tenía cien botones, usabas tres, y siempre lo tenía tu papá.",
+  "dibujo": "a chunky TV remote with many colorful buttons, red power button, battery cover held with a rubber band"
+ },
+ {
+  "id": "walkman",
+  "nombre": "El walkman",
+  "cat": "tecnologia",
+  "linea": "Con los audífonos de esponja que siempre se perdían.",
+  "dibujo": "a portable cassette player with tape window and foam headphones"
+ },
+ {
+  "id": "deslizable",
+  "nombre": "El celular deslizable",
+  "cat": "tecnologia",
+  "linea": "Lo abrías y cerrabas solo por el ruidito que hacía.",
+  "dibujo": "a slider phone half open revealing keypad, with click motion lines"
+ },
+ {
+  "id": "antena",
+  "nombre": "La antena de conejo",
+  "cat": "tecnologia",
+  "linea": "Alguien tenía que sostenerla con la mano para que se viera bien.",
+  "dibujo": "a rabbit-ear TV antenna with two telescopic rods and aluminum foil on the tips"
+ },
+ {
+  "id": "dvdpirata",
+  "nombre": "La película en DVD pirata",
+  "cat": "tecnologia",
+  "linea": "Se oían risas del público y alguien se paraba frente a la pantalla.",
+  "dibujo": "a DVD in a plastic sleeve with a photocopied cover, marker scribbles on the disc"
+ },
+ {
+  "id": "usbtapa",
+  "nombre": "La memoria USB con tapa",
+  "cat": "tecnologia",
+  "linea": "La tapita se perdía el primer día y la memoria el segundo.",
+  "dibujo": "a USB flash drive with its cap off and a lanyard"
+ },
+ {
+  "id": "cableenrollado",
+  "nombre": "El cable enrollado del teléfono",
+  "cat": "tecnologia",
+  "linea": "Lo estirabas hasta tu cuarto para hablar sin que te oyeran.",
+  "dibujo": "a wall telephone with a very long stretched curly cord"
+ },
+ {
+  "id": "radiograbadora",
+  "nombre": "La radiograbadora",
+  "cat": "tecnologia",
+  "linea": "Grande, con dos caseteras, y la llevabas al hombro como en las películas.",
+  "dibujo": "a big boombox with two cassette decks, two speakers, handle and antenna"
+ },
+ {
+  "id": "relojcalculadora",
+  "nombre": "El reloj calculadora",
+  "cat": "tecnologia",
+  "linea": "Tenía botoncitos diminutos y te sentías espía.",
+  "dibujo": "a digital wristwatch with tiny calculator buttons"
+ },
+ {
+  "id": "pilas",
+  "nombre": "Calentar las pilas",
+  "cat": "tecnologia",
+  "linea": "Las frotabas o las mordías para que el control durara un poco más.",
+  "dibujo": "two batteries with heat lines and a tiny bite mark, a low battery icon"
+ },
+ {
+  "id": "ranita",
+  "nombre": "El cargador universal de ranita",
+  "cat": "tecnologia",
+  "linea": "Con patitas que servían para cualquier batería de celular.",
+  "dibujo": "a universal battery charger with two adjustable metal legs holding a phone battery, green light"
+ },
+ {
+  "id": "joystick",
+  "nombre": "El control con cable corto",
+  "cat": "tecnologia",
+  "linea": "Con un cable tan corto que jugabas pegado a la tele.",
+  "dibujo": "a generic game controller with a short cable plugged into a console"
+ },
+ {
+  "id": "vhsgrabado",
+  "nombre": "Grabar en el VHS de la casa",
+  "cat": "tecnologia",
+  "linea": "Grabaste la novela encima del video de la boda de tus papás.",
+  "dibujo": "a VHS tape with a handwritten label with scribbles and a red REC dot"
+ },
+ {
+  "id": "radioreloj",
+  "nombre": "El radio despertador",
+  "cat": "tecnologia",
+  "linea": "Esos números rojos que brillaban toda la noche.",
+  "dibujo": "a clock radio with red digital digits 7:00 and speaker grill"
+ },
+ {
+  "id": "mousebolita",
+  "nombre": "El mouse de bolita",
+  "cat": "tecnologia",
+  "linea": "Le sacabas la bolita para limpiarle la pelusa.",
+  "dibujo": "a beige ball mouse upside down with the ball out and a dust bunny"
+ },
+ {
+  "id": "soplarcartucho",
+  "nombre": "Soplar el cartucho",
+  "cat": "tecnologia",
+  "linea": "Si el juego no prendía, le soplabas y funcionaba.",
+  "dibujo": "a gray game cartridge with a puff of air blowing into its connector"
+ },
+ {
+  "id": "biper",
+  "nombre": "El bíper",
+  "cat": "tecnologia",
+  "linea": "Te llegaba un mensaje y corrías a buscar un teléfono.",
+  "dibujo": "a black pager with small green screen showing a number and a belt clip"
+ },
+ {
+  "id": "recarga",
+  "nombre": "La tarjeta de recarga para raspar",
+  "cat": "tecnologia",
+  "linea": "La raspabas con la uña y marcabas los números con cuidado.",
+  "dibujo": "a prepaid scratch card with silver area partly scratched showing digits"
+ },
+ {
+  "id": "escritorio",
+  "nombre": "El escritorio de la compu familiar",
+  "cat": "internet",
+  "linea": "Con fondo de pradera y carpetas de todos los primos.",
+  "dibujo": "a CRT monitor showing a green hill desktop with many folder icons"
+ },
+ {
+  "id": "impresorapuntos",
+  "nombre": "La impresora de puntos",
+  "cat": "internet",
+  "linea": "Rrrrr, rrrrr… y toda la casa sabía que estabas imprimiendo.",
+  "dibujo": "a dot matrix printer with continuous perforated paper"
+ },
+ {
+  "id": "chatcolores",
+  "nombre": "Escribir en colores",
+  "cat": "internet",
+  "linea": "Cada palabra de un color distinto y con letra cursiva.",
+  "dibujo": "a chat window with multicolored wavy text lines"
+ },
+ {
+  "id": "emoticones",
+  "nombre": "Los emoticones animados",
+  "cat": "internet",
+  "linea": "Los que bailaban y se mandaban de diez en diez.",
+  "dibujo": "round yellow emoticons: laughing, winking, in love, with motion lines"
+ },
+ {
+  "id": "contador",
+  "nombre": "El contador de visitas",
+  "cat": "internet",
+  "linea": "Te visitabas tú mismo para que subiera el contador.",
+  "dibujo": "an odometer-like visit counter with digits and a cursor clicking"
+ },
+ {
+  "id": "gifs",
+  "nombre": "Los GIF brillantes",
+  "cat": "internet",
+  "linea": "Brillitos, estrellitas y letras que parpadeaban por todos lados.",
+  "dibujo": "a glittery heart and stars with sparkles, pink and purple"
+ },
+ {
+  "id": "presentacion",
+  "nombre": "Las presentaciones con efectos",
+  "cat": "internet",
+  "linea": "Cada letra entraba girando y con sonido de aplausos.",
+  "dibujo": "a slide with a title flying in with spiral arrows and rainbow bars"
+ },
+ {
+  "id": "cargalenta",
+  "nombre": "La página que cargaba lento",
+  "cat": "internet",
+  "linea": "Las fotos aparecían rayita por rayita, de arriba hacia abajo.",
+  "dibujo": "a browser window with an image half loaded line by line and an hourglass"
+ },
+ {
+  "id": "dibujocompu",
+  "nombre": "Dibujar en la compu",
+  "cat": "internet",
+  "linea": "Con el balde de pintura y el aerosol eras todo un artista.",
+  "dibujo": "a painting program window with a pixel house, paint bucket and spray icons"
+ },
+ {
+  "id": "salvapantallas",
+  "nombre": "El protector de pantalla",
+  "cat": "internet",
+  "linea": "Esperabas que el cuadrito que rebotaba pegara justo en la esquina.",
+  "dibujo": "a dark CRT screen with a bouncing colored rectangle and its trail"
+ },
+ {
+  "id": "minas",
+  "nombre": "El juego de las minas",
+  "cat": "internet",
+  "linea": "Hacías clic al azar hasta que todo explotaba.",
+  "dibujo": "a grid of gray squares with numbers, flags and a black mine exploding"
+ },
+ {
+  "id": "solitario",
+  "nombre": "El solitario de la compu",
+  "cat": "internet",
+  "linea": "Ganabas y las cartas rebotaban por toda la pantalla.",
+  "dibujo": "playing cards cascading and bouncing on a green background"
+ },
+ {
+  "id": "virus",
+  "nombre": "El virus en la compu",
+  "cat": "internet",
+  "linea": "Alguien bajó algo raro y ahora la compu iba lentísima.",
+  "dibujo": "a CRT monitor with a cute angry green bug and error windows"
+ },
+ {
+  "id": "foro",
+  "nombre": "Los foros",
+  "cat": "internet",
+  "linea": "Te registrabas, leías las reglas… y nadie te contestaba.",
+  "dibujo": "a forum thread with avatar boxes and posts"
+ },
+ {
+  "id": "musicaweb",
+  "nombre": "La música automática de las páginas",
+  "cat": "internet",
+  "linea": "Abrías una página y empezaba a sonar una canción a todo volumen.",
+  "dibujo": "a browser window with loud music notes bursting out of a speaker"
+ },
+ {
+  "id": "invisible",
+  "nombre": "Conectarte como invisible",
+  "cat": "internet",
+  "linea": "Para ver quién estaba en línea sin que nadie te viera.",
+  "dibujo": "a contact list with a ghost avatar and gray status dot, others green"
+ },
+ {
+  "id": "blog",
+  "nombre": "El blog personal",
+  "cat": "internet",
+  "linea": "Fondo negro, letras rosadas y todos tus sentimientos.",
+  "dibujo": "a dark blog page with pink heading, hearts and a calendar sidebar"
+ },
+ {
+  "id": "cursorbrillo",
+  "nombre": "El cursor con brillitos",
+  "cat": "internet",
+  "linea": "El puntero dejaba una estela de estrellitas por toda la pantalla.",
+  "dibujo": "an arrow cursor leaving a trail of sparkles and stars"
+ },
+ {
+  "id": "polvofruta",
+  "nombre": "Los dulces en polvo",
+  "cat": "golosina",
+  "linea": "Polvito ácido de colores que te dejaba la lengua pintada.",
+  "dibujo": "paper straws of colored sour powder, one pouring"
+ },
+ {
+  "id": "paletachicle",
+  "nombre": "La paleta con chicle adentro",
+  "cat": "golosina",
+  "linea": "Tardabas una eternidad en llegar al chicle del centro.",
+  "dibujo": "a round lollipop cut in half showing a pink gum center"
+ },
+ {
+  "id": "galletarelleno",
+  "nombre": "Las galletas con relleno",
+  "cat": "golosina",
+  "linea": "Las abrías por la mitad y te comías primero el relleno.",
+  "dibujo": "a sandwich cookie twisted open showing white cream filling, crumbs"
+ },
+ {
+  "id": "refrescovidrio",
+  "nombre": "El refresco en botella de vidrio",
+  "cat": "golosina",
+  "linea": "Había que devolver el envase para que te vendieran otro.",
+  "dibujo": "a glass soda bottle with bubbles and a straw, no brand"
+ },
+ {
+  "id": "bolsitaagua",
+  "nombre": "El agua en bolsita",
+  "cat": "golosina",
+  "linea": "La mordías en una esquina y te mojabas toda la camisa.",
+  "dibujo": "a small sealed plastic bag of water with a bitten corner squirting"
+ },
+ {
+  "id": "algodon",
+  "nombre": "El algodón de azúcar",
+  "cat": "golosina",
+  "linea": "Te pintaba la cara de rosa y se deshacía en la boca.",
+  "dibujo": "a big pink cotton candy cloud on a stick"
+ },
+ {
+  "id": "raspado",
+  "nombre": "Los raspados",
+  "cat": "golosina",
+  "linea": "Raspados, granizados, cepillados, minutas… con mucho jarabe.",
+  "dibujo": "a cup of shaved ice with red and blue syrup and a spoon straw"
+ },
+ {
+  "id": "pintalengua",
+  "nombre": "La paleta que pintaba la lengua",
+  "cat": "golosina",
+  "linea": "Comparabas con tus amigos de qué color te quedaba la lengua.",
+  "dibujo": "a smiling mouth with blue tongue next to a bright blue lollipop"
+ },
+ {
+  "id": "chicleglobo",
+  "nombre": "Hacer bombas de chicle",
+  "cat": "golosina",
+  "linea": "La bomba más grande… hasta que te explotaba en la cara.",
+  "dibujo": "a giant pink bubble gum bubble with a shine, about to pop"
+ },
+ {
+  "id": "gomitas",
+  "nombre": "Las gomitas de formas",
+  "cat": "golosina",
+  "linea": "Ositos, gusanitos y dientes de vampiro, todos de goma.",
+  "dibujo": "gummy bears, gummy worms and gummy fangs in bright colors"
+ },
+ {
+  "id": "anillocaramelo",
+  "nombre": "El anillo de caramelo",
+  "cat": "golosina",
+  "linea": "Un diamante de dulce que te dejaba la mano pegajosa.",
+  "dibujo": "a plastic ring with a giant red gem-shaped candy"
+ },
+ {
+  "id": "explosivos",
+  "nombre": "Los dulces que truenan en la boca",
+  "cat": "golosina",
+  "linea": "Tronaban en la lengua y la primera vez te asustabas.",
+  "dibujo": "an open packet with crackling candy crystals and pop bursts"
+ },
+ {
+  "id": "carritohelado",
+  "nombre": "El carrito de helados",
+  "cat": "golosina",
+  "linea": "Oías la campanita y salías corriendo a la calle.",
+  "dibujo": "a push ice cream cart with umbrella, bell and ice cream cones"
+ },
+ {
+  "id": "malvaviscos",
+  "nombre": "Los malvaviscos",
+  "cat": "golosina",
+  "linea": "Malvaviscos, bombones, masmelos… mejor si eran asados en un palito.",
+  "dibujo": "pink and white marshmallows, one toasted on a stick"
+ },
+ {
+  "id": "juguito",
+  "nombre": "El juguito de cajita",
+  "cat": "golosina",
+  "linea": "Apretabas la cajita y el jugo salía disparado por el sorbete.",
+  "dibujo": "a small juice box with a bendy straw squirting juice"
+ },
+ {
+  "id": "chocolatina",
+  "nombre": "La barra de chocolate derretida",
+  "cat": "golosina",
+  "linea": "La guardabas en la mochila y salía hecha sopa.",
+  "dibujo": "a chocolate bar with foil wrapper partly melted dripping"
+ },
+ {
+  "id": "frutabolsa",
+  "nombre": "La fruta en bolsita",
+  "cat": "golosina",
+  "linea": "Mango verde con limón y sal, en bolsita, a la salida de la escuela.",
+  "dibujo": "a clear plastic bag with green mango sticks, lime wedge and salt"
+ },
+ {
+  "id": "obleas",
+  "nombre": "Las obleas",
+  "cat": "golosina",
+  "linea": "Con cajeta, arequipe o dulce de leche… cada quien su nombre.",
+  "dibujo": "two round thin wafers with caramel spread in the middle"
+ },
+ {
+  "id": "gelatina",
+  "nombre": "La gelatina de vasito",
+  "cat": "golosina",
+  "linea": "La de vasito, con crema encima y una cucharita de plástico.",
+  "dibujo": "a small plastic cup of wobbly red jelly with whipped cream and a spoon"
+ },
+ {
+  "id": "cuadernoforrado",
+  "nombre": "El cuaderno forrado",
+  "cat": "escuela",
+  "linea": "Forrado con plástico y una etiqueta con tu nombre bien bonito.",
+  "dibujo": "a notebook wrapped in patterned paper and clear plastic, with a name label"
+ },
+ {
+  "id": "lapizpuntas",
+  "nombre": "El lápiz de muchas puntas",
+  "cat": "escuela",
+  "linea": "Sacabas la punta de abajo y la ponías arriba, una y otra vez.",
+  "dibujo": "a stacking point pencil with small plastic cartridges, one popping out"
+ },
+ {
+  "id": "estrellita",
+  "nombre": "La estrellita en el cuaderno",
+  "cat": "escuela",
+  "linea": "Una estrellita dorada en la tarea y eras el rey de la clase.",
+  "dibujo": "an open notebook page with a gold star sticker and a big check mark"
+ },
+ {
+  "id": "reglaflexible",
+  "nombre": "La regla que se doblaba",
+  "cat": "escuela",
+  "linea": "La doblabas como serpiente hasta que, un día, se partía.",
+  "dibujo": "a flexible translucent colored ruler bent in a wave"
+ },
+ {
+  "id": "papellustre",
+  "nombre": "El papel lustre",
+  "cat": "escuela",
+  "linea": "Papel lustre, brillante o charol… y pegamento hasta en los dedos.",
+  "dibujo": "shiny colored paper sheets, a cut out star and a glue stick"
+ },
+ {
+  "id": "mapamudo",
+  "nombre": "El mapa mudo",
+  "cat": "escuela",
+  "linea": "El mapa sin nombres que tenías que llenar para la tarea.",
+  "dibujo": "a blank continent map on paper with colored pencils"
+ },
+ {
+  "id": "compas",
+  "nombre": "El compás",
+  "cat": "escuela",
+  "linea": "Más que para hacer círculos, era un arma en el salón.",
+  "dibujo": "a metal school compass drawing a circle with a pencil"
+ },
+ {
+  "id": "pegamento",
+  "nombre": "La goma blanca en los dedos",
+  "cat": "escuela",
+  "linea": "Te untabas la mano para pelarla cuando se secaba.",
+  "dibujo": "a white glue bottle with orange cap and a hand with peeling glue"
+ },
+ {
+  "id": "sacapuntas",
+  "nombre": "El sacapuntas de figuritas",
+  "cat": "escuela",
+  "linea": "Con forma de carrito, de tele o de animalito.",
+  "dibujo": "a small sharpener shaped like a toy car with pencil shavings"
+ },
+ {
+  "id": "crayones",
+  "nombre": "La caja de crayones",
+  "cat": "escuela",
+  "linea": "El color que más usabas siempre estaba mocho.",
+  "dibujo": "a box of wax crayons, one very short worn crayon"
+ },
+ {
+  "id": "borradortiza",
+  "nombre": "Sacudir los borradores",
+  "cat": "escuela",
+  "linea": "Te mandaban a sacudirlos y regresabas blanco de polvo.",
+  "dibujo": "two chalkboard erasers clapping with a cloud of chalk dust"
+ },
+ {
+  "id": "campana",
+  "nombre": "La campana del recreo",
+  "cat": "escuela",
+  "linea": "El mejor sonido del mundo.",
+  "dibujo": "a school bell ringing with sound lines"
+ },
+ {
+  "id": "cartulina",
+  "nombre": "La cartulina de la exposición",
+  "cat": "escuela",
+  "linea": "La comprabas la noche anterior, cuando ya todo estaba cerrado.",
+  "dibujo": "a rolled poster board and a presentation poster with drawings"
+ },
+ {
+  "id": "plumaborrable",
+  "nombre": "La pluma borrable",
+  "cat": "escuela",
+  "linea": "Borraba la tinta… y también un poquito el papel.",
+  "dibujo": "an erasable pen with eraser on top and a smudged erased line"
+ },
+ {
+  "id": "pupitre",
+  "nombre": "El pupitre rayado",
+  "cat": "escuela",
+  "linea": "Con nombres, corazones y respuestas escritas en la madera.",
+  "dibujo": "a wooden school desk with carved hearts, initials and doodles"
+ },
+ {
+  "id": "boletin",
+  "nombre": "La libreta de calificaciones",
+  "cat": "escuela",
+  "linea": "Esperabas a que tus papás estuvieran de buen humor para enseñarla.",
+  "dibujo": "a report card booklet with grade boxes and a signature line"
+ },
+ {
+  "id": "tablas",
+  "nombre": "Las tablas de multiplicar cantadas",
+  "cat": "escuela",
+  "linea": "Las cantabas en coro hasta que se quedaban para siempre.",
+  "dibujo": "a chalkboard with multiplication table and music notes"
+ },
+ {
+  "id": "clasecompu",
+  "nombre": "La clase de computación",
+  "cat": "escuela",
+  "linea": "Aprendías a escribir sin ver el teclado y jugabas a escondidas.",
+  "dibujo": "a beige keyboard with colored finger guide on keys, and a monitor"
+ },
+ {
+  "id": "grabarradio",
+  "nombre": "Grabar canciones de la radio",
+  "cat": "costumbres",
+  "linea": "Con el dedo en el botón, rezando que el locutor no hablara encima.",
+  "dibujo": "a finger pressing red record button on a radio cassette deck with music notes"
+ },
+ {
+  "id": "novela",
+  "nombre": "Ver la novela en familia",
+  "cat": "costumbres",
+  "linea": "Nadie hablaba durante la novela, ni para pedir la sal.",
+  "dibujo": "a sofa in front of a CRT TV with a dramatic heart and tear"
+ },
+ {
+  "id": "dedicatoria",
+  "nombre": "Dedicar canciones en la radio",
+  "cat": "costumbres",
+  "linea": "Llamabas a la radio para dedicarle una canción a quien te gustaba.",
+  "dibujo": "a radio with a heart and music notes and a phone receiver"
+ },
+ {
+  "id": "albumrecortes",
+  "nombre": "El álbum de recortes",
+  "cat": "costumbres",
+  "linea": "Recortes de revistas, boletos y fotos pegados con cinta.",
+  "dibujo": "an open scrapbook with clippings, tape, ticket and photos"
+ },
+ {
+  "id": "cartasamistad",
+  "nombre": "Las cartitas dobladas en clase",
+  "cat": "costumbres",
+  "linea": "Dobladas en forma de corazón y pasadas de mano en mano.",
+  "dibujo": "a folded paper heart note and a triangle-folded note with doodles"
+ },
+ {
+  "id": "callehastanoche",
+  "nombre": "Jugar en la calle hasta que oscurecía",
+  "cat": "costumbres",
+  "linea": "Hasta que tu mamá gritaba tu nombre desde la puerta.",
+  "dibujo": "a street at dusk with a ball, a bicycle and a lamp post, a moon"
+ },
+ {
+  "id": "barrascolor",
+  "nombre": "Las barras de colores de la tele",
+  "cat": "costumbres",
+  "linea": "Se acababa la programación y la tele hacía «piiii».",
+  "dibujo": "a CRT TV with color bars test pattern"
+ },
+ {
+  "id": "pinata",
+  "nombre": "La piñata del cumpleaños",
+  "cat": "costumbres",
+  "linea": "Con los ojos vendados, dando palos al aire y todos gritando.",
+  "dibujo": "a colorful star piñata with cones and streamers, candies falling and a stick"
+ },
+ {
+  "id": "pulserasamistad",
+  "nombre": "Las pulseras de hilo",
+  "cat": "costumbres",
+  "linea": "Tejidas a mano: una para ti y otra para tu mejor amigo.",
+  "dibujo": "two woven friendship bracelets with chevron colorful pattern"
+ },
+ {
+  "id": "diario",
+  "nombre": "El diario con candado",
+  "cat": "costumbres",
+  "linea": "Escribías tus secretos y escondías la llavecita.",
+  "dibujo": "a pink diary with a small padlock and a key with a ribbon"
+ },
+ {
+  "id": "posters",
+  "nombre": "Los pósters de revista en la pared",
+  "cat": "costumbres",
+  "linea": "Tu cuarto tapizado de pósters, pegados con cinta en las esquinas.",
+  "dibujo": "a wall with taped posters of generic silhouettes and stars"
+ },
+ {
+  "id": "apagon",
+  "nombre": "Los apagones",
+  "cat": "costumbres",
+  "linea": "Velas, cuentos de miedo y toda la familia en la sala.",
+  "dibujo": "a lit candle on a holder in the dark"
+ },
+ {
+  "id": "lluvia",
+  "nombre": "Jugar bajo la lluvia",
+  "cat": "costumbres",
+  "linea": "Descalzo, empapado y feliz, aunque después te regañaran.",
+  "dibujo": "rain drops, a puddle splash and a paper boat"
+ },
+ {
+  "id": "bengala",
+  "nombre": "Las luces de bengala",
+  "cat": "costumbres",
+  "linea": "Escribías tu nombre en el aire con la chispita.",
+  "dibujo": "a sparkler with bright sparks and a trailing light swirl"
+ },
+ {
+  "id": "domingoabuela",
+  "nombre": "El almuerzo del domingo con la abuela",
+  "cat": "costumbres",
+  "linea": "Toda la familia junta y la abuela sirviendo de más.",
+  "dibujo": "a big pot with steam on a table with plates and a wooden spoon"
+ },
+ {
+  "id": "telefonolatas",
+  "nombre": "El teléfono de latas",
+  "cat": "costumbres",
+  "linea": "Dos latas y un hilo, y jurabas que se oía.",
+  "dibujo": "two tin cans connected by a taut string with sound waves"
+ },
+ {
+  "id": "bolsadebolsas",
+  "nombre": "La bolsa de bolsas",
+  "cat": "costumbres",
+  "linea": "En todas las casas había una bolsa llena de bolsas.",
+  "dibujo": "a plastic bag stuffed with many crumpled plastic bags, hung on a nail"
+ },
+ {
+  "id": "latagalletas",
+  "nombre": "La lata de galletas con hilos",
+  "cat": "costumbres",
+  "linea": "Abrías la lata esperando galletas y era el costurero.",
+  "dibujo": "a round blue cookie tin opened showing sewing threads, needles and buttons"
  }
 ]

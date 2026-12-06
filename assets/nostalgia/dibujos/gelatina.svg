@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<g stroke="#1d1d2b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="400" cy="720" rx="200" ry="24" fill="#1d1d2b" opacity="0.16" stroke="none"/>
+<path d="M220 360 H580 L530 700 H270 Z" fill="#ff4d5e"/>
+<path d="M240 420 H560 M255 520 H545" fill="none" stroke="#ff8a8a" stroke-width="12"/>
+<path d="M230 380 L275 690" fill="none" stroke="#ff9aa2" stroke-width="14"/>
+<path d="M220 360 H580 L530 700 H270 Z" fill="none"/>
+<path d="M210 340 H590 V370 H210 Z" fill="#f2f2f5" opacity="0.9"/>
+<path d="M260 340 Q250 280 300 270 Q300 220 360 220 Q380 170 440 190 Q500 180 510 240 Q560 250 545 300 Q570 330 540 345 Z" fill="#fffaf2"/>
+<path d="M310 290 q30 -20 60 0 M410 240 q30 -20 60 0 M440 300 q25 -16 50 0" fill="none" stroke="#e6dccd" stroke-width="8"/>
+<circle cx="400" cy="195" r="26" fill="#d7263d"/>
+<path d="M400 170 Q410 140 440 130" fill="none" stroke-width="8"/>
+<g transform="rotate(25 600 300)"><rect x="590" y="130" width="22" height="260" rx="10" fill="#fff"/><ellipse cx="601" cy="130" rx="38" ry="55" fill="#fff"/></g>
+<g fill="none" stroke="#fff" stroke-width="8"><path d="M170 440 q-20 20 0 40 q20 20 0 40"/><path d="M630 440 q20 20 0 40 q-20 20 0 40"/></g>
+</g>
+</svg>

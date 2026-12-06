@@ -1,0 +1,322 @@
+{
+  "id": "explica-mantis-religiosa",
+  "motor": "explica",
+  "titulo": "La mantis: la cita más peligrosa",
+  "categoria": "curiosidad",
+  "etiquetas": [
+    "curiosidades",
+    "animales",
+    "insectos",
+    "mantis",
+    "sabiasque"
+  ],
+  "descripcion": "La hembra a veces se come al macho, no siempre, y tiene sus razones. La relación más tóxica de la naturaleza.",
+  "musica": "synthwave",
+  "paleta": {
+    "a": "#c6ec8f",
+    "b": "#5a9a2e"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "La mantis religiosa tiene fama de tener la relación más tóxica de la naturaleza. Y algo de razón hay.",
+      "clave": "tóxica",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "mantis",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 520,
+          "anim": "pop",
+          "idle": "balanceo",
+          "en": 0
+        },
+        {
+          "svg": "corazon",
+          "x": 0.82,
+          "y": 0.38,
+          "ancho": 150,
+          "anim": "pop",
+          "en": "relación"
+        },
+        {
+          "svg": "tache",
+          "x": 0.82,
+          "y": 0.38,
+          "ancho": 170,
+          "anim": "pop",
+          "sombra": false,
+          "en": "tóxica"
+        },
+        {
+          "etiqueta": "red flag",
+          "x": 0.2,
+          "y": 0.4,
+          "color": "#d93427",
+          "en": "razón"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "A veces, la hembra se come al macho durante o después del apareamiento.",
+      "clave": "se come",
+      "capas": [
+        {
+          "svg": "mantis",
+          "x": 0.34,
+          "y": 0.6,
+          "ancho": 470,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "mantis",
+          "x": 0.76,
+          "y": 0.66,
+          "ancho": 300,
+          "anim": "pop",
+          "colores": {
+            "#7cc242": "#b89a5a",
+            "#6db33a": "#a6894c",
+            "#a6d86a": "#d8c08a",
+            "#5a9a2e": "#8a7040",
+            "#c6ec8f": "#efe0b0"
+          },
+          "en": "macho"
+        },
+        {
+          "etiqueta": "hembra",
+          "x": 0.34,
+          "y": 0.9,
+          "color": "#2e8b3e",
+          "en": "hembra"
+        },
+        {
+          "etiqueta": "macho",
+          "x": 0.76,
+          "y": 0.9,
+          "color": "#8a7040",
+          "en": "macho"
+        },
+        {
+          "numero": "¡ñam!",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#d93427",
+          "en": "come"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Pero no siempre: en la naturaleza pasa en menos de un tercio de los encuentros.",
+      "clave": "no siempre",
+      "capas": [
+        {
+          "svg": "mantis",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 460,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "menos de 1/3",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#7b4fe0",
+          "tam": 60,
+          "en": "tercio"
+        },
+        {
+          "etiqueta": "mito exagerado",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "siempre"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Lo más extraño: el macho puede seguir apareándose sin cabeza, porque su abdomen controla parte de esos movimientos.",
+      "clave": "sin cabeza",
+      "capas": [
+        {
+          "svg": "mantis",
+          "x": 0.45,
+          "y": 0.62,
+          "ancho": 480,
+          "anim": "pop",
+          "colores": {
+            "#7cc242": "#b89a5a",
+            "#6db33a": "#a6894c",
+            "#a6d86a": "#d8c08a",
+            "#5a9a2e": "#8a7040",
+            "#c6ec8f": "#efe0b0"
+          },
+          "en": 0
+        },
+        {
+          "numero": "?!",
+          "x": 0.82,
+          "y": 0.36,
+          "color": "#c86400",
+          "tam": 70,
+          "en": "cabeza"
+        },
+        {
+          "marca": true,
+          "x": 0.45,
+          "y": 0.76,
+          "radio": 90,
+          "en": "abdomen"
+        },
+        {
+          "etiqueta": "abdomen",
+          "x": 0.8,
+          "y": 0.8,
+          "a": [
+            0.55,
+            0.77
+          ],
+          "color": "#c86400",
+          "en": "abdomen"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "¿Y por qué lo hace? Comerse al macho le da proteína y la ayuda a poner más huevos.",
+      "clave": "más huevos",
+      "capas": [
+        {
+          "svg": "mantis",
+          "x": 0.32,
+          "y": 0.62,
+          "ancho": 440,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "huevo",
+          "x": 0.72,
+          "y": 0.56,
+          "ancho": 150,
+          "anim": "pop",
+          "en": "huevos"
+        },
+        {
+          "svg": "huevo",
+          "x": 0.84,
+          "y": 0.66,
+          "ancho": 130,
+          "anim": "pop",
+          "en": "huevos"
+        },
+        {
+          "svg": "huevo",
+          "x": 0.66,
+          "y": 0.72,
+          "ancho": 130,
+          "anim": "pop",
+          "en": "huevos"
+        },
+        {
+          "etiqueta": "proteína",
+          "x": 0.72,
+          "y": 0.38,
+          "color": "#c86400",
+          "en": "proteína"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Por eso los machos se acercan muy despacio, por detrás, y a veces huyen apenas terminan.",
+      "clave": "despacio",
+      "capas": [
+        {
+          "svg": "mantis",
+          "x": 0.3,
+          "y": 0.62,
+          "ancho": 400,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "mantis",
+          "x": 0.74,
+          "y": 0.66,
+          "ancho": 280,
+          "anim": "slideIn",
+          "desde": "derecha",
+          "colores": {
+            "#7cc242": "#b89a5a",
+            "#6db33a": "#a6894c",
+            "#a6d86a": "#d8c08a",
+            "#5a9a2e": "#8a7040",
+            "#c6ec8f": "#efe0b0"
+          },
+          "en": "machos"
+        },
+        {
+          "etiqueta": "muy despacio…",
+          "x": 0.74,
+          "y": 0.88,
+          "color": "#1d1d2b",
+          "en": "despacio"
+        },
+        {
+          "numero": "¡huye!",
+          "x": 0.8,
+          "y": 0.4,
+          "color": "#d93427",
+          "en": "huyen"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Y tú que pensabas que tu ex era complicado. Síguenos para más datos raros.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "mantis": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 620\">\n<g stroke=\"#5a9a2e\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\">\n<path d=\"M262 400 L170 470 L130 610\"/><path d=\"M280 400 L370 470 L410 610\"/><path d=\"M266 430 L200 520 L185 610\"/><path d=\"M276 430 L330 525 L350 610\"/></g>\n<ellipse cx=\"271\" cy=\"470\" rx=\"58\" ry=\"130\" fill=\"#7cc242\"/>\n<ellipse cx=\"262\" cy=\"460\" rx=\"34\" ry=\"112\" fill=\"#a6d86a\"/>\n<path d=\"M262 360 L262 570\" stroke=\"#7cc242\" stroke-width=\"4\"/>\n<rect x=\"253\" y=\"190\" width=\"36\" height=\"215\" rx=\"18\" fill=\"#6db33a\"/>\n<path d=\"M240 130 Q205 60 150 25\" stroke=\"#5a9a2e\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M300 130 Q335 60 390 25\" stroke=\"#5a9a2e\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M196 128 L346 128 L271 222Z\" fill=\"#7cc242\" stroke=\"#7cc242\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n<ellipse cx=\"203\" cy=\"132\" rx=\"28\" ry=\"32\" fill=\"#c6ec8f\"/><ellipse cx=\"339\" cy=\"132\" rx=\"28\" ry=\"32\" fill=\"#c6ec8f\"/>\n<circle cx=\"207\" cy=\"136\" r=\"10\" fill=\"#2b2b2b\"/><circle cx=\"335\" cy=\"136\" r=\"10\" fill=\"#2b2b2b\"/>\n<g stroke=\"#7cc242\" stroke-width=\"24\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"><path d=\"M262 248 L180 300 L232 200\"/><path d=\"M280 248 L362 300 L310 200\"/></g>\n<g stroke=\"#4f8a26\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M200 270 L190 258\"/><path d=\"M212 248 L200 238\"/><path d=\"M342 270 L352 258\"/><path d=\"M330 248 L342 238\"/></g>\n</svg>",
+    "corazon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 270\">\n<path d=\"M150 255 C60 190 10 140 10 85 C10 40 45 10 85 10 C115 10 138 28 150 52 C162 28 185 10 215 10 C255 10 290 40 290 85 C290 140 240 190 150 255Z\" fill=\"#e8394d\"/>\n<path d=\"M150 255 C200 220 290 150 290 85 C290 50 270 25 245 15 C270 60 250 150 150 255Z\" fill=\"#c92a3e\"/>\n<path d=\"M55 75 C62 48 88 36 112 44\" stroke=\"#ff8a95\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "En la mantis religiosa (Mantis religiosa) la hembra a veces se come al macho antes, durante o después de la cópula; en estudios de campo ocurre en una minoría de los encuentros (alrededor del 30 % o menos)",
+      "fuente": "Lawrence, «Sexual cannibalism in the praying mantid, Mantis religiosa: a field study», Animal Behaviour 43 (1992); Wikipedia, «Sexual cannibalism»"
+    },
+    {
+      "dato": "El macho decapitado puede seguir copulando porque los movimientos los controlan ganglios del abdomen",
+      "fuente": "Roeder, «An experimental analysis of the sexual behavior of the praying mantis», Biological Bulletin 69 (1935)"
+    },
+    {
+      "dato": "Las hembras que se comen al macho incorporan su proteína en los huevos y ponen más huevos",
+      "fuente": "Brown y Barry, «Sexual cannibalism increases the fecundity of a mantis», Proceedings of the Royal Society B 283 (2016); Birkhead et al., Behaviour 106 (1988)"
+    },
+    {
+      "dato": "Los machos se acercan con cautela, por detrás, y se quedan quietos cuando la hembra los mira",
+      "fuente": "Lelito y Brown, «Mate attraction by females in a sexually cannibalistic praying mantis», Behavioral Ecology and Sociobiology 63 (2008); Wikipedia, «Mantis» (comportamiento reproductivo)"
+    }
+  ],
+  "nota": "La cifra exacta varía por especie y estudio (13-31 %); por eso digo «menos de un tercio». Tono de humor negro suave, sin detalles gráficos. «red flag» es un guiño en inglés que se usa mucho en redes."
+}
