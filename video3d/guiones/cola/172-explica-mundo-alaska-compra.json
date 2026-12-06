@@ -1,0 +1,304 @@
+{
+  "id": "explica-mundo-alaska-compra",
+  "motor": "explica",
+  "titulo": "Alaska se compró por 7 millones",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "alaska",
+    "estadosunidos",
+    "rusia",
+    "america",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "En 1867 Estados Unidos le compró Alaska a Rusia por 7,2 millones de dólares. Muchos se burlaron… hasta que apareció el oro.",
+  "musica": "pop",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En 1867, Estados Unidos le compró Alaska a Rusia por 7,2 millones de dólares.",
+      "voz": "En mil ochocientos sesenta y siete, Estados Unidos le compró Alaska a Rusia por siete coma dos millones de dólares.",
+      "clave": "compró Alaska",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "documento",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 360,
+          "anim": "pop",
+          "en": "compró"
+        },
+        {
+          "numero": "1867",
+          "x": 0.3,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 80,
+          "en": "1867"
+        },
+        {
+          "numero": "$7,2 M",
+          "x": 0.72,
+          "y": 0.36,
+          "color": "#2fa35a",
+          "tam": 80,
+          "en": "7"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Salió a unos 2 centavos por acre, un terreno como medio campo de fútbol. Muchos se burlaron y lo llamaron «la locura de Seward».",
+      "voz": "Salió a unos dos centavos por acre, un terreno como medio campo de fútbol. Muchos se burlaron y lo llamaron «la locura de Siuard».",
+      "clave": "la locura",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "moneda",
+          "x": 0.3,
+          "y": 0.62,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "centavos",
+          "idle": "flotar"
+        },
+        {
+          "svg": "colinas",
+          "x": 0.72,
+          "y": 0.66,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "terreno"
+        },
+        {
+          "numero": "2 ¢",
+          "x": 0.3,
+          "y": 0.38,
+          "color": "#ff8a3d",
+          "tam": 90,
+          "en": "2"
+        },
+        {
+          "etiqueta": "«la locura de Seward»",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#e8483b",
+          "en": "locura"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Pero Alaska es enorme: mide más del doble que Texas, el siguiente estado más grande.",
+      "clave": "enorme",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "montana",
+          "x": 0.32,
+          "y": 0.62,
+          "ancho": 420,
+          "anim": "crecer",
+          "en": "Alaska"
+        },
+        {
+          "svg": "colinas",
+          "x": 0.76,
+          "y": 0.7,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "Texas"
+        },
+        {
+          "numero": "× 2,5",
+          "x": 0.32,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 90,
+          "en": "doble"
+        },
+        {
+          "etiqueta": "Alaska",
+          "x": 0.32,
+          "y": 0.9,
+          "color": "#2f7fd2",
+          "en": "enorme"
+        },
+        {
+          "etiqueta": "Texas",
+          "x": 0.76,
+          "y": 0.9,
+          "color": "#ff8a3d",
+          "en": "Texas"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Después encontraron oro, a fines del siglo diecinueve, y en 1968 un enorme yacimiento de petróleo.",
+      "voz": "Después encontraron oro, a fines del siglo diecinueve, y en mil novecientos sesenta y ocho un enorme yacimiento de petróleo.",
+      "clave": "oro",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "moneda",
+          "x": 0.3,
+          "y": 0.62,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "oro",
+          "idle": "latido"
+        },
+        {
+          "svg": "gota",
+          "x": 0.72,
+          "y": 0.62,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "petróleo",
+          "colores": {
+            "#1f7fca": "#1d1d2b",
+            "#3da5f0": "#3a3a48"
+          }
+        },
+        {
+          "numero": "1968",
+          "x": 0.72,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "tam": 80,
+          "en": "1968"
+        },
+        {
+          "etiqueta": "oro",
+          "x": 0.3,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "en": "oro"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Y Rusia sigue cerca: dos islas, una rusa y otra de Estados Unidos, están a menos de 4 kilómetros. ¡Y entre ellas hay casi un día de diferencia!",
+      "voz": "Y Rusia sigue cerca: dos islas, una rusa y otra de Estados Unidos, están a menos de cuatro kilómetros. ¡Y entre ellas hay casi un día de diferencia!",
+      "clave": "casi un día",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "isla",
+          "x": 0.24,
+          "y": 0.66,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "rusa"
+        },
+        {
+          "svg": "isla",
+          "x": 0.76,
+          "y": 0.66,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "Estados"
+        },
+        {
+          "numero": "< 4 km",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "tam": 90,
+          "en": "4"
+        },
+        {
+          "etiqueta": "mañana  |  hoy",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#ffcf4d",
+          "en": "día"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Estados Unidos compró Alaska a Rusia en 1867 por 7,2 millones de dólares, unos 2 centavos por acre; la prensa la llamó «Seward’s Folly»",
+      "fuente": "U.S. Department of State, Office of the Historian, «Purchase of Alaska, 1867»; Britannica, «Alaska Purchase»"
+    },
+    {
+      "dato": "Alaska mide unos 1,72 millones de km², unas 2,5 veces Texas (≈ 696.000 km²)",
+      "fuente": "U.S. Census Bureau, «State Area Measurements»"
+    },
+    {
+      "dato": "Fiebres del oro en Alaska a fines del siglo XIX (Juneau, Nome) y descubrimiento del yacimiento de Prudhoe Bay en 1968",
+      "fuente": "Britannica, «Alaska: History»; Alaska Department of Natural Resources"
+    },
+    {
+      "dato": "Las islas Diómedes Mayor (Rusia) y Menor (EE. UU.) están a unos 3,8 km, separadas por la línea internacional de cambio de fecha (unas 21 horas de diferencia)",
+      "fuente": "Britannica, «Diomede Islands»; NOAA"
+    }
+  ],
+  "nota": "Un acre (≈ 4.047 m²) es poco más de la mitad de una cancha de fútbol profesional (≈ 7.140 m²)."
+}

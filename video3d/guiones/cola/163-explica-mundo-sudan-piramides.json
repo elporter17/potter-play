@@ -1,0 +1,288 @@
+{
+  "id": "explica-mundo-sudan-piramides",
+  "motor": "explica",
+  "titulo": "Más pirámides que Egipto",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "sudan",
+    "piramides",
+    "nubia",
+    "africa",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "El país con más pirámides no es Egipto: es Sudán, con más de 200. Las construyó el reino de Kush.",
+  "musica": "synthwave",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "¿Qué país tiene más pirámides? No es Egipto: es Sudán, su vecino del sur.",
+      "clave": "Sudán",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "piramide_nubia",
+          "x": 0.26,
+          "y": 0.66,
+          "ancho": 200,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "piramide_nubia",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "Sudán"
+        },
+        {
+          "svg": "piramide_nubia",
+          "x": 0.74,
+          "y": 0.66,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "Sudán"
+        },
+        {
+          "etiqueta": "Sudán",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#e8483b",
+          "en": "Sudán"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Egipto tiene unas 120. Sudán, más de 200.",
+      "voz": "Egipto tiene unas ciento veinte. Sudán, más de doscientas.",
+      "clave": "200",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "piramide",
+          "x": 0.28,
+          "y": 0.62,
+          "ancho": 320,
+          "anim": "pop",
+          "en": "Egipto"
+        },
+        {
+          "svg": "piramide_nubia",
+          "x": 0.72,
+          "y": 0.62,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "Sudán"
+        },
+        {
+          "numero": "≈ 120",
+          "x": 0.28,
+          "y": 0.38,
+          "color": "#ff8a3d",
+          "tam": 80,
+          "en": "120"
+        },
+        {
+          "numero": "+200",
+          "x": 0.72,
+          "y": 0.38,
+          "color": "#e8483b",
+          "tam": 80,
+          "en": "200"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Las construyó el reino de Kush, en la antigua Nubia, que por un tiempo llegó a gobernar Egipto.",
+      "clave": "reino de Kush",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "corona",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "Kush",
+          "idle": "latido"
+        },
+        {
+          "etiqueta": "faraones nubios",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#6b4fe0",
+          "en": "gobernar"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Son más pequeñas y empinadas: casi todas miden entre 6 y 30 metros. La Gran Pirámide de Guiza mide unos 139.",
+      "voz": "Son más pequeñas y empinadas: casi todas miden entre seis y treinta metros. La Gran Pirámide de Guiza mide unos ciento treinta y nueve.",
+      "clave": "empinadas",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "piramide_nubia",
+          "x": 0.22,
+          "y": 0.7,
+          "ancho": 150,
+          "anim": "pop",
+          "en": "empinadas"
+        },
+        {
+          "svg": "piramide",
+          "x": 0.64,
+          "y": 0.62,
+          "ancho": 560,
+          "anim": "pop",
+          "en": "Gran"
+        },
+        {
+          "numero": "6 – 30 m",
+          "x": 0.22,
+          "y": 0.42,
+          "color": "#ffcf4d",
+          "tam": 60,
+          "en": "6"
+        },
+        {
+          "numero": "≈ 139 m",
+          "x": 0.64,
+          "y": 0.38,
+          "color": "#ffcf4d",
+          "tam": 70,
+          "en": "139"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Las más famosas están en Meroe, en pleno desierto, y son patrimonio de la humanidad.",
+      "clave": "Meroe",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "sol",
+          "x": 0.78,
+          "y": 0.4,
+          "ancho": 200,
+          "anim": "pop",
+          "en": 0,
+          "idle": "latido"
+        },
+        {
+          "svg": "piramide_nubia",
+          "x": 0.3,
+          "y": 0.66,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "Meroe"
+        },
+        {
+          "svg": "piramide_nubia",
+          "x": 0.52,
+          "y": 0.68,
+          "ancho": 170,
+          "anim": "pop",
+          "en": "Meroe"
+        },
+        {
+          "etiqueta": "Meroe, Sudán",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "Meroe"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "piramide": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 260\"><path d='M210 20 L410 250 H10 Z' fill='#e8c27a'/><path d='M210 20 L410 250 H210 Z' fill='#cfa45c'/><path d='M50 205 H370 M90 160 H330 M130 115 H290 M170 70 H250' stroke='#b88d48' stroke-width='4'/></svg>",
+    "piramide_nubia": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 260 320\"><path d='M130 20 L245 310 H15 Z' fill='#c9895a'/><path d='M130 20 L245 310 H130 Z' fill='#a96e44'/><path d='M45 235 H215 M70 170 H190 M95 105 H165' stroke='#8f5a36' stroke-width='4'/><rect x='108' y='262' width='44' height='48' fill='#6b4128'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Sudán tiene unas 200–255 pirámides nubias, más que las ~118–138 identificadas en Egipto",
+      "fuente": "National Geographic, «Sudan’s pyramids» (2019); Britannica, «Meroe»"
+    },
+    {
+      "dato": "El reino de Kush (Nubia) gobernó Egipto como la dinastía XXV (c. 744–656 a. C.)",
+      "fuente": "Britannica, «Kush» y «Twenty-fifth dynasty»"
+    },
+    {
+      "dato": "Las pirámides nubias son más pequeñas y empinadas (de unos 6 a 30 m); la Gran Pirámide de Guiza mide hoy unos 138,5 m",
+      "fuente": "National Geographic; Britannica, «Pyramids of Giza»"
+    },
+    {
+      "dato": "Los sitios arqueológicos de la isla de Meroe son Patrimonio de la Humanidad desde 2011",
+      "fuente": "UNESCO, «Archaeological Sites of the Island of Meroe»"
+    }
+  ],
+  "nota": "El número exacto de pirámides varía según la fuente y lo que se cuente como pirámide; ambas cifras van redondeadas."
+}

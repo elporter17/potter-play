@@ -1,0 +1,274 @@
+{
+  "id": "explica-mundo-vaticano-correo",
+  "motor": "explica",
+  "titulo": "El Vaticano tiene su propio correo",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "vaticano",
+    "europa",
+    "correo",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "El país más pequeño del mundo tiene su propio correo, sus propios sellos y hasta matrícula de autos propia.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "El Vaticano es diminuto, pero tiene su propio correo y sus propios sellos.",
+      "clave": "propio correo",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "catedral",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 520,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "sobre",
+          "x": 0.26,
+          "y": 0.82,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "correo",
+          "idle": "flotar"
+        },
+        {
+          "svg": "sello",
+          "x": 0.76,
+          "y": 0.8,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "sellos",
+          "idle": "balanceo"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Lo creó en 1929, cuando nació como país. Una carta enviada desde ahí lleva sellos vaticanos, no italianos.",
+      "voz": "Lo creó en mil novecientos veintinueve, cuando nació como país. Una carta enviada desde ahí lleva sellos vaticanos, no italianos.",
+      "clave": "sellos vaticanos",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "sobre",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 520,
+          "anim": "pop",
+          "en": "carta"
+        },
+        {
+          "numero": "1929",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 96,
+          "en": "1929"
+        },
+        {
+          "etiqueta": "no italianos",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#e8483b",
+          "en": "italianos"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Su correo tiene fama de rápido y confiable, y muchos turistas mandan sus postales desde ahí.",
+      "clave": "postales",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "sobre",
+          "x": 0.3,
+          "y": 0.6,
+          "ancho": 280,
+          "anim": "slideIn",
+          "en": "postales",
+          "desde": "izquierda"
+        },
+        {
+          "svg": "sobre",
+          "x": 0.7,
+          "y": 0.68,
+          "ancho": 280,
+          "anim": "slideIn",
+          "en": "postales",
+          "desde": "derecha"
+        },
+        {
+          "etiqueta": "rápido y confiable",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2fa35a",
+          "en": "rápido"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y coleccionistas de todo el mundo compran sus sellos: son una de sus fuentes de dinero.",
+      "clave": "coleccionistas",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "sello",
+          "x": 0.3,
+          "y": 0.62,
+          "ancho": 220,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "sello",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "compran"
+        },
+        {
+          "svg": "sello",
+          "x": 0.7,
+          "y": 0.62,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "dinero"
+        },
+        {
+          "svg": "lupa",
+          "x": 0.5,
+          "y": 0.82,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "coleccionistas"
+        },
+        {
+          "etiqueta": "ingresos",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "en": "dinero"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y hasta tiene matrícula de autos propia: SCV, por «Estado de la Ciudad del Vaticano» en italiano.",
+      "voz": "Y hasta tiene matrícula de autos propia: ese ce uve, por «Estado de la Ciudad del Vaticano» en italiano.",
+      "clave": "matrícula",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "auto",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 520,
+          "anim": "slideIn",
+          "en": 0,
+          "desde": "derecha"
+        },
+        {
+          "numero": "SCV",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 110,
+          "en": "SCV"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "sobre": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 320 210\"><rect x='10' y='10' width='300' height='190' rx='16' fill='#f5ead0' stroke='#d8c79f' stroke-width='4'/><path d='M14 20 L160 120 L306 20' stroke='#d8c79f' stroke-width='6' fill='none'/><rect x='226' y='26' width='64' height='76' rx='4' fill='#ffcf4d'/><circle cx='258' cy='64' r='20' fill='#e8483b'/><g fill='#9aa4ae'><rect x='40' y='140' width='120' height='10' rx='5'/><rect x='40' y='162' width='90' height='10' rx='5'/></g></svg>",
+    "sello": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 220 260\"><rect x='10' y='10' width='200' height='240' fill='#ffffff'/><g fill='#1a1a22' opacity='0.0'></g><g fill='#d9dee3'><circle cx='10' cy='30' r='9'/><circle cx='10' cy='70' r='9'/><circle cx='10' cy='110' r='9'/><circle cx='10' cy='150' r='9'/><circle cx='10' cy='190' r='9'/><circle cx='10' cy='230' r='9'/><circle cx='210' cy='30' r='9'/><circle cx='210' cy='70' r='9'/><circle cx='210' cy='110' r='9'/><circle cx='210' cy='150' r='9'/><circle cx='210' cy='190' r='9'/><circle cx='210' cy='230' r='9'/></g><rect x='34' y='34' width='152' height='192' fill='#ffcf4d'/><path d='M60 190 V140 Q110 70 160 140 V190 Z' fill='#f5f5f5'/><rect x='104' y='92' width='12' height='26' fill='#f5f5f5'/><path d='M110 76 V96 M102 84 H118' stroke='#f5f5f5' stroke-width='5'/><rect x='50' y='190' width='120' height='18' fill='#e8483b'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "El servicio postal vaticano (Poste Vaticane) y sus sellos existen desde 1929, tras los Pactos de Letrán que crearon el Estado",
+      "fuente": "Governatorato dello Stato della Città del Vaticano (vaticanstate.va), «Poste e Filatelia»; Britannica, «Vatican City»"
+    },
+    {
+      "dato": "Las cartas despachadas desde el Vaticano deben llevar sellos vaticanos; el correo tiene fama de eficiente entre los visitantes",
+      "fuente": "vaticanstate.va, «Poste Vaticane»; The New York Times, «Vatican Post Office» (reportajes de viaje)"
+    },
+    {
+      "dato": "La filatelia y numismática son fuentes de ingresos del Estado vaticano",
+      "fuente": "Governatorato SCV, Ufficio Filatelico e Numismatico; Britannica"
+    },
+    {
+      "dato": "Los vehículos del Estado usan la matrícula SCV («Stato della Città del Vaticano»)",
+      "fuente": "Britannica, «Vatican City»; vaticanstate.va"
+    }
+  ],
+  "nota": "La fama de rapidez es anecdótica y por eso se dice «tiene fama». El dibujo del sello muestra una cúpula genérica."
+}

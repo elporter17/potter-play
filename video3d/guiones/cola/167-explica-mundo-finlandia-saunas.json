@@ -1,0 +1,281 @@
+{
+  "id": "explica-mundo-finlandia-saunas",
+  "motor": "explica",
+  "titulo": "Finlandia: 3 millones de saunas",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "finlandia",
+    "sauna",
+    "europa",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "En Finlandia hay unos 3 millones de saunas para 5,6 millones de personas. Hasta el Parlamento tiene la suya.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En Finlandia hay unos 3 millones de saunas, y viven unos 5,6 millones de personas.",
+      "voz": "En Finlandia hay unos tres millones de saunas, y viven unos cinco coma seis millones de personas.",
+      "clave": "saunas",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "sauna",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 520,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "≈ 3 millones",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#e8483b",
+          "tam": 84,
+          "en": "3"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Es casi una sauna por cada dos personas. Hay en casas, edificios, oficinas y hasta en el Parlamento.",
+      "clave": "Parlamento",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "sauna",
+          "x": 0.3,
+          "y": 0.62,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "sauna"
+        },
+        {
+          "svg": "persona",
+          "x": 0.66,
+          "y": 0.62,
+          "ancho": 120,
+          "anim": "pop",
+          "en": "dos"
+        },
+        {
+          "svg": "persona",
+          "x": 0.8,
+          "y": 0.62,
+          "ancho": 120,
+          "anim": "pop",
+          "en": "dos"
+        },
+        {
+          "numero": "1 : 2",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 100,
+          "en": "una"
+        },
+        {
+          "etiqueta": "¡hasta en el Parlamento!",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#e8483b",
+          "en": "Parlamento"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Adentro se calienta a entre 70 y 100 grados. Echas agua sobre piedras calientes y sale un vapor llamado löyly.",
+      "voz": "Adentro se calienta a entre setenta y cien grados. Echas agua sobre piedras calientes y sale un vapor llamado lóilu.",
+      "clave": "vapor",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "termometro",
+          "x": 0.28,
+          "y": 0.64,
+          "ancho": 160,
+          "anim": "pop",
+          "en": 0,
+          "idle": "sacudir"
+        },
+        {
+          "svg": "vapor",
+          "x": 0.68,
+          "y": 0.62,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "vapor",
+          "idle": "flotar"
+        },
+        {
+          "numero": "70 – 100 °C",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "tam": 76,
+          "en": "70"
+        },
+        {
+          "etiqueta": "löyly",
+          "x": 0.68,
+          "y": 0.88,
+          "color": "#ffcf4d",
+          "en": "löyly"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y después, muchos se lanzan a un lago… ¡aunque esté congelado!",
+      "clave": "congelado",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "hielo_lago",
+          "x": 0.5,
+          "y": 0.7,
+          "ancho": 700,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "persona",
+          "x": 0.5,
+          "y": 0.5,
+          "ancho": 140,
+          "anim": "caer",
+          "en": "lanzan"
+        },
+        {
+          "etiqueta": "¡brrr!",
+          "x": 0.78,
+          "y": 0.4,
+          "color": "#2f7fd2",
+          "en": "congelado"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "En 2020, la UNESCO la declaró patrimonio cultural de la humanidad. Y «sauna» es una palabra finlandesa.",
+      "voz": "En dos mil veinte, la UNESCO la declaró patrimonio cultural de la humanidad. Y «sauna» es una palabra finlandesa.",
+      "clave": "patrimonio",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "sauna",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 420,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "2020",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2fa35a",
+          "tam": 90,
+          "en": "2020"
+        },
+        {
+          "etiqueta": "«sauna» = palabra finlandesa",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "palabra"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "sauna": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 360\"><rect x='300' y='30' width='40' height='90' fill='#5e5a54'/><path d='M20 150 L210 40 L400 150 Z' fill='#6b3f24'/><rect x='50' y='150' width='320' height='200' fill='#b97a45'/><g stroke='#8a5a32' stroke-width='5'><path d='M50 190 H370 M50 230 H370 M50 270 H370 M50 310 H370'/></g><rect x='170' y='220' width='80' height='130' rx='6' fill='#6b3f24'/><circle cx='236' cy='290' r='6' fill='#ffcf4d'/><rect x='80' y='200' width='60' height='50' rx='6' fill='#ffcf4d' opacity='0.85'/><rect x='280' y='200' width='60' height='50' rx='6' fill='#ffcf4d' opacity='0.85'/><g stroke='#ffffff' stroke-width='10' fill='none' stroke-linecap='round' opacity='0.85'><path d='M310 20 q14 -10 0 -20 M330 26 q14 -12 0 -24'/></g></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Finlandia tiene unos 3 millones de saunas y unos 5,6 millones de habitantes",
+      "fuente": "Visit Finland, «Finnish sauna»; Finnish Sauna Society (sauna.fi); Statistics Finland"
+    },
+    {
+      "dato": "El Parlamento finlandés (Eduskunta) tiene sauna propia",
+      "fuente": "This is Finland (Ministerio de Asuntos Exteriores de Finlandia), «Sauna – the Finnish way»"
+    },
+    {
+      "dato": "La sauna finlandesa suele estar entre 70 y 100 °C; el vapor que sale al echar agua a las piedras se llama löyly",
+      "fuente": "Finnish Sauna Society; Visit Finland"
+    },
+    {
+      "dato": "La cultura de la sauna en Finlandia entró en la Lista Representativa del Patrimonio Cultural Inmaterial de la UNESCO en 2020",
+      "fuente": "UNESCO, «Sauna culture in Finland» (ich.unesco.org)"
+    },
+    {
+      "dato": "«Sauna» es una palabra de origen finlandés",
+      "fuente": "RAE, Diccionario de la lengua española, «sauna»"
+    }
+  ]
+}

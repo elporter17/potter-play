@@ -1,0 +1,312 @@
+{
+  "id": "explica-mundo-sudafrica-tres-capitales",
+  "motor": "explica",
+  "titulo": "El país con tres capitales",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "sudafrica",
+    "capitales",
+    "africa",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "Sudáfrica no tiene una capital: tiene tres. Una para el gobierno, otra para las leyes y otra para los jueces.",
+  "musica": "pop",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Sudáfrica no tiene una capital: tiene tres.",
+      "clave": "tres",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "pin",
+          "x": 0.26,
+          "y": 0.64,
+          "ancho": 160,
+          "anim": "pop",
+          "en": "tres"
+        },
+        {
+          "svg": "pin_azul",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 160,
+          "anim": "pop",
+          "en": "tres"
+        },
+        {
+          "svg": "pin",
+          "x": 0.74,
+          "y": 0.64,
+          "ancho": 160,
+          "anim": "pop",
+          "en": "tres",
+          "colores": {
+            "#7b4fe0": "#2fa35a"
+          }
+        },
+        {
+          "numero": "3",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#e8483b",
+          "tam": 130,
+          "en": "tres"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En Pretoria está el gobierno: ahí trabajan el presidente y sus ministros.",
+      "clave": "Pretoria",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "edificio",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 340,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "Pretoria",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "en": "Pretoria"
+        },
+        {
+          "etiqueta": "gobierno",
+          "x": 0.5,
+          "y": 0.92,
+          "color": "#1d1d2b",
+          "en": "gobierno"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "En Ciudad del Cabo se reúne el Parlamento, que discute y aprueba las leyes del país.",
+      "clave": "Parlamento",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "documento",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "leyes"
+        },
+        {
+          "etiqueta": "Ciudad del Cabo",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "en": "Ciudad"
+        },
+        {
+          "etiqueta": "leyes",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#ffcf4d",
+          "en": "leyes"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Y en Bloemfontein está uno de los tribunales más altos: el de apelaciones.",
+      "voz": "Y en Blumfontéin está uno de los tribunales más altos: el de apelaciones.",
+      "clave": "tribunales",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "balanza",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 400,
+          "anim": "pop",
+          "en": "tribunales"
+        },
+        {
+          "etiqueta": "Bloemfontein",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#6b4fe0",
+          "en": "Bloemfontein"
+        },
+        {
+          "etiqueta": "justicia",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "tribunales"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "¿Por qué? En 1910 se unieron varias colonias, ninguna quiso ceder y repartieron el poder entre sus ciudades.",
+      "voz": "¿Por qué? En mil novecientos diez se unieron varias colonias, ninguna quiso ceder y repartieron el poder entre sus ciudades.",
+      "clave": "repartieron",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "edificio",
+          "x": 0.24,
+          "y": 0.64,
+          "ancho": 220,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "documento",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "poder"
+        },
+        {
+          "svg": "balanza",
+          "x": 0.76,
+          "y": 0.64,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "repartieron"
+        },
+        {
+          "numero": "1910",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "tam": 90,
+          "en": "1910"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y tiene 12 idiomas oficiales, incluida la lengua de señas.",
+      "voz": "Y tiene doce idiomas oficiales, incluida la lengua de señas.",
+      "clave": "12 idiomas",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "cien_personas",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 460,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "numero": "12",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2fa35a",
+          "tam": 120,
+          "en": "12"
+        },
+        {
+          "etiqueta": "idiomas oficiales",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "idiomas"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Sudáfrica tiene tres capitales: Pretoria (ejecutivo), Ciudad del Cabo (legislativo) y Bloemfontein (judicial, sede de la Corte Suprema de Apelaciones)",
+      "fuente": "Gobierno de Sudáfrica (gov.za), «About SA – Geography and climate»; Britannica, «South Africa»"
+    },
+    {
+      "dato": "El reparto nació con la Unión Sudafricana de 1910, como compromiso entre las colonias que la formaron",
+      "fuente": "Britannica, «Union of South Africa»; South African History Online (sahistory.org.za)"
+    },
+    {
+      "dato": "Desde 2023 la lengua de señas sudafricana es el duodécimo idioma oficial",
+      "fuente": "Gobierno de Sudáfrica, Constitution Eighteenth Amendment Act (2023); gov.za"
+    }
+  ],
+  "nota": "El Tribunal Constitucional está en Johannesburgo; por eso se dice «uno de los tribunales más altos»."
+}

@@ -1,0 +1,302 @@
+{
+  "id": "explica-mundo-petra-roca",
+  "motor": "explica",
+  "titulo": "Petra, la ciudad tallada en roca",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "jordania",
+    "petra",
+    "asia",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "Petra no fue construida: fue tallada en la montaña hace más de 2.000 años. Y la mayor parte sigue sin excavar.",
+  "musica": "synthwave",
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "En Jordania hay una ciudad que no fue construida, sino tallada en la montaña: Petra.",
+      "clave": "tallada",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "fachada_petra",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 560,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "etiqueta": "tallada en roca",
+          "x": 0.5,
+          "y": 0.32,
+          "color": "#e8483b",
+          "en": "tallada"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "La hicieron los nabateos hace más de 2.000 años, esculpiendo templos y tumbas en roca rosada.",
+      "voz": "La hicieron los nabateos hace más de dos mil años, esculpiendo templos y tumbas en roca rosada.",
+      "clave": "roca rosada",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "fachada_petra",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 520,
+          "anim": "ninguna",
+          "en": 0
+        },
+        {
+          "numero": "+2.000 años",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#ff8a3d",
+          "tam": 80,
+          "en": "2"
+        },
+        {
+          "etiqueta": "la ciudad rosa",
+          "x": 0.5,
+          "y": 0.92,
+          "color": "#e8483b",
+          "en": "rosada"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Para llegar se cruza el Siq, un cañón estrecho de más de un kilómetro.",
+      "voz": "Para llegar se cruza el Sic, un cañón estrecho de más de un kilómetro.",
+      "clave": "cañón estrecho",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "montana",
+          "x": 0.24,
+          "y": 0.64,
+          "ancho": 400,
+          "anim": "slideIn",
+          "en": 0,
+          "desde": "izquierda"
+        },
+        {
+          "svg": "montana",
+          "x": 0.76,
+          "y": 0.64,
+          "ancho": 400,
+          "anim": "slideIn",
+          "en": 0,
+          "desde": "derecha"
+        },
+        {
+          "svg": "persona",
+          "x": 0.5,
+          "y": 0.74,
+          "ancho": 100,
+          "anim": "pop",
+          "en": "cruza"
+        },
+        {
+          "numero": "≈ 1,2 km",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "tam": 80,
+          "en": "kilómetro"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Al salir aparece El Tesoro: una fachada de unos 40 metros de alto. ¡Como un edificio de 13 pisos!",
+      "voz": "Al salir aparece El Tesoro: una fachada de unos cuarenta metros de alto. ¡Como un edificio de trece pisos!",
+      "clave": "El Tesoro",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "fachada_petra",
+          "x": 0.42,
+          "y": 0.62,
+          "ancho": 520,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "persona",
+          "x": 0.84,
+          "y": 0.76,
+          "ancho": 90,
+          "anim": "pop",
+          "en": "40"
+        },
+        {
+          "numero": "≈ 40 m",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#e8483b",
+          "tam": 90,
+          "en": "40"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En pleno desierto, guardaban la lluvia con canales y cisternas para tener agua todo el año.",
+      "clave": "cisternas",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "gota",
+          "x": 0.3,
+          "y": 0.6,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "lluvia",
+          "idle": "flotar"
+        },
+        {
+          "svg": "cubo_agua",
+          "x": 0.7,
+          "y": 0.64,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "cisternas"
+        },
+        {
+          "etiqueta": "agua todo el año",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "en": "agua"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Y se calcula que la mayor parte de la ciudad sigue bajo tierra, sin excavar.",
+      "clave": "sin excavar",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "lupa",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "excavar"
+        },
+        {
+          "etiqueta": "aún sin descubrir",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#6b4fe0",
+          "en": "mayor"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "fachada_petra": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 520 620\"><rect x='0' y='0' width='520' height='620' rx='20' fill='#d98a6a'/><path d='M0 0 H90 Q60 300 90 620 H0 Z M520 0 H430 Q460 300 430 620 H520 Z' fill='#c06a4e'/><rect x='100' y='300' width='320' height='300' fill='#e8a283'/><g fill='#c47a5c'><rect x='120' y='330' width='34' height='270'/><rect x='190' y='330' width='34' height='270'/><rect x='296' y='330' width='34' height='270'/><rect x='366' y='330' width='34' height='270'/></g><path d='M100 300 L260 230 L420 300 Z' fill='#e8a283' stroke='#c47a5c' stroke-width='6'/><rect x='236' y='460' width='48' height='140' fill='#5a2f22'/><rect x='130' y='60' width='260' height='160' fill='#e8a283'/><g fill='#c47a5c'><rect x='150' y='80' width='26' height='140'/><rect x='344' y='80' width='26' height='140'/></g><path d='M218 210 V110 Q260 60 302 110 V210 Z' fill='#dd9475' stroke='#c47a5c' stroke-width='5'/><rect x='250' y='40' width='20' height='40' rx='8' fill='#c47a5c'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Petra, capital de los nabateos, tiene templos y tumbas tallados en arenisca rosada; su apogeo fue entre el siglo IV a. C. y el I d. C.",
+      "fuente": "UNESCO, «Petra»; Britannica, «Petra»"
+    },
+    {
+      "dato": "El Siq es un desfiladero de aproximadamente 1,2 km que lleva a la ciudad",
+      "fuente": "Petra Development & Tourism Region Authority (visitpetra.jo); UNESCO"
+    },
+    {
+      "dato": "Al-Khazneh («El Tesoro») mide unos 40 m de alto",
+      "fuente": "Britannica, «Petra»; visitpetra.jo"
+    },
+    {
+      "dato": "Los nabateos captaban y almacenaban agua de lluvia con canales, presas y cisternas",
+      "fuente": "UNESCO, «Petra»; Britannica"
+    },
+    {
+      "dato": "Se estima que solo una pequeña parte de Petra (a menudo se cita ≈ 15 %) ha sido excavada",
+      "fuente": "Petra National Trust; National Geographic, «Petra»"
+    }
+  ],
+  "nota": "13 pisos sale de 40 m entre unos 3 m por piso."
+}

@@ -1,0 +1,261 @@
+{
+  "id": "explica-mundo-japon-kfc-navidad",
+  "motor": "explica",
+  "titulo": "Navidad en Japón: pollo frito",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "japon",
+    "navidad",
+    "paises",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "En Japón, millones de familias celebran la Navidad comiendo pollo frito. Te contamos cómo una campaña de 1974 creó esta tradición.",
+  "musica": "pop",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En Japón, millones de familias celebran la Navidad comiendo pollo frito de KFC.",
+      "voz": "En Japón, millones de familias celebran la Navidad comiendo pollo frito de Ka Efe Cé.",
+      "clave": "pollo frito",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "arbol_navidad",
+          "x": 0.28,
+          "y": 0.64,
+          "ancho": 380,
+          "anim": "pop",
+          "en": 0,
+          "idle": "balanceo"
+        },
+        {
+          "svg": "cubeta_pollo",
+          "x": 0.72,
+          "y": 0.66,
+          "ancho": 360,
+          "anim": "pop",
+          "en": "pollo",
+          "idle": "latido"
+        },
+        {
+          "etiqueta": "Navidad = pollo frito",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#e8483b",
+          "en": "Navidad"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y no es broma: muchos lo encargan con semanas de anticipación, porque las filas son enormes.",
+      "clave": "semanas",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "calendario",
+          "x": 0.3,
+          "y": 0.6,
+          "ancho": 340,
+          "anim": "slideIn",
+          "en": "semanas",
+          "desde": "izquierda"
+        },
+        {
+          "svg": "cien_personas",
+          "x": 0.72,
+          "y": 0.62,
+          "ancho": 380,
+          "anim": "fade",
+          "en": "filas"
+        },
+        {
+          "etiqueta": "filas enormes",
+          "x": 0.72,
+          "y": 0.9,
+          "color": "#e8483b",
+          "en": "enormes"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Todo empezó en 1974 con una campaña: «En Navidad, Kentucky». Se cuenta que la idea nació al oír a extranjeros extrañar el pavo.",
+      "voz": "Todo empezó en mil novecientos setenta y cuatro con una campaña: «En Navidad, Kentáki». Se cuenta que la idea nació al oír a extranjeros extrañar el pavo.",
+      "clave": "campaña",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "tele_vieja",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 440,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "1974",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 96,
+          "en": "1974"
+        },
+        {
+          "etiqueta": "«En Navidad, Kentucky»",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#e8483b",
+          "en": "Kentucky"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "En Japón la Navidad no es feriado y solo alrededor del 1 % es cristiano. No había costumbre… y el pollo llenó ese hueco.",
+      "voz": "En Japón la Navidad no es feriado y solo alrededor del uno por ciento es cristiano. No había costumbre… y el pollo llenó ese hueco.",
+      "clave": "llenó ese hueco",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "cien_personas",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 520,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "numero": "≈ 1 %",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "tam": 96,
+          "en": "1"
+        },
+        {
+          "etiqueta": "sin costumbre navideña",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#ffcf4d",
+          "en": "costumbre"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Hoy se calcula que unos 3,6 millones de familias lo comen cada Navidad. ¡Una tradición nacida de un anuncio!",
+      "voz": "Hoy se calcula que unos tres coma seis millones de familias lo comen cada Navidad. ¡Una tradición nacida de un anuncio!",
+      "clave": "3,6 millones",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "cubeta_pollo",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 420,
+          "anim": "pop",
+          "en": 0,
+          "idle": "latido"
+        },
+        {
+          "numero": "≈ 3,6 millones",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#e8483b",
+          "tam": 80,
+          "en": "3"
+        },
+        {
+          "etiqueta": "de familias",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "familias"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "cubeta_pollo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 340\"><circle cx='92' cy='70' r='34' fill='#d98a3a'/><circle cx='150' cy='52' r='38' fill='#c9772f'/><circle cx='208' cy='70' r='34' fill='#e09a48'/><circle cx='120' cy='78' r='26' fill='#b8692a'/><circle cx='182' cy='80' r='26' fill='#d07f34'/><path d='M30 92 H270 L240 330 H60 Z' fill='#ffffff'/><path d='M30 92 H70 L82 330 H60 Z M110 92 H140 L142 330 H118 Z M160 92 H190 L182 330 H158 Z M230 92 H270 L240 330 H218 Z' fill='#e8483b'/><rect x='22' y='80' width='256' height='24' rx='10' fill='#f2f2f2' stroke='#cfd4da' stroke-width='3'/></svg>",
+    "arbol_navidad": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 400\"><rect x='130' y='330' width='40' height='50' rx='6' fill='#8a5a3a'/><path d='M150 60 L250 200 H50 Z' fill='#2fa35a'/><path d='M150 120 L270 280 H30 Z' fill='#25864a'/><path d='M150 190 L285 340 H15 Z' fill='#2fa35a'/><path d='M150 18 L160 46 L190 46 L166 62 L175 90 L150 72 L125 90 L134 62 L110 46 L140 46 Z' fill='#ffcf4d'/><circle cx='120' cy='180' r='12' fill='#e8483b'/><circle cx='185' cy='230' r='12' fill='#2f7fd2'/><circle cx='100' cy='280' r='12' fill='#ffcf4d'/><circle cx='200' cy='305' r='12' fill='#e8483b'/><circle cx='150' cy='255' r='12' fill='#6b4fe0'/><circle cx='165' cy='150' r='10' fill='#ff8a3d'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "La campaña «Kurisumasu ni wa Kentakkii» («En Navidad, Kentucky») se lanzó en Japón en 1974; se atribuye a Takeshi Okawara, gerente del primer local en Japón",
+      "fuente": "BBC, «Why Japan celebrates Christmas with KFC» (2016); Smithsonian Magazine, «Why Japan Celebrates Christmas With KFC» (2017)"
+    },
+    {
+      "dato": "Se estima que unos 3,6 millones de familias japonesas comen KFC en Navidad y que muchos pedidos se hacen con semanas de anticipación",
+      "fuente": "BBC (2016), cifras atribuidas a KFC Japón"
+    },
+    {
+      "dato": "Cerca del 1 % de la población de Japón es cristiana y la Navidad no es feriado nacional",
+      "fuente": "Agencia de Asuntos Culturales de Japón, Anuario de religión (Shūkyō Nenkan); Britannica, «Japan: Religion»"
+    }
+  ],
+  "nota": "La historia del gerente que oyó a extranjeros extrañar el pavo es la versión que cuenta la propia empresa; por eso va con «se cuenta». El dibujo es una cubeta genérica, sin logotipo."
+}

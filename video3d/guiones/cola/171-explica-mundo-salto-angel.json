@@ -1,0 +1,252 @@
+{
+  "id": "explica-mundo-salto-angel",
+  "motor": "explica",
+  "titulo": "La cascada más alta del mundo",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "venezuela",
+    "saltoangel",
+    "sudamerica",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "El Salto Ángel, en Venezuela, cae 979 metros desde lo alto de un tepuy. Es casi 20 veces más alto que las cataratas del Niágara.",
+  "musica": "synthwave",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En Venezuela está la cascada más alta del mundo: el Salto Ángel, de 979 metros.",
+      "voz": "En Venezuela está la cascada más alta del mundo: el Salto Ángel, de novecientos setenta y nueve metros.",
+      "clave": "cascada más alta",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "tepui",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 900,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "numero": "979 m",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#2f7fd2",
+          "tam": 100,
+          "en": "979"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Es casi 20 veces la altura de las cataratas del Niágara.",
+      "voz": "Es casi veinte veces la altura de las cataratas del Niágara.",
+      "clave": "20 veces",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "catarata",
+          "x": 0.78,
+          "y": 0.76,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "Niágara"
+        },
+        {
+          "svg": "cascada",
+          "x": 0.32,
+          "y": 0.6,
+          "ancho": 360,
+          "anim": "crecer",
+          "en": 0
+        },
+        {
+          "numero": "× 20",
+          "x": 0.6,
+          "y": 0.38,
+          "color": "#e8483b",
+          "tam": 100,
+          "en": "20"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "El agua cae desde un tepuy: una montaña de cima plana y paredes casi verticales.",
+      "clave": "tepuy",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "tepui",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 900,
+          "anim": "ninguna",
+          "en": 0
+        },
+        {
+          "marca": true,
+          "x": 0.5,
+          "y": 0.48,
+          "radio": 260,
+          "en": "cima"
+        },
+        {
+          "etiqueta": "tepuy",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#2fa35a",
+          "en": "tepuy"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Es tan alta que en época seca parte del agua se vuelve neblina antes de llegar abajo.",
+      "clave": "neblina",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "tepui",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 900,
+          "anim": "ninguna",
+          "en": 0
+        },
+        {
+          "svg": "neblina",
+          "x": 0.5,
+          "y": 0.8,
+          "ancho": 900,
+          "anim": "fade",
+          "en": "neblina"
+        },
+        {
+          "etiqueta": "se vuelve neblina",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#ffcf4d",
+          "en": "neblina"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Su nombre viene de Jimmie Angel, un aviador que la sobrevoló en 1933. En lengua pemón se llama Kerepakupai Merú.",
+      "voz": "Su nombre viene de Yimi Ángel, un aviador que la sobrevoló en mil novecientos treinta y tres. En lengua pemón se llama Kerepakupai Merú.",
+      "clave": "aviador",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "avion",
+          "x": 0.5,
+          "y": 0.52,
+          "ancho": 520,
+          "anim": "slideIn",
+          "en": "aviador",
+          "desde": "izquierda"
+        },
+        {
+          "numero": "1933",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#2f7fd2",
+          "tam": 90,
+          "en": "1933"
+        },
+        {
+          "etiqueta": "Kerepakupai Merú",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#2fa35a",
+          "en": "Kerepakupai"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "tepui": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 700 560\"><path d='M60 560 L110 140 Q120 110 160 108 H560 Q590 110 600 140 L650 560 Z' fill='#7a5a44'/><path d='M560 108 Q590 110 600 140 L650 560 H500 Z' fill='#664a37'/><path d='M100 150 Q120 100 170 100 H550 Q590 100 600 150 Q500 120 350 128 Q200 120 100 150 Z' fill='#3e8a3e'/><path d='M330 128 Q326 300 340 560' stroke='#e9f6fd' stroke-width='18' fill='none'/><path d='M346 130 Q342 300 352 560' stroke='#bfe4f7' stroke-width='8' fill='none'/><ellipse cx='345' cy='545' rx='70' ry='18' fill='#ffffff' opacity='0.85'/><path d='M0 560 Q120 500 220 540 Q350 480 480 540 Q600 500 700 560 Z' fill='#2f7a3a'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "El Salto Ángel (Kerepakupai Merú) mide 979 m, con una caída ininterrumpida de 807 m, y es la cascada más alta del mundo",
+      "fuente": "Britannica, «Angel Falls»; UNESCO, «Canaima National Park»"
+    },
+    {
+      "dato": "Las cataratas del Niágara (Herradura) miden unos 51 m: 979 / 51 ≈ 19",
+      "fuente": "Niagara Parks Commission; cálculo propio"
+    },
+    {
+      "dato": "Cae desde el Auyán-tepui; en época seca buena parte del agua se dispersa en neblina antes de llegar al fondo",
+      "fuente": "Britannica, «Angel Falls»; National Geographic"
+    },
+    {
+      "dato": "Debe su nombre al aviador estadounidense Jimmie Angel, que la sobrevoló en 1933 (y aterrizó en la cima en 1937)",
+      "fuente": "Britannica, «Angel Falls»"
+    }
+  ]
+}

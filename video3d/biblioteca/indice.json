@@ -157,6 +157,19 @@
   "origen": "video3d/guiones/cola/061-explica-avion.json"
  },
  {
+  "nombre": "ajolote",
+  "descripcion": "ajolote · del video «El ajolote: se regenera solo» (escena: «Este es el ajolote: parece que siempre sonríe y puede regenerar partes de su cuerpo.»)",
+  "etiquetas": [
+   "ajolote",
+   "ciencia",
+   "animales",
+   "mexico",
+   "curiosidades"
+  ],
+  "proporcion": 0.583,
+  "origen": "video3d/guiones/cola/125-explica-ajolote-regenera.json"
+ },
+ {
   "nombre": "ala_inclinada",
   "descripcion": "ala inclinada · del video «¿Por qué vuela un avión?» (escena: «Y va un poquito inclinada hacia arriba. A eso se le llama ángulo de ataque.»)",
   "etiquetas": [
@@ -185,6 +198,21 @@
   "origen": "video3d/guiones/cola/061-explica-avion.json"
  },
  {
+  "nombre": "algas_rosas",
+  "descripcion": "algas rosas · del video «El lago que es rosa de verdad» (escena: «El color viene de un alga diminuta, la Dunaliella salina, que fabrica un pigmento rojizo.»)",
+  "etiquetas": [
+   "algas",
+   "rosas",
+   "mundo",
+   "australia",
+   "lagorosa",
+   "naturaleza",
+   "curiosidades"
+  ],
+  "proporcion": 0.632,
+  "origen": "video3d/guiones/cola/141-explica-lago-rosa.json"
+ },
+ {
   "nombre": "altar",
   "descripcion": "altar · del video «Copán: la escalera que habla» (escena: «Su dinastía arrancó en el año 426 con K'inich Yax K'uk' Mo', y tuvo 16 gobernantes.»)",
   "etiquetas": [
@@ -198,6 +226,34 @@
   ],
   "proporcion": 0.469,
   "origen": "video3d/guiones/explica/202-copan-mayas.json"
+ },
+ {
+  "nombre": "ancla",
+  "descripcion": "ancla · del video «Bolivia tiene marina sin mar» (escena: «Y cada 23 de marzo, Bolivia celebra el Día del Mar, para no olvidar su reclamo.»)",
+  "etiquetas": [
+   "ancla",
+   "mundo",
+   "bolivia",
+   "titicaca",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 1.2,
+  "origen": "video3d/guiones/cola/116-explica-mundo-bolivia-armada.json"
+ },
+ {
+  "nombre": "anemona",
+  "descripcion": "anemona · del video «El pez payaso que cambia de sexo» (escena: «El pez payaso vive entre los tentáculos de una anémona, que pican a casi cualquier otro pe»)",
+  "etiquetas": [
+   "anemona",
+   "curiosidades",
+   "animales",
+   "oceano",
+   "pezpayaso",
+   "sabiasque"
+  ],
+  "proporcion": 0.94,
+  "origen": "video3d/guiones/cola/133-explica-pez-payaso-cambia.json"
  },
  {
   "nombre": "angulo",
@@ -220,6 +276,21 @@
   ],
   "proporcion": 1.4,
   "origen": "biblioteca"
+ },
+ {
+  "nombre": "arbol_navidad",
+  "descripcion": "arbol navidad · del video «Navidad en Japón: pollo frito» (escena: «En Japón, millones de familias celebran la Navidad comiendo pollo frito de KFC.»)",
+  "etiquetas": [
+   "arbol",
+   "navidad",
+   "mundo",
+   "japon",
+   "paises",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 1.333,
+  "origen": "video3d/guiones/cola/152-explica-mundo-japon-kfc-navidad.json"
  },
  {
   "nombre": "arco",
@@ -454,6 +525,35 @@
   "origen": "video3d/guiones/explica/071-brujula-norte.json"
  },
  {
+  "nombre": "bandera_brasil",
+  "descripcion": "bandera brasil · del video «Brasil, vecino de 10 países» (escena: «Esa frontera, de unos 700 kilómetros, es la frontera terrestre más larga que tiene Francia»)",
+  "etiquetas": [
+   "bandera",
+   "brasil",
+   "mundo",
+   "sudamerica",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 0.727,
+  "origen": "video3d/guiones/cola/122-explica-mundo-brasil-vecinos.json"
+ },
+ {
+  "nombre": "bandera_francia",
+  "descripcion": "bandera francia · del video «Brasil, vecino de 10 países» (escena: «Y uno de esos vecinos es… Francia, gracias a la Guayana Francesa.»)",
+  "etiquetas": [
+   "bandera",
+   "francia",
+   "mundo",
+   "brasil",
+   "sudamerica",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 0.727,
+  "origen": "video3d/guiones/cola/122-explica-mundo-brasil-vecinos.json"
+ },
+ {
   "nombre": "bandera_hn_guara_roja",
   "descripcion": "bandera · del video «La guara roja, ave nacional» (escena: «Desde el 28 de junio de 1993 es el ave nacional de Honduras.»)",
   "etiquetas": [
@@ -467,6 +567,48 @@
   ],
   "proporcion": 0.645,
   "origen": "video3d/guiones/explica/203-guara-roja.json"
+ },
+ {
+  "nombre": "bandera_lesoto",
+  "descripcion": "bandera lesoto · del video «El país que está todo en lo alto» (escena: «Su sombrero tradicional de paja, el mokorotlo, es tan querido que aparece en la bandera.»)",
+  "etiquetas": [
+   "bandera",
+   "lesoto",
+   "mundo",
+   "africa",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 0.727,
+  "origen": "video3d/guiones/cola/119-explica-mundo-lesoto-alto.json"
+ },
+ {
+  "nombre": "bandera_nepal",
+  "descripcion": "bandera nepal · del video «La bandera que no es rectángulo» (escena: «De todas las banderas nacionales, solo una no es rectangular: la de Nepal.»)",
+  "etiquetas": [
+   "bandera",
+   "nepal",
+   "mundo",
+   "banderas",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 1.25,
+  "origen": "video3d/guiones/cola/115-explica-mundo-nepal-bandera.json"
+ },
+ {
+  "nombre": "bandera_noruega",
+  "descripcion": "bandera noruega · del video «El sushi de salmón es noruego» (escena: «Noruega, en cambio, criaba salmón del Atlántico en granjas en el mar, más seguro para come»)",
+  "etiquetas": [
+   "bandera",
+   "noruega",
+   "mundo",
+   "japon",
+   "sushi",
+   "curiosidades"
+  ],
+  "proporcion": 0.727,
+  "origen": "video3d/guiones/cola/113-explica-mundo-noruega-salmon.json"
  },
  {
   "nombre": "banderines",
@@ -541,6 +683,21 @@
   ],
   "proporcion": 0.867,
   "origen": "video3d/guiones/explica/210-garifunas.json"
+ },
+ {
+  "nombre": "barco_patrulla",
+  "descripcion": "barco patrulla · del video «Bolivia tiene marina sin mar» (escena: «Bolivia no tiene salida al mar… pero sí tiene una Armada.»)",
+  "etiquetas": [
+   "barco",
+   "patrulla",
+   "mundo",
+   "bolivia",
+   "titicaca",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 0.467,
+  "origen": "video3d/guiones/cola/116-explica-mundo-bolivia-armada.json"
  },
  {
   "nombre": "barcos_tormenta",
@@ -619,6 +776,20 @@
   "origen": "video3d/guiones/explica/070-caracola-mar.json"
  },
  {
+  "nombre": "barril_maple",
+  "descripcion": "barril maple · del video «La reserva secreta de maple» (escena: «Canadá tiene una reserva estratégica… de miel de maple.»)",
+  "etiquetas": [
+   "barril",
+   "maple",
+   "mundo",
+   "canada",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 1.267,
+  "origen": "video3d/guiones/cola/112-explica-mundo-canada-maple.json"
+ },
+ {
   "nombre": "base_petaloide",
   "descripcion": "base petaloide",
   "etiquetas": [
@@ -627,6 +798,20 @@
   ],
   "proporcion": 1,
   "origen": "biblioteca"
+ },
+ {
+  "nombre": "basurero",
+  "descripcion": "basurero · del video «Prohibido tirar comida en Francia» (escena: «En Francia, un supermercado grande no puede tirar a la basura la comida que todavía sirve.»)",
+  "etiquetas": [
+   "basurero",
+   "mundo",
+   "francia",
+   "leyesraras",
+   "comida",
+   "curiosidades"
+  ],
+  "proporcion": 1.267,
+  "origen": "video3d/guiones/cola/149-explica-francia-comida.json"
  },
  {
   "nombre": "bebe",
@@ -700,6 +885,35 @@
   ],
   "proporcion": 0.833,
   "origen": "video3d/guiones/cola/071-explica-barco.json"
+ },
+ {
+  "nombre": "bodega_barriles",
+  "descripcion": "bodega barriles · del video «La reserva secreta de maple» (escena: «Sus productores guardan miles de barriles en bodegas, por si un año la cosecha sale mala.»)",
+  "etiquetas": [
+   "bodega",
+   "barriles",
+   "mundo",
+   "canada",
+   "maple",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 0.62,
+  "origen": "video3d/guiones/cola/112-explica-mundo-canada-maple.json"
+ },
+ {
+  "nombre": "boligrafo",
+  "descripcion": "boligrafo · del video «El pueblo más frío del planeta» (escena: «Con ese frío, las pestañas se escarchan y la tinta de los bolígrafos se congela.»)",
+  "etiquetas": [
+   "boligrafo",
+   "mundo",
+   "rusia",
+   "siberia",
+   "oymyakon",
+   "records"
+  ],
+  "proporcion": 0.4,
+  "origen": "video3d/guiones/cola/150-explica-oymyakon.json"
  },
  {
   "nombre": "bosque_nublado",
@@ -776,6 +990,20 @@
   "origen": "video3d/guiones/cola/066-explica-hielo.json"
  },
  {
+  "nombre": "botella_maple",
+  "descripcion": "botella maple · del video «La reserva secreta de maple» (escena: «La provincia de Quebec produce cerca del 70 % del jarabe de arce del mundo.»)",
+  "etiquetas": [
+   "botella",
+   "maple",
+   "mundo",
+   "canada",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 1.75,
+  "origen": "video3d/guiones/cola/112-explica-mundo-canada-maple.json"
+ },
+ {
   "nombre": "brillo",
   "descripcion": "brillo · del video «¿Por qué el mar profundo es negro?» (escena: «Pero ahí abajo hay luces. Muchos animales fabrican la suya: se llama bioluminiscencia.»)",
   "etiquetas": [
@@ -816,6 +1044,35 @@
   ],
   "proporcion": 1,
   "origen": "video3d/guiones/explica/071-brujula-norte.json"
+ },
+ {
+  "nombre": "burbuja",
+  "descripcion": "burbuja · del video «El país de los 840 idiomas» (escena: «En Papúa Nueva Guinea se hablan unas 840 lenguas. Es el país con más idiomas del mundo.»)",
+  "etiquetas": [
+   "burbuja",
+   "mundo",
+   "papuanuevaguinea",
+   "idiomas",
+   "oceania",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 0.792,
+  "origen": "video3d/guiones/cola/165-explica-mundo-papua-idiomas.json"
+ },
+ {
+  "nombre": "burj",
+  "descripcion": "burj · del video «El edificio más alto del mundo» (escena: «El edificio más alto del mundo mide 828 metros: el Burj Khalifa, en Dubái.»)",
+  "etiquetas": [
+   "burj",
+   "mundo",
+   "records",
+   "burjkhalifa",
+   "dubai",
+   "curiosidades"
+  ],
+  "proporcion": 3.667,
+  "origen": "video3d/guiones/cola/142-explica-burj-khalifa.json"
  },
  {
   "nombre": "buzo",
@@ -907,6 +1164,20 @@
   "origen": "video3d/guiones/explica/217-nombre-honduras.json"
  },
  {
+  "nombre": "cachalote",
+  "descripcion": "cachalote · del video «El calamar gigante y sus ojazos» (escena: «Esos ojazos le sirven para ver venir en la oscuridad a su peor enemigo: el cachalote.»)",
+  "etiquetas": [
+   "cachalote",
+   "curiosidades",
+   "animales",
+   "oceano",
+   "calamar",
+   "misterio"
+  ],
+  "proporcion": 0.425,
+  "origen": "video3d/guiones/cola/135-explica-calamar-gigante.json"
+ },
+ {
   "nombre": "cafeto",
   "descripcion": "cafeto · del video «El viaje del café catracho» (escena: «El IHCAFE reconoce 6 regiones de café, como Copán, El Paraíso y Montecillos, donde está Ma»)",
   "etiquetas": [
@@ -920,6 +1191,33 @@
   ],
   "proporcion": 1.2,
   "origen": "video3d/guiones/explica/212-cafe.json"
+ },
+ {
+  "nombre": "caja_comida",
+  "descripcion": "caja comida · del video «Prohibido tirar comida en Francia» (escena: «Las tiendas de más de 400 metros cuadrados deben donar lo que no venden a bancos de comida»)",
+  "etiquetas": [
+   "caja",
+   "comida",
+   "mundo",
+   "francia",
+   "leyesraras",
+   "curiosidades"
+  ],
+  "proporcion": 0.786,
+  "origen": "video3d/guiones/cola/149-explica-francia-comida.json"
+ },
+ {
+  "nombre": "calamar",
+  "descripcion": "calamar · del video «El calamar gigante y sus ojazos» (escena: «En lo profundo del mar vive un animal que durante siglos se creyó una leyenda: el calamar »)",
+  "etiquetas": [
+   "calamar",
+   "curiosidades",
+   "animales",
+   "oceano",
+   "misterio"
+  ],
+  "proporcion": 2.5,
+  "origen": "video3d/guiones/cola/135-explica-calamar-gigante.json"
  },
  {
   "nombre": "calavera",
@@ -967,6 +1265,19 @@
   "origen": "video3d/guiones/cola/073-explica-millon.json"
  },
  {
+  "nombre": "calendario_13",
+  "descripcion": "calendario 13 · del video «Etiopía y sus 13 meses» (escena: «En Etiopía, el año tiene 13 meses.»)",
+  "etiquetas": [
+   "calendario",
+   "mundo",
+   "etiopia",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 0.744,
+  "origen": "video3d/guiones/cola/118-explica-mundo-etiopia-13-meses.json"
+ },
+ {
   "nombre": "calendario_hn_carnaval_ceiba",
   "descripcion": "calendario · del video «El Carnaval de La Ceiba» (escena: «Es la Feria Isidra, en honor a San Isidro Labrador, el patrono de la ciudad.»)",
   "etiquetas": [
@@ -997,6 +1308,20 @@
   "origen": "video3d/guiones/explica/219-tiburon-ballena-utila.json"
  },
  {
+  "nombre": "calendario_salto",
+  "descripcion": "calendario salto · del video «Samoa se saltó un día entero» (escena: «En 2011, Samoa se saltó un día completo: ahí, el viernes 30 de diciembre nunca existió.»)",
+  "etiquetas": [
+   "calendario",
+   "salto",
+   "mundo",
+   "samoa",
+   "oceania",
+   "curiosidades"
+  ],
+  "proporcion": 0.467,
+  "origen": "video3d/guiones/cola/121-explica-mundo-samoa-dia-perdido.json"
+ },
+ {
   "nombre": "cama",
   "descripcion": "cama · del video «25 años de tu vida, dormido» (escena: «Si vives 75 años, vas a pasar unos 25 dormido. Y es buena noticia.»)",
   "etiquetas": [
@@ -1025,6 +1350,65 @@
   "origen": "video3d/guiones/cola/065-explica-espacio.json"
  },
  {
+  "nombre": "camara_foto",
+  "descripcion": "camara foto · del video «El calamar gigante y sus ojazos» (escena: «Nadie lo había visto vivo en su hábitat hasta 2004, cuando unos científicos japoneses le t»)",
+  "etiquetas": [
+   "camara",
+   "foto",
+   "curiosidades",
+   "animales",
+   "oceano",
+   "calamar",
+   "misterio"
+  ],
+  "proporcion": 0.714,
+  "origen": "video3d/guiones/cola/135-explica-calamar-gigante.json"
+ },
+ {
+  "nombre": "camaron",
+  "descripcion": "camaron · del video «¿Por qué el flamenco es rosado?» (escena: «Su color sale de lo que comen: algas y camaroncitos llenos de pigmentos llamados carotenoi»)",
+  "etiquetas": [
+   "camaron",
+   "porque",
+   "animales",
+   "aves",
+   "flamencos",
+   "curiosidades"
+  ],
+  "proporcion": 0.619,
+  "origen": "video3d/guiones/cola/137-explica-flamencos-rosados.json"
+ },
+ {
+  "nombre": "camion_ejercito",
+  "descripcion": "camion ejercito · del video «La guerra que ganaron los emús» (escena: «El gobierno mandó soldados con dos ametralladoras y unas 10.000 balas.»)",
+  "etiquetas": [
+   "camion",
+   "ejercito",
+   "mundo",
+   "australia",
+   "emu",
+   "historia",
+   "curiosidades"
+  ],
+  "proporcion": 0.525,
+  "origen": "video3d/guiones/cola/114-explica-mundo-australia-emus.json"
+ },
+ {
+  "nombre": "cancha_sol",
+  "descripcion": "cancha sol · del video «Si la Tierra fuera una canica» (escena: «El Sol sería una bola de un metro, a 117 metros de distancia: más que el largo de una canc»)",
+  "etiquetas": [
+   "cancha",
+   "sol",
+   "numeros",
+   "escalas",
+   "tierra",
+   "sistemasolar",
+   "curiosidades"
+  ],
+  "proporcion": 1.429,
+  "origen": "video3d/guiones/cola/146-explica-tierra-canica.json"
+ },
+ {
   "nombre": "cara",
   "descripcion": "cara · del video «¿Por qué la cebolla hace llorar?» (escena: «Es volátil: viaja por el aire, llega a tus ojos y los irrita.»)",
   "etiquetas": [
@@ -1037,6 +1421,20 @@
   ],
   "proporcion": 1.12,
   "origen": "video3d/guiones/cola/072-explica-cebolla.json"
+ },
+ {
+  "nombre": "cara_bostezo",
+  "descripcion": "cara bostezo · del video «¿Por qué bostezar se contagia?» (escena: «Si ves a alguien bostezar, es muy probable que tú también bosteces. Quizás ya te pasó leye»)",
+  "etiquetas": [
+   "cara",
+   "bostezo",
+   "cuerpo",
+   "porque",
+   "cerebro",
+   "curiosidades"
+  ],
+  "proporcion": 1.12,
+  "origen": "video3d/guiones/cola/127-explica-bostezo-contagioso.json"
  },
  {
   "nombre": "carabela",
@@ -1114,6 +1512,20 @@
   "origen": "video3d/guiones/explica/200-baleada.json"
  },
  {
+  "nombre": "carrito",
+  "descripcion": "carrito · del video «Prohibido tirar comida en Francia» (escena: «En Francia, un supermercado grande no puede tirar a la basura la comida que todavía sirve.»)",
+  "etiquetas": [
+   "carrito",
+   "mundo",
+   "francia",
+   "leyesraras",
+   "comida",
+   "curiosidades"
+  ],
+  "proporcion": 0.857,
+  "origen": "video3d/guiones/cola/149-explica-francia-comida.json"
+ },
+ {
   "nombre": "carroza",
   "descripcion": "carroza · del video «El Carnaval de La Ceiba» (escena: «Un sábado de mayo, una avenida entera de La Ceiba se vuelve pista de baile.»)",
   "etiquetas": [
@@ -1136,6 +1548,22 @@
   ],
   "proporcion": 0.9,
   "origen": "biblioteca"
+ },
+ {
+  "nombre": "casa_azul",
+  "descripcion": "casa azul · del video «El pueblo pintado de azul» (escena: «En las montañas de Marruecos hay un pueblo donde casi todo es azul: Chefchaouen, fundado e»)",
+  "etiquetas": [
+   "casa",
+   "azul",
+   "mundo",
+   "marruecos",
+   "chefchaouen",
+   "africa",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 1.267,
+  "origen": "video3d/guiones/cola/160-explica-mundo-chefchaouen-azul.json"
  },
  {
   "nombre": "casabe",
@@ -1166,6 +1594,20 @@
   ],
   "proporcion": 1.5,
   "origen": "video3d/guiones/explica/215-la-tigra.json"
+ },
+ {
+  "nombre": "caseta",
+  "descripcion": "caseta · del video «El pueblo más frío del planeta» (escena: «El suelo está congelado todo el año, así que cuesta poner tuberías. Por eso muchos baños e»)",
+  "etiquetas": [
+   "caseta",
+   "mundo",
+   "rusia",
+   "siberia",
+   "oymyakon",
+   "records"
+  ],
+  "proporcion": 1.625,
+  "origen": "video3d/guiones/cola/150-explica-oymyakon.json"
  },
  {
   "nombre": "catarata",
@@ -1693,6 +2135,35 @@
   "origen": "video3d/guiones/explica/208-arrecife-bahia.json"
  },
  {
+  "nombre": "corazon",
+  "descripcion": "corazon · del video «El pulpo y sus tres corazones» (escena: «El pulpo tiene tres corazones y sangre azul. Y no es un cuento: es pura biología.»)",
+  "etiquetas": [
+   "corazon",
+   "curiosidades",
+   "animales",
+   "pulpo",
+   "oceano",
+   "sabiasque"
+  ],
+  "proporcion": 0.9,
+  "origen": "video3d/guiones/cola/124-explica-pulpo-tres-corazones.json"
+ },
+ {
+  "nombre": "corazon_rojo",
+  "descripcion": "corazon rojo · del video «Prohibido tener un solo cuyo» (escena: «Desde 2008, su ley de protección animal dice que los animales sociables deben tener compañ»)",
+  "etiquetas": [
+   "corazon",
+   "rojo",
+   "mundo",
+   "suiza",
+   "leyesraras",
+   "mascotas",
+   "curiosidades"
+  ],
+  "proporcion": 0.9,
+  "origen": "video3d/guiones/cola/148-explica-suiza-cuyos.json"
+ },
+ {
   "nombre": "corona",
   "descripcion": "corona · del video «Copán: la escalera que habla» (escena: «Su dinastía arrancó en el año 426 con K'inich Yax K'uk' Mo', y tuvo 16 gobernantes.»)",
   "etiquetas": [
@@ -1706,6 +2177,21 @@
   ],
   "proporcion": 0.667,
   "origen": "video3d/guiones/explica/202-copan-mayas.json"
+ },
+ {
+  "nombre": "corte_dique",
+  "descripcion": "corte dique · del video «Países Bajos, bajo el mar» (escena: «Cerca de una cuarta parte de los Países Bajos está por debajo del nivel del mar.»)",
+  "etiquetas": [
+   "corte",
+   "dique",
+   "mundo",
+   "holanda",
+   "paisesbajos",
+   "molinos",
+   "curiosidades"
+  ],
+  "proporcion": 0.574,
+  "origen": "video3d/guiones/cola/117-explica-mundo-paises-bajos.json"
  },
  {
   "nombre": "corte_paisaje",
@@ -1738,6 +2224,23 @@
   "origen": "video3d/guiones/explica/208-arrecife-bahia.json"
  },
  {
+  "nombre": "cristal_gigante",
+  "descripcion": "cristal gigante · del video «La cueva de cristales gigantes» (escena: «En el año 2000, unos mineros de Chihuahua, en México, abrieron una cueva a 300 metros bajo»)",
+  "etiquetas": [
+   "cristal",
+   "gigante",
+   "mundo",
+   "mexico",
+   "naica",
+   "chihuahua",
+   "america",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 0.4,
+  "origen": "video3d/guiones/cola/169-explica-mundo-naica-cristales.json"
+ },
+ {
   "nombre": "cristales_sal",
   "descripcion": "cristales sal · del video «¿Por qué el mar es salado?» (escena: «Hoy, en promedio, el 3,5 % del agua de mar es sal: unos 35 gramos por litro.»)",
   "etiquetas": [
@@ -1765,6 +2268,38 @@
   ],
   "proporcion": 1.8,
   "origen": "video3d/guiones/explica/205-tegucigalpa-cerros.json"
+ },
+ {
+  "nombre": "cruces",
+  "descripcion": "cruces · del video «El pueblo donde no se entierra» (escena: «La razón: el suelo está congelado todo el año. Se llama permafrost, y ahí los cuerpos no s»)",
+  "etiquetas": [
+   "cruces",
+   "mundo",
+   "noruega",
+   "svalbard",
+   "artico",
+   "europa",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 0.6,
+  "origen": "video3d/guiones/cola/168-explica-mundo-svalbard-cementerio.json"
+ },
+ {
+  "nombre": "cubeta_pollo",
+  "descripcion": "cubeta pollo · del video «Navidad en Japón: pollo frito» (escena: «En Japón, millones de familias celebran la Navidad comiendo pollo frito de KFC.»)",
+  "etiquetas": [
+   "cubeta",
+   "pollo",
+   "mundo",
+   "japon",
+   "navidad",
+   "paises",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 1.133,
+  "origen": "video3d/guiones/cola/152-explica-mundo-japon-kfc-navidad.json"
  },
  {
   "nombre": "cubo_agua",
@@ -1870,6 +2405,20 @@
   "origen": "video3d/guiones/explica/107-celulares.json"
  },
  {
+  "nombre": "cuyo",
+  "descripcion": "cuyo · del video «Prohibido tener un solo cuyo» (escena: «En Suiza no puedes tener un solo cuyo, o conejillo de Indias. Tienen que ser al menos dos.»)",
+  "etiquetas": [
+   "cuyo",
+   "mundo",
+   "suiza",
+   "leyesraras",
+   "mascotas",
+   "curiosidades"
+  ],
+  "proporcion": 0.667,
+  "origen": "video3d/guiones/cola/148-explica-suiza-cuyos.json"
+ },
+ {
   "nombre": "desmayo",
   "descripcion": "desmayo · del video «¿Y si sales al espacio sin traje?» (escena: «En unos 10 a 15 segundos, esa sangre sin oxígeno llega al cerebro y te desmayas.»)",
   "etiquetas": [
@@ -1882,6 +2431,20 @@
   ],
   "proporcion": 1.8,
   "origen": "video3d/guiones/cola/065-explica-espacio.json"
+ },
+ {
+  "nombre": "diafragma",
+  "descripcion": "diafragma · del video «¿Por qué nos da hipo?» (escena: «Debajo de tus pulmones está el diafragma, el músculo que usas para respirar.»)",
+  "etiquetas": [
+   "diafragma",
+   "porque",
+   "cuerpo",
+   "hipo",
+   "salud",
+   "curiosidades"
+  ],
+  "proporcion": 0.433,
+  "origen": "video3d/guiones/cola/126-explica-hipo.json"
  },
  {
   "nombre": "digestivo",
@@ -1973,6 +2536,34 @@
   "origen": "video3d/guiones/explica/205-tegucigalpa-cerros.json"
  },
  {
+  "nombre": "dugout",
+  "descripcion": "dugout · del video «El pueblo que vive bajo tierra» (escena: «En Australia hay un pueblo donde mucha gente vive bajo tierra: Coober Pedy.»)",
+  "etiquetas": [
+   "dugout",
+   "mundo",
+   "australia",
+   "cooberpedy",
+   "opalo",
+   "curiosidades"
+  ],
+  "proporcion": 0.704,
+  "origen": "video3d/guiones/cola/139-explica-coober-pedy.json"
+ },
+ {
+  "nombre": "dzong",
+  "descripcion": "dzong · del video «Bután mide la felicidad» (escena: «Hay un país que mide su progreso en felicidad, no solo en dinero: Bután.»)",
+  "etiquetas": [
+   "dzong",
+   "mundo",
+   "butan",
+   "felicidad",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 0.684,
+  "origen": "video3d/guiones/cola/111-explica-mundo-butan-felicidad.json"
+ },
+ {
   "nombre": "edificio",
   "descripcion": "edificio · del video «Millón vs mil millones de segundos» (escena: «Otra forma: si un millón de segundos midiera 1 centímetro, mil millones medirían 10 metros»)",
   "etiquetas": [
@@ -1985,6 +2576,20 @@
   ],
   "proporcion": 1.733,
   "origen": "video3d/guiones/cola/073-explica-millon.json"
+ },
+ {
+  "nombre": "eiffel",
+  "descripcion": "eiffel · del video «El edificio más alto del mundo» (escena: «Es dos veces y media más alto que la Torre Eiffel, que mide 330 metros.»)",
+  "etiquetas": [
+   "eiffel",
+   "mundo",
+   "records",
+   "burjkhalifa",
+   "dubai",
+   "curiosidades"
+  ],
+  "proporcion": 1.692,
+  "origen": "video3d/guiones/cola/142-explica-burj-khalifa.json"
  },
  {
   "nombre": "eje",
@@ -2014,6 +2619,33 @@
   ],
   "proporcion": 19,
   "origen": "video3d/guiones/cola/070-explica-luna.json"
+ },
+ {
+  "nombre": "emu",
+  "descripcion": "emu · del video «La guerra que ganaron los emús» (escena: «En 1932, Australia le declaró la guerra… a los emús. Y perdió.»)",
+  "etiquetas": [
+   "emu",
+   "mundo",
+   "australia",
+   "historia",
+   "curiosidades"
+  ],
+  "proporcion": 1.5,
+  "origen": "video3d/guiones/cola/114-explica-mundo-australia-emus.json"
+ },
+ {
+  "nombre": "enclave_lesoto",
+  "descripcion": "enclave lesoto · del video «El país que está todo en lo alto» (escena: «Además, está rodeado por completo por otro país: Sudáfrica.»)",
+  "etiquetas": [
+   "enclave",
+   "lesoto",
+   "mundo",
+   "africa",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 0.778,
+  "origen": "video3d/guiones/cola/119-explica-mundo-lesoto-alto.json"
  },
  {
   "nombre": "engranaje_chico",
@@ -2149,6 +2781,49 @@
   ],
   "proporcion": 0.648,
   "origen": "video3d/guiones/cola/070-explica-luna.json"
+ },
+ {
+  "nombre": "fachada_petra",
+  "descripcion": "fachada petra · del video «Petra, la ciudad tallada en roca» (escena: «En Jordania hay una ciudad que no fue construida, sino tallada en la montaña: Petra.»)",
+  "etiquetas": [
+   "fachada",
+   "petra",
+   "mundo",
+   "jordania",
+   "asia",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 1.192,
+  "origen": "video3d/guiones/cola/162-explica-mundo-petra-roca.json"
+ },
+ {
+  "nombre": "farmacia",
+  "descripcion": "farmacia · del video «El país donde no venden chicle» (escena: «Desde 2004 hay una excepción: el chicle con nicotina o el que cuida los dientes, pero solo»)",
+  "etiquetas": [
+   "farmacia",
+   "mundo",
+   "singapur",
+   "leyesraras",
+   "chicle",
+   "curiosidades"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/147-explica-chicle-singapur.json"
+ },
+ {
+  "nombre": "flamenco",
+  "descripcion": "flamenco · del video «¿Por qué el flamenco es rosado?» (escena: «Los flamencos no nacen rosados: sus pollitos salen grises o blancos.»)",
+  "etiquetas": [
+   "flamenco",
+   "porque",
+   "animales",
+   "aves",
+   "flamencos",
+   "curiosidades"
+  ],
+  "proporcion": 1.75,
+  "origen": "video3d/guiones/cola/137-explica-flamencos-rosados.json"
  },
  {
   "nombre": "flecha",
@@ -2289,6 +2964,21 @@
   "origen": "video3d/guiones/cola/063-explica-inodoro.json"
  },
  {
+  "nombre": "flor_adey",
+  "descripcion": "flor adey · del video «Etiopía y sus 13 meses» (escena: «Su Año Nuevo es el 11 de septiembre, cuando terminan las lluvias y el campo se llena de fl»)",
+  "etiquetas": [
+   "flor",
+   "adey",
+   "mundo",
+   "etiopia",
+   "calendario",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 1.462,
+  "origen": "video3d/guiones/cola/118-explica-mundo-etiopia-13-meses.json"
+ },
+ {
   "nombre": "flotador",
   "descripcion": "flotador · del video «¿Qué pasa si caes al Mar Muerto?» (escena: «Existe un lugar donde no te hundes aunque lo intentes: el Mar Muerto.»)",
   "etiquetas": [
@@ -2372,6 +3062,21 @@
   "origen": "video3d/guiones/cola/073-explica-millon.json"
  },
  {
+  "nombre": "franjas_horarias",
+  "descripcion": "franjas horarias · del video «China tiene un solo horario» (escena: «China mide unos 5.000 kilómetros de este a oeste… y todo el país usa un solo horario.»)",
+  "etiquetas": [
+   "franjas",
+   "horarias",
+   "mundo",
+   "china",
+   "horario",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 0.52,
+  "origen": "video3d/guiones/cola/120-explica-mundo-china-un-horario.json"
+ },
+ {
   "nombre": "freno",
   "descripcion": "freno · del video «¿Cómo funciona un ascensor?» (escena: «Y si cae muy rápido, un freno muerde los rieles. Lo mostró Elisha Otis en 1854.»)",
   "etiquetas": [
@@ -2414,6 +3119,22 @@
   ],
   "proporcion": 1,
   "origen": "video3d/guiones/explica/200-baleada.json"
+ },
+ {
+  "nombre": "frontera_mapa",
+  "descripcion": "frontera mapa · del video «La frontera más larga del mundo» (escena: «La frontera más larga del mundo separa a Canadá y Estados Unidos: mide 8.891 kilómetros.»)",
+  "etiquetas": [
+   "frontera",
+   "mapa",
+   "mundo",
+   "canada",
+   "estadosunidos",
+   "fronteras",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 0.656,
+  "origen": "video3d/guiones/cola/154-explica-mundo-frontera-mas-larga.json"
  },
  {
   "nombre": "fuego",
@@ -2518,6 +3239,21 @@
   "origen": "video3d/guiones/explica/077-arcoiris.json"
  },
  {
+  "nombre": "gigante_roja",
+  "descripcion": "gigante roja · del video «Si Betelgeuse fuera nuestro Sol» (escena: «Su tamaño es unas 760 veces el del Sol. Al lado, nuestro Sol sería un puntito.»)",
+  "etiquetas": [
+   "gigante",
+   "roja",
+   "numeros",
+   "espacio",
+   "estrellas",
+   "betelgeuse",
+   "escalas"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/145-explica-betelgeuse.json"
+ },
+ {
   "nombre": "giro",
   "descripcion": "giro · del video «¿Cómo funciona un microondas?» (escena: «Las ondas dejan zonas calientes y zonas frías, por eso el plato gira: así el calor se repa»)",
   "etiquetas": [
@@ -2599,6 +3335,36 @@
   ],
   "proporcion": 0.857,
   "origen": "video3d/guiones/cola/068-explica-mar.json"
+ },
+ {
+  "nombre": "granja_salmon",
+  "descripcion": "granja salmon · del video «El sushi de salmón es noruego» (escena: «Noruega, en cambio, criaba salmón del Atlántico en granjas en el mar, más seguro para come»)",
+  "etiquetas": [
+   "granja",
+   "salmon",
+   "mundo",
+   "noruega",
+   "japon",
+   "sushi",
+   "curiosidades"
+  ],
+  "proporcion": 0.648,
+  "origen": "video3d/guiones/cola/113-explica-mundo-noruega-salmon.json"
+ },
+ {
+  "nombre": "grano_maiz",
+  "descripcion": "grano maiz · del video «¿Por qué explotan las palomitas?» (escena: «Un grano duro de maíz entra a la olla y sale convertido en una nube blanca. ¿Cómo?»)",
+  "etiquetas": [
+   "grano",
+   "maiz",
+   "porque",
+   "comida",
+   "palomitas",
+   "ciencia",
+   "cocina"
+  ],
+  "proporcion": 1.2,
+  "origen": "video3d/guiones/cola/130-explica-palomitas-explotan.json"
  },
  {
   "nombre": "grano_verde",
@@ -2752,6 +3518,19 @@
   "origen": "video3d/guiones/cola/066-explica-hielo.json"
  },
  {
+  "nombre": "hiena",
+  "descripcion": "hiena · del video «La risa de la hiena no es risa» (escena: «La hiena manchada parece reírse a carcajadas. Pero cuando suena así, no está de buen humor»)",
+  "etiquetas": [
+   "hiena",
+   "curiosidades",
+   "animales",
+   "africa",
+   "sabiasque"
+  ],
+  "proporcion": 0.734,
+  "origen": "video3d/guiones/cola/129-explica-risa-hiena.json"
+ },
+ {
   "nombre": "hoja_gotas",
   "descripcion": "hoja gotas · del video «La Tigra: agua que nace en nubes» (escena: «Es un bosque nublado: la neblina pasa entre los árboles y deja gotitas en hojas y musgo.»)",
   "etiquetas": [
@@ -2766,6 +3545,20 @@
   ],
   "proporcion": 0.8,
   "origen": "video3d/guiones/explica/215-la-tigra.json"
+ },
+ {
+  "nombre": "hoja_maple",
+  "descripcion": "hoja maple · del video «La reserva secreta de maple» (escena: «Canadá tiene una reserva estratégica… de miel de maple.»)",
+  "etiquetas": [
+   "hoja",
+   "maple",
+   "mundo",
+   "canada",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 1.05,
+  "origen": "video3d/guiones/cola/112-explica-mundo-canada-maple.json"
  },
  {
   "nombre": "horno",
@@ -2959,6 +3752,21 @@
   "origen": "video3d/guiones/explica/219-tiburon-ballena-utila.json"
  },
  {
+  "nombre": "isla_queimada",
+  "descripcion": "isla queimada · del video «La isla de las serpientes» (escena: «Frente a la costa de Brasil hay una isla donde nadie puede desembarcar sin permiso.»)",
+  "etiquetas": [
+   "isla",
+   "queimada",
+   "mundo",
+   "brasil",
+   "serpientes",
+   "islas",
+   "curiosidades"
+  ],
+  "proporcion": 0.56,
+  "origen": "video3d/guiones/cola/140-explica-isla-serpientes.json"
+ },
+ {
   "nombre": "isla_roatan",
   "descripcion": "isla roatan · del video «El arrecife de Roatán y Utila» (escena: «En Honduras lo tienen las Islas de la Bahía: Utila, Roatán y Guanaja.»)",
   "etiquetas": [
@@ -3150,6 +3958,21 @@
   "origen": "video3d/guiones/cola/066-explica-hielo.json"
  },
  {
+  "nombre": "lago_andino",
+  "descripcion": "lago andino · del video «Bolivia tiene marina sin mar» (escena: «Bolivia no tiene salida al mar… pero sí tiene una Armada.»)",
+  "etiquetas": [
+   "lago",
+   "andino",
+   "mundo",
+   "bolivia",
+   "titicaca",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 0.593,
+  "origen": "video3d/guiones/cola/116-explica-mundo-bolivia-armada.json"
+ },
+ {
   "nombre": "lago_mapa",
   "descripcion": "lago mapa · del video «Yojoa: el lago de las 400 aves» (escena: «Es el Lago de Yojoa, el lago natural más grande del país, entre Cortés, Comayagua y Santa »)",
   "etiquetas": [
@@ -3164,6 +3987,21 @@
   ],
   "proporcion": 1,
   "origen": "video3d/guiones/explica/206-lago-yojoa.json"
+ },
+ {
+  "nombre": "lago_rosa",
+  "descripcion": "lago rosa · del video «El lago que es rosa de verdad» (escena: «En una isla de Australia hay un lago de color rosa chicle: el lago Hillier.»)",
+  "etiquetas": [
+   "lago",
+   "rosa",
+   "mundo",
+   "australia",
+   "lagorosa",
+   "naturaleza",
+   "curiosidades"
+  ],
+  "proporcion": 0.717,
+  "origen": "video3d/guiones/cola/141-explica-lago-rosa.json"
  },
  {
   "nombre": "lago_yojoa",
@@ -3193,6 +4031,20 @@
   ],
   "proporcion": 0.6,
   "origen": "video3d/guiones/cola/072-explica-cebolla.json"
+ },
+ {
+  "nombre": "lata_te",
+  "descripcion": "lata te · del video «Japón y sus 4 millones de máquinas» (escena: «Y venden de todo: té caliente, sopa, helado, paraguas… y algunas regalan bebidas cuando ha»)",
+  "etiquetas": [
+   "lata",
+   "mundo",
+   "japon",
+   "paises",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 1.7,
+  "origen": "video3d/guiones/cola/110-explica-mundo-japon-maquinas.json"
  },
  {
   "nombre": "letrero_parque",
@@ -3257,6 +4109,21 @@
   "origen": "video3d/guiones/explica/209-ciudad-blanca.json"
  },
  {
+  "nombre": "linea_fecha",
+  "descripcion": "linea fecha · del video «Samoa se saltó un día entero» (escena: «¿Por qué? Se pasó al otro lado de la línea internacional de cambio de fecha.»)",
+  "etiquetas": [
+   "linea",
+   "fecha",
+   "mundo",
+   "samoa",
+   "oceania",
+   "calendario",
+   "curiosidades"
+  ],
+  "proporcion": 0.56,
+  "origen": "video3d/guiones/cola/121-explica-mundo-samoa-dia-perdido.json"
+ },
+ {
   "nombre": "linea_tiempo",
   "descripcion": "linea tiempo · del video «Millón vs mil millones de segundos» (escena: «Para que lo sientas: hace mil millones de segundos, el calendario decía 1995.»)",
   "etiquetas": [
@@ -3302,6 +4169,20 @@
   "origen": "video3d/guiones/explica/071-brujula-norte.json"
  },
  {
+  "nombre": "lingote",
+  "descripcion": "lingote · del video «La ciudad más alta del mundo» (escena: «Se llama La Rinconada, y ahí viven decenas de miles de personas, casi todas buscando oro.»)",
+  "etiquetas": [
+   "lingote",
+   "mundo",
+   "peru",
+   "larinconada",
+   "records",
+   "curiosidades"
+  ],
+  "proporcion": 0.567,
+  "origen": "video3d/guiones/cola/138-explica-ciudad-mas-alta.json"
+ },
+ {
   "nombre": "linterna",
   "descripcion": "linterna · del video «Las calaveras brillantes de Talgua» (escena: «En 1994, exploradores hondureños y voluntarios extranjeros hallaron una cámara escondida c»)",
   "etiquetas": [
@@ -3344,6 +4225,20 @@
   ],
   "proporcion": 0.75,
   "origen": "video3d/guiones/explica/201-lluvia-peces-yoro.json"
+ },
+ {
+  "nombre": "luciernaga",
+  "descripcion": "luciernaga · del video «¿Por qué brillan las luciérnagas?» (escena: «En noches de verano, cientos de lucecitas se prenden y se apagan en el pasto. Son luciérna»)",
+  "etiquetas": [
+   "luciernaga",
+   "porque",
+   "animales",
+   "insectos",
+   "luciernagas",
+   "ciencia"
+  ],
+  "proporcion": 0.808,
+  "origen": "video3d/guiones/cola/132-explica-luciernagas-brillan.json"
  },
  {
   "nombre": "luna",
@@ -3400,6 +4295,21 @@
   "origen": "video3d/guiones/explica/204-sopa-de-jutes.json"
  },
  {
+  "nombre": "maiz_corte",
+  "descripcion": "maiz corte · del video «¿Por qué explotan las palomitas?» (escena: «Dentro de cada grano hay almidón y un poquito de agua, cerca del 14 por ciento.»)",
+  "etiquetas": [
+   "maiz",
+   "corte",
+   "porque",
+   "comida",
+   "palomitas",
+   "ciencia",
+   "cocina"
+  ],
+  "proporcion": 1.2,
+  "origen": "video3d/guiones/cola/130-explica-palomitas-explotan.json"
+ },
+ {
   "nombre": "malla",
   "descripcion": "malla · del video «¿Cómo funciona un microondas?» (escena: «La caja de metal y la rejilla de la puerta rebotan las ondas y no las dejan salir.»)",
   "etiquetas": [
@@ -3444,6 +4354,36 @@
   "origen": "video3d/guiones/explica/219-tiburon-ballena-utila.json"
  },
  {
+  "nombre": "mano_arrugada",
+  "descripcion": "mano arrugada · del video «¿Por qué se arrugan los dedos?» (escena: «Te quedas un rato en el agua y tus dedos parecen pasas. ¿Será que absorbieron agua?»)",
+  "etiquetas": [
+   "mano",
+   "arrugada",
+   "cuerpo",
+   "porque",
+   "agua",
+   "ciencia",
+   "curiosidades"
+  ],
+  "proporcion": 1.35,
+  "origen": "video3d/guiones/cola/136-explica-dedos-arrugados.json"
+ },
+ {
+  "nombre": "mano_lisa",
+  "descripcion": "mano lisa · del video «¿Por qué se arrugan los dedos?» (escena: «Eso creíamos. Pero si una persona tiene dañado un nervio de la mano, sus dedos no se arrug»)",
+  "etiquetas": [
+   "mano",
+   "lisa",
+   "cuerpo",
+   "porque",
+   "agua",
+   "ciencia",
+   "curiosidades"
+  ],
+  "proporcion": 1.35,
+  "origen": "video3d/guiones/cola/136-explica-dedos-arrugados.json"
+ },
+ {
   "nombre": "mantequilla",
   "descripcion": "mantequilla · del video «La baleada: ¿nació en La Ceiba?» (escena: «Luego van frijoles rojos molidos, mantequilla y queso duro rallado. Esa es la sencilla.»)",
   "etiquetas": [
@@ -3457,6 +4397,19 @@
   ],
   "proporcion": 1,
   "origen": "video3d/guiones/explica/200-baleada.json"
+ },
+ {
+  "nombre": "mantis",
+  "descripcion": "mantis · del video «La mantis: la cita más peligrosa» (escena: «La mantis religiosa tiene fama de tener la relación más tóxica de la naturaleza. Y algo de»)",
+  "etiquetas": [
+   "mantis",
+   "curiosidades",
+   "animales",
+   "insectos",
+   "sabiasque"
+  ],
+  "proporcion": 1.24,
+  "origen": "video3d/guiones/cola/128-explica-mantis-religiosa.json"
  },
  {
   "nombre": "mapa",
@@ -3520,6 +4473,21 @@
   "origen": "video3d/guiones/explica/209-ciudad-blanca.json"
  },
  {
+  "nombre": "maquina_expendedora",
+  "descripcion": "maquina expendedora · del video «Japón y sus 4 millones de máquinas» (escena: «En Japón hay casi 4 millones de máquinas expendedoras.»)",
+  "etiquetas": [
+   "maquina",
+   "expendedora",
+   "mundo",
+   "japon",
+   "paises",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 1.75,
+  "origen": "video3d/guiones/cola/110-explica-mundo-japon-maquinas.json"
+ },
+ {
   "nombre": "maraca",
   "descripcion": "maraca · del video «Garífunas: el viaje a Roatán» (escena: «Su idioma, su música y su danza fueron proclamados por la UNESCO en 2001 patrimonio de la »)",
   "etiquetas": [
@@ -3533,6 +4501,19 @@
   ],
   "proporcion": 1.9,
   "origen": "video3d/guiones/explica/210-garifunas.json"
+ },
+ {
+  "nombre": "marte",
+  "descripcion": "marte · del video «El volcán que humilla al Everest» (escena: «El Everest mide 8.849 metros. Pero en Marte hay un volcán dos veces y media más alto.»)",
+  "etiquetas": [
+   "marte",
+   "numeros",
+   "volcanes",
+   "everest",
+   "espacio"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/144-explica-monte-olimpo.json"
  },
  {
   "nombre": "mas",
@@ -3652,6 +4633,53 @@
   "origen": "video3d/guiones/cola/067-explica-microondas.json"
  },
  {
+  "nombre": "moai",
+  "descripcion": "moai · del video «Los moáis de Pascua tienen cuerpo» (escena: «En la Isla de Pascua, en medio del Pacífico, hay cerca de 900 estatuas gigantes: los moáis»)",
+  "etiquetas": [
+   "moai",
+   "mundo",
+   "chile",
+   "isladepascua",
+   "rapanui",
+   "oceania",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 1.467,
+  "origen": "video3d/guiones/cola/159-explica-mundo-isla-pascua-moais.json"
+ },
+ {
+  "nombre": "moai_corte",
+  "descripcion": "moai corte · del video «Los moáis de Pascua tienen cuerpo» (escena: «Al excavar, los arqueólogos hallaron sus cuerpos completos, ¡con grabados en la espalda!»)",
+  "etiquetas": [
+   "moai",
+   "corte",
+   "mundo",
+   "chile",
+   "isladepascua",
+   "rapanui",
+   "oceania",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 1.75,
+  "origen": "video3d/guiones/cola/159-explica-mundo-isla-pascua-moais.json"
+ },
+ {
+  "nombre": "mokorotlo",
+  "descripcion": "mokorotlo · del video «El país que está todo en lo alto» (escena: «Su sombrero tradicional de paja, el mokorotlo, es tan querido que aparece en la bandera.»)",
+  "etiquetas": [
+   "mokorotlo",
+   "mundo",
+   "lesoto",
+   "africa",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 0.9,
+  "origen": "video3d/guiones/cola/119-explica-mundo-lesoto-alto.json"
+ },
+ {
   "nombre": "molecula",
   "descripcion": "molecula · del video «¿Cómo funciona un microondas?» (escena: «Las moléculas de agua de la comida intentan girar con las ondas, chocan entre sí y se cali»)",
   "etiquetas": [
@@ -3735,6 +4763,20 @@
   "origen": "video3d/guiones/cola/066-explica-hielo.json"
  },
  {
+  "nombre": "molino",
+  "descripcion": "molino · del video «Países Bajos, bajo el mar» (escena: «Cerca de una cuarta parte de los Países Bajos está por debajo del nivel del mar.»)",
+  "etiquetas": [
+   "molino",
+   "mundo",
+   "holanda",
+   "paisesbajos",
+   "molinos",
+   "curiosidades"
+  ],
+  "proporcion": 1.55,
+  "origen": "video3d/guiones/cola/117-explica-mundo-paises-bajos.json"
+ },
+ {
   "nombre": "moneda",
   "descripcion": "moneda · del video «Lempira, el que no se rindió» (escena: «Cada vez que pagas con lempiras, dices el nombre de un hombre que no se rindió.»)",
   "etiquetas": [
@@ -3748,6 +4790,20 @@
   ],
   "proporcion": 1,
   "origen": "video3d/guiones/explica/218-lempira.json"
+ },
+ {
+  "nombre": "monedas",
+  "descripcion": "monedas · del video «El país donde no venden chicle» (escena: «Mascarlo no es delito. Lo prohibido es venderlo o meterlo al país, y las multas son altísi»)",
+  "etiquetas": [
+   "monedas",
+   "mundo",
+   "singapur",
+   "leyesraras",
+   "chicle",
+   "curiosidades"
+  ],
+  "proporcion": 0.6,
+  "origen": "video3d/guiones/cola/147-explica-chicle-singapur.json"
  },
  {
   "nombre": "montana",
@@ -3792,6 +4848,23 @@
   ],
   "proporcion": 0.7,
   "origen": "video3d/guiones/explica/074-ascensor-contrapeso.json"
+ },
+ {
+  "nombre": "muro_inca",
+  "descripcion": "muro inca · del video «Los muros incas que bailan» (escena: «Sus mejores muros no tienen cemento: las piedras encajan tan bien que no cabe ni la hoja d»)",
+  "etiquetas": [
+   "muro",
+   "inca",
+   "mundo",
+   "peru",
+   "machupicchu",
+   "incas",
+   "sudamerica",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 0.594,
+  "origen": "video3d/guiones/cola/161-explica-mundo-machu-picchu-muros.json"
  },
  {
   "nombre": "neblina",
@@ -3977,6 +5050,20 @@
   "origen": "video3d/guiones/explica/070-caracola-mar.json"
  },
  {
+  "nombre": "olimpo",
+  "descripcion": "olimpo · del video «El volcán que humilla al Everest» (escena: «Se llama Monte Olimpo, y se eleva unos 22 kilómetros sobre el suelo de Marte.»)",
+  "etiquetas": [
+   "olimpo",
+   "numeros",
+   "marte",
+   "volcanes",
+   "everest",
+   "espacio"
+  ],
+  "proporcion": 0.396,
+  "origen": "video3d/guiones/cola/144-explica-monte-olimpo.json"
+ },
+ {
   "nombre": "olla",
   "descripcion": "olla · del video «La sopa de jutes» (escena: «A la olla van con cebolla, tomate, chile y culantro, y después yuca y guineo verde.»)",
   "etiquetas": [
@@ -4092,6 +5179,19 @@
   "origen": "video3d/guiones/explica/078-rayo.json"
  },
  {
+  "nombre": "opalo",
+  "descripcion": "opalo · del video «El pueblo que vive bajo tierra» (escena: «¿Y por qué alguien vive ahí? Por el ópalo: en 1915, un chico de 14 años encontró el primer»)",
+  "etiquetas": [
+   "opalo",
+   "mundo",
+   "australia",
+   "cooberpedy",
+   "curiosidades"
+  ],
+  "proporcion": 0.75,
+  "origen": "video3d/guiones/cola/139-explica-coober-pedy.json"
+ },
+ {
   "nombre": "orbita",
   "descripcion": "orbita · del video «¿Cómo sabe el GPS dónde estás?» (escena: «Allá arriba giran más de 30 satélites GPS, a unos 20.000 kilómetros de altura.»)",
   "etiquetas": [
@@ -4104,6 +5204,50 @@
   ],
   "proporcion": 1,
   "origen": "video3d/guiones/explica/082-gps.json"
+ },
+ {
+  "nombre": "orbitas_betel",
+  "descripcion": "orbitas betel · del video «Si Betelgeuse fuera nuestro Sol» (escena: «Si la pusiéramos donde está el Sol, se tragaría a Mercurio, Venus, la Tierra y Marte.»)",
+  "etiquetas": [
+   "orbitas",
+   "betel",
+   "numeros",
+   "espacio",
+   "estrellas",
+   "betelgeuse",
+   "escalas"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/145-explica-betelgeuse.json"
+ },
+ {
+  "nombre": "orion",
+  "descripcion": "orion · del video «Si Betelgeuse fuera nuestro Sol» (escena: «En la constelación de Orión brilla una estrella rojiza: Betelgeuse. Y es descomunal.»)",
+  "etiquetas": [
+   "orion",
+   "numeros",
+   "espacio",
+   "estrellas",
+   "betelgeuse",
+   "escalas"
+  ],
+  "proporcion": 1.286,
+  "origen": "video3d/guiones/cola/145-explica-betelgeuse.json"
+ },
+ {
+  "nombre": "oveja",
+  "descripcion": "oveja · del video «Más ovejas que personas» (escena: «En Nueva Zelanda hay más ovejas que personas. Muchas más.»)",
+  "etiquetas": [
+   "oveja",
+   "mundo",
+   "nuevazelanda",
+   "ovejas",
+   "oceania",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 0.813,
+  "origen": "video3d/guiones/cola/155-explica-mundo-nueva-zelanda-ovejas.json"
  },
  {
   "nombre": "oxford",
@@ -4179,6 +5323,20 @@
   "origen": "video3d/guiones/explica/210-garifunas.json"
  },
  {
+  "nombre": "palomita",
+  "descripcion": "palomita · del video «¿Por qué explotan las palomitas?» (escena: «Un grano duro de maíz entra a la olla y sale convertido en una nube blanca. ¿Cómo?»)",
+  "etiquetas": [
+   "palomita",
+   "porque",
+   "comida",
+   "palomitas",
+   "ciencia",
+   "cocina"
+  ],
+  "proporcion": 0.9,
+  "origen": "video3d/guiones/cola/130-explica-palomitas-explotan.json"
+ },
+ {
   "nombre": "pan",
   "descripcion": "pan · del video «¿Cómo funciona un microondas?» (escena: «Y por eso lo que casi no tiene agua, como el pan muy seco, se calienta mucho menos que la »)",
   "etiquetas": [
@@ -4220,6 +5378,20 @@
   ],
   "proporcion": 0.6,
   "origen": "video3d/guiones/explica/072-pan-infla.json"
+ },
+ {
+  "nombre": "paraguas",
+  "descripcion": "paraguas · del video «Japón y sus 4 millones de máquinas» (escena: «Y venden de todo: té caliente, sopa, helado, paraguas… y algunas regalan bebidas cuando ha»)",
+  "etiquetas": [
+   "paraguas",
+   "mundo",
+   "japon",
+   "paises",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 1.125,
+  "origen": "video3d/guiones/cola/110-explica-mundo-japon-maquinas.json"
  },
  {
   "nombre": "partitura",
@@ -4311,6 +5483,21 @@
   "origen": "video3d/guiones/explica/218-lempira.json"
  },
  {
+  "nombre": "perfil_altura",
+  "descripcion": "perfil altura · del video «El país que está todo en lo alto» (escena: «Hay un país donde ningún punto está por debajo de 1.000 metros de altura: Lesoto.»)",
+  "etiquetas": [
+   "perfil",
+   "altura",
+   "mundo",
+   "lesoto",
+   "africa",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 0.593,
+  "origen": "video3d/guiones/cola/119-explica-mundo-lesoto-alto.json"
+ },
+ {
   "nombre": "pergamino",
   "descripcion": "pergamino · del video «¿Por qué se llama Honduras?» (escena: «Pero ojo: esa frase no aparece en las cartas de Colón. La contó un cronista décadas despué»)",
   "etiquetas": [
@@ -4324,6 +5511,20 @@
   ],
   "proporcion": 0.8,
   "origen": "video3d/guiones/explica/217-nombre-honduras.json"
+ },
+ {
+  "nombre": "perro",
+  "descripcion": "perro · del video «¿Por qué bostezar se contagia?» (escena: «Y hasta los perros pueden contagiarse de un bostezo humano, sobre todo si es el de su dueñ»)",
+  "etiquetas": [
+   "perro",
+   "cuerpo",
+   "porque",
+   "bostezo",
+   "cerebro",
+   "curiosidades"
+  ],
+  "proporcion": 0.769,
+  "origen": "video3d/guiones/cola/127-explica-bostezo-contagioso.json"
  },
  {
   "nombre": "persona",
@@ -4391,6 +5592,52 @@
   ],
   "proporcion": 0.55,
   "origen": "video3d/guiones/explica/201-lluvia-peces-yoro.json"
+ },
+ {
+  "nombre": "pez_globo",
+  "descripcion": "pez globo · del video «El pez globo y su veneno» (escena: «Ves un pez flaco y tranquilo… y de pronto se infla como una pelota llena de espinas.»)",
+  "etiquetas": [
+   "pez",
+   "globo",
+   "curiosidades",
+   "animales",
+   "oceano",
+   "pezglobo",
+   "sabiasque"
+  ],
+  "proporcion": 0.913,
+  "origen": "video3d/guiones/cola/134-explica-pez-globo-veneno.json"
+ },
+ {
+  "nombre": "pez_globo_flaco",
+  "descripcion": "pez globo flaco · del video «El pez globo y su veneno» (escena: «Ves un pez flaco y tranquilo… y de pronto se infla como una pelota llena de espinas.»)",
+  "etiquetas": [
+   "pez",
+   "globo",
+   "flaco",
+   "curiosidades",
+   "animales",
+   "oceano",
+   "pezglobo",
+   "sabiasque"
+  ],
+  "proporcion": 0.543,
+  "origen": "video3d/guiones/cola/134-explica-pez-globo-veneno.json"
+ },
+ {
+  "nombre": "pez_payaso",
+  "descripcion": "pez payaso · del video «El pez payaso que cambia de sexo» (escena: «El pez payaso vive entre los tentáculos de una anémona, que pican a casi cualquier otro pe»)",
+  "etiquetas": [
+   "pez",
+   "payaso",
+   "curiosidades",
+   "animales",
+   "oceano",
+   "pezpayaso",
+   "sabiasque"
+  ],
+  "proporcion": 0.654,
+  "origen": "video3d/guiones/cola/133-explica-pez-payaso-cambia.json"
  },
  {
   "nombre": "pez_rojo",
@@ -4557,6 +5804,38 @@
   "origen": "video3d/guiones/explica/207-rio-platano.json"
  },
  {
+  "nombre": "piramide",
+  "descripcion": "piramide · del video «Más pirámides que Egipto» (escena: «Egipto tiene unas 120. Sudán, más de 200.»)",
+  "etiquetas": [
+   "piramide",
+   "mundo",
+   "sudan",
+   "piramides",
+   "nubia",
+   "africa",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 0.619,
+  "origen": "video3d/guiones/cola/163-explica-mundo-sudan-piramides.json"
+ },
+ {
+  "nombre": "piramide_nubia",
+  "descripcion": "piramide nubia · del video «Más pirámides que Egipto» (escena: «¿Qué país tiene más pirámides? No es Egipto: es Sudán, su vecino del sur.»)",
+  "etiquetas": [
+   "piramide",
+   "nubia",
+   "mundo",
+   "sudan",
+   "piramides",
+   "africa",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 1.231,
+  "origen": "video3d/guiones/cola/163-explica-mundo-sudan-piramides.json"
+ },
+ {
   "nombre": "plancton",
   "descripcion": "plancton · del video «El arrecife de Roatán y Utila» (escena: «Tranquilo, no come gente: nada con la boca abierta y filtra plancton diminuto.»)",
   "etiquetas": [
@@ -4692,6 +5971,21 @@
   "origen": "video3d/guiones/explica/217-nombre-honduras.json"
  },
  {
+  "nombre": "pueblo_nieve",
+  "descripcion": "pueblo nieve · del video «El pueblo más frío del planeta» (escena: «En Siberia hay un pueblo donde el termómetro marcó 67,7 grados bajo cero: Oymyakon.»)",
+  "etiquetas": [
+   "pueblo",
+   "nieve",
+   "mundo",
+   "rusia",
+   "siberia",
+   "oymyakon",
+   "records"
+  ],
+  "proporcion": 0.566,
+  "origen": "video3d/guiones/cola/150-explica-oymyakon.json"
+ },
+ {
   "nombre": "puente",
   "descripcion": "puente",
   "etiquetas": [
@@ -4727,6 +6021,19 @@
   ],
   "proporcion": 0.9,
   "origen": "video3d/guiones/cola/065-explica-espacio.json"
+ },
+ {
+  "nombre": "pulpo",
+  "descripcion": "pulpo · del video «El pulpo y sus tres corazones» (escena: «El pulpo tiene tres corazones y sangre azul. Y no es un cuento: es pura biología.»)",
+  "etiquetas": [
+   "pulpo",
+   "curiosidades",
+   "animales",
+   "oceano",
+   "sabiasque"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/124-explica-pulpo-tres-corazones.json"
  },
  {
   "nombre": "punto",
@@ -4902,6 +6209,21 @@
   "origen": "video3d/guiones/explica/083-fondo-mar.json"
  },
  {
+  "nombre": "regla_luna",
+  "descripcion": "regla luna · del video «Si la Tierra fuera una canica» (escena: «La Luna sería un granito de menos de 3 milímetros, a unos 30 centímetros: el largo de una »)",
+  "etiquetas": [
+   "regla",
+   "luna",
+   "numeros",
+   "escalas",
+   "tierra",
+   "sistemasolar",
+   "curiosidades"
+  ],
+  "proporcion": 0.26,
+  "origen": "video3d/guiones/cola/146-explica-tierra-canica.json"
+ },
+ {
   "nombre": "regla_marea",
   "descripcion": "regla marea · del video «¿Y si la Luna desaparece?» (escena: «Lo primero: las mareas. Hoy la Luna jala los océanos y los hace subir y bajar dos veces al»)",
   "etiquetas": [
@@ -4985,6 +6307,20 @@
   "origen": "video3d/guiones/explica/109-anos-durmiendo.json"
  },
  {
+  "nombre": "rinconada",
+  "descripcion": "rinconada · del video «La ciudad más alta del mundo» (escena: «La ciudad más alta del mundo está en Perú, a más de 5.000 metros de altura.»)",
+  "etiquetas": [
+   "rinconada",
+   "mundo",
+   "peru",
+   "larinconada",
+   "records",
+   "curiosidades"
+  ],
+  "proporcion": 0.72,
+  "origen": "video3d/guiones/cola/138-explica-ciudad-mas-alta.json"
+ },
+ {
   "nombre": "rio",
   "descripcion": "rio · del video «La sopa de jutes» (escena: «El jute es un caracol de agua dulce: vive en ríos y quebradas, no en el mar.»)",
   "etiquetas": [
@@ -4998,6 +6334,22 @@
   ],
   "proporcion": 0.62,
   "origen": "video3d/guiones/explica/204-sopa-de-jutes.json"
+ },
+ {
+  "nombre": "rio_colores",
+  "descripcion": "rio colores · del video «El río de los cinco colores» (escena: «En Colombia, en la serranía de La Macarena, hay un río que parece un arcoíris líquido: Cañ»)",
+  "etiquetas": [
+   "rio",
+   "colores",
+   "mundo",
+   "colombia",
+   "canocristales",
+   "sudamerica",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 0.467,
+  "origen": "video3d/guiones/cola/170-explica-mundo-cano-cristales.json"
  },
  {
   "nombre": "ruina_blanca",
@@ -5031,6 +6383,22 @@
   "origen": "video3d/guiones/explica/212-cafe.json"
  },
  {
+  "nombre": "salar_espejo",
+  "descripcion": "salar espejo · del video «Uyuni, el espejo más grande» (escena: «Cuando llueve, una capa fina de agua lo cubre y el salar se vuelve un espejo: el cielo se »)",
+  "etiquetas": [
+   "salar",
+   "espejo",
+   "mundo",
+   "bolivia",
+   "uyuni",
+   "sudamerica",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 0.711,
+  "origen": "video3d/guiones/cola/158-explica-mundo-uyuni-espejo.json"
+ },
+ {
   "nombre": "salero",
   "descripcion": "salero · del video «¿Por qué el mar es salado?» (escena: «Durante millones de años se fue acumulando. La mayor parte es sodio y cloro, como la sal d»)",
   "etiquetas": [
@@ -5057,6 +6425,35 @@
   ],
   "proporcion": 0.571,
   "origen": "video3d/guiones/explica/082-gps.json"
+ },
+ {
+  "nombre": "sauna",
+  "descripcion": "sauna · del video «Finlandia: 3 millones de saunas» (escena: «En Finlandia hay unos 3 millones de saunas, y viven unos 5,6 millones de personas.»)",
+  "etiquetas": [
+   "sauna",
+   "mundo",
+   "finlandia",
+   "europa",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 0.857,
+  "origen": "video3d/guiones/cola/167-explica-mundo-finlandia-saunas.json"
+ },
+ {
+  "nombre": "sello",
+  "descripcion": "sello · del video «El Vaticano tiene su propio correo» (escena: «El Vaticano es diminuto, pero tiene su propio correo y sus propios sellos.»)",
+  "etiquetas": [
+   "sello",
+   "mundo",
+   "vaticano",
+   "europa",
+   "correo",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 1.182,
+  "origen": "video3d/guiones/cola/157-explica-mundo-vaticano-correo.json"
  },
  {
   "nombre": "selva_frente",
@@ -5138,6 +6535,20 @@
   "origen": "video3d/guiones/explica/200-baleada.json"
  },
  {
+  "nombre": "serpiente",
+  "descripcion": "serpiente · del video «La isla de las serpientes» (escena: «Ahí viven unas 2.000 a 4.000 serpientes muy venenosas, en una isla de apenas 43 hectáreas.»)",
+  "etiquetas": [
+   "serpiente",
+   "mundo",
+   "brasil",
+   "serpientes",
+   "islas",
+   "curiosidades"
+  ],
+  "proporcion": 0.525,
+  "origen": "video3d/guiones/cola/140-explica-isla-serpientes.json"
+ },
+ {
   "nombre": "silencio",
   "descripcion": "silencio · del video «¿Por qué la caracola suena a mar?» (escena: «Y en una sala sin ningún ruido, la caracola se queda muda. Sin ruido, no hay mar.»)",
   "etiquetas": [
@@ -5151,6 +6562,21 @@
   ],
   "proporcion": 0.8,
   "origen": "video3d/guiones/explica/070-caracola-mar.json"
+ },
+ {
+  "nombre": "sobre",
+  "descripcion": "sobre · del video «El Vaticano tiene su propio correo» (escena: «El Vaticano es diminuto, pero tiene su propio correo y sus propios sellos.»)",
+  "etiquetas": [
+   "sobre",
+   "mundo",
+   "vaticano",
+   "europa",
+   "correo",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 0.656,
+  "origen": "video3d/guiones/cola/157-explica-mundo-vaticano-correo.json"
  },
  {
   "nombre": "sol",
@@ -5221,6 +6647,19 @@
   "origen": "video3d/guiones/explica/201-lluvia-peces-yoro.json"
  },
  {
+  "nombre": "sudamerica_brasil",
+  "descripcion": "sudamerica brasil · del video «Brasil, vecino de 10 países» (escena: «Brasil tiene frontera con 10 países.»)",
+  "etiquetas": [
+   "sudamerica",
+   "brasil",
+   "mundo",
+   "paises",
+   "curiosidades"
+  ],
+  "proporcion": 1.367,
+  "origen": "video3d/guiones/cola/122-explica-mundo-brasil-vecinos.json"
+ },
+ {
   "nombre": "suelo",
   "descripcion": "suelo · del video «¿Por qué el arcoíris es curvo?» (escena: «Pero el suelo tapa la parte de abajo. Por eso ves solo un arco.»)",
   "etiquetas": [
@@ -5233,6 +6672,21 @@
   ],
   "proporcion": 0.833,
   "origen": "video3d/guiones/explica/077-arcoiris.json"
+ },
+ {
+  "nombre": "suelo_helado",
+  "descripcion": "suelo helado · del video «El pueblo más frío del planeta» (escena: «El suelo está congelado todo el año, así que cuesta poner tuberías. Por eso muchos baños e»)",
+  "etiquetas": [
+   "suelo",
+   "helado",
+   "mundo",
+   "rusia",
+   "siberia",
+   "oymyakon",
+   "records"
+  ],
+  "proporcion": 0.434,
+  "origen": "video3d/guiones/cola/150-explica-oymyakon.json"
  },
  {
   "nombre": "suelo_noche",
@@ -5248,6 +6702,20 @@
   ],
   "proporcion": 0.389,
   "origen": "video3d/guiones/cola/070-explica-luna.json"
+ },
+ {
+  "nombre": "sushi_salmon",
+  "descripcion": "sushi salmon · del video «El sushi de salmón es noruego» (escena: «El sushi de salmón parece una tradición japonesa de siglos… pero se hizo popular en los añ»)",
+  "etiquetas": [
+   "sushi",
+   "salmon",
+   "mundo",
+   "noruega",
+   "japon",
+   "curiosidades"
+  ],
+  "proporcion": 0.6,
+  "origen": "video3d/guiones/cola/113-explica-mundo-noruega-salmon.json"
  },
  {
   "nombre": "tache",
@@ -5439,6 +6907,35 @@
   "origen": "video3d/guiones/explica/203-guara-roja.json"
  },
  {
+  "nombre": "tepui",
+  "descripcion": "tepui · del video «La cascada más alta del mundo» (escena: «En Venezuela está la cascada más alta del mundo: el Salto Ángel, de 979 metros.»)",
+  "etiquetas": [
+   "tepui",
+   "mundo",
+   "venezuela",
+   "saltoangel",
+   "sudamerica",
+   "sabiasque",
+   "curiosidades"
+  ],
+  "proporcion": 0.8,
+  "origen": "video3d/guiones/cola/171-explica-mundo-salto-angel.json"
+ },
+ {
+  "nombre": "tercio_comida",
+  "descripcion": "tercio comida · del video «Prohibido tirar comida en Francia» (escena: «Importa mucho: en el mundo se pierde o se desperdicia cerca de un tercio de toda la comida»)",
+  "etiquetas": [
+   "tercio",
+   "comida",
+   "mundo",
+   "francia",
+   "leyesraras",
+   "curiosidades"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/149-explica-francia-comida.json"
+ },
+ {
   "nombre": "termometro",
   "descripcion": "termometro",
   "etiquetas": [
@@ -5503,6 +7000,20 @@
   "origen": "biblioteca"
  },
  {
+  "nombre": "tierra_agua",
+  "descripcion": "tierra agua · del video «¿Y si la Tierra deja de girar?» (escena: «Si se frenara despacio, el agua se iría hacia los polos y en el ecuador saldría un contine»)",
+  "etiquetas": [
+   "tierra",
+   "agua",
+   "ciencia",
+   "quepasaria",
+   "espacio",
+   "curiosidades"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/131-explica-tierra-deja-de-girar.json"
+ },
+ {
   "nombre": "tierra_aire",
   "descripcion": "tierra aire · del video «¿Por qué el cielo es azul?» (escena: «Al atardecer, la luz cruza mucho más aire: el azul se pierde y llegan naranjas y rojos.»)",
   "etiquetas": [
@@ -5516,6 +7027,20 @@
   ],
   "proporcion": 1,
   "origen": "video3d/guiones/cola/064-explica-cielo.json"
+ },
+ {
+  "nombre": "tierra_capa",
+  "descripcion": "tierra capa · del video «Si la Tierra fuera una canica» (escena: «Y casi todo el aire que respiras sería una capa más fina que una hoja de papel.»)",
+  "etiquetas": [
+   "tierra",
+   "capa",
+   "numeros",
+   "escalas",
+   "sistemasolar",
+   "curiosidades"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/146-explica-tierra-canica.json"
  },
  {
   "nombre": "tierra_corte",
@@ -5648,6 +7173,35 @@
   ],
   "proporcion": 0.531,
   "origen": "video3d/guiones/explica/204-sopa-de-jutes.json"
+ },
+ {
+  "nombre": "tren_metro",
+  "descripcion": "tren metro · del video «El país donde no venden chicle» (escena: «Lo peor: lo pegaban en los sensores de las puertas del metro. Las puertas fallaban y los t»)",
+  "etiquetas": [
+   "tren",
+   "metro",
+   "mundo",
+   "singapur",
+   "leyesraras",
+   "chicle",
+   "curiosidades"
+  ],
+  "proporcion": 0.46,
+  "origen": "video3d/guiones/cola/147-explica-chicle-singapur.json"
+ },
+ {
+  "nombre": "trigo",
+  "descripcion": "trigo · del video «La guerra que ganaron los emús» (escena: «Unos 20.000 emús llegaron a los campos de trigo del oeste del país y se comían las cosecha»)",
+  "etiquetas": [
+   "trigo",
+   "mundo",
+   "australia",
+   "emu",
+   "historia",
+   "curiosidades"
+  ],
+  "proporcion": 0.389,
+  "origen": "video3d/guiones/cola/114-explica-mundo-australia-emus.json"
  },
  {
   "nombre": "tromba",
@@ -5925,6 +7479,34 @@
   ],
   "proporcion": 0.471,
   "origen": "video3d/guiones/explica/204-sopa-de-jutes.json"
+ },
+ {
+  "nombre": "zanahoria",
+  "descripcion": "zanahoria · del video «¿Por qué el flamenco es rosado?» (escena: «Es la misma familia de pigmentos que pinta de naranja a las zanahorias.»)",
+  "etiquetas": [
+   "zanahoria",
+   "porque",
+   "animales",
+   "aves",
+   "flamencos",
+   "curiosidades"
+  ],
+  "proporcion": 2.182,
+  "origen": "video3d/guiones/cola/137-explica-flamencos-rosados.json"
+ },
+ {
+  "nombre": "zapato",
+  "descripcion": "zapato · del video «La persona más alta de la historia» (escena: «Sus zapatos medían 47 centímetros: casi el doble que los de un adulto común.»)",
+  "etiquetas": [
+   "zapato",
+   "mundo",
+   "records",
+   "guinness",
+   "robertwadlow",
+   "curiosidades"
+  ],
+  "proporcion": 0.433,
+  "origen": "video3d/guiones/cola/143-explica-persona-mas-alta.json"
  },
  {
   "nombre": "zona_alta",

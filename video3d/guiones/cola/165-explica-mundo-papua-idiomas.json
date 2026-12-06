@@ -1,0 +1,279 @@
+{
+  "id": "explica-mundo-papua-idiomas",
+  "motor": "explica",
+  "titulo": "El país de los 840 idiomas",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "papuanuevaguinea",
+    "idiomas",
+    "oceania",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "En Papúa Nueva Guinea se hablan unas 840 lenguas, más que en ningún otro país. Las montañas tienen la culpa.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En Papúa Nueva Guinea se hablan unas 840 lenguas. Es el país con más idiomas del mundo.",
+      "voz": "En Papúa Nueva Guinea se hablan unas ochocientas cuarenta lenguas. Es el país con más idiomas del mundo.",
+      "clave": "más idiomas",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "burbuja",
+          "x": 0.24,
+          "y": 0.6,
+          "ancho": 240,
+          "anim": "pop",
+          "en": 0,
+          "idle": "flotar"
+        },
+        {
+          "svg": "burbuja",
+          "x": 0.5,
+          "y": 0.68,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "lenguas",
+          "idle": "flotar"
+        },
+        {
+          "svg": "burbuja",
+          "x": 0.76,
+          "y": 0.6,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "idiomas",
+          "idle": "flotar"
+        },
+        {
+          "numero": "≈ 840",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 100,
+          "en": "840"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y tiene unos 10 millones de habitantes: cerca de un idioma por cada 12.000 personas.",
+      "voz": "Y tiene unos diez millones de habitantes: cerca de un idioma por cada doce mil personas.",
+      "clave": "12.000 personas",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "burbuja",
+          "x": 0.3,
+          "y": 0.62,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "idioma"
+        },
+        {
+          "svg": "cien_personas",
+          "x": 0.72,
+          "y": 0.62,
+          "ancho": 360,
+          "anim": "fade",
+          "en": "personas"
+        },
+        {
+          "numero": "1",
+          "x": 0.3,
+          "y": 0.38,
+          "color": "#2f7fd2",
+          "tam": 90,
+          "en": "un"
+        },
+        {
+          "numero": "12.000",
+          "x": 0.72,
+          "y": 0.38,
+          "color": "#e8483b",
+          "tam": 80,
+          "en": "12"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Eso es más del 10 % de todas las lenguas que existen en el planeta.",
+      "voz": "Eso es más del diez por ciento de todas las lenguas que existen en el planeta.",
+      "clave": "10 %",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "tierra",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 400,
+          "anim": "pop",
+          "en": "planeta",
+          "idle": "flotar"
+        },
+        {
+          "numero": "+10 %",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2fa35a",
+          "tam": 100,
+          "en": "10"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "¿Por qué? Montañas altísimas, selvas y valles aislados: cada grupo vivió separado durante miles de años.",
+      "clave": "valles aislados",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "montanas_bosque",
+          "x": 0.5,
+          "y": 0.68,
+          "ancho": 1000,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "burbuja",
+          "x": 0.24,
+          "y": 0.48,
+          "ancho": 180,
+          "anim": "pop",
+          "en": "grupo"
+        },
+        {
+          "svg": "burbuja",
+          "x": 0.76,
+          "y": 0.5,
+          "ancho": 180,
+          "anim": "pop",
+          "en": "separado",
+          "colores": {
+            "#2f7fd2": "#e8483b"
+          }
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Para entenderse usan lenguas puente, como el tok pisin, que mezcla inglés con idiomas locales.",
+      "clave": "tok pisin",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "burbuja",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 360,
+          "anim": "pop",
+          "en": "puente",
+          "colores": {
+            "#2f7fd2": "#ffcf4d"
+          }
+        },
+        {
+          "etiqueta": "tok pisin",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "en": "tok"
+        },
+        {
+          "etiqueta": "lengua puente",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#ffcf4d",
+          "en": "puente"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "burbuja": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 240 190\"><path d='M30 10 H210 Q230 10 230 30 V120 Q230 140 210 140 H90 L50 180 L60 140 H30 Q10 140 10 120 V30 Q10 10 30 10 Z' fill='#ffffff' stroke='#1d1d2b' stroke-width='6'/><g fill='#2f7fd2'><circle cx='75' cy='75' r='14'/><circle cx='120' cy='75' r='14'/><circle cx='165' cy='75' r='14'/></g></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Papúa Nueva Guinea tiene unas 840 lenguas vivas, más que cualquier otro país",
+      "fuente": "Ethnologue (SIL International), «Papua New Guinea» (2024); Britannica, «Papua New Guinea: Languages»"
+    },
+    {
+      "dato": "Población ≈ 10 millones; 10.000.000 / 840 ≈ 12.000 personas por lengua",
+      "fuente": "Banco Mundial, «Population, total – Papua New Guinea»; cálculo propio"
+    },
+    {
+      "dato": "En el mundo hay unas 7.100–7.200 lenguas vivas: 840 equivale a casi el 12 %",
+      "fuente": "Ethnologue, «How many languages are there in the world?»"
+    },
+    {
+      "dato": "El relieve montañoso y los valles aislados favorecieron la diversidad lingüística; el tok pisin es un criollo de base inglesa usado como lengua franca",
+      "fuente": "Britannica, «Papua New Guinea» y «Tok Pisin»"
+    }
+  ]
+}

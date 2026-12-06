@@ -1,0 +1,281 @@
+{
+  "id": "explica-mundo-frontera-mas-larga",
+  "motor": "explica",
+  "titulo": "La frontera más larga del mundo",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "canada",
+    "estadosunidos",
+    "fronteras",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "Canadá y Estados Unidos comparten 8.891 km de frontera. Hay una franja talada en el bosque y hasta una biblioteca partida en dos.",
+  "musica": "pop",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "La frontera más larga del mundo separa a Canadá y Estados Unidos: mide 8.891 kilómetros.",
+      "voz": "La frontera más larga del mundo separa a Canadá y Estados Unidos: mide ocho mil ochocientos noventa y un kilómetros.",
+      "clave": "frontera más larga",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "frontera_mapa",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 900,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "numero": "8.891 km",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#e8483b",
+          "tam": 96,
+          "en": "8"
+        },
+        {
+          "etiqueta": "Canadá",
+          "x": 0.62,
+          "y": 0.55,
+          "color": "#e8483b",
+          "en": "Canadá"
+        },
+        {
+          "etiqueta": "Estados Unidos",
+          "x": 0.62,
+          "y": 0.75,
+          "color": "#2f7fd2",
+          "en": "Estados"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Incluye unos 2.475 kilómetros con Alaska y cruza bosques, montañas, lagos y ríos.",
+      "voz": "Incluye unos dos mil cuatrocientos setenta y cinco kilómetros con Alaska y cruza bosques, montañas, lagos y ríos.",
+      "clave": "Alaska",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "frontera_mapa",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 900,
+          "anim": "ninguna",
+          "en": 0
+        },
+        {
+          "marca": true,
+          "x": 0.2,
+          "y": 0.62,
+          "radio": 170,
+          "en": "Alaska"
+        },
+        {
+          "numero": "2.475 km",
+          "x": 0.26,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 70,
+          "en": "2"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "En los bosques cortan los árboles en una franja de unos 6 metros para que la línea se vea. ¡Una raya verde de miles de kilómetros!",
+      "voz": "En los bosques cortan los árboles en una franja de unos seis metros para que la línea se vea. ¡Una raya verde de miles de kilómetros!",
+      "clave": "franja",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "arbol",
+          "x": 0.2,
+          "y": 0.64,
+          "ancho": 300,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "arbol",
+          "x": 0.8,
+          "y": 0.64,
+          "ancho": 300,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "regla",
+          "x": 0.5,
+          "y": 0.74,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "franja"
+        },
+        {
+          "numero": "≈ 6 m",
+          "x": 0.5,
+          "y": 0.38,
+          "color": "#2fa35a",
+          "tam": 90,
+          "en": "6"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y hay una biblioteca partida en dos: la línea pasa por el piso. Entras por Estados Unidos y lees libros en Canadá.",
+      "clave": "biblioteca",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "edificio",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 380,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "marca": true,
+          "x": 0.5,
+          "y": 0.64,
+          "radio": 240,
+          "en": "línea"
+        },
+        {
+          "etiqueta": "entrada: EE. UU.",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "en": "Entras"
+        },
+        {
+          "etiqueta": "libros: Canadá",
+          "x": 0.5,
+          "y": 0.92,
+          "color": "#ffcf4d",
+          "en": "libros"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Para cuidarla, desde 1925 trabaja una comisión formada por los dos países.",
+      "voz": "Para cuidarla, desde mil novecientos veinticinco trabaja una comisión formada por los dos países.",
+      "clave": "comisión",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "documento",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 360,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "1925",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 96,
+          "en": "1925"
+        },
+        {
+          "etiqueta": "Canadá + Estados Unidos",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "dos"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "frontera_mapa": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 640 420\"><rect x='0' y='0' width='640' height='420' rx='26' fill='#a9d8f5'/><path d='M150 30 H620 V230 Q560 250 520 230 Q470 210 420 236 Q380 256 340 232 L150 232 Z' fill='#f6c9c4'/><path d='M150 232 H340 Q380 256 420 236 Q470 210 520 230 Q560 250 620 230 V400 H150 Z' fill='#c9dcf7'/><path d='M20 40 H140 V260 Q90 300 20 270 Z' fill='#c9dcf7'/><path d='M150 232 H340 Q380 256 420 236 Q470 210 520 230 Q560 250 620 230' stroke='#e8483b' stroke-width='8' stroke-dasharray='18 12' fill='none'/><path d='M145 40 V250' stroke='#e8483b' stroke-width='8' stroke-dasharray='18 12'/><ellipse cx='450' cy='250' rx='40' ry='14' fill='#7fc6ef'/><ellipse cx='520' cy='262' rx='26' ry='10' fill='#7fc6ef'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "La frontera Canadá–Estados Unidos mide 8.891 km (incluidos 2.475 km con Alaska) y es la frontera internacional más larga",
+      "fuente": "International Boundary Commission (internationalboundarycommission.org); CIA World Factbook, «Canada – Land boundaries»"
+    },
+    {
+      "dato": "En los bosques se mantiene despejada una franja («the slash») de unos 6 m (3 m a cada lado de la línea)",
+      "fuente": "International Boundary Commission, «Boundary maintenance»; Smithsonian Magazine"
+    },
+    {
+      "dato": "La Biblioteca y Teatro Haskell está cruzada por la frontera: la entrada está en Derby Line (Vermont) y la mayoría de los libros en Stanstead (Quebec)",
+      "fuente": "Haskell Free Library and Opera House (haskellopera.com); BBC, «The library on the border»"
+    },
+    {
+      "dato": "La Comisión Internacional de Límites es permanente desde el tratado de 1925",
+      "fuente": "International Boundary Commission, «History»"
+    }
+  ]
+}

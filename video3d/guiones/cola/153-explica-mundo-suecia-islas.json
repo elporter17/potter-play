@@ -1,0 +1,349 @@
+{
+  "id": "explica-mundo-suecia-islas",
+  "motor": "explica",
+  "titulo": "Suecia y sus 267.570 islas",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "suecia",
+    "islas",
+    "europa",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "¿Qué país tiene más islas? Según el conteo oficial, Suecia: más de 267.000. Y casi todas están vacías.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "¿Qué país tiene más islas en el mundo? Según su conteo oficial, Suecia: 267.570.",
+      "voz": "¿Qué país tiene más islas en el mundo? Según su conteo oficial, Suecia: doscientas sesenta y siete mil quinientas setenta.",
+      "clave": "Suecia",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "isla",
+          "x": 0.24,
+          "y": 0.7,
+          "ancho": 300,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "isla_roatan",
+          "x": 0.72,
+          "y": 0.72,
+          "ancho": 320,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "islote",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "Suecia",
+          "idle": "flotar"
+        },
+        {
+          "numero": "267.570",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 100,
+          "en": "267"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Son más que en Indonesia o Filipinas, que son famosas por sus islas.",
+      "clave": "Indonesia",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "numero": "267.570",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 72,
+          "en": "más"
+        },
+        {
+          "etiqueta": "Indonesia ≈ 17.000",
+          "x": 0.5,
+          "y": 0.62,
+          "color": "#2fa35a",
+          "en": "Indonesia"
+        },
+        {
+          "etiqueta": "Filipinas ≈ 7.600",
+          "x": 0.5,
+          "y": 0.74,
+          "color": "#ff8a3d",
+          "en": "Filipinas"
+        },
+        {
+          "etiqueta": "Suecia",
+          "x": 0.5,
+          "y": 0.46,
+          "color": "#2f7fd2",
+          "en": "más"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Pero casi todas son diminutas: solo alrededor de mil tienen gente viviendo en ellas.",
+      "clave": "diminutas",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "islote",
+          "x": 0.3,
+          "y": 0.66,
+          "ancho": 260,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "casa",
+          "x": 0.72,
+          "y": 0.64,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "gente"
+        },
+        {
+          "numero": "≈ 1.000",
+          "x": 0.72,
+          "y": 0.38,
+          "color": "#2fa35a",
+          "tam": 80,
+          "en": "mil"
+        },
+        {
+          "etiqueta": "con habitantes",
+          "x": 0.72,
+          "y": 0.88,
+          "color": "#2fa35a",
+          "en": "viviendo"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "La capital, Estocolmo, está construida sobre 14 islas unidas por decenas de puentes.",
+      "voz": "La capital, Estocolmo, está construida sobre catorce islas unidas por decenas de puentes.",
+      "clave": "Estocolmo",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "edificio",
+          "x": 0.22,
+          "y": 0.6,
+          "ancho": 200,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "edificio",
+          "x": 0.78,
+          "y": 0.6,
+          "ancho": 200,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "puente",
+          "x": 0.5,
+          "y": 0.72,
+          "ancho": 560,
+          "anim": "pop",
+          "en": "puentes"
+        },
+        {
+          "numero": "14 islas",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 90,
+          "en": "14"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "¿Por qué tantas? Hace miles de años, el hielo raspó la costa y dejó miles de rocas que hoy asoman del mar.",
+      "clave": "el hielo",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "hielo",
+          "x": 0.5,
+          "y": 0.5,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "hielo",
+          "idle": "flotar"
+        },
+        {
+          "svg": "islote",
+          "x": 0.3,
+          "y": 0.74,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "rocas"
+        },
+        {
+          "svg": "islote",
+          "x": 0.7,
+          "y": 0.76,
+          "ancho": 180,
+          "anim": "pop",
+          "en": "rocas"
+        },
+        {
+          "etiqueta": "glaciares",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#ffcf4d",
+          "en": "raspó"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Ojo: contar islas depende de las reglas. Con otros criterios, Noruega y Finlandia también pasan de cien mil.",
+      "clave": "depende",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "lupa",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 340,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "Noruega",
+          "x": 0.3,
+          "y": 0.84,
+          "color": "#e8483b",
+          "en": "Noruega"
+        },
+        {
+          "etiqueta": "Finlandia",
+          "x": 0.7,
+          "y": 0.84,
+          "color": "#2f7fd2",
+          "en": "Finlandia"
+        },
+        {
+          "etiqueta": "depende de cómo se cuente",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#1d1d2b",
+          "en": "depende"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Suecia tiene 267.570 islas según el recuento oficial; unas 1.000 (984) tienen población permanente",
+      "fuente": "Statistics Sweden (SCB), «Sveriges öar» (2013); Visit Sweden / sweden.se, «Islands of Sweden»"
+    },
+    {
+      "dato": "Indonesia tiene unas 17.000 islas y Filipinas unas 7.641",
+      "fuente": "Badan Informasi Geospasial (Indonesia); NAMRIA, Filipinas (2016); Britannica"
+    },
+    {
+      "dato": "Estocolmo está construida sobre 14 islas unidas por más de 50 puentes",
+      "fuente": "Visit Stockholm (visitstockholm.com); Britannica, «Stockholm»"
+    },
+    {
+      "dato": "Los archipiélagos escandinavos se formaron por la erosión glaciar y el levantamiento del terreno tras la última glaciación",
+      "fuente": "Britannica, «Stockholm archipelago»; Swedish Geological Survey (SGU)"
+    },
+    {
+      "dato": "Noruega cuenta unas 239.000 islas e islotes y Finlandia unas 179.000, con criterios distintos",
+      "fuente": "Kartverket (Noruega), 2023; Statistics Finland / Maanmittauslaitos"
+    }
+  ],
+  "nota": "El récord depende de la definición de isla (tamaño mínimo, islotes): por eso la última escena lo aclara."
+}

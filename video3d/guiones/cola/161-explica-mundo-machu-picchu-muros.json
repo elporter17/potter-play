@@ -1,0 +1,253 @@
+{
+  "id": "explica-mundo-machu-picchu-muros",
+  "motor": "explica",
+  "titulo": "Los muros incas que bailan",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "peru",
+    "machupicchu",
+    "incas",
+    "sudamerica",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "Los muros de Machu Picchu no tienen cemento y aguantan terremotos: las piedras se mueven y vuelven a su lugar.",
+  "musica": "synthwave",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Machu Picchu fue construido por los incas hacia 1450, en lo alto de los Andes de Perú.",
+      "voz": "Machu Picchu fue construido por los incas hacia mil cuatrocientos cincuenta, en lo alto de los Andes de Perú.",
+      "clave": "incas",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "montanas_bosque",
+          "x": 0.5,
+          "y": 0.7,
+          "ancho": 1000,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "montana",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 420,
+          "anim": "crecer",
+          "en": "Andes"
+        },
+        {
+          "numero": "≈ 1450",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#2f7fd2",
+          "tam": 90,
+          "en": "1450"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Sus mejores muros no tienen cemento: las piedras encajan tan bien que no cabe ni la hoja de un cuchillo.",
+      "clave": "no tienen cemento",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "muro_inca",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 860,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "cuchillo",
+          "x": 0.5,
+          "y": 0.38,
+          "ancho": 420,
+          "anim": "slideIn",
+          "en": "cuchillo",
+          "desde": "derecha"
+        },
+        {
+          "etiqueta": "sin cemento",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#e8483b",
+          "en": "cemento"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Y en la zona tiembla seguido. Con un terremoto, las piedras se mueven un poco… y vuelven a su lugar.",
+      "clave": "vuelven a su lugar",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "muro_inca",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 860,
+          "anim": "ninguna",
+          "en": 0,
+          "idle": "sacudir"
+        },
+        {
+          "etiqueta": "las piedras «bailan»",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#6b4fe0",
+          "en": "mueven"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Las puertas tienen forma de trapecio y los muros se inclinan hacia adentro: así resisten mejor.",
+      "clave": "trapecio",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "muro_inca",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 860,
+          "anim": "ninguna",
+          "en": 0
+        },
+        {
+          "marca": true,
+          "x": 0.62,
+          "y": 0.72,
+          "radio": 150,
+          "en": "trapecio"
+        },
+        {
+          "etiqueta": "forma de trapecio",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "en": "trapecio"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y lo más escondido: se calcula que cerca del 60 % de la obra está bajo tierra, en cimientos y drenajes.",
+      "voz": "Y lo más escondido: se calcula que cerca del sesenta por ciento de la obra está bajo tierra, en cimientos y drenajes.",
+      "clave": "60 %",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "subsuelo",
+          "x": 0.5,
+          "y": 0.66,
+          "ancho": 640,
+          "anim": "slideIn",
+          "en": 0,
+          "desde": "abajo"
+        },
+        {
+          "numero": "≈ 60 %",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#e8483b",
+          "tam": 100,
+          "en": "60"
+        },
+        {
+          "etiqueta": "bajo tierra",
+          "x": 0.5,
+          "y": 0.92,
+          "color": "#1d1d2b",
+          "en": "bajo"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "muro_inca": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 640 380\"><rect x='0' y='0' width='640' height='380' rx='18' fill='#5e5a54'/><g fill='#b9b0a2' stroke='#5e5a54' stroke-width='5'><path d='M10 10 H170 L180 120 L20 130 Z'/><path d='M170 10 H330 L320 90 L180 120 Z'/><path d='M330 10 H470 L480 110 L320 90 Z'/><path d='M470 10 H630 V140 L480 110 Z'/><path d='M20 130 L180 120 L190 250 L10 260 Z'/><path d='M180 120 L320 90 L340 240 L190 250 Z'/><path d='M490 270 L480 110 L630 140 V280 Z'/><path d='M10 260 L190 250 L180 370 H10 Z'/><path d='M190 250 L340 240 L360 370 H180 Z'/><path d='M490 270 L630 280 V370 H500 Z'/></g><path d='M340 240 L320 90 L480 110 L490 270 Z' fill='#b9b0a2' stroke='#5e5a54' stroke-width='5'/><path d='M370 370 L385 260 H455 L470 370 Z' fill='#2a2724'/><path d='M360 370 L376 250 H464 L480 370' fill='none' stroke='#5e5a54' stroke-width='6'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Machu Picchu fue construido hacia mediados del siglo XV, probablemente para el inca Pachacútec",
+      "fuente": "UNESCO, «Historic Sanctuary of Machu Picchu»; Britannica, «Machu Picchu»"
+    },
+    {
+      "dato": "La mampostería inca de sillares encaja sin mortero con tanta precisión que no entra una hoja de cuchillo; ante sismos las piedras se mueven y se reacomodan",
+      "fuente": "National Geographic, «Machu Picchu»; Britannica, «Inca architecture»"
+    },
+    {
+      "dato": "Puertas y ventanas trapezoidales y muros inclinados hacia adentro dan estabilidad sísmica",
+      "fuente": "Britannica, «Inca architecture»; Wright y Valencia Zegarra, «Machu Picchu: A Civil Engineering Marvel» (ASCE Press, 2000)"
+    },
+    {
+      "dato": "Alrededor del 60 % de la construcción está bajo tierra (cimientos y drenaje)",
+      "fuente": "Kenneth R. Wright y Alfredo Valencia Zegarra, «Machu Picchu: A Civil Engineering Marvel» (ASCE Press, 2000)"
+    }
+  ]
+}

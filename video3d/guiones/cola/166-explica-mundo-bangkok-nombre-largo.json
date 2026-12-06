@@ -1,0 +1,260 @@
+{
+  "id": "explica-mundo-bangkok-nombre-largo",
+  "motor": "explica",
+  "titulo": "La ciudad con el nombre más largo",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "tailandia",
+    "bangkok",
+    "asia",
+    "recordsguinness",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "El nombre oficial de Bangkok tiene 168 letras en nuestro alfabeto: es el nombre de lugar más largo del mundo.",
+  "musica": "pop",
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Bangkok es el nombre que usamos fuera de Tailandia. Su nombre oficial completo es mucho más largo.",
+      "voz": "Bangkok es el nombre que usamos fuera de Tailandia. Su nombre oficial completo es mucho más largo.",
+      "clave": "mucho más largo",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "documento",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 380,
+          "anim": "pop",
+          "en": "oficial"
+        },
+        {
+          "etiqueta": "Bangkok",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "en": "Bangkok"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Tiene 168 letras escritas en nuestro alfabeto. Es el nombre de lugar más largo del mundo.",
+      "voz": "Tiene ciento sesenta y ocho letras escritas en nuestro alfabeto. Es el nombre de lugar más largo del mundo.",
+      "clave": "168 letras",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "documento",
+          "x": 0.5,
+          "y": 0.66,
+          "ancho": 340,
+          "anim": "crecer",
+          "en": 0
+        },
+        {
+          "numero": "168 letras",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#e8483b",
+          "tam": 96,
+          "en": "168"
+        },
+        {
+          "etiqueta": "récord mundial",
+          "x": 0.5,
+          "y": 0.92,
+          "color": "#1d1d2b",
+          "en": "mundo"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Empieza así: Krung Thep Mahanakhon Amon Rattanakosin… y sigue, y sigue.",
+      "voz": "Empieza así: Krung Tep Majanakón Amón Ratanakosín… y sigue, y sigue.",
+      "clave": "Krung Thep",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "etiqueta": "Krung Thep",
+          "x": 0.5,
+          "y": 0.38,
+          "color": "#2f7fd2",
+          "en": "Krung"
+        },
+        {
+          "etiqueta": "Mahanakhon",
+          "x": 0.5,
+          "y": 0.5,
+          "color": "#6b4fe0",
+          "en": "Mahanakhon"
+        },
+        {
+          "etiqueta": "Amon Rattanakosin…",
+          "x": 0.5,
+          "y": 0.62,
+          "color": "#2fa35a",
+          "en": "Amon"
+        },
+        {
+          "etiqueta": "…y sigue",
+          "x": 0.5,
+          "y": 0.78,
+          "color": "#e8483b",
+          "en": "sigue"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Habla de una gran ciudad de ángeles, joyas y palacios. Se lo dio el rey que la fundó como capital en 1782.",
+      "voz": "Habla de una gran ciudad de ángeles, joyas y palacios. Se lo dio el rey que la fundó como capital en mil setecientos ochenta y dos.",
+      "clave": "ángeles",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "corona",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "rey",
+          "idle": "latido"
+        },
+        {
+          "numero": "1782",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "tam": 90,
+          "en": "1782"
+        },
+        {
+          "etiqueta": "ángeles, joyas, palacios",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#ffcf4d",
+          "en": "joyas"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Por eso los tailandeses la llaman simplemente Krung Thep: «la ciudad de los ángeles».",
+      "voz": "Por eso los tailandeses la llaman simplemente Krung Tep: «la ciudad de los ángeles».",
+      "clave": "ciudad de los ángeles",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "edificio",
+          "x": 0.24,
+          "y": 0.66,
+          "ancho": 240,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "edificio",
+          "x": 0.76,
+          "y": 0.66,
+          "ancho": 240,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "etiqueta": "Krung Thep",
+          "x": 0.5,
+          "y": 0.38,
+          "color": "#2f7fd2",
+          "en": "Krung"
+        },
+        {
+          "etiqueta": "«ciudad de los ángeles»",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "ángeles"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "El nombre ceremonial completo de Bangkok («Krung Thep Mahanakhon Amon Rattanakosin…») tiene 168 letras en su transliteración y es el topónimo más largo del mundo",
+      "fuente": "Guinness World Records, «Longest place name»; Britannica, «Bangkok»"
+    },
+    {
+      "dato": "Bangkok fue fundada como capital por el rey Rama I en 1782; el nombre alude a la ciudad de los ángeles, las joyas y los palacios reales",
+      "fuente": "Britannica, «Bangkok»; Bangkok Metropolitan Administration (bangkok.go.th)"
+    },
+    {
+      "dato": "Los tailandeses la llaman Krung Thep («ciudad de los ángeles»)",
+      "fuente": "Britannica, «Bangkok»"
+    }
+  ],
+  "nota": "El nombre fue modificado después por el rey Rama IV; el guion simplifica diciendo que «se lo dio el rey que la fundó»."
+}

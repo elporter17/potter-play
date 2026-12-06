@@ -1,0 +1,243 @@
+{
+  "id": "explica-mundo-uyuni-espejo",
+  "motor": "explica",
+  "titulo": "Uyuni, el espejo más grande",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "bolivia",
+    "uyuni",
+    "sudamerica",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "El Salar de Uyuni, en Bolivia, es el desierto de sal más grande del mundo. Cuando llueve se vuelve un espejo gigante.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En Bolivia está el Salar de Uyuni, el desierto de sal más grande del mundo: más de 10.000 kilómetros cuadrados.",
+      "voz": "En Bolivia está el Salar de Uyuni, el desierto de sal más grande del mundo: más de diez mil kilómetros cuadrados.",
+      "clave": "desierto de sal",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "cristales_sal",
+          "x": 0.5,
+          "y": 0.66,
+          "ancho": 420,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "+10.000 km²",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 80,
+          "en": "10"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Está a más de 3.600 metros de altura y es casi perfectamente plano.",
+      "voz": "Está a más de tres mil seiscientos metros de altura y es casi perfectamente plano.",
+      "clave": "plano",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "montana",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 380,
+          "anim": "crecer",
+          "en": 0
+        },
+        {
+          "numero": "+3.600 m",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ff8a3d",
+          "tam": 90,
+          "en": "3"
+        },
+        {
+          "etiqueta": "casi plano",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "plano"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Cuando llueve, una capa fina de agua lo cubre y el salar se vuelve un espejo: el cielo se refleja en el suelo.",
+      "clave": "espejo",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "salar_espejo",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 1000,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "etiqueta": "¡un espejo!",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#2f7fd2",
+          "en": "espejo"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Es tan plano que los satélites lo usan para calibrar sus medidas de altura.",
+      "clave": "satélites",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "satelite",
+          "x": 0.5,
+          "y": 0.46,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "satélites",
+          "idle": "flotar"
+        },
+        {
+          "svg": "cristales_sal",
+          "x": 0.5,
+          "y": 0.78,
+          "ancho": 300,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "etiqueta": "regla gigante",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#ffcf4d",
+          "en": "calibrar"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Y bajo la sal hay salmuera con litio, el metal de las baterías de tu celular.",
+      "clave": "litio",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "celular",
+          "x": 0.7,
+          "y": 0.62,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "baterías"
+        },
+        {
+          "svg": "cristales_sal",
+          "x": 0.3,
+          "y": 0.64,
+          "ancho": 300,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "litio",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#6b4fe0",
+          "en": "litio"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "salar_espejo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 900 640\"><rect x='0' y='0' width='900' height='320' fill='#8fd0f5'/><rect x='0' y='320' width='900' height='320' fill='#b5e0f8'/><g fill='#ffffff'><ellipse cx='200' cy='110' rx='90' ry='34'/><ellipse cx='260' cy='95' rx='60' ry='30'/><ellipse cx='640' cy='170' rx='110' ry='36'/><ellipse cx='700' cy='150' rx='60' ry='30'/></g><g fill='#ffffff' opacity='0.6'><ellipse cx='200' cy='530' rx='90' ry='34'/><ellipse cx='260' cy='545' rx='60' ry='30'/><ellipse cx='640' cy='470' rx='110' ry='36'/><ellipse cx='700' cy='490' rx='60' ry='30'/></g><rect x='0' y='316' width='900' height='8' fill='#e9f6fd'/><g fill='#1d1d2b'><circle cx='450' cy='220' r='16'/><rect x='438' y='240' width='24' height='56' rx='10'/><rect x='438' y='290' width='9' height='30'/><rect x='453' y='290' width='9' height='30'/></g><g fill='#1d1d2b' opacity='0.45'><circle cx='450' cy='420' r='16'/><rect x='438' y='344' width='24' height='56' rx='10'/><rect x='438' y='324' width='9' height='30'/><rect x='453' y='324' width='9' height='30'/></g></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "El Salar de Uyuni mide unos 10.582 km², a unos 3.656 m sobre el nivel del mar, y es el salar más grande del mundo",
+      "fuente": "Britannica, «Uyuni Salt Flat»; NASA Earth Observatory, «Salar de Uyuni»"
+    },
+    {
+      "dato": "En la temporada de lluvias (aprox. diciembre–abril) una lámina de agua convierte la superficie en un espejo",
+      "fuente": "NASA Earth Observatory; Britannica"
+    },
+    {
+      "dato": "Su superficie varía menos de un metro en altura y se usa para calibrar altímetros de satélites como ICESat",
+      "fuente": "NASA, «Bolivia’s Salar de Uyuni: a giant calibration target for ICESat» (Borsa et al., 2008, Geophysical Research Letters)"
+    },
+    {
+      "dato": "La salmuera bajo el salar contiene una de las mayores reservas de litio del mundo",
+      "fuente": "USGS, «Mineral Commodity Summaries: Lithium»; YLB (Yacimientos de Litio Bolivianos)"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340">
+<defs><clipPath id="ppc"><ellipse cx="250" cy="170" rx="176" ry="91"/></clipPath></defs>
+<path d="M400 170 L505 88 Q482 170 505 252Z" fill="#f47a20" stroke="#1d1d1d" stroke-width="8" stroke-linejoin="round"/>
+<path d="M165 92 Q260 18 362 98Z" fill="#f47a20" stroke="#1d1d1d" stroke-width="8" stroke-linejoin="round"/>
+<path d="M200 252 Q250 320 310 250Z" fill="#f47a20" stroke="#1d1d1d" stroke-width="8" stroke-linejoin="round"/>
+<ellipse cx="250" cy="170" rx="180" ry="95" fill="#f47a20" stroke="#1d1d1d" stroke-width="8"/>
+<g clip-path="url(#ppc)" fill="#fff" stroke="#1d1d1d" stroke-width="8"><path d="M140 60 Q118 170 140 290 L184 290 Q162 170 184 60Z"/><path d="M245 60 Q270 170 245 290 L292 290 Q317 170 292 60Z"/><rect x="372" y="60" width="40" height="230"/></g>
+<path d="M210 185 Q240 225 205 245" fill="#f9a24f" stroke="#1d1d1d" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="108" cy="150" r="22" fill="#fff" stroke="#1d1d1d" stroke-width="5"/><circle cx="104" cy="152" r="11" fill="#1d1d1d"/>
+<path d="M75 200 Q90 210 105 202" stroke="#1d1d1d" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>

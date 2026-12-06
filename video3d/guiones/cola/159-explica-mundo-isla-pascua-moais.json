@@ -1,0 +1,271 @@
+{
+  "id": "explica-mundo-isla-pascua-moais",
+  "motor": "explica",
+  "titulo": "Los moáis de Pascua tienen cuerpo",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "chile",
+    "isladepascua",
+    "rapanui",
+    "oceania",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "Muchos creen que los moáis de la Isla de Pascua son solo cabezas. Pero bajo tierra, varios esconden cuerpos completos.",
+  "musica": "synthwave",
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "En la Isla de Pascua, en medio del Pacífico, hay cerca de 900 estatuas gigantes: los moáis.",
+      "voz": "En la Isla de Pascua, en medio del Pacífico, hay cerca de novecientas estatuas gigantes: los moáis.",
+      "clave": "moáis",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "isla",
+          "x": 0.5,
+          "y": 0.74,
+          "ancho": 600,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "moai",
+          "x": 0.5,
+          "y": 0.54,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "estatuas"
+        },
+        {
+          "numero": "≈ 900",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#ffcf4d",
+          "tam": 90,
+          "en": "900"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "La isla está a unos 3.700 kilómetros de la costa de Chile, el país al que pertenece.",
+      "voz": "La isla está a unos tres mil setecientos kilómetros de la costa de Chile, el país al que pertenece.",
+      "clave": "Chile",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "isla",
+          "x": 0.24,
+          "y": 0.66,
+          "ancho": 260,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "barco",
+          "x": 0.62,
+          "y": 0.66,
+          "ancho": 260,
+          "anim": "slideIn",
+          "en": "costa",
+          "desde": "derecha"
+        },
+        {
+          "numero": "3.700 km",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 90,
+          "en": "3"
+        },
+        {
+          "etiqueta": "Chile",
+          "x": 0.86,
+          "y": 0.88,
+          "color": "#e8483b",
+          "en": "Chile"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Muchos creen que son solo cabezas. Pero en la cantera, varios están enterrados hasta los hombros.",
+      "clave": "solo cabezas",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "moai",
+          "x": 0.32,
+          "y": 0.64,
+          "ancho": 300,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "moai",
+          "x": 0.7,
+          "y": 0.66,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "cantera"
+        },
+        {
+          "etiqueta": "¿solo cabezas?",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#e8483b",
+          "en": "cabezas"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Al excavar, los arqueólogos hallaron sus cuerpos completos, ¡con grabados en la espalda!",
+      "clave": "cuerpos completos",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "moai_corte",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 440,
+          "anim": "slideIn",
+          "en": 0,
+          "desde": "abajo"
+        },
+        {
+          "marca": true,
+          "x": 0.5,
+          "y": 0.74,
+          "radio": 200,
+          "en": "grabados"
+        },
+        {
+          "etiqueta": "cuerpo bajo tierra",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#ffcf4d",
+          "en": "cuerpos"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Los tallaron los rapanuí con herramientas de piedra. El más alto que llegaron a levantar mide unos 10 metros.",
+      "voz": "Los tallaron los rapanuí con herramientas de piedra. El más alto que llegaron a levantar mide unos diez metros.",
+      "clave": "10 metros",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "moai",
+          "x": 0.42,
+          "y": 0.62,
+          "ancho": 380,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "persona",
+          "x": 0.76,
+          "y": 0.72,
+          "ancho": 120,
+          "anim": "pop",
+          "en": "mide"
+        },
+        {
+          "numero": "≈ 10 m",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#e8483b",
+          "tam": 90,
+          "en": "10"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "moai": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 440\"><path d='M0 440 Q150 330 300 440 Z' fill='#4f9a4e'/><path d='M70 120 Q70 40 150 30 Q230 40 230 120 L220 370 H80 Z' fill='#8d8478'/><path d='M160 30 Q230 40 230 120 L220 370 H170 Z' fill='#77706a'/><rect x='70' y='110' width='160' height='34' rx='12' fill='#6e665e'/><path d='M150 140 L178 250 Q150 262 122 250 Z' fill='#9d948a'/><rect x='104' y='290' width='92' height='16' rx='8' fill='#5f5850'/><path d='M60 150 Q48 230 70 300' stroke='#6e665e' stroke-width='18' fill='none' stroke-linecap='round'/><path d='M240 150 Q252 230 230 300' stroke='#5f5850' stroke-width='18' fill='none' stroke-linecap='round'/></svg>",
+    "moai_corte": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 700\"><rect x='0' y='290' width='400' height='410' fill='#8a5c38' opacity='0.55'/><rect x='0' y='276' width='400' height='20' fill='#4f9a4e'/><path d='M130 70 Q130 10 200 4 Q270 10 270 70 L262 290 H138 Z' fill='#8d8478'/><rect x='130' y='62' width='140' height='28' rx='10' fill='#6e665e'/><path d='M200 86 L222 170 Q200 180 178 170 Z' fill='#9d948a'/><rect x='164' y='210' width='72' height='14' rx='7' fill='#5f5850'/><path d='M110 290 H290 L300 640 Q200 680 100 640 Z' fill='#8d8478'/><path d='M120 330 Q180 470 190 560' stroke='#6e665e' stroke-width='22' fill='none' stroke-linecap='round'/><path d='M280 330 Q220 470 210 560' stroke='#6e665e' stroke-width='22' fill='none' stroke-linecap='round'/><g stroke='#ffcf4d' stroke-width='6' fill='none' opacity='0.9'><circle cx='200' cy='380' r='22'/><circle cx='200' cy='380' r='8'/><path d='M150 470 Q175 440 200 470 Q225 500 250 470'/><path d='M150 500 Q175 470 200 500 Q225 530 250 500'/></g></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Se han inventariado cerca de 900 moáis (unos 887 en el inventario de Van Tilburg)",
+      "fuente": "Easter Island Statue Project (eisp.org); Britannica, «Easter Island»"
+    },
+    {
+      "dato": "La Isla de Pascua (Rapa Nui) pertenece a Chile y está a unos 3.700 km de su costa",
+      "fuente": "Britannica, «Easter Island»; UNESCO, «Rapa Nui National Park»"
+    },
+    {
+      "dato": "Las excavaciones de 2010–2012 en la cantera de Rano Raraku mostraron que las «cabezas» tienen torsos enterrados por sedimento, con petroglifos en la espalda",
+      "fuente": "Easter Island Statue Project, Jo Anne Van Tilburg (UCLA), informes de excavación 2010–2012"
+    },
+    {
+      "dato": "El moái más alto erigido, Paro, mide cerca de 10 m; fueron tallados con herramientas de basalto (toki)",
+      "fuente": "Britannica; Van Tilburg, «Easter Island: Archaeology, Ecology and Culture» (1994)"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "id": "explica-mundo-monaco-pequeno",
+  "motor": "explica",
+  "titulo": "Mónaco cabe en un parque",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "monaco",
+    "europa",
+    "paises",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "Mónaco mide unos 2 km²: es más chico que el Central Park de Nueva York. Y para crecer, le gana terreno al mar.",
+  "musica": "electro",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Mónaco es el segundo país más pequeño del mundo: mide unos 2 kilómetros cuadrados.",
+      "voz": "Mónaco es el segundo país más pequeño del mundo: mide unos dos kilómetros cuadrados.",
+      "clave": "segundo país",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "edificio",
+          "x": 0.22,
+          "y": 0.64,
+          "ancho": 260,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "edificio",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 300,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "edificio",
+          "x": 0.78,
+          "y": 0.64,
+          "ancho": 260,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "≈ 2 km²",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#e8483b",
+          "tam": 96,
+          "en": "2"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Es más chico que el Central Park de Nueva York, que mide 3,4.",
+      "voz": "Es más chico que el Central Park de Nueva York, que mide tres coma cuatro.",
+      "clave": "Central Park",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "arbol",
+          "x": 0.7,
+          "y": 0.62,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "Central"
+        },
+        {
+          "svg": "edificio",
+          "x": 0.28,
+          "y": 0.64,
+          "ancho": 220,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "2 km²",
+          "x": 0.28,
+          "y": 0.36,
+          "color": "#e8483b",
+          "tam": 80,
+          "en": "chico"
+        },
+        {
+          "numero": "3,4 km²",
+          "x": 0.7,
+          "y": 0.36,
+          "color": "#2fa35a",
+          "tam": 80,
+          "en": "3"
+        },
+        {
+          "etiqueta": "Mónaco",
+          "x": 0.28,
+          "y": 0.9,
+          "color": "#e8483b",
+          "en": "chico"
+        },
+        {
+          "etiqueta": "el parque",
+          "x": 0.7,
+          "y": 0.9,
+          "color": "#2fa35a",
+          "en": "Central"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Ahí viven unas 38.000 personas. Es el país con más gente por kilómetro cuadrado.",
+      "voz": "Ahí viven unas treinta y ocho mil personas. Es el país con más gente por kilómetro cuadrado.",
+      "clave": "más gente",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "cien_personas",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 500,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "numero": "≈ 38.000",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 90,
+          "en": "38"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Como no hay espacio, le gana terreno al mar: rellena la costa para hacer barrios nuevos. El último se terminó en 2024.",
+      "voz": "Como no hay espacio, le gana terreno al mar: rellena la costa para hacer barrios nuevos. El último se terminó en dos mil veinticuatro.",
+      "clave": "terreno al mar",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "agua_mar",
+          "x": 0.5,
+          "y": 0.8,
+          "ancho": 1080,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "edificio",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 260,
+          "anim": "crecer",
+          "en": "barrios"
+        },
+        {
+          "svg": "barco",
+          "x": 0.82,
+          "y": 0.74,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "mar",
+          "idle": "balanceo"
+        },
+        {
+          "numero": "2024",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "tam": 80,
+          "en": "2024"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y cada año sus calles se vuelven la pista de una carrera de Fórmula 1.",
+      "clave": "carrera",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "auto",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 520,
+          "anim": "slideIn",
+          "en": "carrera",
+          "desde": "izquierda"
+        },
+        {
+          "etiqueta": "las calles son la pista",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "en": "pista"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Mónaco mide unos 2,08 km² y es el segundo país más pequeño del mundo, después del Vaticano",
+      "fuente": "IMSEE (Instituto de Estadística de Mónaco), «Monaco Statistics Pocket Book»; Britannica, «Monaco»"
+    },
+    {
+      "dato": "Central Park mide 843 acres (≈ 3,41 km²)",
+      "fuente": "Central Park Conservancy (centralparknyc.org), «About the Park»"
+    },
+    {
+      "dato": "Mónaco tiene unos 38.000 habitantes y es el país con mayor densidad de población",
+      "fuente": "IMSEE, censo 2016 y estimaciones; Banco Mundial, «Population density»"
+    },
+    {
+      "dato": "La ampliación sobre el mar Mareterra (≈ 6 ha) se inauguró en 2024; Fontvieille ya se había construido ganando terreno al mar",
+      "fuente": "Gouvernement Princier de Monaco (gouv.mc), «Mareterra»; Britannica"
+    },
+    {
+      "dato": "El Gran Premio de Mónaco se corre en las calles de la ciudad desde 1929",
+      "fuente": "Automobile Club de Monaco (acm.mc); Britannica"
+    }
+  ],
+  "nota": "La superficie varía entre 2,02 y 2,1 km² según la fuente y las obras sobre el mar; por eso «unos 2»."
+}

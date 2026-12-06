@@ -1,0 +1,311 @@
+{
+  "id": "explica-mundo-nueva-zelanda-ovejas",
+  "motor": "explica",
+  "titulo": "Más ovejas que personas",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "nuevazelanda",
+    "ovejas",
+    "oceania",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "En Nueva Zelanda hay más de cuatro ovejas por persona. Y en 1982 había 22 por cada habitante.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En Nueva Zelanda hay más ovejas que personas. Muchas más.",
+      "clave": "más ovejas",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "colinas",
+          "x": 0.5,
+          "y": 0.82,
+          "ancho": 1080,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "oveja",
+          "x": 0.26,
+          "y": 0.64,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "ovejas",
+          "idle": "balanceo"
+        },
+        {
+          "svg": "oveja",
+          "x": 0.7,
+          "y": 0.62,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "Muchas",
+          "idle": "balanceo"
+        },
+        {
+          "svg": "persona",
+          "x": 0.5,
+          "y": 0.5,
+          "ancho": 120,
+          "anim": "pop",
+          "en": "personas"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Hay unos 5,3 millones de habitantes y más de 23 millones de ovejas: más de 4 por persona.",
+      "voz": "Hay unos cinco coma tres millones de habitantes y más de veintitrés millones de ovejas: más de cuatro por persona.",
+      "clave": "4 por persona",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "persona",
+          "x": 0.2,
+          "y": 0.62,
+          "ancho": 150,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "oveja",
+          "x": 0.48,
+          "y": 0.62,
+          "ancho": 180,
+          "anim": "pop",
+          "en": "ovejas"
+        },
+        {
+          "svg": "oveja",
+          "x": 0.66,
+          "y": 0.62,
+          "ancho": 180,
+          "anim": "pop",
+          "en": "ovejas"
+        },
+        {
+          "svg": "oveja",
+          "x": 0.84,
+          "y": 0.62,
+          "ancho": 180,
+          "anim": "pop",
+          "en": "ovejas"
+        },
+        {
+          "svg": "oveja",
+          "x": 0.66,
+          "y": 0.78,
+          "ancho": 180,
+          "anim": "pop",
+          "en": "4"
+        },
+        {
+          "numero": "1 : 4",
+          "x": 0.5,
+          "y": 0.38,
+          "color": "#2fa35a",
+          "tam": 100,
+          "en": "4"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Y antes eran muchas más: en 1982 llegaron a unos 70 millones. ¡22 por persona!",
+      "voz": "Y antes eran muchas más: en mil novecientos ochenta y dos llegaron a unos setenta millones. ¡Veintidós por persona!",
+      "clave": "1982",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "oveja",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 420,
+          "anim": "pop",
+          "en": 0,
+          "idle": "latido"
+        },
+        {
+          "numero": "1982",
+          "x": 0.3,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "tam": 80,
+          "en": "1982"
+        },
+        {
+          "numero": "70 millones",
+          "x": 0.7,
+          "y": 0.36,
+          "color": "#e8483b",
+          "tam": 70,
+          "en": "70"
+        },
+        {
+          "etiqueta": "22 por persona",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#e8483b",
+          "en": "22"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "¿Por qué tantas? Pasto verde casi todo el año, mucha lluvia y ningún lobo ni zorro nativo.",
+      "clave": "Pasto verde",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "colinas",
+          "x": 0.5,
+          "y": 0.8,
+          "ancho": 1080,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "nube",
+          "x": 0.3,
+          "y": 0.44,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "lluvia",
+          "idle": "flotar"
+        },
+        {
+          "svg": "oveja",
+          "x": 0.66,
+          "y": 0.66,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "Pasto"
+        },
+        {
+          "etiqueta": "sin depredadores",
+          "x": 0.5,
+          "y": 0.92,
+          "color": "#2fa35a",
+          "en": "ningún"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Hoy hay menos porque muchos granjeros cambiaron a vacas lecheras o a plantar árboles.",
+      "clave": "vacas lecheras",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "vaca",
+          "x": 0.3,
+          "y": 0.64,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "vacas"
+        },
+        {
+          "svg": "arbol",
+          "x": 0.74,
+          "y": 0.62,
+          "ancho": 280,
+          "anim": "pop",
+          "en": "árboles"
+        },
+        {
+          "etiqueta": "menos ovejas",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "en": "menos"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "oveja": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 320 260\"><g fill='#3a3a48'><rect x='90' y='170' width='18' height='70' rx='8'/><rect x='130' y='175' width='18' height='70' rx='8'/><rect x='190' y='175' width='18' height='70' rx='8'/><rect x='228' y='170' width='18' height='70' rx='8'/></g><g fill='#f4f1ea'><circle cx='110' cy='120' r='50'/><circle cx='165' cy='95' r='55'/><circle cx='220' cy='120' r='50'/><circle cx='140' cy='160' r='45'/><circle cx='200' cy='160' r='45'/><circle cx='250' cy='150' r='38'/></g><ellipse cx='70' cy='120' rx='36' ry='44' fill='#3a3a48'/><ellipse cx='42' cy='100' rx='18' ry='9' fill='#3a3a48'/><circle cx='62' cy='112' r='6' fill='#ffffff'/><circle cx='63' cy='113' r='3' fill='#1d1d2b'/><circle cx='86' cy='82' r='20' fill='#f4f1ea'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Nueva Zelanda tenía unos 23–24 millones de ovejas en 2023–2024 y una población de unos 5,3 millones",
+      "fuente": "Stats NZ, «Agricultural production statistics: June 2024»; Stats NZ, estimaciones de población"
+    },
+    {
+      "dato": "El máximo histórico fue de unos 70 millones de ovejas en 1982, cuando había unos 3,2 millones de habitantes (≈ 22 por persona)",
+      "fuente": "Te Ara – The Encyclopedia of New Zealand, «Sheep farming»; Stats NZ"
+    },
+    {
+      "dato": "El clima templado y lluvioso permite pastoreo casi todo el año y no hay mamíferos depredadores nativos (solo murciélagos)",
+      "fuente": "Te Ara, «Sheep farming» y «Native land mammals»"
+    },
+    {
+      "dato": "La caída se debe a la conversión de granjas a lechería y forestación",
+      "fuente": "Beef + Lamb New Zealand; Stats NZ"
+    }
+  ]
+}

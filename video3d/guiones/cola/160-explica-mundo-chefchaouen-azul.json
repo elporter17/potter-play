@@ -1,0 +1,279 @@
+{
+  "id": "explica-mundo-chefchaouen-azul",
+  "motor": "explica",
+  "titulo": "El pueblo pintado de azul",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "marruecos",
+    "chefchaouen",
+    "africa",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "En las montañas de Marruecos hay un pueblo donde casi todo es azul. Nadie sabe con certeza por qué, pero hay varias teorías.",
+  "musica": "lofi",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En las montañas de Marruecos hay un pueblo donde casi todo es azul: Chefchaouen, fundado en 1471.",
+      "voz": "En las montañas de Marruecos hay un pueblo donde casi todo es azul: Chefchauen, fundado en mil cuatrocientos setenta y uno.",
+      "clave": "azul",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "montana",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 520,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "casa_azul",
+          "x": 0.24,
+          "y": 0.72,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "azul"
+        },
+        {
+          "svg": "casa_azul",
+          "x": 0.5,
+          "y": 0.74,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "azul"
+        },
+        {
+          "svg": "casa_azul",
+          "x": 0.76,
+          "y": 0.72,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "azul"
+        },
+        {
+          "numero": "1471",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#2f7fd2",
+          "tam": 80,
+          "en": "1471"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Paredes, escaleras, puertas y callejones están pintados en tonos de azul.",
+      "clave": "tonos de azul",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "casa_azul",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 440,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "paredes",
+          "x": 0.22,
+          "y": 0.4,
+          "color": "#2f7fd2",
+          "en": "Paredes"
+        },
+        {
+          "etiqueta": "escaleras",
+          "x": 0.78,
+          "y": 0.4,
+          "color": "#2f7fd2",
+          "en": "escaleras"
+        },
+        {
+          "etiqueta": "puertas",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#2f7fd2",
+          "en": "puertas"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "¿Por qué? No hay una sola respuesta. La más contada: familias judías llegaron en los años 30 y lo pintaron así porque el azul les recordaba al cielo.",
+      "voz": "¿Por qué? No hay una sola respuesta. La más contada: familias judías llegaron en los años treinta y lo pintaron así porque el azul les recordaba al cielo.",
+      "clave": "al cielo",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "casa_azul",
+          "x": 0.3,
+          "y": 0.66,
+          "ancho": 300,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "nube",
+          "x": 0.72,
+          "y": 0.5,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "cielo",
+          "idle": "flotar"
+        },
+        {
+          "etiqueta": "azul = cielo",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "en": "recordaba"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Otros dicen que el azul espanta a los mosquitos o que mantiene las casas más frescas.",
+      "clave": "mosquitos",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "casa_azul",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 360,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "¿espanta mosquitos?",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "en": "mosquitos"
+        },
+        {
+          "etiqueta": "¿más fresco?",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#ffcf4d",
+          "en": "frescas"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Hoy los vecinos lo repintan seguido, y se volvió uno de los pueblos más fotografiados del mundo.",
+      "clave": "fotografiados",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "camara",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "fotografiados",
+          "idle": "latido"
+        },
+        {
+          "svg": "casa_azul",
+          "x": 0.2,
+          "y": 0.74,
+          "ancho": 200,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "casa_azul",
+          "x": 0.8,
+          "y": 0.74,
+          "ancho": 200,
+          "anim": "pop",
+          "en": 0
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "casa_azul": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 380\"><rect x='20' y='40' width='260' height='330' fill='#4a8fe0'/><rect x='20' y='40' width='260' height='24' fill='#3b78c4'/><path d='M100 370 V250 Q150 190 200 250 V370 Z' fill='#1f4f9a'/><circle cx='186' cy='310' r='6' fill='#ffcf4d'/><rect x='50' y='110' width='60' height='70' rx='30' fill='#1f4f9a'/><rect x='190' y='110' width='60' height='70' rx='30' fill='#1f4f9a'/><rect x='46' y='180' width='68' height='14' fill='#e8483b'/><rect x='186' y='180' width='68' height='14' fill='#e8483b'/><g fill='#2fa35a'><circle cx='60' cy='176' r='12'/><circle cx='80' cy='172' r='12'/><circle cx='100' cy='176' r='12'/><circle cx='200' cy='176' r='12'/><circle cx='220' cy='172' r='12'/><circle cx='240' cy='176' r='12'/></g><rect x='34' y='330' width='34' height='40' rx='4' fill='#ff8a3d'/><circle cx='51' cy='320' r='18' fill='#2fa35a'/></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Chefchaouen, en las montañas del Rif (Marruecos), fue fundada en 1471",
+      "fuente": "Britannica, «Chefchaouen»"
+    },
+    {
+      "dato": "La teoría más citada atribuye el azul a refugiados judíos llegados en la década de 1930, que asociaban el azul con el cielo; otras teorías hablan de repeler mosquitos o refrescar las casas",
+      "fuente": "BBC Travel, «Why is this Moroccan city painted blue?»; Smithsonian Magazine, «Why Is This Moroccan City Blue?»"
+    },
+    {
+      "dato": "Los vecinos repintan las paredes con frecuencia y la ciudad es un destino turístico muy fotografiado",
+      "fuente": "BBC Travel; Office National Marocain du Tourisme (visitmorocco.com)"
+    }
+  ],
+  "nota": "No hay una explicación única comprobada del color; el guion lo presenta como teorías."
+}

@@ -1,0 +1,260 @@
+{
+  "id": "explica-mundo-svalbard-cementerio",
+  "motor": "explica",
+  "titulo": "El pueblo donde no se entierra",
+  "categoria": "mundo",
+  "etiquetas": [
+    "mundo",
+    "noruega",
+    "svalbard",
+    "artico",
+    "europa",
+    "sabiasque",
+    "curiosidades"
+  ],
+  "descripcion": "En Longyearbyen, en el Ártico, desde los años 50 no se entierran cuerpos: el suelo congelado no los deja descomponerse.",
+  "musica": "synthwave",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En Longyearbyen, un pueblo del Ártico noruego, desde los años 50 no se entierran cuerpos en el cementerio.",
+      "voz": "En Longuierbiuen, un pueblo del Ártico noruego, desde los años cincuenta no se entierran cuerpos en el cementerio.",
+      "clave": "no se entierran",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "montana",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 460,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "casa",
+          "x": 0.3,
+          "y": 0.74,
+          "ancho": 200,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "casa",
+          "x": 0.7,
+          "y": 0.74,
+          "ancho": 200,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "Longyearbyen, Noruega",
+          "x": 0.5,
+          "y": 0.33,
+          "color": "#2f7fd2",
+          "en": "Longyearbyen"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "La razón: el suelo está congelado todo el año. Se llama permafrost, y ahí los cuerpos no se descomponen.",
+      "clave": "permafrost",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1.12
+        ],
+        "a": [
+          0.5,
+          0.6,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "cruces",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 600,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "hielo",
+          "x": 0.5,
+          "y": 0.84,
+          "ancho": 160,
+          "anim": "pop",
+          "en": "congelado",
+          "idle": "latido"
+        },
+        {
+          "etiqueta": "permafrost",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "en": "permafrost"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Los científicos incluso hallaron restos del virus de la gripe de 1918 en personas enterradas ahí.",
+      "voz": "Los científicos incluso hallaron restos del virus de la gripe de mil novecientos dieciocho en personas enterradas ahí.",
+      "clave": "gripe de 1918",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "lupa",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "científicos"
+        },
+        {
+          "numero": "1918",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#ffcf4d",
+          "tam": 96,
+          "en": "1918"
+        },
+        {
+          "etiqueta": "virus conservado",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#ffcf4d",
+          "en": "virus"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Por eso, a quien está muy enfermo lo llevan a otra parte de Noruega. Y no hay partos: las embarazadas viajan antes al continente.",
+      "clave": "embarazadas",
+      "camara": {
+        "de": [
+          0.45,
+          0.6,
+          1
+        ],
+        "a": [
+          0.55,
+          0.6,
+          1.1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "avion",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 520,
+          "anim": "slideIn",
+          "en": "llevan",
+          "desde": "izquierda"
+        },
+        {
+          "etiqueta": "al continente",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "en": "continente"
+        },
+        {
+          "etiqueta": "sin partos en el pueblo",
+          "x": 0.5,
+          "y": 0.82,
+          "color": "#e8483b",
+          "en": "partos"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y para salir del pueblo hay que ir protegido: por ahí rondan osos polares.",
+      "clave": "osos polares",
+      "camara": {
+        "de": [
+          0.5,
+          0.6,
+          1.1
+        ],
+        "a": [
+          0.5,
+          0.62,
+          1
+        ]
+      },
+      "capas": [
+        {
+          "svg": "artico",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 400,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "etiqueta": "¡cuidado con los osos!",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#e8483b",
+          "en": "osos"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Síguenos para dar otra vuelta al mundo muy pronto.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "cruces": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 500 300\"><rect x='0' y='220' width='500' height='80' rx='20' fill='#eef4f8'/><g fill='#7a5a44'><rect x='110' y='90' width='18' height='150'/><rect x='80' y='120' width='78' height='16'/><rect x='240' y='70' width='18' height='170'/><rect x='206' y='104' width='86' height='16'/><rect x='370' y='100' width='18' height='140'/><rect x='342' y='128' width='74' height='16'/></g><g fill='#ffffff'><rect x='100' y='84' width='38' height='8' rx='4'/><rect x='230' y='64' width='38' height='8' rx='4'/><rect x='360' y='94' width='38' height='8' rx='4'/></g></svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "En el cementerio de Longyearbyen (Svalbard) no se entierran cuerpos desde la década de 1950 porque el permafrost impide su descomposición; solo se permiten urnas con autorización",
+      "fuente": "Visit Svalbard (visitsvalbard.com); BBC Travel, «The Arctic town where dying is forbidden» (2016)"
+    },
+    {
+      "dato": "En 1998 un equipo encabezado por Kirsty Duncan exhumó víctimas de la gripe de 1918 en Longyearbyen y obtuvo muestras de tejido para estudiar el virus",
+      "fuente": "Duncan, K., «Hunting the 1918 Flu» (University of Toronto Press, 2003); BBC News (1998)"
+    },
+    {
+      "dato": "Los enfermos graves se trasladan al continente y las embarazadas viajan a dar a luz fuera de Svalbard, porque el hospital local no atiende partos",
+      "fuente": "Sysselmesteren på Svalbard (Gobernador de Svalbard); Universitetssykehuset Nord-Norge (UNN)"
+    },
+    {
+      "dato": "Fuera de los poblados se exige protección contra osos polares",
+      "fuente": "Sysselmesteren på Svalbard, «Polar bear safety»"
+    }
+  ],
+  "nota": "No existe una ley que «prohíba morir»: lo que hay es la falta de entierros y el traslado de enfermos graves, y así lo dice el guion."
+}
