@@ -1,0 +1,208 @@
+{
+  "id": "explica-como-se-forma-volcan",
+  "motor": "explica",
+  "titulo": "¿Cómo se forma un volcán?",
+  "categoria": "ciencia",
+  "etiquetas": [
+    "ciencia",
+    "volcan",
+    "tierra",
+    "magma",
+    "geologia"
+  ],
+  "descripcion": "Placas que chocan o se separan, roca que se derrite, magma que sube como aceite en agua y capas de lava.",
+  "musica": "synthwave",
+  "paleta": {
+    "a": "#ffd0b0",
+    "b": "#d9531e"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Un volcán no es una montaña cualquiera: es una puerta al interior caliente del planeta.",
+      "clave": "puerta",
+      "capas": [
+        {
+          "svg": "volcan",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 760,
+          "anim": "pop",
+          "en": 0
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "La capa de afuera de la Tierra está partida en placas gigantes que se mueven unos centímetros al año.",
+      "clave": "placas",
+      "capas": [
+        {
+          "svg": "tierra_corte",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 520,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": 0
+        },
+        {
+          "etiqueta": "placas",
+          "x": 0.2,
+          "y": 0.36,
+          "color": "#d9531e",
+          "en": "placas"
+        },
+        {
+          "numero": "cm por año",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#d9531e",
+          "en": "centímetros"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Donde una placa se hunde bajo otra, o donde se separan, la roca se derrite: es el magma, a más de 700 grados.",
+      "voz": "Donde una placa se hunde bajo otra, o donde se separan, la roca se derrite: es el magma, a más de setecientos grados.",
+      "clave": "magma",
+      "capas": [
+        {
+          "svg": "fuego",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 300,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "derrite"
+        },
+        {
+          "etiqueta": "roca derretida",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#d9531e",
+          "en": "magma"
+        },
+        {
+          "numero": "700–1.200 °C",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#d9531e",
+          "en": "700"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "El magma es más liviano que la roca que lo rodea, así que sube, como una gota de aceite en el agua.",
+      "clave": "sube",
+      "capas": [
+        {
+          "svg": "gota",
+          "x": 0.45,
+          "y": 0.66,
+          "ancho": 220,
+          "anim": "slideIn",
+          "colores": {
+            "#3da5f0": "#ff7a1a",
+            "#1f7fca": "#d9531e"
+          },
+          "desde": "abajo",
+          "en": "sube"
+        },
+        {
+          "svg": "flecha_sube",
+          "x": 0.75,
+          "y": 0.58,
+          "ancho": 140,
+          "anim": "pop",
+          "en": "sube"
+        },
+        {
+          "etiqueta": "más liviano",
+          "x": 0.45,
+          "y": 0.88,
+          "color": "#1d1d2b",
+          "en": "liviano"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Cuando encuentra una grieta, sale. Afuera se llama lava, y cada erupción deja capas de lava y ceniza.",
+      "clave": "lava",
+      "capas": [
+        {
+          "svg": "volcan",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 760,
+          "anim": "pop",
+          "idle": "sacudir",
+          "en": 0
+        },
+        {
+          "etiqueta": "lava",
+          "x": 0.22,
+          "y": 0.88,
+          "color": "#d9531e",
+          "en": "lava"
+        },
+        {
+          "etiqueta": "ceniza",
+          "x": 0.78,
+          "y": 0.38,
+          "color": "#1d1d2b",
+          "en": "ceniza"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Capa tras capa, la montaña crece. Hoy hay unos 1.350 volcanes que podrían hacer erupción.",
+      "voz": "Capa tras capa, la montaña crece. Hoy hay unos mil trescientos cincuenta volcanes que podrían hacer erupción.",
+      "clave": "1.350",
+      "capas": [
+        {
+          "svg": "volcan",
+          "x": 0.5,
+          "y": 0.68,
+          "ancho": 620,
+          "anim": "crecer",
+          "en": "crece"
+        },
+        {
+          "numero": "≈ 1.350",
+          "x": 0.5,
+          "y": 0.38,
+          "color": "#d9531e",
+          "en": "1.350"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Literalmente, la Tierra hablando desde adentro. Síguenos para más datos random.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "volcan": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 480\">\n<path d=\"M200 125 C160 70 220 20 275 45 C300 0 395 10 392 70 C455 62 475 135 410 140 Z\" fill=\"#8a8f99\"/>\n<path d=\"M250 110 C240 80 270 60 300 75 C320 55 360 70 350 100 Z\" fill=\"#a9aeb7\"/>\n<path d=\"M20 470 L232 150 L368 150 L580 470Z\" fill=\"#7a5a44\"/>\n<path d=\"M300 150 L368 150 L580 470 L420 470Z\" fill=\"#634634\"/>\n<ellipse cx=\"300\" cy=\"152\" rx=\"70\" ry=\"16\" fill=\"#ff7a1a\"/>\n<path d=\"M250 152 C240 220 272 262 242 332 C232 362 262 372 264 342 C272 282 292 232 286 152Z\" fill=\"#ff6a1a\"/>\n<path d=\"M318 152 C330 210 368 240 360 300 C356 330 384 334 384 304 C386 250 350 200 344 152Z\" fill=\"#ff8f2a\"/>\n<path d=\"M20 470 H580\" stroke=\"#4a3426\" stroke-width=\"10\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "La corteza terrestre está dividida en placas tectónicas que se mueven unos pocos centímetros por año; la mayoría de los volcanes se forma donde las placas se separan o donde una se hunde bajo otra (subducción)",
+      "fuente": "USGS, «Understanding plate motions»; USGS Volcano Hazards Program, «How volcanoes work»"
+    },
+    {
+      "dato": "El magma suele estar entre unos 700 y 1.200 °C y asciende porque es menos denso que la roca que lo rodea; al salir se llama lava y las erupciones acumulan capas de lava y ceniza",
+      "fuente": "Encyclopaedia Britannica, «Magma» y «Volcano»"
+    },
+    {
+      "dato": "Hay unos 1.350 volcanes potencialmente activos en el mundo, sin contar los de las dorsales oceánicas",
+      "fuente": "USGS Volcano Hazards Program, «Volcanoes: frequently asked questions»"
+    }
+  ]
+}

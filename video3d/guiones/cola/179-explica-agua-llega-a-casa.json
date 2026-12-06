@@ -1,0 +1,229 @@
+{
+  "id": "explica-agua-llega-a-casa",
+  "motor": "explica",
+  "titulo": "¿Cómo llega el agua a tu casa?",
+  "categoria": "comofunciona",
+  "etiquetas": [
+    "comofunciona",
+    "agua",
+    "casa",
+    "ciudad",
+    "gravedad"
+  ],
+  "descripcion": "Del río a la planta, de la planta a un tanque en lo alto, y de ahí baja sola por gravedad hasta tu llave.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#cfeeff",
+    "b": "#2f8fd8"
+  },
+  "escenas": [
+    {
+      "fondo": "cocina",
+      "texto": "Abres la llave y sale agua limpia. Pero antes de llegar, hizo un viaje larguísimo.",
+      "clave": "viaje",
+      "capas": [
+        {
+          "svg": "grifo",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 420,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "gotas",
+          "x": 0.5,
+          "y": 0.84,
+          "ancho": 260,
+          "anim": "caer",
+          "en": "agua"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Empieza en un río, un lago o un pozo bajo tierra, donde el agua todavía no se puede beber.",
+      "clave": "río",
+      "capas": [
+        {
+          "svg": "rio",
+          "x": 0.28,
+          "y": 0.5,
+          "ancho": 380,
+          "anim": "pop",
+          "en": "río"
+        },
+        {
+          "svg": "lago",
+          "x": 0.75,
+          "y": 0.52,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "lago"
+        },
+        {
+          "svg": "subsuelo",
+          "x": 0.5,
+          "y": 0.8,
+          "ancho": 360,
+          "anim": "pop",
+          "en": "pozo"
+        }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Llega a una planta potabilizadora: le sacan la tierra, la filtran con arena y la desinfectan con cloro.",
+      "clave": "potabilizadora",
+      "capas": [
+        {
+          "svg": "cubo_agua",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 320,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "sin tierra",
+          "x": 0.2,
+          "y": 0.38,
+          "color": "#1d1d2b",
+          "en": "tierra"
+        },
+        {
+          "etiqueta": "filtro de arena",
+          "x": 0.76,
+          "y": 0.44,
+          "color": "#1d1d2b",
+          "en": "arena"
+        },
+        {
+          "etiqueta": "cloro",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#2f9e5a",
+          "en": "cloro"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Luego la suben a tanques en lo alto: en cerros o en torres. ¿Por qué tan arriba?",
+      "clave": "tan arriba",
+      "capas": [
+        {
+          "svg": "torre_agua",
+          "x": 0.55,
+          "y": 0.62,
+          "ancho": 340,
+          "anim": "pop",
+          "en": "tanques"
+        },
+        {
+          "svg": "flecha_sube",
+          "x": 0.2,
+          "y": 0.62,
+          "ancho": 120,
+          "anim": "pop",
+          "en": "suben"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Por la gravedad. Desde allá, el agua baja sola y empuja por tuberías bajo la calle hasta tu casa.",
+      "clave": "gravedad",
+      "capas": [
+        {
+          "svg": "torre_agua",
+          "x": 0.2,
+          "y": 0.55,
+          "ancho": 240,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "casa",
+          "x": 0.8,
+          "y": 0.6,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "casa"
+        },
+        {
+          "svg": "tuberia",
+          "x": 0.5,
+          "y": 0.84,
+          "ancho": 860,
+          "anim": "slideIn",
+          "desde": "izquierda",
+          "en": "tuberías"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Cada 10 metros de altura le dan una atmósfera de presión: suficiente para subir hasta tu ducha.",
+      "voz": "Cada diez metros de altura le dan una atmósfera de presión: suficiente para subir hasta tu ducha.",
+      "clave": "presión",
+      "capas": [
+        {
+          "svg": "torre_agua",
+          "x": 0.28,
+          "y": 0.6,
+          "ancho": 300,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "regla_marea",
+          "x": 0.52,
+          "y": 0.6,
+          "ancho": 110,
+          "anim": "pop",
+          "en": "altura"
+        },
+        {
+          "numero": "10 m = 1 atm",
+          "x": 0.74,
+          "y": 0.42,
+          "color": "#2f8fd8",
+          "en": "10"
+        },
+        {
+          "svg": "grifo",
+          "x": 0.76,
+          "y": 0.7,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "ducha"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Cuida cada gota: hizo un viaje enorme para llegar. Síguenos para más.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "torre_agua": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 480\">\n<g stroke=\"#6c7680\" stroke-width=\"14\" stroke-linecap=\"round\"><path d=\"M80 200 L50 470\"/><path d=\"M220 200 L250 470\"/><path d=\"M120 205 L110 470\"/><path d=\"M180 205 L190 470\"/><path d=\"M62 360 H238\"/><path d=\"M72 280 H228\"/></g>\n<path d=\"M40 90 Q150 20 260 90 V200 Q150 232 40 200Z\" fill=\"#3da5f0\"/>\n<path d=\"M40 90 Q150 20 260 90 Q150 122 40 90Z\" fill=\"#7cc4f5\"/>\n<rect x=\"40\" y=\"135\" width=\"220\" height=\"14\" fill=\"#1f7fca\"/>\n</svg>",
+    "tuberia": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 200\">\n<rect x=\"0\" y=\"50\" width=\"600\" height=\"100\" rx=\"12\" fill=\"#9aa4ae\"/><rect x=\"0\" y=\"68\" width=\"600\" height=\"64\" fill=\"#3da5f0\"/>\n<rect x=\"0\" y=\"68\" width=\"600\" height=\"14\" fill=\"#7cc4f5\"/>\n<g fill=\"#ffffff\"><path d=\"M110 82 L150 100 L110 118Z\"/><path d=\"M280 82 L320 100 L280 118Z\"/><path d=\"M450 82 L490 100 L450 118Z\"/></g>\n<g fill=\"#6c7680\"><rect x=\"190\" y=\"40\" width=\"26\" height=\"120\" rx=\"6\"/><rect x=\"380\" y=\"40\" width=\"26\" height=\"120\" rx=\"6\"/></g>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "El agua potable se toma de ríos, lagos o acuíferos y se trata con coagulación, sedimentación, filtración (por ejemplo con arena) y desinfección (por ejemplo con cloro)",
+      "fuente": "CDC, «Water treatment»; U.S. EPA, «Overview of drinking water treatment technologies»"
+    },
+    {
+      "dato": "Los tanques elevados usan la gravedad para dar presión a la red de distribución",
+      "fuente": "U.S. EPA, «Finished water storage facilities» (2002); Encyclopaedia Britannica, «Water supply system»"
+    },
+    {
+      "dato": "Una columna de agua de unos 10 metros ejerce una presión cercana a una atmósfera (≈ 98 kPa)",
+      "fuente": "Encyclopaedia Britannica, «Pressure: hydrostatic pressure»"
+    }
+  ]
+}

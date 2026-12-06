@@ -1,0 +1,248 @@
+{
+  "id": "explica-como-se-hace-papel",
+  "motor": "explica",
+  "titulo": "¿Cómo se hace el papel?",
+  "categoria": "comofunciona",
+  "etiquetas": [
+    "comofunciona",
+    "papel",
+    "arboles",
+    "fabrica",
+    "reciclaje"
+  ],
+  "descripcion": "Del tronco a la hoja: astillas, una sopa de fibras que es 99 % agua, una malla y rodillos calientes.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#fff1d6",
+    "b": "#b98a52"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "La hoja de tu cuaderno fue un árbol. ¿Cómo se convierte la madera en papel?",
+      "clave": "papel",
+      "capas": [
+        {
+          "svg": "arbol",
+          "x": 0.24,
+          "y": 0.6,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "árbol"
+        },
+        {
+          "svg": "flecha",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 150,
+          "anim": "pop",
+          "sombra": false,
+          "en": "convierte"
+        },
+        {
+          "svg": "documento",
+          "x": 0.76,
+          "y": 0.6,
+          "ancho": 280,
+          "anim": "pop",
+          "en": "papel"
+        }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Los troncos se pelan, se les quita la corteza, y se cortan en astillas chiquitas.",
+      "clave": "astillas",
+      "capas": [
+        {
+          "svg": "tocones",
+          "x": 0.5,
+          "y": 0.74,
+          "ancho": 820,
+          "anim": "fade",
+          "en": "troncos"
+        },
+        {
+          "svg": "astillas",
+          "x": 0.5,
+          "y": 0.46,
+          "ancho": 460,
+          "anim": "pop",
+          "en": "astillas"
+        },
+        {
+          "etiqueta": "sin corteza",
+          "x": 0.5,
+          "y": 0.94,
+          "color": "#1d1d2b",
+          "en": "corteza"
+        }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Las astillas se cocinan con agua y químicos hasta que se separan sus fibras: la celulosa. Queda una pasta.",
+      "clave": "celulosa",
+      "capas": [
+        {
+          "svg": "olla",
+          "x": 0.5,
+          "y": 0.7,
+          "ancho": 520,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "burbujas": true,
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 360,
+          "alto": 200,
+          "n": 12,
+          "en": "cocinan"
+        },
+        {
+          "svg": "fuego",
+          "x": 0.5,
+          "y": 0.89,
+          "ancho": 190,
+          "anim": "pop",
+          "en": "cocinan"
+        },
+        {
+          "etiqueta": "fibras de celulosa",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#b98a52",
+          "en": "celulosa"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Esa pasta es casi pura agua: al empezar, más del 99 por ciento.",
+      "voz": "Esa pasta es casi pura agua: al empezar, más del noventa y nueve por ciento.",
+      "clave": "agua",
+      "capas": [
+        {
+          "svg": "gota",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 300,
+          "anim": "pop",
+          "idle": "balanceo",
+          "en": "agua"
+        },
+        {
+          "numero": "99 % agua",
+          "x": 0.5,
+          "y": 0.84,
+          "color": "#2f7fd2",
+          "en": "99"
+        }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Se riega sobre una malla, el agua escurre, y rodillos calientes la aprietan y la secan.",
+      "clave": "rodillos",
+      "capas": [
+        {
+          "svg": "malla",
+          "x": 0.24,
+          "y": 0.5,
+          "ancho": 280,
+          "anim": "pop",
+          "en": "malla"
+        },
+        {
+          "svg": "gotas",
+          "x": 0.24,
+          "y": 0.74,
+          "ancho": 240,
+          "anim": "caer",
+          "en": "escurre"
+        },
+        {
+          "svg": "rodillos",
+          "x": 0.7,
+          "y": 0.62,
+          "ancho": 460,
+          "anim": "pop",
+          "en": "rodillos"
+        },
+        {
+          "svg": "ondas_calor",
+          "x": 0.7,
+          "y": 0.42,
+          "ancho": 120,
+          "anim": "pop",
+          "sombra": false,
+          "en": "calientes"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Sale una hoja gigante, kilómetros de papel por hora. Y se puede reciclar unas 5 a 7 veces.",
+      "voz": "Sale una hoja gigante, kilómetros de papel por hora. Y se puede reciclar unas cinco a siete veces.",
+      "clave": "reciclar",
+      "capas": [
+        {
+          "svg": "documento",
+          "x": 0.32,
+          "y": 0.58,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "hoja"
+        },
+        {
+          "svg": "flecha_giro",
+          "x": 0.72,
+          "y": 0.58,
+          "ancho": 240,
+          "anim": "pop",
+          "sombra": false,
+          "en": "reciclar"
+        },
+        {
+          "numero": "5 a 7 veces",
+          "x": 0.72,
+          "y": 0.82,
+          "color": "#2f9e5a",
+          "en": "5"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Dato final: el papel se inventó en China hace casi 2.000 años. Síguenos para más.",
+      "voz": "Dato final: el papel se inventó en China hace casi dos mil años. Síguenos para más.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "astillas": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 260\">\n<g fill=\"#e2b77c\" stroke=\"#b98a52\" stroke-width=\"5\">\n<rect x=\"40\" y=\"120\" width=\"120\" height=\"34\" rx=\"6\" transform=\"rotate(-15 100 137)\"/><rect x=\"170\" y=\"70\" width=\"110\" height=\"30\" rx=\"6\" transform=\"rotate(12 225 85)\"/>\n<rect x=\"300\" y=\"110\" width=\"130\" height=\"32\" rx=\"6\" transform=\"rotate(-8 365 126)\"/><rect x=\"120\" y=\"180\" width=\"100\" height=\"30\" rx=\"6\" transform=\"rotate(20 170 195)\"/>\n<rect x=\"250\" y=\"170\" width=\"120\" height=\"34\" rx=\"6\" transform=\"rotate(-20 310 187)\"/><rect x=\"380\" y=\"190\" width=\"90\" height=\"28\" rx=\"6\" transform=\"rotate(10 425 204)\"/>\n<rect x=\"60\" y=\"40\" width=\"90\" height=\"28\" rx=\"6\" transform=\"rotate(25 105 54)\"/>\n</g>\n</svg>",
+    "rodillos": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 300\">\n<g fill=\"#8b95a0\" stroke=\"#5e6670\" stroke-width=\"8\"><circle cx=\"100\" cy=\"88\" r=\"60\"/><circle cx=\"250\" cy=\"88\" r=\"60\"/><circle cx=\"400\" cy=\"88\" r=\"60\"/><circle cx=\"175\" cy=\"212\" r=\"60\"/><circle cx=\"325\" cy=\"212\" r=\"60\"/></g>\n<g fill=\"#cfd6dc\"><circle cx=\"100\" cy=\"88\" r=\"16\"/><circle cx=\"250\" cy=\"88\" r=\"16\"/><circle cx=\"400\" cy=\"88\" r=\"16\"/><circle cx=\"175\" cy=\"212\" r=\"16\"/><circle cx=\"325\" cy=\"212\" r=\"16\"/></g>\n<rect x=\"0\" y=\"142\" width=\"500\" height=\"16\" fill=\"#fffaf0\" stroke=\"#e5d3a6\" stroke-width=\"3\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "La madera se descorteza, se convierte en astillas y se cuece con químicos (proceso kraft) para separar las fibras de celulosa; la pasta se extiende sobre una tela o malla, se escurre, se prensa y se seca con cilindros calientes",
+      "fuente": "Encyclopaedia Britannica, «Papermaking»; Biermann, «Handbook of Pulping and Papermaking» (1996)"
+    },
+    {
+      "dato": "Al entrar a la máquina, la suspensión de fibras tiene menos de 1 % de fibra (más de 99 % agua); las máquinas modernas producen hojas a más de 1.000 metros por minuto",
+      "fuente": "Biermann, «Handbook of Pulping and Papermaking» (1996); Encyclopaedia Britannica, «Papermaking»"
+    },
+    {
+      "dato": "Las fibras de papel se pueden reciclar unas 5 a 7 veces antes de volverse demasiado cortas",
+      "fuente": "American Forest & Paper Association; U.S. EPA, «Paper recycling»"
+    },
+    {
+      "dato": "El papel se atribuye a Cai Lun, en China, hacia el año 105",
+      "fuente": "Encyclopaedia Britannica, «Cai Lun»"
+    }
+  ],
+  "nota": "Ya existe «El papel nació en China» (archivo/803, historia); este explica el proceso de fabricación."
+}

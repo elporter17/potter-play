@@ -14,6 +14,20 @@
   "origen": "video3d/guiones/explica/077-arcoiris.json"
  },
  {
+  "nombre": "abeja",
+  "descripcion": "abeja · del video «La miel que no se echa a perder» (escena: «Y las abejas le ponen una enzima que, con un poquito de agua, fabrica agua oxigenada, un d»)",
+  "etiquetas": [
+   "abeja",
+   "curiosidades",
+   "comida",
+   "miel",
+   "abejas",
+   "ciencia"
+  ],
+  "proporcion": 0.8,
+  "origen": "video3d/guiones/cola/191-explica-miel-no-se-echa-a-perder.json"
+ },
+ {
   "nombre": "agua",
   "descripcion": "agua · del video «¿Y si la Luna desaparece?» (escena: «Lo primero: las mareas. Hoy la Luna jala los océanos y los hace subir y bajar dos veces al»)",
   "etiquetas": [
@@ -361,6 +375,46 @@
   ],
   "proporcion": 1,
   "origen": "video3d/guiones/explica/071-brujula-norte.json"
+ },
+ {
+  "nombre": "asteroide",
+  "descripcion": "asteroide · del video «¿Y si un asteroide cae al mar?» (escena: «¿Qué pasa si un asteroide cae en el océano? Spoiler: el agua no es un colchón.»)",
+  "etiquetas": [
+   "asteroide",
+   "quepasasi",
+   "espacio",
+   "oceano",
+   "ciencia"
+  ],
+  "proporcion": 0.9,
+  "origen": "video3d/guiones/cola/185-explica-asteroide-en-el-oceano.json"
+ },
+ {
+  "nombre": "astillas",
+  "descripcion": "astillas · del video «¿Cómo se hace el papel?» (escena: «Los troncos se pelan, se les quita la corteza, y se cortan en astillas chiquitas.»)",
+  "etiquetas": [
+   "astillas",
+   "comofunciona",
+   "papel",
+   "arboles",
+   "fabrica",
+   "reciclaje"
+  ],
+  "proporcion": 0.52,
+  "origen": "video3d/guiones/cola/176-explica-como-se-hace-papel.json"
+ },
+ {
+  "nombre": "audifonos",
+  "descripcion": "audifonos · del video «Audífonos que borran el ruido» (escena: «¿Cómo borran el ruido del avión unos audífonos? Con más ruido. Sí, en serio.»)",
+  "etiquetas": [
+   "audifonos",
+   "comofunciona",
+   "tecnologia",
+   "sonido",
+   "ciencia"
+  ],
+  "proporcion": 0.9,
+  "origen": "video3d/guiones/cola/174-explica-audifonos-cancelan-ruido.json"
  },
  {
   "nombre": "auto",
@@ -1178,6 +1232,20 @@
   "origen": "video3d/guiones/cola/135-explica-calamar-gigante.json"
  },
  {
+  "nombre": "cadillo",
+  "descripcion": "cadillo · del video «El velcro nació en un paseo» (escena: «En 1941, el ingeniero suizo George de Mestral volvió de pasear con su perro lleno de cadil»)",
+  "etiquetas": [
+   "cadillo",
+   "inventos",
+   "curiosidades",
+   "naturaleza",
+   "historia",
+   "biomimetica"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/193-explica-velcro-cadillos.json"
+ },
+ {
   "nombre": "cafeto",
   "descripcion": "cafeto · del video «El viaje del café catracho» (escena: «El IHCAFE reconoce 6 regiones de café, como Copán, El Paraíso y Montecillos, donde está Ma»)",
   "etiquetas": [
@@ -1363,6 +1431,20 @@
   ],
   "proporcion": 0.714,
   "origen": "video3d/guiones/cola/135-explica-calamar-gigante.json"
+ },
+ {
+  "nombre": "camara_foto_como_funciona_camara",
+  "descripcion": "camara foto · del video «¿Cómo funciona una cámara?» (escena: «Cada foto que tomas funciona igual que la primera foto de la historia, de hace casi 200 añ»)",
+  "etiquetas": [
+   "camara",
+   "foto",
+   "comofunciona",
+   "tecnologia",
+   "fotos",
+   "luz"
+  ],
+  "proporcion": 0.72,
+  "origen": "video3d/guiones/cola/184-explica-como-funciona-camara.json"
  },
  {
   "nombre": "camaron",
@@ -2419,6 +2501,20 @@
   "origen": "video3d/guiones/cola/148-explica-suiza-cuyos.json"
  },
  {
+  "nombre": "datafono",
+  "descripcion": "datafono · del video «¿Cómo pagas acercando la tarjeta?» (escena: «Acercas la tarjeta, ¡bip!, y ya pagaste. Lo curioso: la tarjeta no tiene batería.»)",
+  "etiquetas": [
+   "datafono",
+   "tecnologia",
+   "nfc",
+   "tarjeta",
+   "pagos",
+   "comofunciona"
+  ],
+  "proporcion": 1.533,
+  "origen": "video3d/guiones/cola/183-explica-pagar-con-tarjeta-nfc.json"
+ },
+ {
   "nombre": "desmayo",
   "descripcion": "desmayo · del video «¿Y si sales al espacio sin traje?» (escena: «En unos 10 a 15 segundos, esa sangre sin oxígeno llega al cerebro y te desmayas.»)",
   "etiquetas": [
@@ -2755,6 +2851,21 @@
   "origen": "video3d/guiones/explica/202-copan-mayas.json"
  },
  {
+  "nombre": "estela_avion",
+  "descripcion": "estela avion · del video «¿Por qué los aviones dejan rayas?» (escena: «Miras al cielo y un avión deja una raya blanca larguísima. Y no, no es humo.»)",
+  "etiquetas": [
+   "estela",
+   "avion",
+   "porque",
+   "ciencia",
+   "aviones",
+   "nubes",
+   "cielo"
+  ],
+  "proporcion": 0.178,
+  "origen": "video3d/guiones/cola/175-explica-estelas-aviones.json"
+ },
+ {
   "nombre": "estrellas",
   "descripcion": "estrellas · del video «¿Y si sales al espacio sin traje?» (escena: «¿Qué pasa si sales al espacio sin traje? ¿De verdad explotas?»)",
   "etiquetas": [
@@ -3048,6 +3159,20 @@
   "origen": "video3d/guiones/cola/061-explica-avion.json"
  },
  {
+  "nombre": "foco",
+  "descripcion": "foco · del video «¿Y si los humanos desaparecen?» (escena: «En horas se apagan las luces: las plantas eléctricas se detienen sin nadie que las control»)",
+  "etiquetas": [
+   "foco",
+   "quepasasi",
+   "ciudades",
+   "naturaleza",
+   "curiosidades",
+   "ciencia"
+  ],
+  "proporcion": 1.4,
+  "origen": "video3d/guiones/cola/187-explica-ciudades-sin-humanos.json"
+ },
+ {
   "nombre": "fogata",
   "descripcion": "fogata · del video «Millón vs mil millones de segundos» (escena: «¿Y un billón, un millón de millones? Unos 31.700 años atrás: ni siquiera existía la agricu»)",
   "etiquetas": [
@@ -3075,6 +3200,20 @@
   ],
   "proporcion": 0.52,
   "origen": "video3d/guiones/cola/120-explica-mundo-china-un-horario.json"
+ },
+ {
+  "nombre": "frasco_miel",
+  "descripcion": "frasco miel · del video «La miel que no se echa a perder» (escena: «En tumbas del antiguo Egipto han encontrado vasijas con miel de miles de años, todavía en »)",
+  "etiquetas": [
+   "frasco",
+   "miel",
+   "curiosidades",
+   "comida",
+   "abejas",
+   "ciencia"
+  ],
+  "proporcion": 1.167,
+  "origen": "video3d/guiones/cola/191-explica-miel-no-se-echa-a-perder.json"
  },
  {
   "nombre": "freno",
@@ -3490,6 +3629,19 @@
   "origen": "video3d/guiones/explica/214-cuevas-talgua.json"
  },
  {
+  "nombre": "helado",
+  "descripcion": "helado · del video «El dolor de cabeza del helado» (escena: «Muerdes un helado muy rápido y, ¡zas!, te duele la frente. Tiene nombre: cefalea por estím»)",
+  "etiquetas": [
+   "helado",
+   "cuerpo",
+   "cerebro",
+   "porque",
+   "curiosidades"
+  ],
+  "proporcion": 1.667,
+  "origen": "video3d/guiones/cola/190-explica-dolor-cabeza-helado.json"
+ },
+ {
   "nombre": "hielo",
   "descripcion": "hielo · del video «¿Cómo se forma un rayo?» (escena: «Todo empieza en la nube de tormenta: el aire sube y baja gotas y trocitos de hielo.»)",
   "etiquetas": [
@@ -3649,6 +3801,19 @@
   ],
   "proporcion": 0.833,
   "origen": "video3d/guiones/explica/079-sudor.json"
+ },
+ {
+  "nombre": "huracan",
+  "descripcion": "huracan · del video «¿Cómo se forma un huracán?» (escena: «Un huracán es un motor gigante que funciona con agua caliente del mar.»)",
+  "etiquetas": [
+   "huracan",
+   "ciencia",
+   "clima",
+   "mar",
+   "tormentas"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/181-explica-como-se-forma-huracan.json"
  },
  {
   "nombre": "iman_v",
@@ -4516,6 +4681,20 @@
   "origen": "video3d/guiones/cola/144-explica-monte-olimpo.json"
  },
  {
+  "nombre": "marte_por_que_se_oxida",
+  "descripcion": "marte · del video «¿Por qué se oxida el hierro?» (escena: «Y Marte es rojo por lo mismo: su suelo está lleno de óxido de hierro.»)",
+  "etiquetas": [
+   "marte",
+   "ciencia",
+   "quimica",
+   "oxido",
+   "hierro",
+   "porque"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/178-explica-por-que-se-oxida.json"
+ },
+ {
   "nombre": "mas",
   "descripcion": "mas · del video «¿Cómo se forma un rayo?» (escena: «Al chocar se roban cargas eléctricas: arriba quedan las positivas y abajo, las negativas.»)",
   "etiquetas": [
@@ -5092,6 +5271,36 @@
   "origen": "video3d/guiones/cola/063-explica-inodoro.json"
  },
  {
+  "nombre": "onda_doble",
+  "descripcion": "onda doble · del video «Audífonos que borran el ruido» (escena: «Un chip calcula la onda contraria: igualita, pero al revés. Donde una sube, la otra baja.»)",
+  "etiquetas": [
+   "onda",
+   "doble",
+   "comofunciona",
+   "tecnologia",
+   "sonido",
+   "audifonos",
+   "ciencia"
+  ],
+  "proporcion": 0.533,
+  "origen": "video3d/guiones/cola/174-explica-audifonos-cancelan-ruido.json"
+ },
+ {
+  "nombre": "onda_plana",
+  "descripcion": "onda plana · del video «Audífonos que borran el ruido» (escena: «Al juntarse, una cancela a la otra y el ruido casi desaparece. Se llama interferencia dest»)",
+  "etiquetas": [
+   "onda",
+   "plana",
+   "comofunciona",
+   "tecnologia",
+   "sonido",
+   "audifonos",
+   "ciencia"
+  ],
+  "proporcion": 0.2,
+  "origen": "video3d/guiones/cola/174-explica-audifonos-cancelan-ruido.json"
+ },
+ {
   "nombre": "ondas",
   "descripcion": "ondas · del video «¿Cómo funciona un microondas?» (escena: «Esas ondas vibran unos 2.450 millones de veces por segundo. Eso son 2,45 gigahercios.»)",
   "etiquetas": [
@@ -5527,6 +5736,20 @@
   "origen": "video3d/guiones/cola/127-explica-bostezo-contagioso.json"
  },
  {
+  "nombre": "perro_velcro_cadillos",
+  "descripcion": "perro · del video «El velcro nació en un paseo» (escena: «En 1941, el ingeniero suizo George de Mestral volvió de pasear con su perro lleno de cadil»)",
+  "etiquetas": [
+   "perro",
+   "inventos",
+   "curiosidades",
+   "naturaleza",
+   "historia",
+   "biomimetica"
+  ],
+  "proporcion": 0.76,
+  "origen": "video3d/guiones/cola/193-explica-velcro-cadillos.json"
+ },
+ {
   "nombre": "persona",
   "descripcion": "persona",
   "etiquetas": [
@@ -5594,6 +5817,20 @@
   "origen": "video3d/guiones/explica/201-lluvia-peces-yoro.json"
  },
  {
+  "nombre": "pez_caracol",
+  "descripcion": "pez caracol · del video «El pez que vive a 8.000 metros» (escena: «En 2022 grabaron a un pez a 8.336 metros de profundidad, cerca de Japón: el más profundo j»)",
+  "etiquetas": [
+   "pez",
+   "caracol",
+   "curiosidades",
+   "animales",
+   "oceano",
+   "sabiasque"
+  ],
+  "proporcion": 0.533,
+  "origen": "video3d/guiones/cola/189-explica-pez-caracol.json"
+ },
+ {
   "nombre": "pez_globo",
   "descripcion": "pez globo · del video «El pez globo y su veneno» (escena: «Ves un pez flaco y tranquilo… y de pronto se infla como una pelota llena de espinas.»)",
   "etiquetas": [
@@ -5653,6 +5890,20 @@
   ],
   "proporcion": 0.6,
   "origen": "video3d/guiones/explica/083-fondo-mar.json"
+ },
+ {
+  "nombre": "pie",
+  "descripcion": "pie · del video «¿Por qué se duerme el pie?» (escena: «Te sientas mal un rato, te paras y tu pie es pura gelatina con hormigas. ¿Qué pasó?»)",
+  "etiquetas": [
+   "pie",
+   "cuerpo",
+   "nervios",
+   "porque",
+   "curiosidades",
+   "salud"
+  ],
+  "proporcion": 0.6,
+  "origen": "video3d/guiones/cola/192-explica-pie-dormido.json"
  },
  {
   "nombre": "piedra",
@@ -6352,6 +6603,34 @@
   "origen": "video3d/guiones/cola/170-explica-mundo-cano-cristales.json"
  },
  {
+  "nombre": "rodillos",
+  "descripcion": "rodillos · del video «¿Cómo se hace el papel?» (escena: «Se riega sobre una malla, el agua escurre, y rodillos calientes la aprietan y la secan.»)",
+  "etiquetas": [
+   "rodillos",
+   "comofunciona",
+   "papel",
+   "arboles",
+   "fabrica",
+   "reciclaje"
+  ],
+  "proporcion": 0.6,
+  "origen": "video3d/guiones/cola/176-explica-como-se-hace-papel.json"
+ },
+ {
+  "nombre": "router",
+  "descripcion": "router · del video «¿Cómo funciona el WiFi?» (escena: «El WiFi atraviesa el aire sin un solo cable. Pero ¿qué es lo que viaja?»)",
+  "etiquetas": [
+   "router",
+   "tecnologia",
+   "wifi",
+   "internet",
+   "ondas",
+   "comofunciona"
+  ],
+  "proporcion": 0.75,
+  "origen": "video3d/guiones/cola/182-explica-como-funciona-wifi.json"
+ },
+ {
   "nombre": "ruina_blanca",
   "descripcion": "ruina blanca · del video «La Ciudad Blanca: ¿mito o verdad?» (escena: «Dicen que en lo más profundo de La Mosquitia se esconde una ciudad blanca, perdida en la s»)",
   "etiquetas": [
@@ -6533,6 +6812,35 @@
   ],
   "proporcion": 1.333,
   "origen": "video3d/guiones/explica/200-baleada.json"
+ },
+ {
+  "nombre": "sensor",
+  "descripcion": "sensor · del video «¿Cómo funciona una cámara?» (escena: «Pero un píxel solo sabe si llega mucha o poca luz. Para los colores, cada uno lleva un fil»)",
+  "etiquetas": [
+   "sensor",
+   "comofunciona",
+   "tecnologia",
+   "fotos",
+   "luz",
+   "camara"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/184-explica-como-funciona-camara.json"
+ },
+ {
+  "nombre": "sensor_gris",
+  "descripcion": "sensor gris · del video «¿Cómo funciona una cámara?» (escena: «Detrás hay un sensor con millones de cuadritos que miden la luz. Cada uno es un píxel.»)",
+  "etiquetas": [
+   "sensor",
+   "gris",
+   "comofunciona",
+   "tecnologia",
+   "fotos",
+   "luz",
+   "camara"
+  ],
+  "proporcion": 1,
+  "origen": "video3d/guiones/cola/184-explica-como-funciona-camara.json"
  },
  {
   "nombre": "serpiente",
@@ -6817,6 +7125,33 @@
   ],
   "proporcion": 0.633,
   "origen": "video3d/guiones/explica/207-rio-platano.json"
+ },
+ {
+  "nombre": "tarjeta",
+  "descripcion": "tarjeta · del video «¿Cómo pagas acercando la tarjeta?» (escena: «Acercas la tarjeta, ¡bip!, y ya pagaste. Lo curioso: la tarjeta no tiene batería.»)",
+  "etiquetas": [
+   "tarjeta",
+   "tecnologia",
+   "nfc",
+   "pagos",
+   "comofunciona"
+  ],
+  "proporcion": 0.64,
+  "origen": "video3d/guiones/cola/183-explica-pagar-con-tarjeta-nfc.json"
+ },
+ {
+  "nombre": "tarjeta_corte",
+  "descripcion": "tarjeta corte · del video «¿Cómo pagas acercando la tarjeta?» (escena: «Por dentro esconde un chip y una antena: un alambre que da varias vueltas por todo el bord»)",
+  "etiquetas": [
+   "tarjeta",
+   "corte",
+   "tecnologia",
+   "nfc",
+   "pagos",
+   "comofunciona"
+  ],
+  "proporcion": 0.64,
+  "origen": "video3d/guiones/cola/183-explica-pagar-con-tarjeta-nfc.json"
  },
  {
   "nombre": "taza",
@@ -7145,6 +7480,20 @@
   "origen": "video3d/guiones/explica/201-lluvia-peces-yoro.json"
  },
  {
+  "nombre": "torre_agua",
+  "descripcion": "torre agua · del video «¿Cómo llega el agua a tu casa?» (escena: «Luego la suben a tanques en lo alto: en cerros o en torres. ¿Por qué tan arriba?»)",
+  "etiquetas": [
+   "torre",
+   "agua",
+   "comofunciona",
+   "casa",
+   "ciudad",
+   "gravedad"
+  ],
+  "proporcion": 1.6,
+  "origen": "video3d/guiones/cola/179-explica-agua-llega-a-casa.json"
+ },
+ {
   "nombre": "tortilla",
   "descripcion": "tortilla · del video «La baleada: ¿nació en La Ceiba?» (escena: «Todo arranca con una tortilla de harina, grandota y suavecita, recién salida del comal.»)",
   "etiquetas": [
@@ -7217,6 +7566,20 @@
   ],
   "proporcion": 1.607,
   "origen": "video3d/guiones/explica/201-lluvia-peces-yoro.json"
+ },
+ {
+  "nombre": "tuberia",
+  "descripcion": "tuberia · del video «¿Cómo llega el agua a tu casa?» (escena: «Por la gravedad. Desde allá, el agua baja sola y empuja por tuberías bajo la calle hasta t»)",
+  "etiquetas": [
+   "tuberia",
+   "comofunciona",
+   "agua",
+   "casa",
+   "ciudad",
+   "gravedad"
+  ],
+  "proporcion": 0.333,
+  "origen": "video3d/guiones/cola/179-explica-agua-llega-a-casa.json"
  },
  {
   "nombre": "tucan",
@@ -7438,6 +7801,20 @@
   "origen": "video3d/guiones/explica/106-bebes-segundo.json"
  },
  {
+  "nombre": "velcro",
+  "descripcion": "velcro · del video «El velcro nació en un paseo» (escena: «Y pensó: ¿y si copio eso? Una cinta con ganchitos y otra con rizos suaves, que se agarran »)",
+  "etiquetas": [
+   "velcro",
+   "inventos",
+   "curiosidades",
+   "naturaleza",
+   "historia",
+   "biomimetica"
+  ],
+  "proporcion": 0.64,
+  "origen": "video3d/guiones/cola/193-explica-velcro-cadillos.json"
+ },
+ {
   "nombre": "ventana",
   "descripcion": "ventana · del video «¿Por qué los gatos caen de pie?» (escena: «Ojo: necesita algo de altura para alcanzar a girar, y aun cayendo de pie puede lastimarse.»)",
   "etiquetas": [
@@ -7464,6 +7841,19 @@
   ],
   "proporcion": 1.4,
   "origen": "video3d/guiones/cola/062-explica-tunel.json"
+ },
+ {
+  "nombre": "volcan",
+  "descripcion": "volcan · del video «¿Cómo se forma un volcán?» (escena: «Un volcán no es una montaña cualquiera: es una puerta al interior caliente del planeta.»)",
+  "etiquetas": [
+   "volcan",
+   "ciencia",
+   "tierra",
+   "magma",
+   "geologia"
+  ],
+  "proporcion": 0.8,
+  "origen": "video3d/guiones/cola/180-explica-como-se-forma-volcan.json"
  },
  {
   "nombre": "yuca",

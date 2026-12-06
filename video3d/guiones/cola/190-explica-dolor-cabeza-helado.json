@@ -1,0 +1,239 @@
+{
+  "id": "explica-dolor-cabeza-helado",
+  "motor": "explica",
+  "titulo": "El dolor de cabeza del helado",
+  "categoria": "cuerpo",
+  "etiquetas": [
+    "cuerpo",
+    "cerebro",
+    "helado",
+    "porque",
+    "curiosidades"
+  ],
+  "descripcion": "El frío en el paladar, unas arterias que se encogen y se ensanchan y un cerebro que se confunde de lugar.",
+  "musica": "pop",
+  "paleta": {
+    "a": "#ffe0ec",
+    "b": "#e2587a"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Muerdes un helado muy rápido y, ¡zas!, te duele la frente. Tiene nombre: cefalea por estímulo frío.",
+      "clave": "frente",
+      "capas": [
+        {
+          "svg": "helado",
+          "x": 0.28,
+          "y": 0.6,
+          "ancho": 250,
+          "anim": "pop",
+          "en": "helado"
+        },
+        {
+          "svg": "cara",
+          "x": 0.7,
+          "y": 0.58,
+          "ancho": 340,
+          "anim": "pop",
+          "idle": "sacudir",
+          "en": "duele"
+        },
+        {
+          "etiqueta": "cefalea por frío",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#e2587a",
+          "en": "cefalea"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "El frío toca el paladar, justo encima de las arterias que llevan sangre al cerebro.",
+      "clave": "paladar",
+      "capas": [
+        {
+          "svg": "cara",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 460,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "copo",
+          "x": 0.18,
+          "y": 0.38,
+          "ancho": 140,
+          "anim": "pop",
+          "en": "frío"
+        },
+        {
+          "etiqueta": "paladar",
+          "x": 0.5,
+          "y": 0.88,
+          "a": [
+            0.5,
+            0.69
+          ],
+          "color": "#2f7fd2",
+          "en": "paladar"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Esas arterias reaccionan al cambio: primero se encogen y luego se ensanchan de golpe para calentar la zona.",
+      "clave": "de golpe",
+      "capas": [
+        {
+          "svg": "cerebro",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 460,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "presion": true,
+          "x": 0.5,
+          "y": 0.56,
+          "radio": 230,
+          "n": 8,
+          "en": "ensanchan"
+        },
+        {
+          "etiqueta": "se encogen",
+          "x": 0.25,
+          "y": 0.86,
+          "color": "#2f7fd2",
+          "en": "encogen"
+        },
+        {
+          "etiqueta": "se ensanchan",
+          "x": 0.75,
+          "y": 0.86,
+          "color": "#e2587a",
+          "en": "ensanchan"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Un nervio grande de la cara, el trigémino, avisa del cambio, y el cerebro lo siente como dolor en la frente.",
+      "clave": "trigémino",
+      "capas": [
+        {
+          "svg": "cara",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 440,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "trigémino",
+          "x": 0.2,
+          "y": 0.38,
+          "a": [
+            0.4,
+            0.58
+          ],
+          "color": "#e2587a",
+          "en": "trigémino"
+        },
+        {
+          "marca": true,
+          "x": 0.5,
+          "y": 0.46,
+          "radio": 110,
+          "en": "frente"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Se llama dolor referido: el frío está en la boca, pero el dolor lo sientes en otro lado.",
+      "clave": "dolor referido",
+      "capas": [
+        {
+          "svg": "cerebro",
+          "x": 0.5,
+          "y": 0.52,
+          "ancho": 380,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "frío: boca",
+          "x": 0.27,
+          "y": 0.84,
+          "color": "#2f7fd2",
+          "en": "boca"
+        },
+        {
+          "etiqueta": "dolor: frente",
+          "x": 0.73,
+          "y": 0.84,
+          "color": "#e2587a",
+          "en": "otro"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "El truco: pega la lengua al paladar para calentarlo, o come más despacio. Y tranquilo: se pasa en segundos.",
+      "clave": "lengua",
+      "capas": [
+        {
+          "svg": "helado",
+          "x": 0.3,
+          "y": 0.6,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "despacio"
+        },
+        {
+          "svg": "reloj",
+          "x": 0.72,
+          "y": 0.6,
+          "ancho": 200,
+          "anim": "pop",
+          "idle": "balanceo",
+          "en": "segundos"
+        },
+        {
+          "etiqueta": "lengua al paladar",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#1d1d2b",
+          "en": "lengua"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "¿Te ha pasado? Cuéntalo en los comentarios y síguenos para más.",
+      "clave": "síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "helado": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 500\">\n<path d=\"M70 230 L150 490 L230 230Z\" fill=\"#e0a85a\"/>\n<path d=\"M150 230 L230 230 L150 490Z\" fill=\"#c98d40\"/>\n<g stroke=\"#b97f36\" stroke-width=\"6\"><path d=\"M85 280 L205 340\"/><path d=\"M98 330 L190 380\"/><path d=\"M215 280 L95 340\"/><path d=\"M202 330 L110 380\"/></g>\n<path d=\"M50 230 C30 200 50 160 85 165 C80 100 130 60 175 80 C230 70 265 130 245 170 C275 185 270 230 250 238 Z\" fill=\"#ffb3c6\"/>\n<path d=\"M50 230 C80 250 110 225 140 245 C170 225 210 255 250 238 L248 232 C210 245 170 215 140 235 C110 215 80 240 52 222Z\" fill=\"#f08aa6\"/>\n<circle cx=\"120\" cy=\"125\" r=\"18\" fill=\"#ffd9e3\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "El «dolor de cabeza por helado» está clasificado como cefalea atribuida a la ingesta o inhalación de un estímulo frío, y suele durar menos de un minuto",
+      "fuente": "International Headache Society, ICHD-3, 4.5.1 (2018); Hulihan, «Ice cream headache», BMJ 314 (1997)"
+    },
+    {
+      "dato": "El frío en el paladar provoca cambios rápidos en el flujo de la arteria cerebral anterior (dilatación) que coinciden con el dolor",
+      "fuente": "Serrador et al., «Cerebral vascular reactivity during brain freeze», The FASEB Journal 26 (2012)"
+    },
+    {
+      "dato": "La señal viaja por el nervio trigémino y el cerebro la percibe como dolor en la frente (dolor referido); calentar el paladar con la lengua ayuda a que pase",
+      "fuente": "Cleveland Clinic, «Brain freeze (ice cream headache)»"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": "explica-audifonos-cancelan-ruido",
+  "motor": "explica",
+  "titulo": "Audífonos que borran el ruido",
+  "categoria": "comofunciona",
+  "etiquetas": [
+    "comofunciona",
+    "tecnologia",
+    "sonido",
+    "audifonos",
+    "ciencia"
+  ],
+  "descripcion": "Micrófonos que escuchan el ruido, un chip que fabrica la onda contraria y dos ondas que se anulan.",
+  "musica": "electro",
+  "paleta": {
+    "a": "#e0d4ff",
+    "b": "#7a5cd6"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "¿Cómo borran el ruido del avión unos audífonos? Con más ruido. Sí, en serio.",
+      "clave": "más ruido",
+      "capas": [
+        {
+          "svg": "audifonos",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 520,
+          "anim": "pop",
+          "idle": "latido",
+          "en": 0
+        },
+        {
+          "svg": "avion",
+          "x": 0.5,
+          "y": 0.88,
+          "ancho": 420,
+          "anim": "pop",
+          "en": "avión"
+        },
+        {
+          "numero": "+ ruido",
+          "x": 0.5,
+          "y": 0.34,
+          "color": "#7a5cd6",
+          "en": "más"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "El sonido es una onda: el aire se aprieta y se afloja cientos de veces por segundo.",
+      "clave": "onda",
+      "capas": [
+        {
+          "svg": "ondas",
+          "x": 0.5,
+          "y": 0.55,
+          "ancho": 620,
+          "anim": "pop",
+          "sombra": false,
+          "en": "onda"
+        },
+        {
+          "etiqueta": "aire apretado",
+          "x": 0.27,
+          "y": 0.82,
+          "color": "#1d1d2b",
+          "en": "aprieta"
+        },
+        {
+          "etiqueta": "aire flojo",
+          "x": 0.75,
+          "y": 0.82,
+          "color": "#1d1d2b",
+          "en": "afloja"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Cada audífono tiene micrófonos pequeñitos que escuchan el ruido de afuera todo el tiempo.",
+      "clave": "micrófonos",
+      "capas": [
+        {
+          "svg": "audifonos",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 560,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "micrófono",
+          "x": 0.2,
+          "y": 0.36,
+          "a": [
+            0.33,
+            0.6
+          ],
+          "color": "#7a5cd6",
+          "en": "micrófonos"
+        },
+        {
+          "svg": "ondas",
+          "x": 0.86,
+          "y": 0.62,
+          "ancho": 200,
+          "anim": "pop",
+          "sombra": false,
+          "en": "afuera"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Un chip calcula la onda contraria: igualita, pero al revés. Donde una sube, la otra baja.",
+      "clave": "al revés",
+      "capas": [
+        {
+          "svg": "onda_doble",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 780,
+          "anim": "pop",
+          "sombra": false,
+          "en": 0
+        },
+        {
+          "etiqueta": "ruido",
+          "x": 0.16,
+          "y": 0.38,
+          "color": "#3f7fe0",
+          "en": "onda"
+        },
+        {
+          "etiqueta": "antirruido",
+          "x": 0.22,
+          "y": 0.8,
+          "color": "#e8394d",
+          "en": "revés"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Al juntarse, una cancela a la otra y el ruido casi desaparece. Se llama interferencia destructiva.",
+      "clave": "interferencia destructiva",
+      "capas": [
+        {
+          "svg": "onda_plana",
+          "x": 0.5,
+          "y": 0.52,
+          "ancho": 780,
+          "anim": "pop",
+          "sombra": false,
+          "en": "cancela"
+        },
+        {
+          "svg": "silencio",
+          "x": 0.5,
+          "y": 0.72,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "desaparece"
+        },
+        {
+          "etiqueta": "interferencia destructiva",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#7a5cd6",
+          "en": "interferencia"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Funciona mejor con zumbidos parejos, como un motor. Las voces y los golpes repentinos se cuelan más.",
+      "clave": "zumbidos",
+      "capas": [
+        {
+          "svg": "motor",
+          "x": 0.28,
+          "y": 0.58,
+          "ancho": 360,
+          "anim": "pop",
+          "en": "motor"
+        },
+        {
+          "etiqueta": "se borra bien",
+          "x": 0.28,
+          "y": 0.82,
+          "color": "#2f9e5a",
+          "en": "motor"
+        },
+        {
+          "svg": "cara",
+          "x": 0.74,
+          "y": 0.58,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "voces"
+        },
+        {
+          "etiqueta": "se cuela",
+          "x": 0.74,
+          "y": 0.82,
+          "color": "#d93427",
+          "en": "cuelan"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Silencio fabricado con sonido. Síguenos para más datos random.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "audifonos": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 360\">\n<path d=\"M70 220 C70 90 130 40 200 40 C270 40 330 90 330 220\" fill=\"none\" stroke=\"#5a6072\" stroke-width=\"28\" stroke-linecap=\"round\"/>\n<rect x=\"30\" y=\"180\" width=\"90\" height=\"150\" rx=\"40\" fill=\"#3a3f4d\"/><rect x=\"280\" y=\"180\" width=\"90\" height=\"150\" rx=\"40\" fill=\"#3a3f4d\"/>\n<rect x=\"95\" y=\"195\" width=\"40\" height=\"120\" rx=\"18\" fill=\"#8a5cd6\"/><rect x=\"265\" y=\"195\" width=\"40\" height=\"120\" rx=\"18\" fill=\"#8a5cd6\"/>\n<circle cx=\"62\" cy=\"215\" r=\"9\" fill=\"#cfd6dc\"/><circle cx=\"338\" cy=\"215\" r=\"9\" fill=\"#cfd6dc\"/>\n<path d=\"M50 300 Q75 318 100 300\" stroke=\"#4c5263\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>",
+    "onda_doble": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 320\">\n<g fill=\"none\" stroke-width=\"16\" stroke-linecap=\"round\">\n<path transform=\"translate(0,-60)\" d=\"M10 150 C55 60 100 60 150 150 S250 240 300 150 S400 60 450 150 S545 240 590 150\" stroke=\"#3f7fe0\"/>\n<path transform=\"translate(0,70)\" d=\"M10 150 C55 240 100 240 150 150 S250 60 300 150 S400 240 450 150 S545 60 590 150\" stroke=\"#e8394d\"/>\n</g>\n</svg>",
+    "onda_plana": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 120\">\n<path d=\"M10 60 H590\" stroke=\"#8a5cd6\" stroke-width=\"18\" stroke-linecap=\"round\"/>\n<path d=\"M10 60 H590\" stroke=\"#d9c8ff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-dasharray=\"2 30\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "La cancelación activa de ruido usa micrófonos que captan el ruido y genera una señal en contrafase que lo anula por interferencia destructiva; funciona mejor con ruidos graves y constantes",
+      "fuente": "Kuo y Morgan, «Active noise control: a tutorial review», Proceedings of the IEEE 87(6) (1999)"
+    },
+    {
+      "dato": "La idea de anular un sonido con otro en contrafase se patentó en 1936",
+      "fuente": "Paul Lueg, patente US 2.043.416, «Process of silencing sound oscillations» (1936)"
+    }
+  ]
+}

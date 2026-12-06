@@ -1,0 +1,227 @@
+{
+  "id": "explica-si-se-derrite-el-hielo",
+  "motor": "explica",
+  "titulo": "¿Y si se derrite todo el hielo?",
+  "categoria": "curiosidad",
+  "etiquetas": [
+    "quepasasi",
+    "clima",
+    "hielo",
+    "mar",
+    "ciencia"
+  ],
+  "descripcion": "El mar subiría unos 70 metros. Pero el hielo que flota no cuenta: el culpable es el que está sobre tierra.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#d6f3ff",
+    "b": "#2a9fd6"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Si se derritiera todo el hielo del planeta, el mar subiría unos 70 metros.",
+      "voz": "Si se derritiera todo el hielo del planeta, el mar subiría unos setenta metros.",
+      "clave": "70 metros",
+      "capas": [
+        {
+          "svg": "edificio",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 300,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "agua",
+          "x": 0.5,
+          "y": 0.82,
+          "ancho": 1080,
+          "anim": "crecer",
+          "en": "subiría"
+        },
+        {
+          "numero": "≈ 70 m",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#2a9fd6",
+          "en": "70"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Casi todo ese hielo está en la Antártida, una capa que en partes mide más de 4 kilómetros de grueso.",
+      "voz": "Casi todo ese hielo está en la Antártida, una capa que en partes mide más de cuatro kilómetros de grueso.",
+      "clave": "Antártida",
+      "capas": [
+        {
+          "svg": "artico",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 460,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "Antártida"
+        },
+        {
+          "numero": "+4 km de hielo",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#2a9fd6",
+          "en": "4"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Ojo: el hielo que ya flota, como el del Polo Norte, no sube el mar al derretirse. Pasa como con el hielo en un vaso.",
+      "clave": "flota",
+      "capas": [
+        {
+          "svg": "vaso_hielo",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 360,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "Polo Norte",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#1d1d2b",
+          "en": "Polo"
+        },
+        {
+          "etiqueta": "no sube",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#2f9e5a",
+          "en": "sube"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "El que sí sube el nivel es el hielo sobre tierra: la Antártida, Groenlandia y los glaciares de las montañas.",
+      "clave": "sobre tierra",
+      "capas": [
+        {
+          "svg": "montana",
+          "x": 0.5,
+          "y": 0.66,
+          "ancho": 620,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "Antártida",
+          "x": 0.22,
+          "y": 0.38,
+          "color": "#1d1d2b",
+          "en": "Antártida"
+        },
+        {
+          "etiqueta": "Groenlandia",
+          "x": 0.76,
+          "y": 0.4,
+          "color": "#1d1d2b",
+          "en": "Groenlandia"
+        },
+        {
+          "etiqueta": "glaciares",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#2a9fd6",
+          "en": "glaciares"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Con 70 metros más, muchas ciudades costeras quedarían bajo el agua, hasta edificios de 20 pisos.",
+      "voz": "Con setenta metros más, muchas ciudades costeras quedarían bajo el agua, hasta edificios de veinte pisos.",
+      "clave": "ciudades costeras",
+      "capas": [
+        {
+          "svg": "dos_ciudades",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 720,
+          "anim": "pop",
+          "en": "ciudades"
+        },
+        {
+          "svg": "agua",
+          "x": 0.5,
+          "y": 0.82,
+          "ancho": 1080,
+          "anim": "crecer",
+          "en": "agua"
+        },
+        {
+          "numero": "20 pisos",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#d93427",
+          "en": "20"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "La buena noticia: derretirse todo tardaría miles de años. La mala: hoy el mar ya sube unos 4 milímetros al año.",
+      "voz": "La buena noticia: derretirse todo tardaría miles de años. La mala: hoy el mar ya sube unos cuatro milímetros al año.",
+      "clave": "4 milímetros",
+      "capas": [
+        {
+          "svg": "reloj_arena",
+          "x": 0.28,
+          "y": 0.58,
+          "ancho": 190,
+          "anim": "pop",
+          "en": "miles"
+        },
+        {
+          "svg": "regla_marea",
+          "x": 0.72,
+          "y": 0.58,
+          "ancho": 120,
+          "anim": "pop",
+          "en": "sube"
+        },
+        {
+          "numero": "≈ 4 mm/año",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#2a9fd6",
+          "en": "4"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Cuidar el hielo también es cuidar las costas. Síguenos para más datos random.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Si se derritieran todos los glaciares y capas de hielo, el nivel del mar subiría unos 70 metros",
+      "fuente": "USGS, «How would sea level change if all glaciers melted?»; NSIDC, «Quick facts on ice sheets»"
+    },
+    {
+      "dato": "La capa de hielo antártica contiene la mayor parte del hielo terrestre y alcanza unos 4.800 m de espesor máximo",
+      "fuente": "NSIDC, «Quick facts on ice sheets»"
+    },
+    {
+      "dato": "El hielo marino que ya flota no eleva el nivel del mar al derretirse; sí lo hacen los glaciares y capas de hielo sobre tierra",
+      "fuente": "NSIDC, «Quick facts on ice shelves» / «All about sea ice»"
+    },
+    {
+      "dato": "El nivel medio del mar sube actualmente unos 4 mm al año; derretir por completo las capas de hielo tomaría miles de años",
+      "fuente": "NASA, «Vital signs: sea level»; IPCC AR6, Grupo de trabajo I (2021)"
+    }
+  ]
+}

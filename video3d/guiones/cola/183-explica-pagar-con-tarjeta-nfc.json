@@ -1,0 +1,242 @@
+{
+  "id": "explica-pagar-con-tarjeta-nfc",
+  "motor": "explica",
+  "titulo": "¿Cómo pagas acercando la tarjeta?",
+  "categoria": "tecnologia",
+  "etiquetas": [
+    "tecnologia",
+    "nfc",
+    "tarjeta",
+    "pagos",
+    "comofunciona"
+  ],
+  "descripcion": "La tarjeta no tiene batería: una antena escondida recibe energía del datáfono y responde con un código único.",
+  "musica": "electro",
+  "paleta": {
+    "a": "#dbe6ff",
+    "b": "#3f6fd8"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Acercas la tarjeta, ¡bip!, y ya pagaste. Lo curioso: la tarjeta no tiene batería.",
+      "clave": "batería",
+      "capas": [
+        {
+          "svg": "datafono",
+          "x": 0.72,
+          "y": 0.6,
+          "ancho": 250,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "tarjeta",
+          "x": 0.32,
+          "y": 0.56,
+          "ancho": 360,
+          "anim": "pop",
+          "rot": -15,
+          "en": "tarjeta"
+        },
+        {
+          "numero": "bip",
+          "x": 0.72,
+          "y": 0.36,
+          "color": "#2f9e5a",
+          "en": "bip"
+        },
+        {
+          "etiqueta": "sin batería",
+          "x": 0.32,
+          "y": 0.82,
+          "color": "#d93427",
+          "en": "batería"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Por dentro esconde un chip y una antena: un alambre que da varias vueltas por todo el borde.",
+      "clave": "antena",
+      "capas": [
+        {
+          "svg": "tarjeta_corte",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 780,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "chip",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#1d1d2b",
+          "en": "chip"
+        },
+        {
+          "etiqueta": "antena",
+          "x": 0.22,
+          "y": 0.86,
+          "a": [
+            0.16,
+            0.66
+          ],
+          "color": "#c46a2a",
+          "en": "antena"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "El datáfono crea un campo magnético. Al acercar la antena, ese campo produce una corriente pequeñita que enciende el chip.",
+      "clave": "campo magnético",
+      "capas": [
+        {
+          "svg": "datafono",
+          "x": 0.25,
+          "y": 0.62,
+          "ancho": 230,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "lineas_campo",
+          "x": 0.55,
+          "y": 0.6,
+          "ancho": 340,
+          "anim": "pop",
+          "sombra": false,
+          "en": "campo"
+        },
+        {
+          "svg": "tarjeta",
+          "x": 0.8,
+          "y": 0.62,
+          "ancho": 260,
+          "anim": "pop",
+          "rot": 80,
+          "en": "antena"
+        },
+        {
+          "svg": "chispa",
+          "x": 0.8,
+          "y": 0.4,
+          "ancho": 130,
+          "anim": "pop",
+          "sombra": false,
+          "en": "enciende"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "El chip despierta y responde por radio con un código que cambia en cada compra. Copiarlo no sirve.",
+      "clave": "código",
+      "capas": [
+        {
+          "svg": "tarjeta",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 460,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "código nuevo",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#3f6fd8",
+          "en": "código"
+        },
+        {
+          "etiqueta": "cada compra",
+          "x": 0.5,
+          "y": 0.82,
+          "color": "#1d1d2b",
+          "en": "compra"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Por eso hay que acercarla tanto: funciona a unos 4 centímetros. Más lejos, no le llega energía.",
+      "voz": "Por eso hay que acercarla tanto: funciona a unos cuatro centímetros. Más lejos, no le llega energía.",
+      "clave": "4 centímetros",
+      "capas": [
+        {
+          "svg": "datafono",
+          "x": 0.3,
+          "y": 0.6,
+          "ancho": 240,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "tarjeta",
+          "x": 0.72,
+          "y": 0.56,
+          "ancho": 300,
+          "anim": "slideIn",
+          "desde": "derecha",
+          "en": "acercarla"
+        },
+        {
+          "numero": "≈ 4 cm",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#3f6fd8",
+          "en": "4"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Tu celular hace lo mismo con su chip NFC: comunicación de campo cercano.",
+      "clave": "NFC",
+      "capas": [
+        {
+          "svg": "celular_mas_celulares_que_person",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 220,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "campo cercano",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#3f6fd8",
+          "en": "campo"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "No es magia: es electromagnetismo de bolsillo. Síguenos para más.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "datafono": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 460\">\n<rect x=\"20\" y=\"10\" width=\"260\" height=\"440\" rx=\"36\" fill=\"#2b2f3a\"/>\n<rect x=\"50\" y=\"45\" width=\"200\" height=\"130\" rx=\"12\" fill=\"#8fe3b0\"/>\n<path d=\"M95 110 L132 140 L205 80\" stroke=\"#1f7a46\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<g fill=\"#9aa4ae\"><circle cx=\"85\" cy=\"230\" r=\"22\"/><circle cx=\"150\" cy=\"230\" r=\"22\"/><circle cx=\"215\" cy=\"230\" r=\"22\"/><circle cx=\"85\" cy=\"285\" r=\"22\"/><circle cx=\"150\" cy=\"285\" r=\"22\"/><circle cx=\"215\" cy=\"285\" r=\"22\"/><circle cx=\"85\" cy=\"340\" r=\"22\"/><circle cx=\"150\" cy=\"340\" r=\"22\"/><circle cx=\"215\" cy=\"340\" r=\"22\"/></g>\n<circle cx=\"85\" cy=\"395\" r=\"22\" fill=\"#e8394d\"/><circle cx=\"150\" cy=\"395\" r=\"22\" fill=\"#9aa4ae\"/><circle cx=\"215\" cy=\"395\" r=\"22\" fill=\"#3fae5a\"/>\n</svg>",
+    "tarjeta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 320\">\n<rect x=\"10\" y=\"10\" width=\"480\" height=\"300\" rx=\"32\" fill=\"#3f6fd8\"/><rect x=\"10\" y=\"200\" width=\"480\" height=\"40\" fill=\"#2f57b5\"/>\n<rect x=\"60\" y=\"80\" width=\"90\" height=\"70\" rx=\"12\" fill=\"#f2c24f\"/><path d=\"M60 115 H150 M105 80 V150\" stroke=\"#c99a2a\" stroke-width=\"6\"/>\n<g fill=\"none\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M380 85 Q395 115 380 145\"/><path d=\"M405 70 Q428 115 405 160\"/><path d=\"M430 55 Q460 115 430 175\"/></g>\n<rect x=\"60\" y=\"262\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#cfe0ff\"/>\n</svg>",
+    "tarjeta_corte": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 320\">\n<rect x=\"10\" y=\"10\" width=\"480\" height=\"300\" rx=\"32\" fill=\"#e8eefc\" stroke=\"#3f6fd8\" stroke-width=\"8\"/>\n<g fill=\"none\" stroke=\"#c46a2a\" stroke-width=\"6\"><rect x=\"40\" y=\"40\" width=\"420\" height=\"240\" rx=\"20\"/><rect x=\"56\" y=\"56\" width=\"388\" height=\"208\" rx=\"16\"/><rect x=\"72\" y=\"72\" width=\"356\" height=\"176\" rx=\"12\"/></g>\n<path d=\"M300 165 H428\" stroke=\"#c46a2a\" stroke-width=\"6\"/>\n<rect x=\"200\" y=\"130\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#2b2f3a\"/><rect x=\"215\" y=\"145\" width=\"70\" height=\"40\" rx=\"6\" fill=\"#4c5263\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Las tarjetas sin contacto son pasivas: el lector genera un campo electromagnético que, por inducción en la antena de la tarjeta, alimenta el chip, que responde por radiofrecuencia",
+      "fuente": "ISO/IEC 14443; NFC Forum, «What is NFC?»"
+    },
+    {
+      "dato": "Las especificaciones de pago sin contacto prevén un alcance de unos 4 cm, y cada transacción usa un criptograma único, por lo que copiar los datos no sirve para repetir el pago",
+      "fuente": "EMVCo, «EMV Contactless Specifications for Payment Systems»; EMVCo, «A guide to EMV chip technology»"
+    },
+    {
+      "dato": "NFC significa «Near Field Communication» (comunicación de campo cercano)",
+      "fuente": "NFC Forum, «What is NFC?»"
+    }
+  ]
+}

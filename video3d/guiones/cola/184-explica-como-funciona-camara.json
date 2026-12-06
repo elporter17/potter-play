@@ -1,0 +1,236 @@
+{
+  "id": "explica-como-funciona-camara",
+  "motor": "explica",
+  "titulo": "¿Cómo funciona una cámara?",
+  "categoria": "comofunciona",
+  "etiquetas": [
+    "comofunciona",
+    "tecnologia",
+    "fotos",
+    "luz",
+    "camara"
+  ],
+  "descripcion": "Un lente que enfoca la luz, millones de píxeles que la miden y el doble de verdes por culpa de tus ojos.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#e6e9f2",
+    "b": "#8a5cd6"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Cada foto que tomas funciona igual que la primera foto de la historia, de hace casi 200 años: atrapando luz.",
+      "voz": "Cada foto que tomas funciona igual que la primera foto de la historia, de hace casi doscientos años: atrapando luz.",
+      "clave": "atrapando luz",
+      "capas": [
+        {
+          "svg": "camara_foto",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 600,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "≈ 1827",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#8a5cd6",
+          "en": "200"
+        },
+        {
+          "svg": "sol",
+          "x": 0.85,
+          "y": 0.86,
+          "ancho": 160,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "luz"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "La luz rebota en las cosas y entra por el lente, que la dobla y la enfoca en un punto.",
+      "clave": "lente",
+      "capas": [
+        {
+          "svg": "arbol",
+          "x": 0.17,
+          "y": 0.6,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "cosas"
+        },
+        {
+          "svg": "rayo_luz",
+          "x": 0.45,
+          "y": 0.58,
+          "ancho": 320,
+          "anim": "pop",
+          "sombra": false,
+          "en": "rebota"
+        },
+        {
+          "svg": "camara_foto",
+          "x": 0.78,
+          "y": 0.6,
+          "ancho": 400,
+          "anim": "pop",
+          "en": "lente"
+        },
+        {
+          "etiqueta": "lente",
+          "x": 0.78,
+          "y": 0.8,
+          "color": "#8a5cd6",
+          "en": "enfoca"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Detrás hay un sensor con millones de cuadritos que miden la luz. Cada uno es un píxel.",
+      "clave": "píxel",
+      "camara": {
+        "de": [
+          0.5,
+          0.58,
+          1
+        ],
+        "a": [
+          0.42,
+          0.52,
+          1.25
+        ]
+      },
+      "capas": [
+        {
+          "svg": "sensor_gris",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 520,
+          "anim": "pop",
+          "en": "sensor"
+        },
+        {
+          "etiqueta": "1 píxel",
+          "x": 0.18,
+          "y": 0.86,
+          "a": [
+            0.29,
+            0.47
+          ],
+          "color": "#8a5cd6",
+          "en": "píxel"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Pero un píxel solo sabe si llega mucha o poca luz. Para los colores, cada uno lleva un filtro: rojo, verde o azul.",
+      "clave": "filtro",
+      "capas": [
+        {
+          "svg": "sensor",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 520,
+          "anim": "pop",
+          "en": "filtro"
+        },
+        {
+          "etiqueta": "rojo",
+          "x": 0.2,
+          "y": 0.86,
+          "color": "#e8394d",
+          "en": "rojo"
+        },
+        {
+          "etiqueta": "verde",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#2f9e5a",
+          "en": "verde"
+        },
+        {
+          "etiqueta": "azul",
+          "x": 0.8,
+          "y": 0.86,
+          "color": "#3f7fe0",
+          "en": "azul"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y hay el doble de verdes, porque tus ojos son más sensibles al verde.",
+      "clave": "doble",
+      "capas": [
+        {
+          "svg": "ojo",
+          "x": 0.5,
+          "y": 0.55,
+          "ancho": 460,
+          "anim": "pop",
+          "en": "ojos"
+        },
+        {
+          "numero": "2 × verde",
+          "x": 0.5,
+          "y": 0.82,
+          "color": "#2f9e5a",
+          "en": "doble"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Un chip junta todo y arma la foto. Una cámara de 12 megapíxeles tiene 12 millones de esos cuadritos.",
+      "voz": "Un chip junta todo y arma la foto. Una cámara de doce megapíxeles tiene doce millones de esos cuadritos.",
+      "clave": "12 megapíxeles",
+      "capas": [
+        {
+          "svg": "camara_foto",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 480,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "12 MP",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#8a5cd6",
+          "en": "12"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "La primera foto tardó horas en hacerse. La tuya, una milésima de segundo. Síguenos para más.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "camara_foto": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 360\">\n<rect x=\"150\" y=\"30\" width=\"120\" height=\"60\" rx=\"14\" fill=\"#3a3f4d\"/><rect x=\"60\" y=\"45\" width=\"60\" height=\"30\" rx=\"10\" fill=\"#e8394d\"/>\n<rect x=\"20\" y=\"70\" width=\"460\" height=\"270\" rx=\"40\" fill=\"#2b2f3a\"/><rect x=\"20\" y=\"130\" width=\"460\" height=\"40\" fill=\"#3a3f4d\"/>\n<circle cx=\"250\" cy=\"210\" r=\"110\" fill=\"#4c5263\"/><circle cx=\"250\" cy=\"210\" r=\"82\" fill=\"#1a1d26\"/><circle cx=\"250\" cy=\"210\" r=\"50\" fill=\"#2f57b5\"/>\n<circle cx=\"226\" cy=\"186\" r=\"16\" fill=\"#cfe0ff\" opacity=\"0.8\"/><rect x=\"380\" y=\"95\" width=\"60\" height=\"32\" rx=\"8\" fill=\"#f2f5f9\"/>\n</svg>",
+    "sensor_gris": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\">\n<rect x=\"0\" y=\"0\" width=\"400\" height=\"400\" rx=\"24\" fill=\"#2b2f3a\"/>\n<rect x=\"16\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"62\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"108\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"154\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"200\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"246\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"292\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"338\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"16\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"62\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"108\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"154\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"200\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"246\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"292\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"338\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"16\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"62\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"108\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"154\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"200\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"246\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"292\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"338\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"16\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"62\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"108\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"154\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"200\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"246\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"292\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"338\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"16\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"62\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"108\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"154\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"200\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"246\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"292\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"338\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"16\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"62\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"108\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"154\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"200\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"246\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"292\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"338\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"16\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"62\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"108\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"154\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"200\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"246\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"292\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#8a8f99\"/><rect x=\"338\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"16\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"62\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"108\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"154\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"200\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"246\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/><rect x=\"292\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#b9bec7\"/><rect x=\"338\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#6c717b\"/>\n</svg>",
+    "sensor": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\">\n<rect x=\"0\" y=\"0\" width=\"400\" height=\"400\" rx=\"24\" fill=\"#2b2f3a\"/>\n<rect x=\"16\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"62\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"108\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"154\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"200\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"246\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"292\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"338\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"16\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"62\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"108\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"154\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"200\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"246\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"292\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"338\" y=\"62\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"16\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"62\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"108\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"154\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"200\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"246\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"292\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"338\" y=\"108\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"16\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"62\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"108\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"154\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"200\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"246\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"292\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"338\" y=\"154\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"16\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"62\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"108\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"154\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"200\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"246\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"292\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"338\" y=\"200\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"16\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"62\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"108\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"154\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"200\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"246\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"292\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"338\" y=\"246\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"16\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"62\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"108\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"154\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"200\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"246\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"292\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#e8394d\"/><rect x=\"338\" y=\"292\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"16\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"62\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"108\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"154\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"200\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"246\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/><rect x=\"292\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3fae5a\"/><rect x=\"338\" y=\"338\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#3f7fe0\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "La fotografía más antigua que se conserva, de Nicéphore Niépce, se hizo hacia 1826-1827 con una exposición de horas",
+      "fuente": "Harry Ransom Center (Universidad de Texas en Austin), «The Niépce Heliograph»"
+    },
+    {
+      "dato": "El sensor digital está formado por millones de fotodiodos (píxeles) que miden intensidad de luz; un mosaico de filtros rojos, verdes y azules da el color, con el doble de verdes porque el ojo humano es más sensible al verde",
+      "fuente": "Bryce E. Bayer, patente US 3.971.065, «Color imaging array» (1976); Encyclopaedia Britannica, «Digital camera»"
+    },
+    {
+      "dato": "Un megapíxel equivale a un millón de píxeles",
+      "fuente": "Encyclopaedia Britannica, «Pixel»"
+    }
+  ]
+}

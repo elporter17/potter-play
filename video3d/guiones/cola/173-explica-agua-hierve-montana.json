@@ -1,0 +1,312 @@
+{
+  "id": "explica-agua-hierve-montana",
+  "motor": "explica",
+  "titulo": "El agua hierve antes en la montaña",
+  "categoria": "porque",
+  "etiquetas": [
+    "porque",
+    "ciencia",
+    "agua",
+    "montaña",
+    "sabiasque"
+  ],
+  "descripcion": "En la cima del Everest el agua hierve a unos 70 °C. La culpa es del aire que tienes encima.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#cfe8ff",
+    "b": "#3f7fe0"
+  },
+  "escenas": [
+    {
+      "fondo": "cocina",
+      "texto": "Al nivel del mar, el agua hierve a 100 grados. En la cima del Everest, a unos 70.",
+      "voz": "Al nivel del mar, el agua hierve a cien grados. En la cima del Everest, a unos setenta.",
+      "clave": "Everest",
+      "capas": [
+        {
+          "svg": "olla",
+          "x": 0.3,
+          "y": 0.72,
+          "ancho": 420,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "fuego",
+          "x": 0.3,
+          "y": 0.88,
+          "ancho": 180,
+          "anim": "pop",
+          "en": "hierve"
+        },
+        {
+          "svg": "vapor",
+          "x": 0.3,
+          "y": 0.5,
+          "ancho": 150,
+          "anim": "fade",
+          "idle": "flotar",
+          "en": "hierve"
+        },
+        {
+          "numero": "100 °C",
+          "x": 0.3,
+          "y": 0.34,
+          "color": "#d93427",
+          "en": "100"
+        },
+        {
+          "svg": "montana",
+          "x": 0.72,
+          "y": 0.64,
+          "ancho": 440,
+          "anim": "pop",
+          "en": "Everest"
+        },
+        {
+          "numero": "≈ 70 °C",
+          "x": 0.72,
+          "y": 0.42,
+          "color": "#2f7fd2",
+          "en": "70"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "¿La razón? El aire. Sobre tu cabeza hay kilómetros de aire que pesan y aprietan todo: es la presión atmosférica.",
+      "clave": "presión atmosférica",
+      "capas": [
+        {
+          "svg": "persona",
+          "x": 0.5,
+          "y": 0.7,
+          "ancho": 260,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "flecha_peso",
+          "x": 0.28,
+          "y": 0.4,
+          "ancho": 110,
+          "anim": "pop",
+          "en": "pesan"
+        },
+        {
+          "svg": "flecha_peso",
+          "x": 0.5,
+          "y": 0.37,
+          "ancho": 110,
+          "anim": "pop",
+          "en": "pesan"
+        },
+        {
+          "svg": "flecha_peso",
+          "x": 0.72,
+          "y": 0.4,
+          "ancho": 110,
+          "anim": "pop",
+          "en": "aprietan"
+        },
+        {
+          "etiqueta": "presión del aire",
+          "x": 0.5,
+          "y": 0.93,
+          "color": "#1d1d2b",
+          "en": "presión"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Para hervir, el agua forma burbujas de vapor, y esas burbujas tienen que empujar contra el peso del aire.",
+      "clave": "burbujas",
+      "capas": [
+        {
+          "svg": "olla",
+          "x": 0.5,
+          "y": 0.72,
+          "ancho": 520,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "burbujas": true,
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 340,
+          "alto": 260,
+          "n": 12,
+          "en": "burbujas"
+        },
+        {
+          "svg": "flecha_peso",
+          "x": 0.5,
+          "y": 0.36,
+          "ancho": 120,
+          "anim": "pop",
+          "en": "empujar"
+        },
+        {
+          "etiqueta": "vapor contra aire",
+          "x": 0.5,
+          "y": 0.93,
+          "color": "#1d1d2b",
+          "en": "peso"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Mientras más subes, menos aire tienes encima. En el Everest, la presión es apenas un tercio de la del mar.",
+      "clave": "un tercio",
+      "camara": {
+        "de": [
+          0.5,
+          0.62,
+          1
+        ],
+        "a": [
+          0.5,
+          0.55,
+          1.12
+        ]
+      },
+      "capas": [
+        {
+          "svg": "montana",
+          "x": 0.5,
+          "y": 0.72,
+          "ancho": 760,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "persona",
+          "x": 0.455,
+          "y": 0.53,
+          "ancho": 80,
+          "anim": "pop",
+          "en": "subes"
+        },
+        {
+          "etiqueta": "menos aire encima",
+          "x": 0.27,
+          "y": 0.34,
+          "color": "#1d1d2b",
+          "en": "menos"
+        },
+        {
+          "numero": "1/3",
+          "x": 0.8,
+          "y": 0.36,
+          "color": "#2f7fd2",
+          "en": "tercio"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Con menos presión, las burbujas escapan más fácil, así que el agua hierve con menos calor.",
+      "clave": "menos calor",
+      "capas": [
+        {
+          "svg": "termometro",
+          "x": 0.2,
+          "y": 0.62,
+          "ancho": 140,
+          "anim": "pop",
+          "colores": {
+            "#e84a3c": "#2f7fd2"
+          },
+          "en": 0
+        },
+        {
+          "svg": "olla",
+          "x": 0.62,
+          "y": 0.72,
+          "ancho": 460,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "burbujas": true,
+          "x": 0.62,
+          "y": 0.56,
+          "ancho": 340,
+          "alto": 300,
+          "n": 18,
+          "en": "burbujas"
+        },
+        {
+          "numero": "70 °C",
+          "x": 0.2,
+          "y": 0.37,
+          "color": "#2f7fd2",
+          "en": "calor"
+        }
+      ]
+    },
+    {
+      "fondo": "cocina",
+      "texto": "Por eso allá arriba un huevo duro tarda mucho más: el agua hierve, pero no está tan caliente.",
+      "clave": "huevo",
+      "capas": [
+        {
+          "svg": "olla",
+          "x": 0.5,
+          "y": 0.75,
+          "ancho": 480,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "huevo",
+          "x": 0.45,
+          "y": 0.5,
+          "ancho": 200,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "huevo"
+        },
+        {
+          "svg": "reloj",
+          "x": 0.8,
+          "y": 0.42,
+          "ancho": 170,
+          "anim": "pop",
+          "idle": "balanceo",
+          "en": "tarda"
+        },
+        {
+          "etiqueta": "menos caliente",
+          "x": 0.5,
+          "y": 0.94,
+          "color": "#1d1d2b",
+          "en": "caliente"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Por eso los montañistas usan ollas a presión. Síguenos para más datos random.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "El punto de ebullición del agua baja con la altitud porque baja la presión atmosférica; a nivel del mar es 100 °C y en la cima del Everest ronda los 70 °C",
+      "fuente": "USGS Water Science School, «Boiling point of water and altitude»; Encyclopaedia Britannica, «Boiling point»"
+    },
+    {
+      "dato": "La presión barométrica en la cima del Everest es de unos 253 mmHg, alrededor de un tercio de la del nivel del mar",
+      "fuente": "West, J. B., «Barometric pressures on Mt. Everest: new data and physiological significance», Journal of Applied Physiology 86 (1999)"
+    },
+    {
+      "dato": "A menor temperatura de ebullición, los alimentos tardan más en cocinarse; las ollas a presión suben esa temperatura",
+      "fuente": "USDA Food Safety and Inspection Service, «High altitude cooking and food safety»"
+    }
+  ]
+}

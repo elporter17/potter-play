@@ -1,0 +1,220 @@
+{
+  "id": "explica-miel-no-se-echa-a-perder",
+  "motor": "explica",
+  "titulo": "La miel que no se echa a perder",
+  "categoria": "curiosidad",
+  "etiquetas": [
+    "curiosidades",
+    "comida",
+    "miel",
+    "abejas",
+    "ciencia"
+  ],
+  "descripcion": "Poca agua, mucha azúcar, acidez y agua oxigenada hecha por las abejas: por eso la miel dura casi para siempre.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#fff0c2",
+    "b": "#e29c1f"
+  },
+  "escenas": [
+    {
+      "fondo": "cocina",
+      "texto": "En tumbas del antiguo Egipto han encontrado vasijas con miel de miles de años, todavía en buen estado.",
+      "clave": "miles de años",
+      "capas": [
+        {
+          "svg": "frasco_miel",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 380,
+          "anim": "pop",
+          "en": "miel"
+        },
+        {
+          "svg": "reloj_arena",
+          "x": 0.84,
+          "y": 0.44,
+          "ancho": 140,
+          "anim": "pop",
+          "en": "miles"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "El secreto número uno: casi no tiene agua. Es tanta azúcar junta que los microbios no pueden vivir ahí.",
+      "clave": "casi no tiene agua",
+      "capas": [
+        {
+          "svg": "frasco_miel",
+          "x": 0.32,
+          "y": 0.6,
+          "ancho": 340,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "≈ 17 % agua",
+          "x": 0.72,
+          "y": 0.42,
+          "color": "#2f7fd2",
+          "en": "agua"
+        },
+        {
+          "svg": "azucar",
+          "x": 0.72,
+          "y": 0.66,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "azúcar"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Si una bacteria cae en la miel, la miel le saca el agua y la deja seca. Se llama ósmosis.",
+      "clave": "ósmosis",
+      "capas": [
+        {
+          "svg": "celulas",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 380,
+          "anim": "pop",
+          "en": "bacteria"
+        },
+        {
+          "svg": "gota",
+          "x": 0.82,
+          "y": 0.42,
+          "ancho": 110,
+          "anim": "slideIn",
+          "desde": "izquierda",
+          "en": "agua"
+        },
+        {
+          "etiqueta": "ósmosis",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#e29c1f",
+          "en": "ósmosis"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Además es ácida, más que un tomate, y eso también frena a los microbios.",
+      "clave": "ácida",
+      "capas": [
+        {
+          "svg": "tomate",
+          "x": 0.28,
+          "y": 0.6,
+          "ancho": 240,
+          "anim": "pop",
+          "en": "tomate"
+        },
+        {
+          "svg": "frasco_miel",
+          "x": 0.7,
+          "y": 0.6,
+          "ancho": 300,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "pH ≈ 3,9",
+          "x": 0.7,
+          "y": 0.36,
+          "color": "#e29c1f",
+          "en": "ácida"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y las abejas le ponen una enzima que, con un poquito de agua, fabrica agua oxigenada, un desinfectante natural.",
+      "clave": "agua oxigenada",
+      "capas": [
+        {
+          "svg": "abeja",
+          "x": 0.32,
+          "y": 0.55,
+          "ancho": 300,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "abejas"
+        },
+        {
+          "etiqueta": "enzima",
+          "x": 0.74,
+          "y": 0.44,
+          "color": "#1d1d2b",
+          "en": "enzima"
+        },
+        {
+          "etiqueta": "agua oxigenada",
+          "x": 0.5,
+          "y": 0.84,
+          "color": "#2f7fd2",
+          "en": "oxigenada"
+        }
+      ]
+    },
+    {
+      "fondo": "cocina",
+      "texto": "¿Se puso dura y con cristales? No está dañada: es el azúcar que cristalizó. Ponla en agua tibia y vuelve a ser líquida.",
+      "clave": "cristalizó",
+      "capas": [
+        {
+          "svg": "frasco_miel",
+          "x": 0.38,
+          "y": 0.62,
+          "ancho": 340,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "cristales_sal",
+          "x": 0.76,
+          "y": 0.5,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "cristales"
+        },
+        {
+          "etiqueta": "agua tibia",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "tibia"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Eso sí: siempre bien tapada. Síguenos para más datos random.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "frasco_miel": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 420\">\n<rect x=\"80\" y=\"40\" width=\"200\" height=\"60\" rx=\"14\" fill=\"#c97a2a\"/><rect x=\"80\" y=\"40\" width=\"200\" height=\"18\" rx=\"9\" fill=\"#e29c4a\"/>\n<rect x=\"50\" y=\"90\" width=\"260\" height=\"310\" rx=\"50\" fill=\"#f4b733\"/>\n<path d=\"M260 100 C300 120 310 200 300 330 C295 380 270 400 240 400 C280 330 290 200 260 100Z\" fill=\"#e29c1f\"/>\n<path d=\"M100 98 C100 140 116 150 116 172 C116 188 94 188 94 172 C94 150 100 140 100 98Z\" fill=\"#f4b733\"/>\n<rect x=\"90\" y=\"200\" width=\"180\" height=\"110\" rx=\"16\" fill=\"#fff4d6\"/>\n<path d=\"M180 222 L210 239 V273 L180 290 L150 273 V239Z\" fill=\"#f4b733\"/>\n<path d=\"M80 140 C78 200 78 260 84 320\" stroke=\"#ffe08a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>",
+    "abeja": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 320\">\n<ellipse cx=\"180\" cy=\"95\" rx=\"70\" ry=\"45\" fill=\"#cfeaff\" opacity=\"0.9\" transform=\"rotate(-25 180 95)\"/>\n<ellipse cx=\"250\" cy=\"95\" rx=\"60\" ry=\"38\" fill=\"#e4f4ff\" opacity=\"0.9\" transform=\"rotate(20 250 95)\"/>\n<path d=\"M60 190 L20 200 L60 212Z\" fill=\"#2b2b2b\"/>\n<ellipse cx=\"190\" cy=\"200\" rx=\"135\" ry=\"82\" fill=\"#f4c22b\"/>\n<ellipse cx=\"150\" cy=\"200\" rx=\"18\" ry=\"78\" fill=\"#2b2b2b\"/><ellipse cx=\"215\" cy=\"200\" rx=\"18\" ry=\"80\" fill=\"#2b2b2b\"/>\n<circle cx=\"320\" cy=\"185\" r=\"55\" fill=\"#2b2b2b\"/><circle cx=\"338\" cy=\"172\" r=\"14\" fill=\"#ffffff\"/><circle cx=\"342\" cy=\"174\" r=\"6\" fill=\"#2b2b2b\"/>\n<path d=\"M330 135 C335 100 355 85 372 80 M310 135 C300 100 310 80 322 70\" stroke=\"#2b2b2b\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Se han encontrado vasijas con miel en tumbas egipcias de miles de años, todavía conservada",
+      "fuente": "Smithsonian Magazine, «The science behind honey's eternal shelf life» (2013)"
+    },
+    {
+      "dato": "La miel tiene alrededor de 17 % de agua y mucha azúcar; por ósmosis deshidrata a los microbios; su pH ronda 3,9; la enzima glucosa oxidasa produce peróxido de hidrógeno (agua oxigenada) al diluirse",
+      "fuente": "Smithsonian Magazine (2013); National Honey Board, «Honey: a reference guide»; Bogdanov et al., «Honey for nutrition and health: a review», J. Am. Coll. Nutr. 27 (2008)"
+    },
+    {
+      "dato": "La miel cristalizada no está dañada y se vuelve líquida calentándola suavemente; debe guardarse bien tapada porque absorbe humedad",
+      "fuente": "National Honey Board, «Honey crystallization»"
+    }
+  ],
+  "nota": "Distinto del corto viejo de las abejas (archivo/023, flores por kilo de miel)."
+}

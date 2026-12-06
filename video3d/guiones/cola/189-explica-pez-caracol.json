@@ -1,0 +1,228 @@
+{
+  "id": "explica-pez-caracol",
+  "motor": "explica",
+  "titulo": "El pez que vive a 8.000 metros",
+  "categoria": "curiosidad",
+  "etiquetas": [
+    "curiosidades",
+    "animales",
+    "oceano",
+    "pez",
+    "sabiasque"
+  ],
+  "descripcion": "El pez caracol, filmado a 8.336 m: blandito, rosado y con una molécula que lo protege de la presión.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#ffd9e2",
+    "b": "#d9708a"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "En 2022 grabaron a un pez a 8.336 metros de profundidad, cerca de Japón: el más profundo jamás visto.",
+      "voz": "En dos mil veintidós grabaron a un pez a ocho mil trescientos treinta y seis metros de profundidad, cerca de Japón: el más profundo jamás visto.",
+      "clave": "más profundo",
+      "capas": [
+        {
+          "svg": "pez_caracol",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 620,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "pez"
+        },
+        {
+          "numero": "8.336 m",
+          "x": 0.5,
+          "y": 0.38,
+          "color": "#d9708a",
+          "en": "8.336"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Es un pez caracol. Allá abajo la presión es unas 800 veces la del aire que respiras.",
+      "voz": "Es un pez caracol. Allá abajo la presión es unas ochocientas veces la del aire que respiras.",
+      "clave": "presión",
+      "capas": [
+        {
+          "svg": "pez_caracol",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 500,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "presion": true,
+          "x": 0.5,
+          "y": 0.58,
+          "radio": 300,
+          "n": 10,
+          "en": "presión"
+        },
+        {
+          "numero": "× 800",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#d9708a",
+          "en": "800"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "¿Cómo no lo aplasta? Su cuerpo es blandito y gelatinoso, sin bolsas de aire que se puedan colapsar.",
+      "clave": "gelatinoso",
+      "capas": [
+        {
+          "svg": "pez_caracol",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 560,
+          "anim": "pop",
+          "idle": "latido",
+          "en": 0
+        },
+        {
+          "etiqueta": "gelatinoso",
+          "x": 0.28,
+          "y": 0.82,
+          "color": "#d9708a",
+          "en": "gelatinoso"
+        },
+        {
+          "etiqueta": "sin aire",
+          "x": 0.72,
+          "y": 0.82,
+          "color": "#1d1d2b",
+          "en": "aire"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y sus células tienen una molécula, el TMAO, que protege sus proteínas para que la presión no las deforme.",
+      "clave": "TMAO",
+      "capas": [
+        {
+          "svg": "molecula",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 360,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "molécula"
+        },
+        {
+          "etiqueta": "TMAO",
+          "x": 0.5,
+          "y": 0.84,
+          "color": "#d9708a",
+          "en": "TMAO"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Pero hay un límite: pasando los 8.200 metros, ni el TMAO alcanza. Por eso en lo más hondo no se han visto peces.",
+      "voz": "Pero hay un límite: pasando los ocho mil doscientos metros, ni el TMAO alcanza. Por eso en lo más hondo no se han visto peces.",
+      "clave": "límite",
+      "capas": [
+        {
+          "svg": "profundidad",
+          "x": 0.3,
+          "y": 0.58,
+          "ancho": 260,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "pez",
+          "x": 0.72,
+          "y": 0.58,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "peces"
+        },
+        {
+          "svg": "tache",
+          "x": 0.72,
+          "y": 0.58,
+          "ancho": 160,
+          "anim": "pop",
+          "sombra": false,
+          "en": "peces"
+        },
+        {
+          "numero": "≈ 8.200–8.400 m",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#d93427",
+          "en": "8.200"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Y no es ningún monstruo: es pequeño, rosadito, y come crustáceos diminutos del fondo.",
+      "clave": "pequeño",
+      "capas": [
+        {
+          "svg": "pez_caracol",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 420,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": 0
+        },
+        {
+          "etiqueta": "pequeño",
+          "x": 0.28,
+          "y": 0.84,
+          "color": "#d9708a",
+          "en": "pequeño"
+        },
+        {
+          "svg": "plancton",
+          "x": 0.78,
+          "y": 0.78,
+          "ancho": 200,
+          "anim": "pop",
+          "sombra": false,
+          "en": "crustáceos"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "El récord de lo más hondo lo tiene un pez rosado y blandito. Síguenos para más.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "pez_caracol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 320\">\n<path d=\"M330 80 C400 70 470 105 570 142\" stroke=\"#f7dbe2\" stroke-width=\"20\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.85\"/>\n<path d=\"M330 240 C400 240 470 200 570 160\" stroke=\"#f7dbe2\" stroke-width=\"20\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.85\"/>\n<path d=\"M140 160 C140 80 220 50 300 70 C400 92 480 130 590 150 C480 172 400 218 300 245 C220 266 140 240 140 160Z\" fill=\"#f2c4cf\"/>\n<path d=\"M300 245 C400 218 480 172 590 150 C480 162 400 192 300 208Z\" fill=\"#e6a3b3\"/>\n<ellipse cx=\"240\" cy=\"165\" rx=\"55\" ry=\"36\" fill=\"#f08ea6\" opacity=\"0.55\"/>\n<circle cx=\"192\" cy=\"122\" r=\"12\" fill=\"#2b2b2b\"/><circle cx=\"196\" cy=\"118\" r=\"4\" fill=\"#ffffff\"/>\n<path d=\"M150 178 Q170 194 196 186\" stroke=\"#c97a8d\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M170 95 C200 82 240 80 270 88\" stroke=\"#ffffff\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.6\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "En 2022 se filmó un pez caracol (Pseudoliparis belyaevi) a 8.336 m en la fosa de Izu-Ogasawara, cerca de Japón: el pez más profundo registrado",
+      "fuente": "University of Western Australia y Tokyo University of Marine Science and Technology, «Deepest fish ever recorded» (abril de 2023)"
+    },
+    {
+      "dato": "Los peces caracol de fosa tienen cuerpo gelatinoso, sin vejiga natatoria, y comen anfípodos (pequeños crustáceos)",
+      "fuente": "Gerringer et al., «Pseudoliparis swirei sp. nov.», Zootaxa 4358 (2017)"
+    },
+    {
+      "dato": "La molécula TMAO estabiliza las proteínas frente a la presión; su aumento con la profundidad predice un límite para los peces de unos 8.200-8.400 m",
+      "fuente": "Yancey et al., «Marine fish may be biochemically constrained from inhabiting the deepest ocean depths», PNAS 111 (2014)"
+    },
+    {
+      "dato": "Cada 10 m de agua suman alrededor de una atmósfera de presión; a 8.000 m son unas 800 atmósferas",
+      "fuente": "NOAA Ocean Service, «How does pressure change with ocean depth?»"
+    }
+  ]
+}

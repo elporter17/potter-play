@@ -1,0 +1,257 @@
+{
+  "id": "explica-como-se-forma-huracan",
+  "motor": "explica",
+  "titulo": "¿Cómo se forma un huracán?",
+  "categoria": "ciencia",
+  "etiquetas": [
+    "ciencia",
+    "clima",
+    "huracan",
+    "mar",
+    "tormentas"
+  ],
+  "descripcion": "Mar a más de 26 °C, vapor que sube, aire que corre a llenar el hueco y la Tierra que lo pone a girar.",
+  "musica": "synthwave",
+  "paleta": {
+    "a": "#d4e6ff",
+    "b": "#2f6fb5"
+  },
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "Un huracán es un motor gigante que funciona con agua caliente del mar.",
+      "clave": "agua caliente",
+      "capas": [
+        {
+          "svg": "huracan",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 640,
+          "anim": "pop",
+          "idle": "latido",
+          "en": 0
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Todo empieza cuando el océano pasa de unos 26 grados. El agua se evapora y sube.",
+      "voz": "Todo empieza cuando el océano pasa de unos veintiséis grados. El agua se evapora y sube.",
+      "clave": "26 grados",
+      "capas": [
+        {
+          "svg": "termometro",
+          "x": 0.2,
+          "y": 0.6,
+          "ancho": 140,
+          "anim": "pop",
+          "en": "grados"
+        },
+        {
+          "numero": "26 °C",
+          "x": 0.2,
+          "y": 0.36,
+          "color": "#d93427",
+          "en": "26"
+        },
+        {
+          "svg": "vapor",
+          "x": 0.62,
+          "y": 0.54,
+          "ancho": 220,
+          "anim": "fade",
+          "idle": "flotar",
+          "en": "evapora"
+        },
+        {
+          "svg": "flecha_sube",
+          "x": 0.84,
+          "y": 0.54,
+          "ancho": 100,
+          "anim": "pop",
+          "en": "sube"
+        },
+        {
+          "svg": "ola",
+          "x": 0.6,
+          "y": 0.86,
+          "ancho": 640,
+          "anim": "pop",
+          "en": 0
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Arriba, el vapor se enfría y forma nubes de tormenta. Eso suelta calor, y el aire sube todavía más rápido.",
+      "clave": "nubes de tormenta",
+      "capas": [
+        {
+          "svg": "nube_tormenta",
+          "x": 0.5,
+          "y": 0.5,
+          "ancho": 620,
+          "anim": "pop",
+          "en": "nubes"
+        },
+        {
+          "svg": "ondas_calor",
+          "x": 0.3,
+          "y": 0.8,
+          "ancho": 130,
+          "anim": "pop",
+          "sombra": false,
+          "en": "calor"
+        },
+        {
+          "svg": "flecha_sube",
+          "x": 0.7,
+          "y": 0.8,
+          "ancho": 110,
+          "anim": "pop",
+          "en": "rápido"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Abajo queda una zona de baja presión, y el aire de alrededor corre a llenarla.",
+      "clave": "baja presión",
+      "capas": [
+        {
+          "svg": "zona_baja",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 520,
+          "anim": "pop",
+          "sombra": false,
+          "en": "baja"
+        },
+        {
+          "svg": "flecha",
+          "x": 0.17,
+          "y": 0.6,
+          "ancho": 150,
+          "anim": "pop",
+          "sombra": false,
+          "en": "corre"
+        },
+        {
+          "svg": "flecha",
+          "x": 0.83,
+          "y": 0.6,
+          "ancho": 150,
+          "anim": "pop",
+          "rot": 180,
+          "sombra": false,
+          "en": "corre"
+        },
+        {
+          "svg": "flecha",
+          "x": 0.5,
+          "y": 0.4,
+          "ancho": 150,
+          "anim": "pop",
+          "rot": 90,
+          "sombra": false,
+          "en": "llenarla"
+        },
+        {
+          "svg": "flecha",
+          "x": 0.5,
+          "y": 0.8,
+          "ancho": 150,
+          "anim": "pop",
+          "rot": -90,
+          "sombra": false,
+          "en": "llenarla"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Pero la Tierra gira, y ese aire no entra recto: se tuerce y empieza a dar vueltas.",
+      "clave": "vueltas",
+      "capas": [
+        {
+          "svg": "tierra",
+          "x": 0.3,
+          "y": 0.56,
+          "ancho": 280,
+          "anim": "pop",
+          "en": "Tierra"
+        },
+        {
+          "svg": "flecha_giro",
+          "x": 0.3,
+          "y": 0.56,
+          "ancho": 380,
+          "anim": "pop",
+          "sombra": false,
+          "en": "gira"
+        },
+        {
+          "svg": "huracan",
+          "x": 0.74,
+          "y": 0.6,
+          "ancho": 320,
+          "anim": "pop",
+          "en": "vueltas"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Cuando sus vientos pasan de 119 kilómetros por hora, ya es huracán. Y en el centro, el ojo, casi no hay viento.",
+      "voz": "Cuando sus vientos pasan de ciento diecinueve kilómetros por hora, ya es huracán. Y en el centro, el ojo, casi no hay viento.",
+      "clave": "el ojo",
+      "capas": [
+        {
+          "svg": "huracan",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 600,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "marca": true,
+          "x": 0.5,
+          "y": 0.58,
+          "radio": 80,
+          "en": "ojo"
+        },
+        {
+          "numero": "119 km/h",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#d93427",
+          "en": "119"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Al llegar a tierra se queda sin agua caliente y se debilita. Síguenos para más.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "huracan": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 500\">\n<circle cx=\"250\" cy=\"250\" r=\"235\" fill=\"#2f6fb5\" opacity=\"0.25\"/>\n<g fill=\"none\" stroke-linecap=\"round\">\n<path d=\"M250 250 C250 150 380 140 420 215 C460 295 400 400 300 425\" stroke=\"#c5d3e3\" stroke-width=\"64\"/>\n<path d=\"M250 250 C250 350 120 360 80 285 C40 205 100 100 200 75\" stroke=\"#c5d3e3\" stroke-width=\"64\"/>\n<path d=\"M250 250 C250 150 380 140 420 215 C460 295 400 400 300 425\" stroke=\"#f2f6fb\" stroke-width=\"40\"/>\n<path d=\"M250 250 C250 350 120 360 80 285 C40 205 100 100 200 75\" stroke=\"#f2f6fb\" stroke-width=\"40\"/>\n<path d=\"M300 425 C240 440 170 430 130 400\" stroke=\"#f2f6fb\" stroke-width=\"22\" opacity=\"0.8\"/>\n<path d=\"M200 75 C260 60 330 70 370 100\" stroke=\"#f2f6fb\" stroke-width=\"22\" opacity=\"0.8\"/>\n</g>\n<circle cx=\"250\" cy=\"250\" r=\"30\" fill=\"#2f6fb5\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Los ciclones tropicales necesitan agua de mar de al menos unos 26,5 °C; el aire cálido y húmedo sube, se condensa en nubes de tormenta y libera calor, y el aire de alrededor fluye hacia la zona de baja presión",
+      "fuente": "NOAA SciJinks, «How do hurricanes form?»; NOAA AOML, «Hurricane FAQ»"
+    },
+    {
+      "dato": "Por la rotación de la Tierra (efecto Coriolis) giran en sentido antihorario en el hemisferio norte; en el ojo los vientos son débiles",
+      "fuente": "NOAA National Hurricane Center; NOAA Ocean Service, «How does the ocean affect hurricanes?»"
+    },
+    {
+      "dato": "Una tormenta tropical pasa a ser huracán con vientos sostenidos de 74 mph (119 km/h) o más; al tocar tierra pierde su fuente de energía y se debilita",
+      "fuente": "NOAA National Hurricane Center, «Saffir-Simpson Hurricane Wind Scale»"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
+<g fill="none" stroke-width="16" stroke-linecap="round">
+<path transform="translate(0,-60)" d="M10 150 C55 60 100 60 150 150 S250 240 300 150 S400 60 450 150 S545 240 590 150" stroke="#3f7fe0"/>
+<path transform="translate(0,70)" d="M10 150 C55 240 100 240 150 150 S250 60 300 150 S400 240 450 150 S545 60 590 150" stroke="#e8394d"/>
+</g>
+</svg>

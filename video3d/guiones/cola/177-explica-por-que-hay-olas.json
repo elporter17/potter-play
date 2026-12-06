@@ -1,0 +1,244 @@
+{
+  "id": "explica-por-que-hay-olas",
+  "motor": "explica",
+  "titulo": "¿Por qué el mar tiene olas?",
+  "categoria": "porque",
+  "etiquetas": [
+    "porque",
+    "mar",
+    "olas",
+    "viento",
+    "ciencia"
+  ],
+  "descripcion": "Una ola no es agua viajando: es energía del viento. Por eso un coco flotando solo sube y baja.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#c8ecff",
+    "b": "#1f8fc4"
+  },
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "Una ola no es agua que viaja por el mar. Es energía que viaja a través del agua.",
+      "clave": "energía",
+      "capas": [
+        {
+          "svg": "ola",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 900,
+          "anim": "slideIn",
+          "desde": "izquierda",
+          "en": 0
+        },
+        {
+          "svg": "flecha",
+          "x": 0.5,
+          "y": 0.42,
+          "ancho": 200,
+          "anim": "pop",
+          "sombra": false,
+          "en": "viaja"
+        },
+        {
+          "etiqueta": "energía",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#c86400",
+          "en": "energía"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Casi todas las olas las hace el viento: al soplar sobre el mar, arruga y empuja la superficie.",
+      "clave": "viento",
+      "capas": [
+        {
+          "svg": "viento",
+          "x": 0.32,
+          "y": 0.46,
+          "ancho": 260,
+          "anim": "fade",
+          "rot": 90,
+          "en": "viento"
+        },
+        {
+          "svg": "ola",
+          "x": 0.55,
+          "y": 0.78,
+          "ancho": 820,
+          "anim": "pop",
+          "en": "arruga"
+        },
+        {
+          "etiqueta": "viento",
+          "x": 0.7,
+          "y": 0.4,
+          "color": "#1d1d2b",
+          "en": "soplar"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Mientras más fuerte sopla, más tiempo y sobre más distancia, más grandes se hacen.",
+      "clave": "más grandes",
+      "capas": [
+        {
+          "svg": "viento",
+          "x": 0.2,
+          "y": 0.44,
+          "ancho": 200,
+          "anim": "fade",
+          "rot": 90,
+          "en": "sopla"
+        },
+        {
+          "etiqueta": "tiempo",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#1d1d2b",
+          "en": "tiempo"
+        },
+        {
+          "etiqueta": "distancia",
+          "x": 0.8,
+          "y": 0.42,
+          "color": "#1d1d2b",
+          "en": "distancia"
+        },
+        {
+          "svg": "ola",
+          "x": 0.5,
+          "y": 0.72,
+          "ancho": 960,
+          "anim": "crecer",
+          "en": "grandes"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Cuando pasa una ola, el agua casi no avanza: da vueltas en círculo. Por eso un coco flotando solo sube y baja.",
+      "clave": "sube y baja",
+      "capas": [
+        {
+          "svg": "ola",
+          "x": 0.5,
+          "y": 0.8,
+          "ancho": 900,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "flecha_giro",
+          "x": 0.5,
+          "y": 0.5,
+          "ancho": 360,
+          "anim": "pop",
+          "sombra": false,
+          "en": "círculo"
+        },
+        {
+          "svg": "coco",
+          "x": 0.5,
+          "y": 0.5,
+          "ancho": 200,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "coco"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Cerca de la playa, el fondo frena la parte de abajo de la ola. La de arriba sigue de largo… y se rompe.",
+      "clave": "se rompe",
+      "capas": [
+        {
+          "svg": "playa",
+          "x": 0.5,
+          "y": 0.86,
+          "ancho": 1080,
+          "anim": "fade",
+          "en": "playa"
+        },
+        {
+          "svg": "ola",
+          "x": 0.45,
+          "y": 0.6,
+          "ancho": 700,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "fondo",
+          "x": 0.25,
+          "y": 0.93,
+          "color": "#1d1d2b",
+          "en": "fondo"
+        },
+        {
+          "svg": "chispa",
+          "x": 0.66,
+          "y": 0.5,
+          "ancho": 200,
+          "anim": "pop",
+          "sombra": false,
+          "en": "rompe"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y viajan lejísimos: olas de tormentas cerca de la Antártida se han medido llegando a Alaska.",
+      "clave": "Alaska",
+      "capas": [
+        {
+          "svg": "tierra",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 540,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": 0
+        },
+        {
+          "etiqueta": "Antártida",
+          "x": 0.3,
+          "y": 0.86,
+          "color": "#1f8fc4",
+          "en": "Antártida"
+        },
+        {
+          "etiqueta": "Alaska",
+          "x": 0.72,
+          "y": 0.36,
+          "color": "#c86400",
+          "en": "Alaska"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Energía de una tormenta lejana, rompiendo a tus pies. Síguenos para más datos random.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Las olas transmiten energía, no agua; la mayoría las genera el viento, y su tamaño depende de la velocidad del viento, de cuánto tiempo sopla y de la distancia sobre la que sopla (fetch)",
+      "fuente": "NOAA Ocean Service, «What causes ocean waves?» y «Why does the ocean have waves?»"
+    },
+    {
+      "dato": "Las partículas de agua se mueven en órbitas casi circulares al paso de la ola; cerca de la costa el fondo frena la base y la ola rompe",
+      "fuente": "NOAA Ocean Service, «Ocean waves» (Ocean Explorer); Encyclopaedia Britannica, «Wave: water waves»"
+    },
+    {
+      "dato": "Se registró el oleaje de tormentas del océano Austral viajando por el Pacífico hasta Alaska",
+      "fuente": "Munk, Miller, Snodgrass y Barber, «Directional recording of swell from distant storms», Phil. Trans. R. Soc. A 255 (1963)"
+    }
+  ]
+}

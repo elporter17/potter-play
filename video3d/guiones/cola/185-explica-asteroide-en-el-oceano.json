@@ -1,0 +1,238 @@
+{
+  "id": "explica-asteroide-en-el-oceano",
+  "motor": "explica",
+  "titulo": "¿Y si un asteroide cae al mar?",
+  "categoria": "curiosidad",
+  "etiquetas": [
+    "quepasasi",
+    "espacio",
+    "asteroide",
+    "oceano",
+    "ciencia"
+  ],
+  "descripcion": "Los chicos se queman en el aire; los grandes abren un hueco en el mar. Y el de los dinosaurios hizo olas de más de un kilómetro.",
+  "musica": "synthwave",
+  "paleta": {
+    "a": "#e0dcff",
+    "b": "#5a4fb0"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "¿Qué pasa si un asteroide cae en el océano? Spoiler: el agua no es un colchón.",
+      "clave": "océano",
+      "capas": [
+        {
+          "svg": "asteroide",
+          "x": 0.5,
+          "y": 0.52,
+          "ancho": 380,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "asteroide"
+        },
+        {
+          "svg": "tierra",
+          "x": 0.5,
+          "y": 0.86,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "océano"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Uno pequeño, del tamaño de un auto, entra más o menos una vez al año y se quema en el aire.",
+      "clave": "se quema",
+      "capas": [
+        {
+          "svg": "auto",
+          "x": 0.28,
+          "y": 0.6,
+          "ancho": 300,
+          "anim": "pop",
+          "en": "auto"
+        },
+        {
+          "svg": "fuego",
+          "x": 0.74,
+          "y": 0.47,
+          "ancho": 200,
+          "anim": "pop",
+          "rot": -45,
+          "en": "quema"
+        },
+        {
+          "svg": "asteroide",
+          "x": 0.72,
+          "y": 0.5,
+          "ancho": 170,
+          "anim": "pop",
+          "en": "pequeño"
+        },
+        {
+          "numero": "1 vez al año",
+          "x": 0.5,
+          "y": 0.84,
+          "color": "#5a4fb0",
+          "en": "año"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Uno de cientos de metros sí llega: abre un hueco en el agua y lanza al cielo una columna gigante de vapor.",
+      "clave": "columna",
+      "capas": [
+        {
+          "svg": "agua",
+          "x": 0.5,
+          "y": 0.82,
+          "ancho": 1080,
+          "anim": "fade",
+          "en": 0
+        },
+        {
+          "svg": "asteroide",
+          "x": 0.5,
+          "y": 0.34,
+          "ancho": 200,
+          "anim": "caer",
+          "en": "llega"
+        },
+        {
+          "svg": "vapor",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 300,
+          "anim": "crecer",
+          "en": "columna"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Las olas son enormes, pero según simulaciones se apagan rápido. El peligro mayor es para las costas cercanas.",
+      "clave": "costas",
+      "capas": [
+        {
+          "svg": "ola",
+          "x": 0.5,
+          "y": 0.64,
+          "ancho": 900,
+          "anim": "slideIn",
+          "desde": "izquierda",
+          "en": "olas"
+        },
+        {
+          "etiqueta": "costas en peligro",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#d93427",
+          "en": "costas"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "El de los dinosaurios, de unos 10 kilómetros, cayó en el golfo de México y levantó olas de más de un kilómetro.",
+      "voz": "El de los dinosaurios, de unos diez kilómetros, cayó en el golfo de México y levantó olas de más de un kilómetro.",
+      "clave": "dinosaurios",
+      "capas": [
+        {
+          "svg": "asteroide",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 360,
+          "anim": "pop",
+          "idle": "sacudir",
+          "en": 0
+        },
+        {
+          "numero": "10 km",
+          "x": 0.24,
+          "y": 0.36,
+          "color": "#5a4fb0",
+          "en": "10"
+        },
+        {
+          "numero": "olas de +1 km",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#d93427",
+          "en": "olas"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Por eso la NASA vigila el cielo. En 2022 estrelló una nave, DART, contra un asteroide y logró cambiar su órbita.",
+      "voz": "Por eso la NASA vigila el cielo. En dos mil veintidós estrelló una nave, DART, contra un asteroide y logró cambiar su órbita.",
+      "clave": "DART",
+      "capas": [
+        {
+          "svg": "satelite",
+          "x": 0.26,
+          "y": 0.52,
+          "ancho": 260,
+          "anim": "pop",
+          "rot": 20,
+          "en": "nave"
+        },
+        {
+          "svg": "flecha",
+          "x": 0.5,
+          "y": 0.52,
+          "ancho": 150,
+          "anim": "pop",
+          "sombra": false,
+          "en": "estrelló"
+        },
+        {
+          "svg": "asteroide",
+          "x": 0.76,
+          "y": 0.52,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "asteroide"
+        },
+        {
+          "numero": "2022",
+          "x": 0.5,
+          "y": 0.8,
+          "color": "#5a4fb0",
+          "en": "2022"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Tranquilo: ninguno conocido nos amenaza en los próximos 100 años. Síguenos.",
+      "voz": "Tranquilo: ninguno conocido nos amenaza en los próximos cien años. Síguenos.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "asteroide": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 360\">\n<path d=\"M60 170 C40 90 120 30 200 40 C290 20 370 80 360 170 C380 260 300 340 200 330 C110 340 50 270 60 170Z\" fill=\"#8c8178\"/>\n<path d=\"M200 330 C300 340 380 260 360 170 C370 120 340 80 300 60 C340 140 320 280 200 330Z\" fill=\"#70665f\"/>\n<g fill=\"#6a615a\"><circle cx=\"150\" cy=\"130\" r=\"30\"/><circle cx=\"250\" cy=\"210\" r=\"40\"/><circle cx=\"130\" cy=\"250\" r=\"20\"/><circle cx=\"270\" cy=\"100\" r=\"16\"/></g>\n<g fill=\"#a39a92\"><circle cx=\"142\" cy=\"122\" r=\"12\"/><circle cx=\"238\" cy=\"198\" r=\"15\"/></g>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Un asteroide del tamaño de un auto entra a la atmósfera aproximadamente una vez al año y se desintegra antes de llegar al suelo",
+      "fuente": "NASA, «Asteroid Fast Facts»; NASA CNEOS, «Fireball and bolide data»"
+    },
+    {
+      "dato": "Las simulaciones indican que las olas generadas por impactos en el océano se disipan más rápido que los tsunamis de terremotos, y el peligro principal es para las costas cercanas",
+      "fuente": "Robertson y Gisler, «Near and far-field hazards of asteroid impacts in oceans», Acta Astronautica 156 (2019)"
+    },
+    {
+      "dato": "El asteroide de Chicxulub (≈ 10 km) cayó en aguas poco profundas del golfo de México y generó un tsunami con olas iniciales de más de un kilómetro",
+      "fuente": "Range et al., «The Chicxulub impact produced a powerful global tsunami», AGU Advances 3 (2022)"
+    },
+    {
+      "dato": "En 2022 la misión DART chocó con Dimorphos y acortó su órbita alrededor de Didymos; ningún asteroide conocido supone un riesgo significativo para la Tierra en los próximos 100 años",
+      "fuente": "NASA, «DART mission» (2022); NASA Planetary Defense Coordination Office"
+    }
+  ]
+}

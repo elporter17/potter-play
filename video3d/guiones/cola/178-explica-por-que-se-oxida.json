@@ -1,0 +1,296 @@
+{
+  "id": "explica-por-que-se-oxida",
+  "motor": "explica",
+  "titulo": "¿Por qué se oxida el hierro?",
+  "categoria": "ciencia",
+  "etiquetas": [
+    "ciencia",
+    "quimica",
+    "oxido",
+    "hierro",
+    "porque"
+  ],
+  "descripcion": "Hierro + oxígeno + agua = óxido. La sal lo acelera, el zinc lo frena… y Marte es rojo por lo mismo.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#ffd6b8",
+    "b": "#c4602a"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Deja un clavo afuera unas semanas y se pone naranja. Eso es óxido, y no es mugre.",
+      "clave": "óxido",
+      "capas": [
+        {
+          "svg": "clavo",
+          "x": 0.35,
+          "y": 0.6,
+          "ancho": 90,
+          "anim": "pop",
+          "en": "clavo"
+        },
+        {
+          "svg": "clavo",
+          "x": 0.65,
+          "y": 0.6,
+          "ancho": 90,
+          "anim": "pop",
+          "colores": {
+            "#cfd6dc": "#e8a06a",
+            "#c8d0d8": "#d98a4a",
+            "#9aa4ae": "#b8602a",
+            "#8b95a0": "#a8521f",
+            "#6c7680": "#7a3a15"
+          },
+          "en": "naranja"
+        },
+        {
+          "etiqueta": "nuevo",
+          "x": 0.35,
+          "y": 0.84,
+          "color": "#1d1d2b",
+          "en": "clavo"
+        },
+        {
+          "etiqueta": "óxido",
+          "x": 0.65,
+          "y": 0.84,
+          "color": "#c4602a",
+          "en": "óxido"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "El hierro se combina con el oxígeno del aire y se convierte en algo nuevo: óxido de hierro.",
+      "clave": "oxígeno",
+      "capas": [
+        {
+          "svg": "bloque_hierro",
+          "x": 0.24,
+          "y": 0.58,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "hierro"
+        },
+        {
+          "svg": "mas",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 100,
+          "anim": "pop",
+          "sombra": false,
+          "en": "oxígeno"
+        },
+        {
+          "svg": "molecula_o",
+          "x": 0.75,
+          "y": 0.58,
+          "ancho": 220,
+          "anim": "pop",
+          "en": "oxígeno"
+        },
+        {
+          "etiqueta": "óxido de hierro",
+          "x": 0.5,
+          "y": 0.84,
+          "color": "#c4602a",
+          "en": "óxido"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Pero necesita agua. Sin humedad casi no pasa: en un desierto el hierro aguanta muchísimo más.",
+      "clave": "agua",
+      "capas": [
+        {
+          "svg": "gota",
+          "x": 0.3,
+          "y": 0.56,
+          "ancho": 200,
+          "anim": "pop",
+          "en": "agua"
+        },
+        {
+          "svg": "humedad",
+          "x": 0.7,
+          "y": 0.56,
+          "ancho": 260,
+          "anim": "pop",
+          "en": "humedad"
+        },
+        {
+          "svg": "tache",
+          "x": 0.7,
+          "y": 0.56,
+          "ancho": 220,
+          "anim": "pop",
+          "sombra": false,
+          "en": "Sin"
+        },
+        {
+          "etiqueta": "desierto: casi nada",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#1d1d2b",
+          "en": "desierto"
+        }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Y la sal lo acelera: el agua salada conduce mejor las cargas eléctricas de la reacción. Por eso los barcos sufren tanto.",
+      "clave": "sal",
+      "capas": [
+        {
+          "svg": "salero",
+          "x": 0.24,
+          "y": 0.52,
+          "ancho": 170,
+          "anim": "pop",
+          "en": "sal"
+        },
+        {
+          "svg": "iones",
+          "x": 0.24,
+          "y": 0.8,
+          "ancho": 220,
+          "anim": "pop",
+          "sombra": false,
+          "en": "cargas"
+        },
+        {
+          "svg": "barco",
+          "x": 0.66,
+          "y": 0.66,
+          "ancho": 520,
+          "anim": "pop",
+          "idle": "balanceo",
+          "en": "barcos"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Lo peor: el óxido es poroso y se descascara, así que el hierro de abajo queda expuesto y la oxidación sigue.",
+      "clave": "poroso",
+      "capas": [
+        {
+          "svg": "clavo",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 120,
+          "anim": "pop",
+          "colores": {
+            "#cfd6dc": "#e8a06a",
+            "#c8d0d8": "#d98a4a",
+            "#9aa4ae": "#b8602a",
+            "#8b95a0": "#a8521f",
+            "#6c7680": "#7a3a15"
+          },
+          "idle": "sacudir",
+          "en": 0
+        },
+        {
+          "presion": true,
+          "x": 0.5,
+          "y": 0.6,
+          "radio": 170,
+          "n": 8,
+          "en": "descascara"
+        },
+        {
+          "etiqueta": "poroso",
+          "x": 0.25,
+          "y": 0.38,
+          "color": "#c4602a",
+          "en": "poroso"
+        },
+        {
+          "etiqueta": "sigue",
+          "x": 0.75,
+          "y": 0.86,
+          "color": "#1d1d2b",
+          "en": "sigue"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Por eso el hierro se pinta o se cubre con zinc: es el metal galvanizado.",
+      "clave": "zinc",
+      "capas": [
+        {
+          "svg": "clavo",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 100,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "marca": true,
+          "x": 0.5,
+          "y": 0.6,
+          "radio": 170,
+          "en": "zinc"
+        },
+        {
+          "etiqueta": "galvanizado",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#2f7fd2",
+          "en": "galvanizado"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y Marte es rojo por lo mismo: su suelo está lleno de óxido de hierro.",
+      "clave": "Marte",
+      "capas": [
+        {
+          "svg": "marte",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 520,
+          "anim": "pop",
+          "idle": "flotar",
+          "en": "Marte"
+        },
+        {
+          "etiqueta": "óxido de hierro",
+          "x": 0.5,
+          "y": 0.88,
+          "color": "#c4602a",
+          "en": "óxido"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "El óxido nunca descansa. Síguenos para más datos random.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "marte": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\">\n<circle cx=\"200\" cy=\"200\" r=\"180\" fill=\"#c8552a\"/>\n<path d=\"M200 380 C300 380 380 300 380 200 C380 130 340 70 280 40 C340 120 330 300 200 380Z\" fill=\"#a8441f\"/>\n<g fill=\"#9a3c1a\"><ellipse cx=\"140\" cy=\"170\" rx=\"50\" ry=\"22\"/><ellipse cx=\"240\" cy=\"250\" rx=\"60\" ry=\"20\"/><ellipse cx=\"120\" cy=\"280\" rx=\"30\" ry=\"14\"/></g>\n<path d=\"M140 40 Q200 22 260 40 Q200 62 140 40Z\" fill=\"#f4f0ea\"/>\n<circle cx=\"130\" cy=\"120\" r=\"24\" fill=\"#e07a4a\" opacity=\"0.6\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "El óxido es óxido de hierro hidratado; se forma cuando el hierro reacciona con oxígeno en presencia de agua o humedad, y la sal acelera la corrosión porque mejora la conducción eléctrica del agua",
+      "fuente": "Encyclopaedia Britannica, «Rust»; Encyclopaedia Britannica, «Corrosion»"
+    },
+    {
+      "dato": "El óxido es poroso y se desprende, dejando expuesto el metal de abajo; el galvanizado (recubrimiento de zinc) protege el acero",
+      "fuente": "American Galvanizers Association, «Zinc protection»; Encyclopaedia Britannica, «Galvanizing»"
+    },
+    {
+      "dato": "Marte es rojo porque su polvo y su suelo contienen mucho óxido de hierro",
+      "fuente": "NASA Science, «Mars: facts»"
+    }
+  ]
+}

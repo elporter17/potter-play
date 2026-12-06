@@ -1,0 +1,233 @@
+{
+  "id": "explica-ciudades-sin-humanos",
+  "motor": "explica",
+  "titulo": "¿Y si los humanos desaparecen?",
+  "categoria": "curiosidad",
+  "etiquetas": [
+    "quepasasi",
+    "ciudades",
+    "naturaleza",
+    "curiosidades",
+    "ciencia"
+  ],
+  "descripcion": "Luces apagadas en horas, metros inundados en días, puentes oxidados en siglos… y lobos de vuelta, como en Chernóbil.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#d8f0d0",
+    "b": "#3f8f4a"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "Si mañana todos los humanos desaparecieran, ¿qué les pasaría a las ciudades?",
+      "clave": "ciudades",
+      "capas": [
+        {
+          "svg": "dos_ciudades",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 760,
+          "anim": "fade",
+          "en": "ciudades"
+        },
+        {
+          "numero": "0 humanos",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#3f8f4a",
+          "en": "humanos"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "En horas se apagan las luces: las plantas eléctricas se detienen sin nadie que las controle.",
+      "clave": "luces",
+      "capas": [
+        {
+          "svg": "foco",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 260,
+          "anim": "pop",
+          "idle": "latido",
+          "en": 0
+        },
+        {
+          "svg": "foco",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 260,
+          "anim": "fade",
+          "colores": {
+            "#ffe27a": "#8a8f99",
+            "#fff6c8": "#a9aeb7",
+            "#e0a020": "#5e6670"
+          },
+          "en": "apagan"
+        },
+        {
+          "etiqueta": "sin electricidad",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#1d1d2b",
+          "en": "eléctricas"
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En días, los túneles del metro de Nueva York se inundan: hoy necesitan bombas que sacan millones de litros de agua cada día.",
+      "clave": "se inundan",
+      "capas": [
+        {
+          "svg": "tuberia",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 760,
+          "anim": "pop",
+          "en": "túneles"
+        },
+        {
+          "numero": "millones de litros",
+          "x": 0.5,
+          "y": 0.38,
+          "color": "#2f8fd8",
+          "en": "millones"
+        },
+        {
+          "svg": "agua",
+          "x": 0.5,
+          "y": 0.82,
+          "ancho": 1080,
+          "anim": "crecer",
+          "en": "inundan"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Sin nadie que las arranque, las plantas brotan en cada grieta del pavimento, y las raíces la abren más.",
+      "clave": "grieta",
+      "capas": [
+        {
+          "svg": "arbol",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 320,
+          "anim": "crecer",
+          "en": "brotan"
+        },
+        {
+          "etiqueta": "grietas",
+          "x": 0.25,
+          "y": 0.38,
+          "color": "#1d1d2b",
+          "en": "grieta"
+        },
+        {
+          "etiqueta": "raíces",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#3f8f4a",
+          "en": "raíces"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "En unos siglos, sin pintura ni mantenimiento, el óxido derriba muchos puentes y techos de acero.",
+      "clave": "óxido",
+      "capas": [
+        {
+          "svg": "puente",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 760,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "clavo",
+          "x": 0.84,
+          "y": 0.4,
+          "ancho": 60,
+          "anim": "pop",
+          "colores": {
+            "#cfd6dc": "#e8a06a",
+            "#c8d0d8": "#d98a4a",
+            "#9aa4ae": "#b8602a",
+            "#8b95a0": "#a8521f",
+            "#6c7680": "#7a3a15"
+          },
+          "en": "óxido"
+        },
+        {
+          "etiqueta": "óxido",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#c4602a",
+          "en": "óxido"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y hay un ejemplo real: Chernóbil. Desde 1986, sin gente cerca, volvieron lobos, alces y jabalíes.",
+      "voz": "Y hay un ejemplo real: Chernóbil. Desde mil novecientos ochenta y seis, sin gente cerca, volvieron lobos, alces y jabalíes.",
+      "clave": "Chernóbil",
+      "capas": [
+        {
+          "svg": "montanas_bosque",
+          "x": 0.5,
+          "y": 0.62,
+          "ancho": 520,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "1986",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#3f8f4a",
+          "en": "1986"
+        },
+        {
+          "etiqueta": "lobos",
+          "x": 0.25,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "lobos"
+        },
+        {
+          "etiqueta": "alces",
+          "x": 0.75,
+          "y": 0.9,
+          "color": "#1d1d2b",
+          "en": "alces"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "La naturaleza no tarda nada en recuperar su espacio. Síguenos para más datos random.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "foco": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 420\">\n<circle cx=\"150\" cy=\"150\" r=\"120\" fill=\"#ffe27a\"/>\n<path d=\"M95 240 Q150 270 205 240 L195 300 H105Z\" fill=\"#ffe27a\"/>\n<path d=\"M120 200 L135 140 L150 190 L165 140 L180 200\" stroke=\"#e0a020\" stroke-width=\"8\" fill=\"none\" stroke-linejoin=\"round\"/>\n<circle cx=\"105\" cy=\"105\" r=\"28\" fill=\"#fff6c8\"/>\n<rect x=\"100\" y=\"300\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#9aa4ae\"/>\n<path d=\"M100 322 H200 M100 346 H200\" stroke=\"#6c7680\" stroke-width=\"8\"/>\n<path d=\"M125 370 H175 L160 400 H140Z\" fill=\"#4c5263\"/>\n</svg>",
+    "tuberia": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 200\">\n<rect x=\"0\" y=\"50\" width=\"600\" height=\"100\" rx=\"12\" fill=\"#9aa4ae\"/><rect x=\"0\" y=\"68\" width=\"600\" height=\"64\" fill=\"#3da5f0\"/>\n<rect x=\"0\" y=\"68\" width=\"600\" height=\"14\" fill=\"#7cc4f5\"/>\n<g fill=\"#ffffff\"><path d=\"M110 82 L150 100 L110 118Z\"/><path d=\"M280 82 L320 100 L280 118Z\"/><path d=\"M450 82 L490 100 L450 118Z\"/></g>\n<g fill=\"#6c7680\"><rect x=\"190\" y=\"40\" width=\"26\" height=\"120\" rx=\"6\"/><rect x=\"380\" y=\"40\" width=\"26\" height=\"120\" rx=\"6\"/></g>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Sin personas, las redes eléctricas fallarían en horas; el metro de Nueva York bombea a diario millones de litros de agua (unos 13 millones de galones) y se inundaría en pocos días; la vegetación rompería el pavimento y el acero sin mantenimiento se corroería en décadas o siglos",
+      "fuente": "Alan Weisman, «The World Without Us» (2007)"
+    },
+    {
+      "dato": "En la zona de exclusión de Chernóbil, sin habitantes desde 1986, hay poblaciones abundantes de alces, ciervos, jabalíes y lobos",
+      "fuente": "Deryabina et al., «Long-term census data reveal abundant wildlife populations at Chernobyl», Current Biology 25 (2015)"
+    }
+  ],
+  "nota": "Es un escenario hipotético basado en el libro de Weisman y en datos reales de Chernóbil."
+}

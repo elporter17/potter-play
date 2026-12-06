@@ -1,0 +1,208 @@
+{
+  "id": "explica-encerrado-en-ascensor",
+  "motor": "explica",
+  "titulo": "Encerrado en un ascensor: mitos",
+  "categoria": "curiosidad",
+  "etiquetas": [
+    "quepasasi",
+    "ascensor",
+    "mitos",
+    "seguridad",
+    "curiosidades"
+  ],
+  "descripcion": "No te vas a quedar sin aire y el cable no se corta así nomás. Lo peligroso es intentar salir solo.",
+  "musica": "pop",
+  "paleta": {
+    "a": "#ffe6c8",
+    "b": "#e08a2a"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Te quedas encerrado en un ascensor. Respira: es de los lugares más seguros del edificio.",
+      "clave": "Respira",
+      "capas": [
+        {
+          "svg": "cabina",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 460,
+          "anim": "pop",
+          "en": 0
+        }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Mito uno: «me quedo sin aire». Falso: un ascensor no es una caja sellada; el aire entra por rendijas y ductos.",
+      "clave": "Falso",
+      "capas": [
+        {
+          "svg": "cabina",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 400,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "viento",
+          "x": 0.16,
+          "y": 0.6,
+          "ancho": 150,
+          "anim": "fade",
+          "rot": 90,
+          "en": "aire"
+        },
+        {
+          "svg": "viento",
+          "x": 0.84,
+          "y": 0.6,
+          "ancho": 150,
+          "anim": "fade",
+          "rot": -90,
+          "en": "rendijas"
+        },
+        {
+          "etiqueta": "no está sellado",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#2f9e5a",
+          "en": "sellada"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Mito dos: «se corta el cable y cae». Cuelga de varios cables de acero, y cada uno podría sostenerlo solo.",
+      "clave": "varios cables",
+      "capas": [
+        {
+          "svg": "cable_corte",
+          "x": 0.5,
+          "y": 0.56,
+          "ancho": 420,
+          "anim": "pop",
+          "en": "cables"
+        },
+        {
+          "etiqueta": "varios cables",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#1d1d2b",
+          "en": "varios"
+        }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Y si bajara demasiado rápido, unos frenos de emergencia lo agarran de los rieles. Los mostró Elisha Otis en 1854.",
+      "voz": "Y si bajara demasiado rápido, unos frenos de emergencia lo agarran de los rieles. Los mostró Elisha Otis en mil ochocientos cincuenta y cuatro.",
+      "clave": "frenos",
+      "capas": [
+        {
+          "svg": "freno",
+          "x": 0.5,
+          "y": 0.58,
+          "ancho": 460,
+          "anim": "pop",
+          "en": "frenos"
+        },
+        {
+          "numero": "1854",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#e08a2a",
+          "en": "1854"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Lo que sí hay que hacer: presionar el botón de alarma, avisar por el intercomunicador o llamar, y esperar.",
+      "clave": "alarma",
+      "capas": [
+        {
+          "svg": "punto",
+          "x": 0.3,
+          "y": 0.58,
+          "ancho": 200,
+          "anim": "pop",
+          "idle": "latido",
+          "en": "alarma"
+        },
+        {
+          "etiqueta": "alarma",
+          "x": 0.3,
+          "y": 0.8,
+          "color": "#d93427",
+          "en": "alarma"
+        },
+        {
+          "svg": "celular_mas_celulares_que_person",
+          "x": 0.72,
+          "y": 0.6,
+          "ancho": 180,
+          "anim": "pop",
+          "en": "llamar"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Lo que no: forzar las puertas o salir por el techo como en las películas. Ahí es donde pasan los accidentes.",
+      "clave": "accidentes",
+      "capas": [
+        {
+          "svg": "cabina",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 400,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "tache",
+          "x": 0.5,
+          "y": 0.6,
+          "ancho": 300,
+          "anim": "pop",
+          "sombra": false,
+          "en": "forzar"
+        },
+        {
+          "etiqueta": "peligro real",
+          "x": 0.5,
+          "y": 0.9,
+          "color": "#d93427",
+          "en": "accidentes"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Los bomberos y técnicos saben sacarte. Tú solo espera. Síguenos para más.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Las cabinas de ascensor no son herméticas: tienen ventilación y rendijas, por lo que no hay riesgo de quedarse sin aire",
+      "fuente": "Elevator Escalator Safety Foundation, «Safe riding tips»; ASME A17.1, «Safety code for elevators and escalators»"
+    },
+    {
+      "dato": "Los ascensores de tracción cuelgan de varios cables de acero, cada uno diseñado con un gran margen de seguridad, y tienen frenos de emergencia que se traban en las guías si la cabina baja demasiado rápido",
+      "fuente": "Otis Elevator Company, «About elevators»; Encyclopaedia Britannica, «Elevator»"
+    },
+    {
+      "dato": "Elisha Otis presentó en público su freno de seguridad en 1854, en Nueva York",
+      "fuente": "Otis Elevator Company, «Our history»; Encyclopaedia Britannica, «Elisha Graves Otis»"
+    },
+    {
+      "dato": "Si quedas atrapado, hay que usar el botón de alarma o el teléfono y esperar; intentar salir por cuenta propia es la causa de muchos accidentes",
+      "fuente": "Elevator Escalator Safety Foundation, «Safe riding tips»"
+    }
+  ],
+  "nota": "Complementa «¿Cómo funciona un ascensor?» (089) con otro enfoque: mitos y qué hacer."
+}

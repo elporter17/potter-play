@@ -1,0 +1,292 @@
+{
+  "id": "explica-estelas-aviones",
+  "motor": "explica",
+  "titulo": "¿Por qué los aviones dejan rayas?",
+  "categoria": "porque",
+  "etiquetas": [
+    "porque",
+    "ciencia",
+    "aviones",
+    "nubes",
+    "cielo"
+  ],
+  "descripcion": "No es humo: es vapor del motor que se congela a −40 °C y forma una nube con forma de raya.",
+  "musica": "lofi",
+  "paleta": {
+    "a": "#d6ecff",
+    "b": "#2f7fd2"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Miras al cielo y un avión deja una raya blanca larguísima. Y no, no es humo.",
+      "clave": "raya blanca",
+      "capas": [
+        {
+          "svg": "estela_avion",
+          "x": 0.4,
+          "y": 0.45,
+          "ancho": 760,
+          "anim": "slideIn",
+          "desde": "izquierda",
+          "sombra": false,
+          "en": "raya"
+        },
+        {
+          "svg": "avion",
+          "x": 0.82,
+          "y": 0.44,
+          "ancho": 300,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "tache",
+          "x": 0.5,
+          "y": 0.72,
+          "ancho": 170,
+          "anim": "pop",
+          "sombra": false,
+          "en": "humo"
+        },
+        {
+          "etiqueta": "humo",
+          "x": 0.5,
+          "y": 0.86,
+          "color": "#d93427",
+          "en": "humo"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Los motores queman combustible y sueltan gases calientes con mucho vapor de agua.",
+      "clave": "vapor de agua",
+      "capas": [
+        {
+          "svg": "avion",
+          "x": 0.56,
+          "y": 0.55,
+          "ancho": 640,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "svg": "ondas_calor",
+          "x": 0.13,
+          "y": 0.55,
+          "ancho": 110,
+          "anim": "pop",
+          "sombra": false,
+          "en": "calientes"
+        },
+        {
+          "etiqueta": "vapor de agua",
+          "x": 0.5,
+          "y": 0.82,
+          "color": "#2f7fd2",
+          "en": "vapor"
+        }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Allá arriba, a unos 10 kilómetros, el aire está a menos 40 grados o más frío todavía.",
+      "voz": "Allá arriba, a unos diez kilómetros, el aire está a menos cuarenta grados o más frío todavía.",
+      "clave": "menos 40",
+      "capas": [
+        {
+          "svg": "termometro",
+          "x": 0.25,
+          "y": 0.62,
+          "ancho": 140,
+          "anim": "pop",
+          "colores": {
+            "#e84a3c": "#2f7fd2"
+          },
+          "en": "grados"
+        },
+        {
+          "numero": "−40 °C",
+          "x": 0.25,
+          "y": 0.37,
+          "color": "#2f7fd2",
+          "en": "40"
+        },
+        {
+          "svg": "avion",
+          "x": 0.72,
+          "y": 0.58,
+          "ancho": 320,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "numero": "10 km",
+          "x": 0.72,
+          "y": 0.38,
+          "color": "#1d1d2b",
+          "en": "10"
+        },
+        {
+          "svg": "copo",
+          "x": 0.72,
+          "y": 0.8,
+          "ancho": 150,
+          "anim": "pop",
+          "en": "frío"
+        }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Ese vapor se congela al instante en cristalitos de hielo, alrededor del hollín del escape. Es una nube.",
+      "clave": "nube",
+      "capas": [
+        {
+          "svg": "copo",
+          "x": 0.28,
+          "y": 0.5,
+          "ancho": 190,
+          "anim": "pop",
+          "en": "cristalitos"
+        },
+        {
+          "svg": "copo",
+          "x": 0.5,
+          "y": 0.42,
+          "ancho": 140,
+          "anim": "pop",
+          "en": "hielo"
+        },
+        {
+          "svg": "copo",
+          "x": 0.72,
+          "y": 0.5,
+          "ancho": 170,
+          "anim": "pop",
+          "en": "hielo"
+        },
+        {
+          "etiqueta": "hollín",
+          "x": 0.5,
+          "y": 0.62,
+          "color": "#1d1d2b",
+          "en": "hollín"
+        },
+        {
+          "svg": "nube",
+          "x": 0.5,
+          "y": 0.8,
+          "ancho": 500,
+          "anim": "pop",
+          "en": "nube"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Por eso se llaman estelas de condensación: son nubes hechas por el avión.",
+      "clave": "estelas de condensación",
+      "capas": [
+        {
+          "svg": "estela_avion",
+          "x": 0.4,
+          "y": 0.5,
+          "ancho": 800,
+          "anim": "fade",
+          "sombra": false,
+          "en": 0
+        },
+        {
+          "svg": "avion",
+          "x": 0.84,
+          "y": 0.49,
+          "ancho": 260,
+          "anim": "pop",
+          "en": 0
+        },
+        {
+          "etiqueta": "estela",
+          "x": 0.5,
+          "y": 0.36,
+          "color": "#1d1d2b",
+          "en": "estelas"
+        },
+        {
+          "svg": "nube",
+          "x": 0.3,
+          "y": 0.76,
+          "ancho": 320,
+          "anim": "pop",
+          "en": "nubes"
+        }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Si el aire está seco, se borran en segundos. Si está húmedo, duran horas y se abren en nubes delgadas.",
+      "clave": "húmedo",
+      "capas": [
+        {
+          "svg": "estela_avion",
+          "x": 0.5,
+          "y": 0.4,
+          "ancho": 720,
+          "anim": "fade",
+          "sombra": false,
+          "en": 0
+        },
+        {
+          "svg": "humedad",
+          "x": 0.4,
+          "y": 0.64,
+          "ancho": 280,
+          "anim": "pop",
+          "en": "húmedo"
+        },
+        {
+          "svg": "reloj",
+          "x": 0.78,
+          "y": 0.64,
+          "ancho": 150,
+          "anim": "pop",
+          "en": "horas"
+        },
+        {
+          "etiqueta": "seco: segundos",
+          "x": 0.27,
+          "y": 0.88,
+          "color": "#1d1d2b",
+          "en": "segundos"
+        },
+        {
+          "etiqueta": "húmedo: horas",
+          "x": 0.73,
+          "y": 0.88,
+          "color": "#2f7fd2",
+          "en": "horas"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "La próxima vez que veas una, ya sabes: es una nube fabricada. Síguenos para más.",
+      "clave": "Síguenos",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "estela_avion": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 160\">\n<path d=\"M0 46 C300 40 600 52 900 66 L900 76 C600 70 300 70 0 74Z\" fill=\"#ffffff\" opacity=\"0.85\"/>\n<path d=\"M0 92 C300 90 600 92 900 86 L900 96 C600 104 300 116 0 122Z\" fill=\"#ffffff\" opacity=\"0.85\"/>\n<path d=\"M0 50 C300 46 600 56 900 68\" stroke=\"#e6eef8\" stroke-width=\"4\" fill=\"none\"/>\n</svg>"
+  },
+  "fuentes": [
+    {
+      "dato": "Las estelas de condensación se forman cuando el vapor de agua del escape de los motores se condensa y congela en partículas de hielo en aire muy frío, por lo general por debajo de −40 °C; su duración depende de la humedad del aire",
+      "fuente": "U.S. EPA y FAA, «Aircraft Contrails Factsheet», EPA430-F-00-005 (2000)"
+    },
+    {
+      "dato": "Los aviones comerciales vuelan a unos 10-12 km de altura, donde se forman las estelas; son nubes formadas alrededor de partículas del escape",
+      "fuente": "NASA Langley Research Center, «Contrail Education»; NOAA National Weather Service, «JetStream: Contrails»"
+    }
+  ]
+}
