@@ -20,13 +20,19 @@ export default { async fetch(request) {
   if (!claveCorrecta(request.headers.get('x-relojero') || enUrl, 'RELOJ_CLAVE')) return json({ error: 'Clave incorrecta.' }, 401);
   try {
     const { fecha, min, lista, corridas } = await diaConEstado();
-    const esperando = corridas.filter((c) => ACTIVO.includes(c.estado) && c.estado !== 'in_progress');
+    // Una corrida «en cola» con más de 30 minutos sin arrancar está atascada en GitHub (el 7 de diciembre una de las 13:30
+    // se quedó así 21 horas y el relojero esperó a que arrancara: no salió nada en la tarde ni en la noche). Esas ya no
+    // cuentan como «esperando»; se avisan en la respuesta (`atascadas`) para cancelarlas a mano.
+    const edadMin = (c) => (Date.now() - Date.parse(c.creada)) / 60e3, MAX_COLA_MIN = 30;
+    const enCola = corridas.filter((c) => ACTIVO.includes(c.estado) && c.estado !== 'in_progress');
+    const atascadas = enCola.filter((c) => edadMin(c) > MAX_COLA_MIN), esperando = enCola.filter((c) => edadMin(c) <= MAX_COLA_MIN);
+    const extra = atascadas.length ? { atascadas: atascadas.map((c) => ({ id: c.id, workflow: c.workflow, creada: c.creada, url: c.url })) } : {};
     const candado = await leerCandado(fecha);
     if (!candado) return json({ fecha, hora: min, accion: 'esperar', mensaje: 'Supabase no responde: sin el candado no lanzo nada (vuelvo en 10 minutos).' });
     const lanzados = candado.lanzados || {}, llave = (s) => `${s.hora}|${s.workflow}`;
     const pendientes = lista.filter((s) => s.estado === 'pendiente' && !lanzados[llave(s)]);
-    if (!pendientes.length) return json({ fecha, hora: min, accion: 'nada', mensaje: 'Todo al día.' });
-    if (esperando.length) return json({ fecha, hora: min, accion: 'esperar', mensaje: `Hay ${esperando.length} corrida(s) en cola; vuelvo en 10 minutos.`, pendientes: pendientes.map((s) => s.hora) });
+    if (!pendientes.length) return json({ fecha, hora: min, accion: 'nada', mensaje: 'Todo al día.', ...extra });
+    if (esperando.length) return json({ fecha, hora: min, accion: 'esperar', mensaje: `Hay ${esperando.length} corrida(s) en cola; vuelvo en 10 minutos.`, pendientes: pendientes.map((s) => s.hora), ...extra });
     // Solo el último pendiente de cada workflow: si uno se atrasó y ya toca el siguiente, sale el siguiente
     const ultimo = new Map(); for (const s of pendientes) ultimo.set(s.workflow, s);
     const s = [...ultimo.values()].sort((a, b) => a.hora.localeCompare(b.hora))[0];
@@ -35,6 +41,6 @@ export default { async fetch(request) {
     // Primero el candado y luego el lanzamiento: si falla al lanzar, ese horario se pierde, pero nunca sale doble
     await db('kv-guardar', { clave: `relojero-${fecha}`, valor: { lanzados: { ...lanzados, [llave(s)]: new Date().toISOString() } } });
     await lanzar(s.workflow, s.inputs || {});
-    return json({ fecha, hora: min, accion: 'lanzado', workflow: s.workflow, horario: s.hora, que: s.que });
+    return json({ fecha, hora: min, accion: 'lanzado', workflow: s.workflow, horario: s.hora, que: s.que, ...extra });
   } catch (e) { return json({ error: e.message }, 500); }
 } };
