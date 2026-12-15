@@ -98,21 +98,37 @@ function tarjeta(ctx, A, w, x, y, ancho, alto, num, marca, acento) {
   }
 }
 
+// Movimiento (2026-12-14): las tarjetas entran girando como cartas, flotan un poco y la marcada brilla; al revelar,
+// la tinta de la tarjeta buscada la llena con un barrido circular y saltan chispas.
 export function dibujar(ctx, e, lt, A) {
-  const { W, back, ease, alfa, escala, fit, bloque } = A, d = e.datos;
-  alfa(ctx, ease(lt / 0.25));
-  bloque(ctx, fit(ctx, e.pregunta, W - 160, 140, { from: 62, to: 40, peso: 800 }), W / 2, 385, 140);
-  alfa(ctx, 1);
+  const { W, back, alfa, fit, bloque, clamp } = A, d = e.datos, revela = lt >= e.piensa && !e.ocultar, rt = lt - e.piensa;
+  A.entrar(ctx, lt / 0.3, () => bloque(ctx, fit(ctx, e.pregunta, W - 160, 140, { from: 62, to: 40, peso: 800 }), W / 2, 385, 140), { dy: -30 });
+  // Carta que gira al entrar (ancho por coseno) y flota
+  const carta = (i, cx, cy, fn) => {
+    const u = clamp((lt - 0.05 - i * 0.08) / 0.45); if (u <= 0.01) return;
+    const giro = Math.cos((1 - A.suave(u)) * Math.PI / 2), flota = Math.sin(lt * 2 + i * 1.3) * 5;
+    ctx.save(); ctx.translate(cx, cy + flota); ctx.scale(Math.max(0.02, giro), 0.9 + 0.1 * back(u)); ctx.translate(-cx, -cy); fn(); ctx.restore();
+  };
+  const tinta = (w, x, y, ancho, alto) => {
+    if (!revela) return;
+    const r = Math.hypot(ancho, alto) * A.suave(rt / 0.5);
+    ctx.save(); ctx.beginPath(); ctx.roundRect(x, y, ancho, alto, Math.min(36, alto / 3)); ctx.clip();
+    ctx.globalAlpha *= 0.45; ctx.beginPath(); ctx.arc(x + ancho / 2, y + alto / 2, r, 0, Math.PI * 2); ctx.fillStyle = COL[w.tinta].hex; ctx.fill(); ctx.restore();
+  };
   if (d.modo === 'una') {
-    const s = back((lt - 0.05) / 0.3);
-    if (s > 0.01) escala(ctx, s, W / 2, 695, () => tarjeta(ctx, A, d.palabras[0], 110, 545, W - 220, 300, 0, false, e.tema.acento));
+    const x = 110, y = 545, an = W - 220, al = 300, cx = W / 2, cy = 695;
+    // La palabra tiembla apenas (más tensión mientras corre el reloj)
+    const tiembla = revela ? 0 : 2.5 * clamp(lt / e.piensa);
+    carta(0, cx, cy, () => A.temblor(ctx, tiembla, lt, () => { tarjeta(ctx, A, d.palabras[0], x, y, an, al, 0, false, e.tema.acento); tinta(d.palabras[0], x, y, an, al); }));
+    if (revela) A.chispas(ctx, cx, cy, rt - 0.3, { n: 20, semilla: (e.idx || 0) + 4 });
   } else {
     // Dos columnas: 4 palabras en 2 filas o 6 en 3
     const filas = Math.ceil(d.palabras.length / 2), gap = 16, top = 540, alto = (860 - top - gap * (filas - 1)) / filas, ancho = (W - 140 - gap) / 2;
     d.palabras.forEach((w, i) => {
-      const x = 70 + (i % 2) * (ancho + gap), y = top + Math.floor(i / 2) * (alto + gap);
-      const s = back((lt - 0.05 - i * 0.05) / 0.3); if (s <= 0.01) return;
-      escala(ctx, s, x + ancho / 2, y + alto / 2, () => tarjeta(ctx, A, w, x, y, ancho, alto, i + 1, d.marca === i, e.tema.acento));
+      const x = 70 + (i % 2) * (ancho + gap), y = top + Math.floor(i / 2) * (alto + gap), cx = x + ancho / 2, cy = y + alto / 2, marca = d.marca === i;
+      if (marca && !revela && lt > 0.6) A.brillo(ctx, cx, cy, ancho * 0.6, lt, { color: '255,255,255', fuerza: 0.18 });
+      carta(i, cx, cy, () => { tarjeta(ctx, A, w, x, y, ancho, alto, i + 1, marca, e.tema.acento); if (marca) tinta(w, x, y, ancho, alto); });
+      if (marca && revela) A.chispas(ctx, cx, cy, rt - 0.3, { n: 16, semilla: (e.idx || 0) + 4, r1: 200 });
     });
   }
   A.botones(ctx, e, lt, 880, { alto: 110, sep: 130 });
