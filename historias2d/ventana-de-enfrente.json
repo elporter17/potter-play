@@ -1,0 +1,310 @@
+{
+ "tipo": "serie",
+ "slug": "ventana-de-enfrente",
+ "titulo": "La ventana de enfrente",
+ "muestra": {
+  "poses": [
+   [
+    "de_pie",
+    "de pie"
+   ],
+   [
+    "caminar",
+    "caminar"
+   ],
+   [
+    "brazos_cruzados",
+    "brazos cruzados"
+   ],
+   [
+    "señalar",
+    "señalar"
+   ],
+   [
+    "encoger_hombros",
+    "encoger hombros"
+   ],
+   [
+    "asustado",
+    "asustado"
+   ]
+  ],
+  "expresiones": [
+   "neutral",
+   "confundido",
+   "sospecha",
+   "miedo",
+   "terror",
+   "decidido"
+  ],
+  "fondos": [
+   {
+    "fondo": "sala_ventanal",
+    "titulo": "sala_ventanal (sala de Andrea)",
+    "actores": [
+     {
+      "id": "andrea",
+      "en": "escritorio",
+      "pose": "sentado",
+      "sentado": true,
+      "mira": "izq"
+     }
+    ]
+   },
+   {
+    "fondo": "sala_ventanal",
+    "titulo": "sala_ventanal: trampilla abierta",
+    "objetos": [
+     {
+      "id": "trampilla",
+      "abierta": 1,
+      "pie": 0.6,
+      "luz": true
+     }
+    ]
+   },
+   {
+    "fondo": "edificio_noche",
+    "titulo": "edificio_noche (4C encendido)",
+    "objetos": [
+     {
+      "id": "ventana_luz",
+      "encendida": true,
+      "figura": true
+     }
+    ]
+   },
+   {
+    "fondo": "ventana_cerca",
+    "titulo": "ventana_cerca + vaho «7»",
+    "objetos": [
+     {
+      "id": "vaho",
+      "texto": "7"
+     }
+    ],
+    "actores": [
+     {
+      "id": "clara",
+      "x": 0.5,
+      "y": 0.9,
+      "escala": 2,
+      "pose": "escribir_vidrio",
+      "mira": "izq",
+      "detras": true
+     }
+    ]
+   },
+   {
+    "fondo": "porteria",
+    "dia": true,
+    "actores": [
+     {
+      "id": "ramon",
+      "en": "mostrador",
+      "pose": "brazos_cruzados",
+      "mira": "der"
+     }
+    ]
+   },
+   {
+    "fondo": "depto_vacio",
+    "titulo": "depto_vacio + marcas en el vidrio",
+    "objetos": [
+     {
+      "id": "vaho",
+      "x": 0.5,
+      "y": 0.33,
+      "escala": 0.6,
+      "texto": "7 6 5 4",
+      "marcas": true,
+      "espejo": true,
+      "w": 460,
+      "h": 300,
+      "nuevo": true
+     }
+    ]
+   },
+   {
+    "fondo": "cuarto_noche"
+   },
+   {
+    "fondo": "entretecho",
+    "titulo": "entretecho + cartera",
+    "objetos": [
+     {
+      "id": "cartera",
+      "x": 0.62,
+      "z": 0.42
+     }
+    ],
+    "actores": [
+     {
+      "id": "agente",
+      "en": "trampilla",
+      "pose": "linterna",
+      "mira": "der"
+     }
+    ]
+   },
+   {
+    "fondo": "calle_noche",
+    "objetos": [
+     {
+      "id": "patrulla",
+      "x": 0.62,
+      "z": 0.3,
+      "escala": 0.8
+     }
+    ]
+   },
+   {
+    "fondo": "sala_ventanal",
+    "titulo": "sala_ventanal: harina con huellas",
+    "objetos": [
+     {
+      "id": "harina",
+      "x": 0.78,
+      "z": 0.22,
+      "huellas": 1,
+      "hacia": -1
+     }
+    ]
+   }
+  ]
+ },
+ "estilo": {
+  "grano": 0.08,
+  "vineta": 0.62,
+  "tonoFrio": 0.22,
+  "musica": true
+ },
+ "pronunciar": {
+  "4C": "cuatro C"
+ },
+ "narrador": {
+  "voz": "kokoro:em_alex",
+  "velocidad": 0.88,
+  "tono": -1.5
+ },
+ "personajes": {
+  "andrea": {
+   "nombre": "Andrea Molina",
+   "genero": "f",
+   "edad": "joven",
+   "piel": "trigueña",
+   "ojos": "#3b2a1c",
+   "pelo": {
+    "estilo": "ondulado",
+    "color": "#4a2f1d"
+   },
+   "ropa": {
+    "tipo": "sueter",
+    "color": "#6b7340",
+    "pantalon": "#2e3a52",
+    "zapatos": "#2a2420"
+   },
+   "accesorios": [
+    "lentes_redondos"
+   ],
+   "voz": {
+    "voz": "kokoro:ef_dora"
+   },
+   "subtitulo": "#FFC9E0"
+  },
+  "ramon": {
+   "nombre": "Don Ramón",
+   "genero": "m",
+   "edad": "mayor",
+   "piel": "media",
+   "complexion": "robusto",
+   "pelo": {
+    "estilo": "corto",
+    "color": "#bdbab4"
+   },
+   "ropa": {
+    "tipo": "chaleco",
+    "color": "#2c4170",
+    "interior": "#d9d3c3",
+    "pantalon": "#3a3a40",
+    "zapatos": "#1d1a18"
+   },
+   "accesorios": [
+    "bigote",
+    "gorra",
+    "llavero"
+   ],
+   "voz": {
+    "voz": "kokoro:em_santa",
+    "velocidad": 0.88
+   },
+   "subtitulo": "#FFD9A8"
+  },
+  "clara": {
+   "nombre": "Clara",
+   "genero": "f",
+   "edad": "joven",
+   "piel": "palida",
+   "ojos": "#1a1414",
+   "parpadeo": false,
+   "pelo": {
+    "estilo": "suelto",
+    "color": "#0b0909"
+   },
+   "ropa": {
+    "tipo": "blusa",
+    "color": "#e9e6e0",
+    "pantalon": "#2b2b33",
+    "zapatos": "#1a1a1e"
+   },
+   "nota": "nunca habla"
+  },
+  "agente": {
+   "nombre": "Agente Pérez",
+   "genero": "m",
+   "edad": "adulto",
+   "piel": "morena",
+   "complexion": "robusto",
+   "pelo": {
+    "estilo": "rapado",
+    "color": "#120d0a"
+   },
+   "ropa": {
+    "tipo": "policia",
+    "color": "#1f2c4a",
+    "pantalon": "#1b2540",
+    "zapatos": "#0f1014"
+   },
+   "accesorios": [
+    "radio_hombro"
+   ],
+   "voz": {
+    "voz": "kokoro:em_alex",
+    "tono": -2,
+    "velocidad": 1
+   },
+   "subtitulo": "#BFE3FF"
+  },
+  "hombre": {
+   "nombre": "El hombre del techo",
+   "genero": "m",
+   "edad": "adulto",
+   "piel": "clara",
+   "complexion": "delgado",
+   "silueta": true,
+   "pelo": {
+    "estilo": "despeinado",
+    "color": "#2a2622"
+   },
+   "ropa": {
+    "tipo": "harapos",
+    "color": "#6e6a62",
+    "pantalon": "#55524c"
+   },
+   "accesorios": [
+    "descalzo"
+   ]
+  }
+ },
+ "episodios": []
+}

@@ -148,6 +148,9 @@ export function crearRender(C, { root }) {
   for (const e of escenas) prepararEscena(e, C.eventos.filter((v) => v.escena === e.k));
   // Boca: envolvente de cada línea
   for (const l of lineas) l.env = l.audio ? envolvente(l.audio, FPS) : null;
+  // Nivel 0–1 de la voz de «id» en t (también las líneas «fuera» de cuadro): hace latir objetos que hablan (radio, celular)
+  const nivelVoz = (id, t) => { const l = lineas.find((x) => x.quien === id && t >= x.ini - 0.02 && t <= x.fin + 0.04); if (!l) return 0;
+    return l.env ? l.env[Math.min(l.env.length - 1, Math.max(0, Math.floor((t - l.ini) * FPS)))] || 0 : 0.5 + 0.5 * Math.sin(t * 18); };
   const hablaDe = (id, t) => {
     const l = lineas.find((x) => x.quien === id && !x.fuera && t >= x.ini - 0.02 && t <= x.fin + 0.04); if (!l) return null;
     const v = l.env ? l.env[Math.min(l.env.length - 1, Math.max(0, Math.floor((t - l.ini) * FPS)))] || 0 : 0.5 + 0.5 * Math.sin(t * 18);
@@ -217,7 +220,7 @@ export function crearRender(C, { root }) {
     // Estado de cada actor (antes de la cámara, que los sigue)
     const estados = {};
     for (const a of sp.actores || []) { const s = e.pistas[a.id](t), S = personajes[a.id]; const y = a.y != null ? a.y * H : pisoY(s.z), px = PX * (a.escala ?? escalaZ(s.z));
-      const K = esqueleto(s.pose, S); estados[a.id] = { ...s, S, y, px, cabeza: [s.x + K.cab[0] * px * (s.mira < 0 ? -1 : 1), y + K.cab[1] * px], pies: y }; }
+      const K = esqueleto(s.pose, S); estados[a.id] = { ...s, S, y, px, alfa: a.alfa, silueta: a.silueta, hueco: a.detras ? F.hueco : a.recorte ? [a.recorte[0] * W, a.recorte[1] * H, (a.recorte[2] - a.recorte[0]) * W, (a.recorte[3] - a.recorte[1]) * H] : null, cabeza: [s.x + K.cab[0] * px * (s.mira < 0 ? -1 : 1), y + K.cab[1] * px], pies: y }; }
     const cam = camara(e, t, estados), z = cam.z;
     const M = [z * Math.cos(cam.rot), z * Math.sin(cam.rot), -z * Math.sin(cam.rot), z * Math.cos(cam.rot), W / 2 - cam.cx * z + cam.ox, H / 2 - cam.cy * z + cam.oy];
     const aplicar = (x) => x.setTransform(...M);
@@ -227,10 +230,11 @@ export function crearRender(C, { root }) {
     if (I > 0) for (const [x, y, w, h] of F.ventanas || []) { c.fillStyle = `rgba(225,235,255,${0.85 * I})`; c.fillRect(x, y, w, h); }
     const luces = [];
     const objetos = (delante) => { for (const o0 of e.objetos) { if (!!o0.delante !== delante) continue;
-      let o = o0; for (const cb of e.cambios) if (cb.t <= t && cb.cambia[o0.id]) o = { ...o, ...cb.cambia[o0.id] };
+      let o = o0, tc = t - e.ini; for (const cb of e.cambios) if (cb.t <= t && cb.cambia[o0.id]) { o = { ...o, ...cb.cambia[o0.id] }; tc = t - cb.t; }
+      if (o.oculto) continue;
       const oz = o.z ?? 0.3, y = o.y != null ? o.y * H : pisoY(oz), s = escalaZ(oz) * (o.escala ?? 1);
       let ab = o.abierta ?? 0; if (o.id === 'puerta') for (const f of e.efs) if (f.efecto === 'puerta' && t >= f.t) ab = lerp(ab, f.abrir ?? 1, easeInOut((t - f.t) / (f.dur ?? 1.4)));
-      const l = OBJETOS[o.id](c, (o.x ?? 0.5) * W, y, s, t, { ...o, abierta: ab, ts: t - e.ini }); if (l) luces.push(l); } };
+      const l = OBJETOS[o.id](c, (o.x ?? 0.5) * W, y, s, t, { ...o, abierta: ab, ts: t - e.ini, tc, nivel: o.voz ? nivelVoz(o.voz, t) : o.nivel, S: o.retrato ? personajes[o.retrato] : null }); if (l) luces.push(l); } };
     objetos(false);
     for (const id of Object.keys(estados).sort((p, q) => estados[q].z - estados[p].z)) {
       const s = estados[id]; if (!s.visible) continue;
@@ -246,7 +250,10 @@ export function crearRender(C, { root }) {
         c.save(); c.setTransform(1, 0, 0, 1, 0, 0); for (let y = 0; y < H; y += 6) { const big = r() < 0.1, off = (r() - 0.5) * (8 + k * (big ? 260 : 60)); c.globalAlpha = clamp((1 - k) * (0.5 + 0.5 * r())); c.drawImage(tmpCv, 0, y, W, 6, off, y, W, 6); } c.restore();
         continue;
       }
+      if (s.alfa != null) args.alfa = s.alfa; if (s.silueta != null) args.silueta = s.silueta;
+      if (s.hueco) { c.save(); c.beginPath(); c.rect(...s.hueco); c.clip(); }
       const r = dibujarPersonaje(c, s.S, args, s.x, s.y, s.px);
+      if (s.hueco) c.restore();
       if (r.emisor) luces.push(r.emisor.tipo === 'cono' ? r.emisor : { ...r.emisor, tipo: 'punto', radio: r.emisor.alcance * 1.5 });
       if (s.ondas && r.emisor) ondasDe(c, r.emisor.x, r.emisor.y, s.px, s.mira, t);
     }
@@ -255,7 +262,7 @@ export function crearRender(C, { root }) {
     const relleno = clamp((z - 1.35) / 0.9);
     if (relleno > 0) for (const s of Object.values(estados)) if (s.visible && s.desv < 1) luces.push({ tipo: 'punto', x: s.cabeza[0], y: s.cabeza[1] + 3 * s.px, radio: 70 * s.px, color: '#c4d2ee', fuerza: 0.34 * relleno });
     const exterior = !!F.exterior;
-    if (sp.niebla || (exterior && sp.niebla !== 0)) niebla(c, t, { fuerza: typeof sp.niebla === 'number' ? sp.niebla : 0.7, y: exterior ? 1300 : 1450 });
+    const nb = sp.niebla === true ? 0.7 : sp.niebla ?? (exterior ? F.niebla ?? 0.7 : 0); if (nb) niebla(c, t, { fuerza: nb, y: exterior ? 1300 : 1450 });
     if (sp.fondo === 'atico') polvo(c, t, [380, 520, 400, 900]);
     c.restore();
     // Luces del fondo (se apagan con «apagon»)

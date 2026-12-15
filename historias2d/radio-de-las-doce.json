@@ -1,0 +1,369 @@
+{
+ "tipo": "serie",
+ "slug": "radio-de-las-doce",
+ "titulo": "La radio de las doce",
+ "muestra": {
+  "poses": [
+   [
+    "de_pie",
+    "de pie"
+   ],
+   [
+    "caminar",
+    "caminar"
+   ],
+   [
+    "girar_perilla",
+    "girar perilla"
+   ],
+   [
+    "cargar",
+    "cargar"
+   ],
+   [
+    "abrazar",
+    "abrazar"
+   ],
+   [
+    "asustado",
+    "asustado"
+   ]
+  ],
+  "expresiones": [
+   "neutral",
+   "confundido",
+   "sonrisa",
+   "miedo",
+   "angustiado",
+   "decidido"
+  ],
+  "fondos": [
+   {
+    "fondo": "sala_vieja",
+    "titulo": "sala_vieja (radio apagada)",
+    "objetos": [
+     {
+      "id": "foto_marco",
+      "retrato": "abuelo"
+     }
+    ]
+   },
+   {
+    "fondo": "sala_vieja",
+    "titulo": "sala_vieja: 12:00, la radio habla",
+    "objetos": [
+     {
+      "id": "radio",
+      "encendida": true,
+      "nivel": 0.7
+     },
+     {
+      "id": "reloj_pared",
+      "hora": "12:00"
+     },
+     {
+      "id": "foto_marco",
+      "retrato": "abuelo"
+     }
+    ],
+    "actores": [
+     {
+      "id": "ines",
+      "en": "centro",
+      "pose": "girar_perilla",
+      "expresion": "confundido"
+     }
+    ]
+   },
+   {
+    "fondo": "cocina_vieja",
+    "actores": [
+     {
+      "id": "ines",
+      "en": "estufa",
+      "x": 0.32,
+      "pose": "girar_perilla",
+      "mira": "der"
+     }
+    ]
+   },
+   {
+    "fondo": "calle_barrio"
+   },
+   {
+    "fondo": "panaderia",
+    "titulo": "panaderia en llamas",
+    "humo": {
+     "fuerza": 1,
+     "x": 0.4,
+     "y": 0.33,
+     "ancho": 300
+    },
+    "objetos": [
+     {
+      "id": "fuego",
+      "x": 0.34,
+      "y": 0.56,
+      "w": 420,
+      "alto": 240
+     },
+     {
+      "id": "camion_bomberos",
+      "x": 0.72,
+      "z": 0.12,
+      "escala": 0.55
+     }
+    ]
+   },
+   {
+    "fondo": "cruce_escuela",
+    "actores": [
+     {
+      "id": "leo",
+      "en": "acera",
+      "x": 0.25,
+      "pose": "correr",
+      "mira": "der"
+     },
+     {
+      "id": "mama_leo",
+      "x": 0.72,
+      "z": 0.25,
+      "pose": "mirar_telefono",
+      "mira": "izq"
+     }
+    ],
+    "objetos": [
+     {
+      "id": "pelota",
+      "x": 0.45,
+      "z": 0.12
+     }
+    ]
+   },
+   {
+    "fondo": "depto_moderno",
+    "actores": [
+     {
+      "id": "ines",
+      "en": "sofa",
+      "pose": "mirar_telefono",
+      "sentado": true
+     }
+    ]
+   },
+   {
+    "fondo": "casa_quemada",
+    "humo": 0.7,
+    "objetos": [
+     {
+      "id": "radio",
+      "x": 0.5,
+      "z": 0.32,
+      "encendida": false,
+      "escala": 0.8
+     }
+    ],
+    "actores": [
+     {
+      "id": "bombero",
+      "en": "der",
+      "pose": "de_pie",
+      "mira": "izq"
+     }
+    ]
+   },
+   {
+    "fondo": "comedor",
+    "objetos": [
+     {
+      "id": "radio",
+      "x": 0.5,
+      "y": 0.625,
+      "encendida": true,
+      "nivel": 0.4,
+      "escala": 0.8
+     },
+     {
+      "id": "reloj_pared",
+      "hora": "12:00"
+     }
+    ]
+   },
+   {
+    "fondo": "sala_vieja",
+    "titulo": "sala_vieja: foto del abuelo",
+    "objetos": [
+     {
+      "id": "foto_marco",
+      "x": 0.5,
+      "y": 0.62,
+      "escala": 3.6,
+      "retrato": "abuelo"
+     },
+     {
+      "id": "reloj_pared",
+      "oculto": true
+     },
+     {
+      "id": "radio",
+      "oculto": true
+     }
+    ]
+   }
+  ]
+ },
+ "estilo": {
+  "grano": 0.08,
+  "vineta": 0.6,
+  "tonoFrio": 0.12,
+  "musica": true
+ },
+ "pronunciar": {
+  "12:00": "doce",
+  "N.º": "número"
+ },
+ "narrador": {
+  "voz": "kokoro:em_alex",
+  "velocidad": 0.88,
+  "tono": -1.5
+ },
+ "personajes": {
+  "ines": {
+   "nombre": "Inés Paredes",
+   "genero": "f",
+   "edad": "joven",
+   "piel": "morena",
+   "ojos": "#2a1c12",
+   "pelo": {
+    "estilo": "recogido",
+    "color": "#160f0b"
+   },
+   "ropa": {
+    "tipo": "mezclilla",
+    "color": "#4b6c98",
+    "interior": "#e6ddcc",
+    "pantalon": "#24252b",
+    "zapatos": "#d9d4c8"
+   },
+   "accesorios": [
+    "panuelo"
+   ],
+   "colores": {
+    "panuelo": "#f0c02c"
+   },
+   "voz": {
+    "voz": "kokoro:ef_dora"
+   },
+   "subtitulo": "#FFE08A"
+  },
+  "locutor": {
+   "nombre": "La voz de la radio",
+   "soloVoz": true,
+   "voz": {
+    "voz": "kokoro:em_santa",
+    "velocidad": 0.86,
+    "tono": -1,
+    "filtro": "radio"
+   },
+   "subtitulo": "#8CFFB0"
+  },
+  "abuelo": {
+   "nombre": "Don Tomás (foto)",
+   "genero": "m",
+   "edad": "mayor",
+   "piel": "clara",
+   "pelo": {
+    "estilo": "calvo",
+    "color": "#e8e6e0"
+   },
+   "ropa": {
+    "tipo": "camisa",
+    "color": "#d8d0bf"
+   },
+   "accesorios": [
+    "bigote",
+    "sombrero"
+   ],
+   "colores": {
+    "sombrero": "#4a3a28"
+   },
+   "nota": "solo en la foto"
+  },
+  "leo": {
+   "nombre": "Leo",
+   "genero": "m",
+   "edad": "niño",
+   "piel": "media",
+   "ojos": "#3a2618",
+   "pelo": {
+    "estilo": "corto",
+    "color": "#1c130d"
+   },
+   "ropa": {
+    "tipo": "camisa",
+    "color": "#3d7fc0",
+    "manga": "corta",
+    "pantalon": "#2e3d5a",
+    "zapatos": "#e8e6e2"
+   },
+   "accesorios": [
+    "gorra_reves",
+    "mochila",
+    "curita"
+   ],
+   "voz": {
+    "voz": "kokoro:em_alex",
+    "tono": 4.5,
+    "velocidad": 1.06
+   },
+   "subtitulo": "#BFE3FF"
+  },
+  "mama_leo": {
+   "nombre": "Doña Marta",
+   "genero": "f",
+   "edad": "adulto",
+   "piel": "trigueña",
+   "pelo": {
+    "estilo": "corto",
+    "color": "#2a1a12"
+   },
+   "ropa": {
+    "tipo": "delantal",
+    "color": "#d99c9c",
+    "interior": "#6d5a86",
+    "pantalon": "#3a3240",
+    "zapatos": "#2a2226"
+   },
+   "voz": {
+    "voz": "kokoro:ef_dora",
+    "tono": -2,
+    "velocidad": 0.95
+   },
+   "subtitulo": "#FFC9E0"
+  },
+  "bombero": {
+   "nombre": "Bombero",
+   "genero": "m",
+   "edad": "adulto",
+   "piel": "clara",
+   "complexion": "robusto",
+   "pelo": {
+    "estilo": "corto",
+    "color": "#3a2a1c"
+   },
+   "ropa": {
+    "tipo": "bombero",
+    "color": "#c99a26",
+    "pantalon": "#c99a26",
+    "zapatos": "#111"
+   },
+   "accesorios": [
+    "casco",
+    "tizne",
+    "barba_corta"
+   ]
+  }
+ },
+ "episodios": []
+}

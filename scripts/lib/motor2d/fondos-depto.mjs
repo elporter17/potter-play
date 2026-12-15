@@ -3,9 +3,9 @@
 // «fijos»: objetos que el fondo trae siempre (la escena puede cambiarlos usando el mismo id en «objetos»).
 import { W, H, PI2, azar, tono, lerp } from './util.mjs';
 
-const LINEA = 'rgba(6,8,14,0.85)';
+export const LINEA = 'rgba(6,8,14,0.85)';
 
-function pared(ctx, { color = '#313b52', piso = '#2e241f', horizonte = 1180, zocalo = '#22262f' } = {}) {
+export function pared(ctx, { color = '#313b52', piso = '#2e241f', horizonte = 1180, zocalo = '#22262f' } = {}) {
   const g = ctx.createLinearGradient(0, 0, 0, horizonte); g.addColorStop(0, tono(color, -0.4)); g.addColorStop(1, color); ctx.fillStyle = g; ctx.fillRect(0, 0, W, horizonte);
   const r = azar(91); ctx.fillStyle = 'rgba(0,0,0,0.05)'; for (let i = 0; i < 60; i++) ctx.fillRect(r() * W, r() * horizonte, 80 + r() * 160, 2 + r() * 3); // textura de pintura vieja
   const gp = ctx.createLinearGradient(0, horizonte, 0, H); gp.addColorStop(0, tono(piso, -0.35)); gp.addColorStop(1, piso); ctx.fillStyle = gp; ctx.fillRect(0, horizonte, W, H - horizonte);
@@ -13,7 +13,7 @@ function pared(ctx, { color = '#313b52', piso = '#2e241f', horizonte = 1180, zoc
   for (let i = -12; i <= 12; i++) { const xb = W / 2 + i * 170, k = (horizonte - fy) / (H - fy); ctx.beginPath(); ctx.moveTo(fx + (xb - fx) * k, horizonte); ctx.lineTo(xb, H); ctx.stroke(); }
   ctx.fillStyle = zocalo; ctx.fillRect(0, horizonte - 30, W, 30); ctx.fillStyle = LINEA; ctx.fillRect(0, horizonte - 4, W, 6);
 }
-function ventanaLluvia(ctx, x, y, w, h, { cortina = '#33303f', persiana = false, dia = false } = {}) {
+export function ventanaLluvia(ctx, x, y, w, h, { cortina = '#33303f', persiana = false, dia = false } = {}) {
   const g = ctx.createLinearGradient(0, y, 0, y + h); g.addColorStop(0, dia ? '#8d9db3' : '#0a1222'); g.addColorStop(1, dia ? '#b9c3cf' : '#16223a'); ctx.fillStyle = g; ctx.fillRect(x, y, w, h);
   ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip();
   const r = azar(x + y); ctx.fillStyle = '#060a12'; // edificios de enfrente con alguna ventana encendida
@@ -24,7 +24,7 @@ function ventanaLluvia(ctx, x, y, w, h, { cortina = '#33303f', persiana = false,
   ctx.fillStyle = '#2a2622'; ctx.fillRect(x - 24, y + h + 4, w + 48, 18);
   if (cortina) { ctx.fillStyle = cortina; ctx.beginPath(); ctx.moveTo(x - 70, y - 40); ctx.quadraticCurveTo(x - 10, y + h * 0.5, x - 50, y + h + 90); ctx.lineTo(x + 40, y + h + 90); ctx.quadraticCurveTo(x + 50, y + h * 0.4, x + 30, y - 40); ctx.closePath(); ctx.fill(); ctx.fillStyle = '#17130f'; ctx.fillRect(x - 100, y - 52, w + 200, 12); }
 }
-function cuadro(ctx, x, y, w, h) { ctx.fillStyle = '#16120e'; ctx.fillRect(x - 9, y - 9, w + 18, h + 18); const g = ctx.createLinearGradient(x, y, x + w, y + h); g.addColorStop(0, '#3b4659'); g.addColorStop(1, '#232a37'); ctx.fillStyle = g; ctx.fillRect(x, y, w, h); ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.beginPath(); ctx.moveTo(x, y + h); ctx.lineTo(x + w * 0.35, y + h * 0.45); ctx.lineTo(x + w * 0.6, y + h * 0.7); ctx.lineTo(x + w * 0.8, y + h * 0.35); ctx.lineTo(x + w, y + h); ctx.fill(); }
+export function cuadro(ctx, x, y, w, h) { ctx.fillStyle = '#16120e'; ctx.fillRect(x - 9, y - 9, w + 18, h + 18); const g = ctx.createLinearGradient(x, y, x + w, y + h); g.addColorStop(0, '#3b4659'); g.addColorStop(1, '#232a37'); ctx.fillStyle = g; ctx.fillRect(x, y, w, h); ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.beginPath(); ctx.moveTo(x, y + h); ctx.lineTo(x + w * 0.35, y + h * 0.45); ctx.lineTo(x + w * 0.6, y + h * 0.7); ctx.lineTo(x + w * 0.8, y + h * 0.35); ctx.lineTo(x + w, y + h); ctx.fill(); }
 
 /* ---------- 7 segmentos (reloj digital) ---------- */
 const SEG = { 0: 'abcdef', 1: 'bc', 2: 'abged', 3: 'abgcd', 4: 'fgbc', 5: 'afgcd', 6: 'afgedc', 7: 'abc', 8: 'abcdefg', 9: 'abcdfg' };

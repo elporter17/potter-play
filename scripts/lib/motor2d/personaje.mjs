@@ -2,15 +2,17 @@
 // cara con ojos, párpados, cejas, mirada y boca con visemas. Estilo «recortable» de suspenso: proporciones realistas,
 // contorno fino, sombra lateral fuerte y paleta fría. Un personaje se describe en la «biblia» de la serie (normalizar())
 // y se ve igual en todas las partes.
-import { Path2D } from '@napi-rs/canvas';
+import { Path2D, createCanvas } from '@napi-rs/canvas';
 import { POSES, CICLOS, EXPRESIONES } from './poses.mjs';
 import { clamp, lerp, RAD, PI2, tono, mezcla, enfriar, rgba } from './util.mjs';
 
 /* ---------------- biblia: de la descripción del guion a medidas y colores ---------------- */
-export const PIELES = { clara: '#e9c6a8', media: '#c99a76', trigueña: '#b07f5c', morena: '#94653f', oscura: '#5f3e2b' };
-export const PELOS = ['corto', 'despeinado', 'raya', 'largo', 'cola', 'moño', 'rizado', 'rapado', 'calvo', 'flequillo', 'melena'];
-export const ROPAS = ['camisa', 'sueter', 'chaqueta', 'sudadera', 'bata', 'vestido', 'abrigo', 'uniforme', 'cardigan'];
-export const ACCESORIOS = ['lentes', 'barba', 'barba_corta', 'bigote', 'gorra', 'bufanda', 'collar', 'reloj', 'arrugas', 'cicatriz', 'ojeras'];
+export const PIELES = { palida: '#e4d5cc', clara: '#e9c6a8', media: '#c99a76', trigueña: '#b07f5c', morena: '#94653f', oscura: '#5f3e2b' };
+export const PELOS = ['corto', 'despeinado', 'raya', 'largo', 'cola', 'moño', 'rizado', 'rapado', 'calvo', 'flequillo', 'melena', 'ondulado', 'suelto', 'recogido'];
+export const ROPAS = ['camisa', 'sueter', 'chaqueta', 'sudadera', 'bata', 'vestido', 'abrigo', 'uniforme', 'cardigan', 'chaleco', 'policia', 'blusa', 'mezclilla', 'bombero', 'harapos', 'delantal'];
+export const ACCESORIOS = ['lentes', 'barba', 'barba_corta', 'bigote', 'gorra', 'bufanda', 'collar', 'reloj', 'arrugas', 'cicatriz', 'ojeras', 'lentes_redondos', 'panuelo', 'gorra_reves', 'casco', 'sombrero', 'tizne', 'radio_hombro', 'mochila', 'llavero', 'curita', 'descalzo'];
+// Colores de accesorios por defecto (el personaje puede cambiarlos con «colores»: { panuelo: '#f2c230', … })
+const COLOR_ACC = { panuelo: '#e8b923', gorra_reves: '#2b4c7e', casco: '#d9a21b', sombrero: '#3a3128', mochila: '#b8302b', radio_hombro: '#15171b' };
 export const EDADES = { niño: { cuerpo: 0.6, cabeza: 0.86, ancho: 0.72 }, adolescente: { cuerpo: 0.9, cabeza: 0.96, ancho: 0.88 }, joven: { cuerpo: 1, cabeza: 1, ancho: 1 }, adulto: { cuerpo: 1, cabeza: 1, ancho: 1.04 }, mayor: { cuerpo: 0.96, cabeza: 1, ancho: 1.02 } };
 const COMPLEXION = { delgado: 0.86, medio: 1, robusto: 1.22 };
 
@@ -32,7 +34,8 @@ export function normalizar(id, d = {}) {
     accesorios: new Set((d.accesorios || []).filter((a) => ACCESORIOS.includes(a)).concat(edad === 'mayor' ? ['arrugas'] : [])),
     encorvado: edad === 'mayor' ? 6 : 0,
     voz: d.voz || null,
-    parpadea: d.parpadeo !== false, brillo: !!d.brilloOjos
+    parpadea: d.parpadeo !== false, brillo: !!d.brilloOjos,
+    silueta: !!d.silueta, colores: { ...COLOR_ACC, ...(d.colores || {}) }
   };
 }
 
@@ -115,6 +118,8 @@ export function esqueleto(Q, S) {
 
 /* ---------------- dibujo ---------------- */
 const TRAZO = 'rgba(8,10,18,0.92)';
+const colorCuerpo = (R) => (R.tipo === 'bata' ? '#d7dbe0' : R.tipo === 'chaleco' || R.tipo === 'delantal' ? R.interior : R.color);
+const colorManga = (R) => (R.tipo === 'bata' ? '#d7dbe0' : R.tipo === 'chaleco' || R.tipo === 'delantal' ? R.interior : R.color);
 function capsula(ctx, a, b, r1, r2, color, trazo = TRAZO, lw = 0.9) {
   const dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy) || 0.001, an = Math.atan2(dy, dx);
   ctx.beginPath(); ctx.arc(a[0], a[1], r1, an + Math.PI / 2, an - Math.PI / 2); ctx.arc(b[0], b[1], r2, an - Math.PI / 2, an + Math.PI / 2); ctx.closePath();
@@ -188,6 +193,9 @@ function cabeza(ctx, S, Q, F, x, y, ang, t) {
   ctx.save(); ctx.translate(x, y); ctx.rotate(ang);
   // Pelo de atrás
   ctx.fillStyle = pelo.color; ctx.strokeStyle = TRAZO; ctx.lineWidth = 0.8;
+  if (est === 'ondulado') { ctx.beginPath(); ctx.moveTo(-w * 0.6, -h * 0.1); ctx.quadraticCurveTo(-w * 0.8, h * 0.4, -w * 0.62, h * 0.7); for (let i = 0; i < 5; i++) ctx.quadraticCurveTo(-w * 0.55 + i * w * 0.27 + w * 0.07, h * (i % 2 ? 0.86 : 0.62), -w * 0.48 + (i + 1) * w * 0.25, h * 0.72); ctx.quadraticCurveTo(w * 0.7, h * 0.3, w * 0.5, -h * 0.1); ctx.closePath(); ctx.fill(); ctx.stroke(); }
+  if (est === 'suelto') { ctx.beginPath(); ctx.moveTo(-w * 0.58, -h * 0.1); ctx.quadraticCurveTo(-w * 0.78, h * 0.7, -w * 0.42 - g * 4, h * 1.12); ctx.lineTo(-w * 0.1, h * 0.98); ctx.quadraticCurveTo(w * 0.5, h * 0.62, w * 0.52, -h * 0.1); ctx.closePath(); ctx.fill(); ctx.stroke(); }
+  if (est === 'recogido') { for (const [cx_, cy_, r_] of [[-0.42, -0.5, 7], [-0.6, -0.32, 6], [-0.25, -0.66, 6], [-0.55, -0.6, 5.5]]) { ctx.beginPath(); ctx.arc(w * cx_ - g * 4, h * cy_, r_, 0, PI2); ctx.fill(); ctx.stroke(); } }
   if (est === 'largo' || est === 'melena') { ctx.beginPath(); ctx.moveTo(-w * 0.58, -h * 0.1); ctx.quadraticCurveTo(-w * 0.75, h * (est === 'largo' ? 0.9 : 0.5), -w * 0.2 - g * 4, h * (est === 'largo' ? 1.05 : 0.62)); ctx.lineTo(w * 0.25, h * (est === 'largo' ? 0.95 : 0.55)); ctx.quadraticCurveTo(w * 0.62, h * 0.4, w * 0.5, -h * 0.1); ctx.closePath(); ctx.fill(); ctx.stroke(); }
   if (est === 'cola') { ctx.beginPath(); ctx.ellipse(-w * 0.55 - g * 3, h * 0.05, 4, 12, 0.35, 0, PI2); ctx.fill(); ctx.stroke(); }
   if (est === 'moño') { ctx.beginPath(); ctx.arc(-w * 0.18 - g * 5, -h * 0.55, 6, 0, PI2); ctx.fill(); ctx.stroke(); }
@@ -255,7 +263,7 @@ function cabeza(ctx, S, Q, F, x, y, ang, t) {
     ctx.strokeStyle = 'rgba(60,20,22,0.95)'; ctx.lineWidth = 1.2; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-mw, -curva * 0.5); ctx.quadraticCurveTo(0, curva * 0.7, mw, -curva * 0.5); ctx.stroke();
   }
   ctx.restore();
-  if (A.has('bigote')) { ctx.fillStyle = pelo.color; ctx.beginPath(); ctx.ellipse(mx, my - 3, w * 0.18, 1.8, 0, 0, PI2); ctx.fill(); }
+  if (A.has('bigote')) { const bw = w * 0.21, by = (ny + my) / 2 + 0.6; ctx.fillStyle = tono(pelo.color, -0.08); ctx.strokeStyle = 'rgba(8,10,18,0.55)'; ctx.lineWidth = 0.5; ctx.beginPath(); ctx.moveTo(mx, by - 1.3); ctx.quadraticCurveTo(mx + bw * 0.6, by - 2.2, mx + bw, by + 2.2); ctx.quadraticCurveTo(mx + bw * 0.5, by + 0.6, mx, by + 1); ctx.quadraticCurveTo(mx - bw * 0.5, by + 0.6, mx - bw, by + 2.2); ctx.quadraticCurveTo(mx - bw * 0.6, by - 2.2, mx, by - 1.3); ctx.fill(); ctx.stroke(); }
   if (A.has('cicatriz')) { ctx.strokeStyle = 'rgba(120,50,50,0.7)'; ctx.lineWidth = 0.8; ctx.beginPath(); ctx.moveTo(fx + w * 0.25, -h * 0.2); ctx.lineTo(fx + w * 0.15, h * 0.08); ctx.stroke(); }
   if (A.has('arrugas')) { ctx.strokeStyle = 'rgba(40,30,30,0.3)'; ctx.lineWidth = 0.6; for (const yy of [-0.28, -0.32]) { ctx.beginPath(); ctx.moveTo(fx - w * 0.2, h * yy); ctx.quadraticCurveTo(fx, h * yy - 1, fx + w * 0.2, h * yy); ctx.stroke(); } }
   if (F.sudor) { ctx.fillStyle = 'rgba(200,230,255,0.85)'; ctx.beginPath(); ctx.ellipse(fx + w * 0.3 - g * 3, -h * 0.25 + ((t * 0.7) % 1) * 6, 1.4, 2.4, 0, 0, PI2); ctx.fill(); }
@@ -265,6 +273,9 @@ function cabeza(ctx, S, Q, F, x, y, ang, t) {
   const casco = (linea, extra = 0) => { ctx.beginPath(); ctx.ellipse(0, -h * 0.1, w * 0.53 + extra, h * 0.46 + extra, 0, Math.PI * 1.02, Math.PI * 1.98); ctx.lineTo(w * 0.5, -h * 0.12); linea(); ctx.closePath(); ctx.fill(); ctx.stroke(); };
   if (est === 'despeinado') { casco(() => { ctx.lineTo(w * 0.42, -h * 0.3); ctx.lineTo(w * 0.3, -h * 0.24); ctx.lineTo(fx + w * 0.12, -h * 0.36); ctx.lineTo(fx - w * 0.02, -h * 0.27); ctx.lineTo(-w * 0.18, -h * 0.34); ctx.quadraticCurveTo(-w * 0.45, -h * 0.25, -w * 0.53, -h * 0.02); }, 1.2);
     for (const [px_, py_, a_] of [[-0.28, -0.5, -0.7], [0.06, -0.55, -0.2], [0.3, -0.47, 0.6], [-0.47, -0.3, -1.2]]) { const ex = w * px_ + Math.sin(a_) * 3.2, ey = h * py_ - Math.cos(a_) * 3.2; ctx.beginPath(); ctx.moveTo(w * px_ - 3.4, h * py_ + 2.5); ctx.quadraticCurveTo(ex - 1.5, ey - 0.5, ex + 0.8, ey); ctx.quadraticCurveTo(w * px_ + 1, h * py_ + 0.5, w * px_ + 3.4, h * py_ + 3); ctx.closePath(); ctx.fill(); } }
+  else if (est === 'recogido') { casco(() => { ctx.quadraticCurveTo(0, -h * 0.3, -w * 0.53, 0); }, 1.2); for (let i = 0; i < 6; i++) { const a = Math.PI * (1.05 + i * 0.16); ctx.beginPath(); ctx.arc(Math.cos(a) * w * 0.5, -h * 0.1 + Math.sin(a) * h * 0.45, 3, 0, PI2); ctx.fill(); } }
+  else if (est === 'ondulado' || est === 'suelto') { casco(() => { ctx.quadraticCurveTo(fx + w * 0.15, -h * 0.4, fx - w * 0.12, -h * 0.3); ctx.quadraticCurveTo(-w * 0.45, -h * 0.18, -w * 0.58, h * 0.3); }, 0.9);
+    if (est === 'suelto' && g < 0.5) { ctx.beginPath(); ctx.moveTo(w * 0.46, -h * 0.2); ctx.quadraticCurveTo(w * 0.62, h * 0.3, w * 0.52, h * 0.66); ctx.lineTo(w * 0.44, h * 0.6); ctx.quadraticCurveTo(w * 0.52, h * 0.2, w * 0.38, -h * 0.15); ctx.closePath(); ctx.fill(); } }
   else if (est === 'corto' || est === 'cola' || est === 'moño') casco(() => { ctx.quadraticCurveTo(fx + w * 0.1, -h * 0.34, -w * 0.15, -h * 0.3); ctx.quadraticCurveTo(-w * 0.45, -h * 0.25, -w * 0.52, -h * 0.02); });
   else if (est === 'raya') casco(() => { ctx.quadraticCurveTo(fx + w * 0.3, -h * 0.2, fx - w * 0.05, -h * 0.36); ctx.quadraticCurveTo(-w * 0.4, -h * 0.3, -w * 0.53, 0); }, 0.6);
   else if (est === 'flequillo') casco(() => { ctx.lineTo(w * 0.5, -h * 0.18); ctx.lineTo(-w * 0.5, -h * 0.18); ctx.lineTo(-w * 0.52, 0); });
@@ -276,6 +287,18 @@ function cabeza(ctx, S, Q, F, x, y, ang, t) {
     const lado = (x0, sg) => { for (let i = 0; i < 5; i++) { ctx.lineWidth = 1.3; ctx.beginPath(); ctx.moveTo(x0, -h * 0.2 + i * 1.6); ctx.quadraticCurveTo(x0 - sg * 1.8, -h * 0.08 + i * 1.6, x0 - sg * 0.4, h * 0.02 + i * 1.2); ctx.stroke(); } };
     lado(-w * 0.49 + g * w * 0.42 - 1.5, 1); if (g < 0.45) lado(w * 0.49 + 1.5, -1); }
   if (A.has('gorra')) { ctx.fillStyle = S.ropa.color; ctx.beginPath(); ctx.ellipse(0, -h * 0.2, w * 0.55, h * 0.36, 0, Math.PI, PI2); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.ellipse(w * 0.35 + g * 4, -h * 0.2, w * 0.4, 2.4, 0, 0, PI2); ctx.fill(); ctx.stroke(); }
+  const C = S.colores;
+  if (A.has('panuelo')) { ctx.fillStyle = C.panuelo; ctx.beginPath(); ctx.ellipse(0, -h * 0.12, w * 0.57, h * 0.48, 0, Math.PI * 1.04, Math.PI * 1.96); ctx.quadraticCurveTo(0, -h * 0.42, -w * 0.55, -h * 0.22); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(-w * 0.52 - g * 3, -h * 0.3); ctx.lineTo(-w * 0.82 - g * 3, -h * 0.42); ctx.lineTo(-w * 0.74 - g * 3, -h * 0.16); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = 'rgba(255,255,255,0.55)'; for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.arc(-w * 0.35 + i * w * 0.15, -h * 0.38 + (i % 2) * 2, 0.8, 0, PI2); ctx.fill(); } }
+  if (A.has('gorra_reves')) { ctx.fillStyle = C.gorra_reves; ctx.beginPath(); ctx.ellipse(0, -h * 0.2, w * 0.55, h * 0.36, 0, Math.PI, PI2); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.ellipse(-w * 0.5 - g * 3, -h * 0.26, w * 0.2, 2, -0.25, 0, PI2); ctx.fill(); ctx.stroke(); }
+  if (A.has('casco')) { ctx.fillStyle = C.casco; ctx.beginPath(); ctx.ellipse(0, -h * 0.2, w * 0.62, h * 0.44, 0, Math.PI, PI2); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(-w * 0.12, -h * 0.19, w * 0.82, 3.4, 0, 0, PI2); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#c9c9c9'; ctx.fillRect(fx + w * 0.05, -h * 0.5, 4, 5); ctx.strokeRect(fx + w * 0.05, -h * 0.5, 4, 5); }
+  if (A.has('sombrero')) { ctx.fillStyle = C.sombrero; ctx.beginPath(); ctx.ellipse(0, -h * 0.34, w * 0.82, 3, 0, 0, PI2); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.roundRect(-w * 0.42, -h * 0.76, w * 0.84, h * 0.44, 4); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#1a1612'; ctx.fillRect(-w * 0.42, -h * 0.42, w * 0.84, 2.6); }
+  if (A.has('tizne')) { ctx.fillStyle = 'rgba(28,24,22,0.38)'; for (const [a, b, rx, ry] of [[0.25, 0.12, 4, 2.6], [-0.15, -0.3, 5, 2], [0.05, 0.32, 3, 2]]) { ctx.beginPath(); ctx.ellipse(fx + w * a, h * b, rx, ry, 0.3, 0, PI2); ctx.fill(); } }
+  if (A.has('lentes_redondos')) { ctx.strokeStyle = '#3a2a1c'; ctx.lineWidth = 1.1;
+    for (const o of ojos) { if (o.s < 0.4) continue; ctx.beginPath(); ctx.ellipse(o.x, eyY, ew * 1.35 * o.s, eh * 1.9, 0, 0, PI2); ctx.stroke(); ctx.fillStyle = 'rgba(170,200,230,0.12)'; ctx.fill(); }
+    if (ojos[1].s >= 0.4) { ctx.beginPath(); ctx.moveTo(ojos[1].x + ew * 1.35 * ojos[1].s, eyY - 0.5); ctx.lineTo(ojos[0].x - ew * 1.35 * ojos[0].s, eyY - 0.5); ctx.stroke(); } }
   if (A.has('lentes')) {
     ctx.strokeStyle = '#15171c'; ctx.lineWidth = 1.1;
     for (const o of ojos) { if (o.s < 0.4) continue; ctx.beginPath(); ctx.roundRect(o.x - ew * 1.35 * o.s, eyY - eh * 1.5, ew * 2.7 * o.s, eh * 2.9, 2.2); ctx.stroke(); ctx.fillStyle = 'rgba(170,200,230,0.12)'; ctx.fill(); }
@@ -288,7 +311,9 @@ function cabeza(ctx, S, Q, F, x, y, ang, t) {
 function torsoRopa(ctx, S, Q, hip, th, lzLado) {
   const m = S.m, g = Q.giro, L = m.torso, R = S.ropa, tipo = R.tipo, sw = m.hombros * (1 - 0.38 * g), ww = m.caderas * 0.95 * (1 - 0.3 * g) + 2, hw = m.caderas * (1 - 0.3 * g) + 2.5, cx = g * 2;
   ctx.save(); ctx.translate(hip[0], hip[1]); ctx.rotate(th); ctx.translate(0, -L);
-  const largo = tipo === 'abrigo' || tipo === 'bata' ? 44 : tipo === 'vestido' ? 40 : 0;
+  const largo = tipo === 'abrigo' || tipo === 'bata' ? 44 : tipo === 'vestido' ? 40 : tipo === 'bombero' ? 22 : tipo === 'harapos' ? 10 : 0;
+  const A = S.accesorios, C = S.colores;
+  if (A.has('mochila')) { ctx.fillStyle = C.mochila; ctx.strokeStyle = TRAZO; ctx.lineWidth = 0.9; ctx.beginPath(); ctx.roundRect(cx - sw - 9 + g * 2, 4, 13, L * 0.62, 4); ctx.fill(); ctx.stroke(); ctx.fillStyle = tono(C.mochila, -0.25); ctx.fillRect(cx - sw - 8 + g * 2, L * 0.36, 11, 7); }
   // Falda del abrigo/bata/vestido (tapa los muslos)
   if (largo) {
     const col = tipo === 'bata' ? '#d7dbe0' : R.color;
@@ -298,7 +323,7 @@ function torsoRopa(ctx, S, Q, hip, th, lzLado) {
   const cuerpo = new Path2D();
   cuerpo.moveTo(cx - sw + 1, 2); cuerpo.quadraticCurveTo(cx - sw - 2, 4, cx - sw - 1.5, 12); cuerpo.lineTo(cx - ww, L * 0.62); cuerpo.lineTo(cx - hw, L + 2);
   cuerpo.lineTo(cx + hw + g * 1.5, L + 2); cuerpo.lineTo(cx + ww + g * 2.5, L * 0.62); cuerpo.lineTo(cx + sw + 1.5 + g * 3, 12); cuerpo.quadraticCurveTo(cx + sw + 2, 4, cx + sw - 1, 2); cuerpo.closePath();
-  const col = tipo === 'bata' ? '#d7dbe0' : R.color;
+  const col = colorCuerpo(R);
   ctx.fillStyle = col; ctx.fill(cuerpo); ctx.lineWidth = 1; ctx.strokeStyle = TRAZO; ctx.stroke(cuerpo);
   ctx.save(); ctx.clip(cuerpo);
   if (tipo === 'cardigan') {
@@ -309,6 +334,30 @@ function torsoRopa(ctx, S, Q, hip, th, lzLado) {
   } else if (tipo === 'chaqueta' || tipo === 'abrigo' || tipo === 'bata') {
     ctx.fillStyle = R.interior; ctx.beginPath(); ctx.moveTo(cx - 4 + g * 2, 0); ctx.lineTo(cx + 5 + g * 2, 0); ctx.lineTo(cx + 2 + g * 3, L * 0.62); ctx.lineTo(cx + g * 3 - 1, L * 0.62); ctx.closePath(); ctx.fill();
     ctx.strokeStyle = 'rgba(8,10,18,0.6)'; ctx.lineWidth = 0.8; ctx.beginPath(); ctx.moveTo(cx - 5 + g * 2, 0); ctx.lineTo(cx - 1 + g * 3, L * 0.3); ctx.moveTo(cx + 6 + g * 2, 0); ctx.lineTo(cx + 3 + g * 3, L * 0.3); ctx.moveTo(cx + 2 + g * 3, L * 0.62); ctx.lineTo(cx + 2 + g * 3, L + 2); ctx.stroke();
+  } else if (tipo === 'chaleco') { // chaleco de portero sobre camisa
+    ctx.fillStyle = R.color; ctx.beginPath(); ctx.moveTo(cx - sw - 2, 0); ctx.lineTo(cx - 2 + g * 2, 0); ctx.lineTo(cx + 1 + g * 3, L * 0.55); ctx.lineTo(cx + 1 + g * 3, L + 3); ctx.lineTo(cx - hw - 2, L + 3); ctx.closePath(); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(cx + 5 + g * 2, 0); ctx.lineTo(cx + sw + 4, 0); ctx.lineTo(cx + hw + 4, L + 3); ctx.lineTo(cx + 3 + g * 3, L + 3); ctx.lineTo(cx + 3 + g * 3, L * 0.55); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#c9b25a'; for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.arc(cx + 0.5 + g * 3, L * 0.62 + i * L * 0.12, 0.8, 0, PI2); ctx.fill(); }
+  } else if (tipo === 'policia') {
+    ctx.strokeStyle = 'rgba(8,10,18,0.5)'; ctx.lineWidth = 0.7; ctx.beginPath(); ctx.moveTo(cx + 1 + g * 2.5, 3); ctx.lineTo(cx + 1.5 + g * 3, L + 2); ctx.stroke();
+    for (const ox of [-sw * 0.55, sw * 0.45]) { ctx.strokeRect(cx + ox + g * 2, L * 0.18, 7, 5); }
+    ctx.fillStyle = '#d4b24a'; ctx.beginPath(); for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5 - Math.PI / 2, r = i % 2 ? 1.4 : 3; ctx.lineTo(cx + sw * 0.5 + g * 2 + 3.5 + Math.cos(a) * r, L * 0.12 + Math.sin(a) * r); } ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#121418'; ctx.fillRect(cx - hw - 2, L - 3, hw * 2 + 6, 4); ctx.fillStyle = '#b9a35a'; ctx.fillRect(cx + g * 3 - 1, L - 3, 3, 4);
+  } else if (tipo === 'blusa') {
+    ctx.fillStyle = tono(R.color, -0.08); ctx.beginPath(); ctx.moveTo(cx - 6 + g * 2, 0); ctx.lineTo(cx + g * 2, 6); ctx.lineTo(cx - 2 + g * 2, 0); ctx.closePath(); ctx.fill(); ctx.beginPath(); ctx.moveTo(cx + 7 + g * 2, 0); ctx.lineTo(cx + 1 + g * 2, 6); ctx.lineTo(cx + 3 + g * 2, 0); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = 'rgba(8,10,18,0.25)'; ctx.lineWidth = 0.6; ctx.beginPath(); ctx.moveTo(cx - ww * 0.5, L * 0.7); ctx.quadraticCurveTo(cx, L * 0.78, cx + ww * 0.6, L * 0.7); ctx.stroke();
+  } else if (tipo === 'mezclilla') {
+    ctx.fillStyle = R.interior; ctx.beginPath(); ctx.moveTo(cx - 4 + g * 2, 0); ctx.lineTo(cx + 5 + g * 2, 0); ctx.lineTo(cx + 2 + g * 3, L * 0.5); ctx.lineTo(cx + g * 3 - 1, L * 0.5); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = 'rgba(214,150,80,0.75)'; ctx.lineWidth = 0.5; ctx.setLineDash([1.2, 1]); ctx.beginPath(); ctx.moveTo(cx - sw - 2, L * 0.3); ctx.lineTo(cx + sw + 3, L * 0.3); ctx.moveTo(cx - sw - 2, L * 0.82); ctx.lineTo(cx + hw + 3, L * 0.82); ctx.stroke(); ctx.setLineDash([]);
+    ctx.strokeStyle = 'rgba(8,10,18,0.5)'; ctx.lineWidth = 0.7; for (const ox of [-sw * 0.6, sw * 0.4]) ctx.strokeRect(cx + ox + g * 2, L * 0.34, 7, 6);
+  } else if (tipo === 'bombero') {
+    ctx.fillStyle = '#cfd6d8'; for (const yy of [L * 0.55, L * 0.88]) ctx.fillRect(cx - sw - 4, yy, sw * 2 + 10, 3); ctx.fillStyle = 'rgba(8,10,18,0.55)'; ctx.fillRect(cx + 0.5 + g * 3, 0, 1.2, L + 4);
+  } else if (tipo === 'harapos') {
+    ctx.fillStyle = 'rgba(30,26,20,0.35)'; for (const [a, b, r] of [[-0.4, 0.3, 4], [0.3, 0.6, 5], [-0.1, 0.85, 3.5]]) { ctx.beginPath(); ctx.ellipse(cx + sw * a, L * b, r, r * 0.7, 0.4, 0, PI2); ctx.fill(); }
+    ctx.strokeStyle = 'rgba(8,10,18,0.55)'; ctx.lineWidth = 0.6; ctx.beginPath(); ctx.moveTo(cx + sw * 0.2, L * 0.4); ctx.lineTo(cx + sw * 0.35, L * 0.5); ctx.lineTo(cx + sw * 0.25, L * 0.56); ctx.stroke();
+  } else if (tipo === 'delantal') {
+    ctx.fillStyle = R.color; ctx.beginPath(); ctx.moveTo(cx - sw * 0.45 + g * 2, L * 0.12); ctx.lineTo(cx + sw * 0.55 + g * 2, L * 0.12); ctx.lineTo(cx + hw + 2, L + 4); ctx.lineTo(cx - hw - 1, L + 4); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = 'rgba(8,10,18,0.45)'; ctx.lineWidth = 0.6; ctx.stroke(); ctx.strokeRect(cx - 5 + g * 2, L * 0.6, 11, 8);
   } else if (tipo === 'sudadera') {
     ctx.strokeStyle = 'rgba(8,10,18,0.5)'; ctx.lineWidth = 0.8; ctx.beginPath(); ctx.roundRect(cx - ww * 0.55 + g * 3, L * 0.62, ww * 1.1, L * 0.24, 3); ctx.stroke();
     ctx.strokeStyle = '#d0d4da'; ctx.beginPath(); ctx.moveTo(cx - 2 + g * 2, 3); ctx.lineTo(cx - 2.5 + g * 2, 14); ctx.moveTo(cx + 3 + g * 2, 3); ctx.lineTo(cx + 3.5 + g * 2, 14); ctx.stroke();
@@ -326,13 +375,30 @@ function torsoRopa(ctx, S, Q, hip, th, lzLado) {
   // Cuello de la ropa / capucha / bufanda
   if (tipo === 'sudadera') { ctx.fillStyle = tono(R.color, -0.15); ctx.strokeStyle = TRAZO; ctx.lineWidth = 0.8; ctx.beginPath(); ctx.moveTo(cx - sw * 0.75, 3); ctx.quadraticCurveTo(cx - sw * 0.7, -5, cx + g * 2, -4.5); ctx.quadraticCurveTo(cx + sw * 0.7, -5, cx + sw * 0.78, 3); ctx.quadraticCurveTo(cx + g * 2, 7, cx - sw * 0.75, 3); ctx.fill(); ctx.stroke(); }
   if (S.accesorios.has('bufanda')) { ctx.fillStyle = '#6e2b2e'; ctx.strokeStyle = TRAZO; ctx.lineWidth = 0.8; ctx.beginPath(); ctx.roundRect(cx - sw * 0.6, -2, sw * 1.25, 7, 3); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.roundRect(cx + 2 + g * 2, 2, 5, 22, 2); ctx.fill(); ctx.stroke(); }
+  if (tipo === 'delantal') { ctx.fillStyle = R.color; ctx.strokeStyle = TRAZO; ctx.lineWidth = 0.6; ctx.beginPath(); ctx.moveTo(cx - hw - 1, L + 2); ctx.lineTo(cx - hw - 3, L + 26); ctx.lineTo(cx + hw + 4, L + 26); ctx.lineTo(cx + hw + 2, L + 2); ctx.closePath(); ctx.fill(); ctx.stroke(); }
+  if (tipo === 'harapos') { ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(cx - hw - 1, L); for (let i = 0; i <= 8; i++) ctx.lineTo(cx - hw - 1 + i * (hw * 2 + 3) / 8, L + 6 + (i % 2) * 5); ctx.lineTo(cx + hw + 2, L); ctx.closePath(); ctx.fill(); }
+  if (S.accesorios.has('radio_hombro')) { ctx.fillStyle = C.radio_hombro; ctx.strokeStyle = TRAZO; ctx.lineWidth = 0.7; ctx.beginPath(); ctx.roundRect(cx + sw * 0.45 + g * 2, 2, 5, 8, 1); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.moveTo(cx + sw * 0.45 + g * 2 + 4, 2); ctx.lineTo(cx + sw * 0.45 + g * 2 + 4, -5); ctx.stroke(); }
+  if (S.accesorios.has('llavero')) { ctx.strokeStyle = '#b7a46a'; ctx.lineWidth = 0.8; ctx.beginPath(); ctx.arc(cx + hw + 1, L + 3, 2.2, 0, PI2); ctx.stroke(); ctx.fillStyle = '#b7a46a'; for (let i = 0; i < 3; i++) ctx.fillRect(cx + hw - 1 + i * 1.6, L + 5, 0.9, 5 + i); }
   if (S.accesorios.has('collar')) { ctx.strokeStyle = '#c8c3b4'; ctx.lineWidth = 0.6; ctx.beginPath(); ctx.arc(cx + g * 2, -2, 6.5, 0.2, Math.PI - 0.2); ctx.stroke(); }
   ctx.restore();
 }
 
 // Dibuja el personaje con los pies en (x, y) a «px» píxeles por unidad. estado: { pose (preparada), expr, parpadeo, mirada, habla, mira (1|-1), t, luzLado }
 // Devuelve los emisores de luz que carga (linterna, teléfono, vela) en coordenadas del lienzo actual.
+// Con S.silueta (o est.silueta) el personaje sale como una sombra negra recortada (el hombre sin cara, una figura a contraluz);
+// est.alfa < 1 lo deja semitransparente (reflejos, fantasmas).
+let capa = null;
 export function dibujarPersonaje(ctx, S, est, x, y, px) {
+  const sil = est.silueta ?? S.silueta, alfa = est.alfa ?? 1;
+  if (!sil && alfa >= 1) return dibujarCuerpo(ctx, S, est, x, y, px);
+  const cv = ctx.canvas; if (!capa || capa.width !== cv.width || capa.height !== cv.height) capa = createCanvas(cv.width, cv.height);
+  const k = capa.getContext('2d'); k.setTransform(1, 0, 0, 1, 0, 0); k.globalCompositeOperation = 'source-over'; k.globalAlpha = 1; k.clearRect(0, 0, capa.width, capa.height);
+  k.setTransform(ctx.getTransform()); const r = dibujarCuerpo(k, S, est, x, y, px);
+  if (sil) { k.setTransform(1, 0, 0, 1, 0, 0); k.globalCompositeOperation = 'source-atop'; k.fillStyle = typeof sil === 'string' ? sil : '#06070a'; k.fillRect(0, 0, capa.width, capa.height); k.globalCompositeOperation = 'source-over'; }
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha *= alfa; ctx.drawImage(capa, 0, 0); ctx.restore();
+  return sil ? { ...r, emisor: null } : r;
+}
+function dibujarCuerpo(ctx, S, est, x, y, px) {
   const Q = est.pose, K = esqueleto(Q, S), sx = est.mira < 0 ? -1 : 1, R = S.ropa, t = est.t || 0;
   const lz = (est.luzLado ?? -1) * sx; // en el marco local
   ctx.save(); ctx.translate(x, y); ctx.scale(px * sx, px);
@@ -343,12 +409,13 @@ export function dibujarPersonaje(ctx, S, est, x, y, px) {
   const pierna = (p, lejos) => {
     const osc = lejos ? -0.22 : 0, pant = tono(falda ? piel : R.pantalon, osc), r = S.m.grosor;
     miembro(ctx, p.Hj, p.K, 8.4 * r, 7 * r, pant, lz); miembro(ctx, p.K, p.A, 6.9 * r, 5 * r, pant, lz);
-    ctx.fillStyle = tono(R.zapatos, osc); ctx.strokeStyle = TRAZO; ctx.lineWidth = 0.9;
+    ctx.fillStyle = tono(S.accesorios.has('descalzo') ? tono(piel, -0.1) : R.zapatos, osc); ctx.strokeStyle = TRAZO; ctx.lineWidth = 0.9;
+    if (!lejos && S.accesorios.has('curita')) { ctx.save(); ctx.fillStyle = '#e8c9a0'; ctx.translate(p.K[0], p.K[1]); ctx.rotate(Math.atan2(p.A[1] - p.K[1], p.A[0] - p.K[0])); ctx.fillRect(-1.5, -3, 4, 6); ctx.restore(); ctx.fillStyle = tono(S.accesorios.has('descalzo') ? tono(piel, -0.1) : R.zapatos, osc); }
     const an = Math.atan2(p.T[1] - p.A[1], p.T[0] - p.A[0]); ctx.save(); ctx.translate(p.A[0], p.A[1]); ctx.rotate(an);
     const L = Math.hypot(p.T[0] - p.A[0], p.T[1] - p.A[1]); ctx.beginPath(); ctx.moveTo(-3.5, -3.2); ctx.quadraticCurveTo(L * 0.6, -4.5, L + 1, 0.8); ctx.lineTo(L + 1, 2.6); ctx.lineTo(-4, 2.6); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.restore();
   };
   const brazo = (b, lejos, tipoMano) => {
-    const osc = lejos ? -0.22 : 0, manga = R.tipo === 'bata' ? '#d7dbe0' : R.color, r = S.m.grosor;
+    const osc = lejos ? -0.22 : 0, manga = colorManga(R), r = S.m.grosor;
     miembro(ctx, b.S, b.E, 5.9 * r, 5 * r, tono(manga, osc), lz);
     miembro(ctx, b.E, b.H, 5 * r, 3.9 * r, tono(R.manga === 'corta' ? piel : manga, osc), lz);
     // codo: pliegue de la tela en el lado de dentro
@@ -356,6 +423,7 @@ export function dibujarPersonaje(ctx, S, est, x, y, px) {
     if (Math.abs(cr) > 60) { const an = Math.atan2(u2[1], u2[0]) - Math.sign(cr) * Math.PI / 2; ctx.strokeStyle = 'rgba(6,10,24,0.55)'; ctx.lineWidth = 0.8; ctx.beginPath(); ctx.arc(b.E[0], b.E[1], 3.2 * r, an - 0.5, an + 0.5); ctx.stroke(); }
     if (R.manga !== 'corta' && !['vestido'].includes(R.tipo)) { const k = 0.14, P1 = [b.H[0] + (b.E[0] - b.H[0]) * k, b.H[1] + (b.E[1] - b.H[1]) * k]; capsula(ctx, P1, b.H.map((v, i) => v + (b.E[i] - v) * 0.02), 4.1 * r, 4.1 * r, tono(manga, osc - 0.12)); }
     if (S.accesorios.has('reloj') && !lejos) capsula(ctx, b.H, b.E.map((v, i) => b.H[i] + (v - b.H[i]) * 0.12), 3.7, 3.7, '#20242c');
+    if (R.tipo === 'bombero') capsula(ctx, b.E.map((v, i) => v + (b.H[i] - v) * 0.55), b.E.map((v, i) => v + (b.H[i] - v) * 0.68), 4.3 * r, 4.1 * r, tono('#cfd6d8', osc), 'rgba(0,0,0,0)', 0);
     mano(ctx, b.H, b.E, tipoMano, tono(piel, osc), lejos ? -1 : 1);
   };
   brazo(K.bF, true, Q.manoF);

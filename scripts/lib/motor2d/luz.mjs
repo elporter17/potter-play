@@ -113,3 +113,18 @@ export function acabado(ctx, { vineta = 0.6, grano = 0.07, frame = 0, tonoFrio =
     ctx.save(); ctx.globalCompositeOperation = 'overlay'; ctx.globalAlpha = grano; ctx.drawImage(GRANOS[frame % 4], 0, 0, W, H); ctx.restore();
   }
 }
+
+// Humo que sube desde abajo (incendios, cenizas): bocanadas grises que crecen y se desvanecen. fuerza 0–1 (o true)
+// o { fuerza, x, y, ancho, color }: sale de un punto (una ventana, una chimenea) en vez de toda la base del cuadro
+export function humo(ctx, t, op = 1) {
+  const o = typeof op === 'object' ? op : { fuerza: op === true ? 1 : op }, f = clamp(o.fuerza ?? 1), r = azar(57);
+  const x0 = o.x != null ? o.x * W : W / 2, y0 = o.y != null ? o.y * H : H + 100, ancho = o.ancho ?? (o.x != null ? 160 : W * 1.1), col = o.color || '#5a5856';
+  ctx.save();
+  for (let i = 0; i < 26; i++) {
+    const vel = 0.06 + r() * 0.05, fase = (r() + t * vel) % 1, dx = (r() - 0.5) * ancho, deriva = Math.sin(t * 0.4 + i) * 40 + fase * 160;
+    const px = x0 + dx + deriva, py = y0 - fase * (o.y != null ? 900 : 1700), rad = 80 + fase * (o.x != null ? 260 : 420);
+    const g = ctx.createRadialGradient(px, py, 0, px, py, rad); g.addColorStop(0, rgba(col, 0.42 * f * Math.sin(fase * Math.PI))); g.addColorStop(1, rgba(col, 0));
+    ctx.fillStyle = g; ctx.fillRect(px - rad, py - rad, rad * 2, rad * 2);
+  }
+  ctx.restore();
+}

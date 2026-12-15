@@ -251,7 +251,8 @@ OBJETOS.puerta = (ctx, x, y, s, t, o = {}) => { ctx.save(); ctx.translate(x, y);
 NOMBRES_OBJETOS.push('puerta');
 // Fondos y objetos del departamento (fondos-depto.mjs). «pasillo» del departamento reemplaza al genérico.
 import { FONDOS_DEPTO, OBJETOS_DEPTO } from './fondos-depto.mjs';
-Object.assign(FONDOS, FONDOS_DEPTO);
-Object.assign(OBJETOS, OBJETOS_DEPTO);
+import { FONDOS_BARRIO, OBJETOS_BARRIO } from './fondos-barrio.mjs';
+Object.assign(FONDOS, FONDOS_DEPTO, FONDOS_BARRIO);
+Object.assign(OBJETOS, OBJETOS_DEPTO, OBJETOS_BARRIO);
 NOMBRES_FONDOS.splice(0, NOMBRES_FONDOS.length, ...Object.keys(FONDOS));
 NOMBRES_OBJETOS.splice(0, NOMBRES_OBJETOS.length, ...Object.keys(OBJETOS));

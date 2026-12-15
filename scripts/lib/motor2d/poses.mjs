@@ -52,7 +52,17 @@ export const POSES = {
   grito: P({ giro: 0.2, torso: -8, cabeza: -12, bN: { ik: [11, -20] }, bF: { ik: [-8, -20] }, manoN: 'abierta', manoF: 'abierta' }),
   caer: P({ giro: 0.5, torso: -30, cabeza: -18, bN: [150, 10], bF: [120, 20], pN: [40, 10], pF: [10, 30] }),
   sostener: P({ giro: 0.35, bN: { ik: [26, 20] }, bF: { ik: [22, 24] }, manoN: 'agarra', manoF: 'agarra' }),
-  saludar: P({ giro: 0.3, bN: [150, 30], manoN: 'abierta' })
+  saludar: P({ giro: 0.3, bN: [150, 30], manoN: 'abierta' }),
+  encoger_hombros: P({ giro: 0.2, cabeza: 4, bN: { ik: [22, 18] }, bF: { ik: [-14, 20] }, manoN: 'abierta', manoF: 'abierta' }),
+  escribir_vidrio: P({ giro: 0.6, torso: 4, cabeza: -2, bN: { ik: [30, -10] }, manoN: 'señala', bF: [-4, 14] }),
+  tocar_vidrio: P({ giro: 0.5, torso: 2, bN: { ik: [30, -4] }, manoN: 'abierta', bF: { ik: [24, 0] }, manoF: 'abierta' }),
+  cargar: P({ giro: 0.55, torso: -6, cabeza: -2, bN: { ik: [24, 26] }, bF: { ik: [20, 18] }, manoN: 'agarra', manoF: 'agarra', pN: [8, 6], pF: [-6, 4] }),
+  abrazar: P({ giro: 0.55, torso: 6, cabeza: 8, bN: { ik: [28, 12] }, bF: { ik: [24, 16] }, manoN: 'agarra', manoF: 'agarra' }),
+  sujetar: P({ giro: 0.75, torso: 16, cabeza: 4, bN: { ik: [34, 16] }, bF: { ik: [30, 26] }, manoN: 'agarra', manoF: 'agarra', pN: [22, 10], pF: [-18, 8] }),
+  subir: P({ giro: 0.5, torso: -4, cabeza: -18, bN: { ik: [10, -42] }, bF: { ik: [4, -36] }, manoN: 'agarra', manoF: 'agarra', pN: [30, 40], pF: [-4, 6] }),
+  echar: P({ giro: 0.7, torso: 26, cabeza: 16, bN: { ik: [30, 36] }, bF: { ik: [24, 30] }, manoN: 'agarra', manoF: 'agarra', pN: [8, 8], pF: [-8, 6] }),
+  girar_perilla: P({ giro: 0.7, torso: 8, cabeza: 6, bN: { ik: [30, 8] }, manoN: 'agarra', bF: [-6, 14] }),
+  de_espaldas: P({ giro: 0.05, bN: [4, 8], bF: [-4, 8] })
 };
 
 // Cualquier pose se puede hacer sentado (el actor o la acción llevan «sentado»: true): se cambian solo las piernas.
@@ -73,6 +83,8 @@ export const CICLOS = {
   tocar_puerta: { ritmo: 1.6, pose: (f) => P({ giro: 0.85, torso: 2, bN: [70 + 12 * Math.max(0, sin(f)), 70 - 20 * Math.max(0, sin(f))], manoN: 'puño', bF: [-4, 14] }) },
   temblar: { ritmo: 9, pose: (f) => P({ giro: 0.3, torso: 4 + sin(f) * 1.2, cabeza: 6 + cos(f) * 1.5, bN: { ik: [-9 + sin(f) * 0.8, 22] }, bF: { ik: [9, 20 + cos(f)] }, manoN: 'agarra', manoF: 'agarra' }) },
   respirar_agitado: { ritmo: 1.6, pose: (f) => P({ giro: 0.4, torso: 10 + 4 * sin(f), cabeza: 4 + 3 * sin(f), bN: { ik: [16, 44] }, bF: { ik: [10, 46] }, pN: [10, 6], pF: [-8, 6] }) },
+  escribir_vidrio: { ritmo: 0.9, pose: (f) => P({ giro: 0.6, torso: 4, cabeza: -2, bN: { ik: [30 + 3 * sin(f), -10 + 5 * cos(f)] }, manoN: 'señala', bF: [-4, 14] }) },
+  forcejear: { ritmo: 1.8, pose: (f) => P({ giro: 0.7, torso: 12 + 5 * sin(f), cabeza: 4, bN: { ik: [32 + 4 * sin(f), 14 + 3 * cos(f)] }, bF: { ik: [28 - 4 * sin(f), 22] }, manoN: 'agarra', manoF: 'agarra', pN: [20 + 6 * sin(f), 10], pF: [-16, 8] }) },
   buscar: { ritmo: 0.25, pose: (f) => P({ giro: 0.45 + 0.4 * sin(f), cabeza: -4 + 6 * cos(f), bN: [10, 20], bF: [-4, 20] }) }
 };
 
@@ -97,7 +109,10 @@ export const EXPRESIONES = {
   pensativo: E({ cejaIn: 0.3, cejaOut: -0.1, parpado: 0.32, boca: -0.12, asim: 0.35 }),
   decidido: E({ cejaIn: -0.55, cejaOut: -0.1, parpado: 0.24, boca: -0.18 }),
   cansado: E({ cejaIn: 0.2, cejaOut: -0.3, parpado: 0.55, boca: -0.2 }),
-  dormido: E({ parpado: 1, boca: 0 })
+  dormido: E({ parpado: 1, boca: 0 }),
+  confundido: E({ cejaIn: 0.55, cejaOut: -0.15, asim: 0.55, parpado: 0.12, boca: -0.12 }),
+  angustiado: E({ cejaIn: 1, cejaOut: -0.4, parpado: 0.05, boca: -0.45, abre: 0.15 }),
+  inexpresivo: E({ cejaIn: 0, cejaOut: 0, parpado: 0.1, boca: 0 })
 };
 
 export const HABLA_VISEMAS = ['A', 'E', 'I', 'O', 'U', 'M', 'F', 'reposo'];
