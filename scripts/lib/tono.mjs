@@ -27,15 +27,15 @@ const MEDIO = [
   'Prepárate:', 'Y lo más chiva:', 'Pero espera:', 'Y para rematar:', 'Ahí te va otro:'
 ];
 const MEDIO_PICANTE = ['Y lo más cabrón:', 'Y aquí viene lo heavy:', 'Y para colmo, carajo:', 'Ahora, lo que me voló la cabeza:'];
-// El cierre (en pantalla va «¡SÍGUENOS!»): siempre pide comentar y seguir
+// El cierre (en pantalla va «¡SÍGUENOS!»): invita a seguir; nunca pide comentar, compartir ni etiquetar (2026-12-14)
 const CIERRES = [
-  'Mañana te cuento otro que casi nadie sabe. Síguenos para no perdértelo y comenta si ya lo sabías.',
-  '¿Lo sabías o te agarró en curva? Comenta, y síguenos: mañana viene uno todavía más loco.',
-  'Mándaselo al que dice que sabe de todo. Y síguenos: mañana hay otro para ganarle.',
-  'Dime si esto te voló la cabeza. Mañana, otro dato; síguenos para no perderlo.',
+  'Mañana te cuento otro que casi nadie sabe. Síguenos para no perdértelo.',
+  '¿Lo sabías o te agarró en curva? Síguenos: mañana viene uno todavía más loco.',
+  'Ya tienes con qué ganarle al que dice que sabe de todo. Síguenos: mañana hay otro.',
+  'Si esto te voló la cabeza, espera al de mañana. Síguenos para no perderlo.',
   'Ya puedes presumir en el grupo de la familia. Síguenos: mañana hay otro dato nuevo.',
-  'Comenta «ya lo sabía» si eres de los pocos. Síguenos, que mañana viene el siguiente.',
-  '¿Cuál fue el más loco de hoy? Comenta, y síguenos para el de mañana.'
+  'Si ya lo sabías, eres de los pocos. Síguenos, que mañana viene el siguiente.',
+  '¿Cuál fue el más loco de hoy? Síguenos para el de mañana.'
 ];
 // A media escena del final de la segunda mitad: la petición va con un motivo concreto (pedir sin motivo no convence)
 const PEDIDOS = [
@@ -45,9 +45,9 @@ const PEDIDOS = [
   'Si te sirve, síguenos: cada día sale un dato nuevo.'
 ];
 const CIERRES_PICANTE = [
-  'Si ya lo sabías, qué crack. Si no, no pasa nada, carajo: ahora ya. Comenta y síguenos.',
-  '¿Qué mierda, verdad? Cuéntame en los comentarios y síguenos para otro mañana.',
-  'Mándaselo al que se cree sabelotodo, a ver si sabía esta mierda. Y síguenos.'
+  'Si ya lo sabías, qué crack. Si no, no pasa nada, carajo: ahora ya. Síguenos.',
+  '¿Qué mierda, verdad? Síguenos, que mañana hay otro.',
+  'Ahora sí le ganas al que se cree sabelotodo, a ver si sabía esta mierda. Síguenos.'
 ];
 const EMOJI = ['🤯', '😳', '👀', '😱', '🔥', '🫢', '💀'];
 const hash = (t) => [...String(t)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 11);

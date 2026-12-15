@@ -194,7 +194,7 @@
 - **foco:** Su corazón pesa cerca de 180 kilos: como dos o tres adultos juntos.
 - **lluvia:** Late muy despacio: cuando bucea puede bajar a unos dos latidos por minuto.
 - **pila:** Y un ballenato toma unos doscientos litros de leche al día.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Hasta ≈ 30 m de largo y unas 150 toneladas — NOAA Fisheries, «Blue whale»
@@ -209,7 +209,7 @@
 - **gente:** En 2003, Yang Liwei, el primer astronauta chino, dijo que no pudo verla desde su nave.
 - **lluvia:** Además, se hizo con ladrillo, piedra y tierra, y es del mismo color que el paisaje.
 - **globo:** Lo que sí se ve de noche desde el espacio son las ciudades iluminadas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Más de 21.000 km de muralla (21.196 km) — Administración Estatal de Patrimonio Cultural de China (2012), reportado por la BBC
@@ -225,7 +225,7 @@
 - **cuadricula:** En una prueba del programa MythBusters, los toros embistieron banderas rojas, azules y blancas por igual.
 - **lluvia:** Si el capote está quieto, el toro casi ni se interesa.
 - **globo:** Y el rojo del capote es tradición de la corrida, no una necesidad del toro.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El ganado bovino tiene visión de color dicromática (no distingue bien el rojo) — Estudios de visión de color en ganado bovino (visión dicromática)
@@ -239,7 +239,7 @@
 - **lluvia:** Descarga unos 209.000 metros cúbicos de agua por segundo.
 - **comparacion:** Su caudal supera al de los siguientes siete ríos juntos.
 - **foco:** En época de lluvias puede medir hasta 40 kilómetros de orilla a orilla.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Descarga ≈ 209.000 m³/s, ≈ 20 % del agua dulce que llega al océano — NASA Earth Observatory y USGS
@@ -256,7 +256,7 @@
 - **foco:** Cada glifo es un bloque tallado con nombres, fechas y hazañas de los reyes de Copán.
 - **gente:** Hoy, miles de visitantes de todo el mundo viajan a Honduras solo para verla.
 - **globo:** Y todo está en Copán Ruinas, en el occidente de Honduras, cerca de la frontera con Guatemala.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Copán, Patrimonio Mundial desde 1980 — UNESCO, «Maya Site of Copan» (https://whc.unesco.org/en/list/129)
@@ -271,7 +271,7 @@
 - **foco:** Han sobrevivido a varias extinciones masivas, incluida la de los dinosaurios.
 - **cuadricula:** Hoy hay más de 500 especies de tiburones, desde unos de 20 centímetros hasta el tiburón ballena.
 - **pila:** Y casi ninguna ataca a las personas: cada año hay menos de diez muertes por mordidas en todo el mundo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Escamas de tiburón de hace ≈ 450 M de años; primeros árboles hace ≈ 385 M — Smithsonian Ocean, «Sharks»; Stein et al. (2007), Nature (Gilboa)
@@ -287,7 +287,7 @@
 - **foco:** Tarda unos 165 años terrestres en dar una vuelta alrededor del Sol.
 - **lluvia:** Allí soplan los vientos más rápidos del sistema solar: más de 2.000 kilómetros por hora.
 - **gente:** Es tan lejano que desde allí el Sol se vería como una estrella muy brillante.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Año de ≈ 165 años terrestres; vientos de ≈ 2.100 km/h — NASA, «Neptune Facts» (https://science.nasa.gov/neptune/neptune-facts/)
@@ -302,7 +302,7 @@
 - **gente:** Tiene unos 500 millones de neuronas, y casi dos tercios están en los brazos.
 - **cuadricula:** Por eso cada brazo puede probar y decidir con cierta autonomía.
 - **globo:** Y viven en todos los océanos del planeta.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Tres corazones: dos branquiales y uno sistémico — Smithsonian Ocean / Acuario de la Bahía de Monterrey
@@ -318,7 +318,7 @@
 - **foco:** Si el 90 % no sirviera, un golpe en cualquier zona no tendría consecuencias. Y sí las tiene.
 - **gente:** Los escáneres muestran actividad en todo el cerebro durante el día, y también mientras duermes.
 - **globo:** El mito se repite desde hace más de un siglo, pero no tiene base científica.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Unos 86.000 millones de neuronas — Azevedo et al. (2009), Journal of Comparative Neurology
@@ -333,7 +333,7 @@
 - **foco:** Es un gigante de gas: casi todo hidrógeno y helio, los dos elementos más livianos.
 - **linea:** Sus anillos se vieron por primera vez con telescopio hace más de 400 años.
 - **foco:** Los anillos miden más de 280.000 kilómetros de ancho, pero en algunos tramos tienen apenas unos diez metros de grosor.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Densidad media de Saturno ≈ 0,69 g/cm³ (menor que la del agua) — NASA, «Saturn Fact Sheet»
@@ -348,7 +348,7 @@
 - **lluvia:** Y no come personas: se alimenta filtrando plancton y peces diminutos.
 - **gente:** Cada uno tiene un patrón de manchas distinto, como una huella digital.
 - **globo:** Utila, en las Islas de la Bahía, es famosa entre buzos por poder verlos con cierta frecuencia.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El tiburón ballena es el pez más grande, de unos 12 m — WWF y Acuario de Georgia
@@ -364,7 +364,7 @@
 - **foco:** Es una tormenta que se observa desde hace más de 150 años.
 - **lluvia:** Sus vientos superan los 400 kilómetros por hora.
 - **cuadricula:** Y el planeta entero es tan grande que cabrían más de mil Tierras dentro.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Gran Mancha Roja de ≈ 16.000 km (2017); vientos de hasta ≈ 430 km/h — NASA, misión Juno y «Jupiter Facts»
@@ -380,7 +380,7 @@
 - **pila:** Un cubito de su materia pesaría unos mil millones de toneladas.
 - **lluvia:** Algunas giran hasta 716 veces por segundo.
 - **gente:** Nacen cuando una estrella enorme explota y su centro se aplasta sobre sí mismo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Ancho ≈ 20 km y más masa que el Sol; un cubito de azúcar pesaría ≈ mil millones de toneladas — NASA Goddard, «Neutron stars»
@@ -397,7 +397,7 @@
 - **gente:** Los cuernos aparecieron en 1876 en el vestuario de una ópera de Richard Wagner, en Alemania.
 - **lluvia:** En una batalla, los cuernos habrían sido un estorbo: un enemigo los podía agarrar.
 - **globo:** Y así se quedó la imagen en el imaginario popular.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - No hay evidencia arqueológica de cascos con cuernos — Museo Nacional de Dinamarca y Museo Británico
@@ -413,7 +413,7 @@
 - **calendario:** Mil millones de segundos son casi 32 años: más que lo que llevas viviendo, tal vez.
 - **gente:** Pero para llegar a mil millones tendrías que esperar casi 32 años sin parar, sin dormir y sin comer.
 - **globo:** Por eso los números enormes nos engañan: no los sentimos, solo los leemos.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - 1.000.000 de segundos ≈ 11,6 días; 1.000.000.000 de segundos ≈ 31,7 años — Cálculo directo: 1.000.000 ÷ 86.400 y 1.000.000.000 ÷ 31.557.600
@@ -426,7 +426,7 @@
 - **lluvia:** Tiene unos 3.200 millones de «letras» químicas.
 - **gente:** Entre dos personas cualesquiera, el 99,9 % del ADN es igual.
 - **foco:** Con el chimpancé compartimos cerca del 98,8 %.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - ADN humano de ≈ 2 m por célula y ≈ 3.200 millones de pares de bases — National Human Genome Research Institute (NIH)
@@ -441,7 +441,7 @@
 - **linea:** Honduras tiene tres Mundiales y una Copa América que sorprendió.
 - **foco:** En la semifinal cayó ante Colombia, que terminó ganando el torneo.
 - **globo:** Una de las mayores sorpresas de la historia de la Copa América.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Honduras 2-0 Brasil, cuartos de final de la Copa América 2001 — CONMEBOL y FIFA (historial de la Copa América 2001)
@@ -455,7 +455,7 @@
 - **comparacion:** Y 84 de cada 100 son glóbulos rojos.
 - **lluvia:** Cada día se renuevan unos 330 mil millones de células.
 - **foco:** Y hay más o menos tantas bacterias en tu cuerpo como células propias.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - ≈ 30 billones de células humanas; 84 % glóbulos rojos — Sender, Fuchs y Milo (2016), PLoS Biology; Sender y Milo (2021), Nature Medicine
@@ -470,7 +470,7 @@
 - **linea:** La Gran Pirámide ya tenía unos 2.500 años cuando nació Cleopatra.
 - **foco:** Entre la muerte de Cleopatra y el primer iPhone pasaron unos 2.000 años.
 - **gente:** La historia es más larga de lo que parece: los egipcios de su época ya miraban las pirámides como ruinas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Gran Pirámide ≈ 2560 a. C.; Cleopatra VII murió en el 30 a. C.; primer iPhone en 2007 — Encyclopaedia Britannica, «Cleopatra» y «Pyramids of Giza»; Apple (2007)
@@ -486,7 +486,7 @@
 - **linea:** Sus siete rayos, entre 1942 y 1977, le dieron récord Guinness.
 - **lluvia:** Los rayos buscan lo más alto y lo que mejor conduce: por eso se repiten en los mismos sitios.
 - **globo:** Un rayo calienta el aire cerca de cinco veces más que la superficie del Sol.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El Empire State recibe unos 20-25 rayos al año — Servicio Meteorológico Nacional de EE. UU. (NOAA)
@@ -502,7 +502,7 @@
 - **gente:** Lo que falló a los 16 años fue el examen de ingreso a una universidad suiza, en áreas como francés y letras, no en matemáticas.
 - **globo:** En matemáticas y física, en cambio, sacó notas excelentes.
 - **lluvia:** En 1905 publicó cuatro artículos que cambiaron la física para siempre.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Einstein desmintió haber reprobado matemáticas — Archivos Einstein, Universidad Hebrea de Jerusalén / Princeton
@@ -517,7 +517,7 @@
 - **cuadricula:** Parece un cuadro de puntos, pero cada punto es un dato que el celular lee.
 - **pila:** Puede guardar hasta unos 7.000 dígitos.
 - **foco:** Y todavía se lee aunque esté roto o manchado hasta en un 30 %.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Inventado en 1994 por Denso Wave (Masahiro Hara) para rastrear piezas — Denso Wave, «History of QR Code»
@@ -532,7 +532,7 @@
 - **gente:** En Copán se protegen y se reintroducen guaras, y tienen un lugar especial en la cultura maya.
 - **lluvia:** En cautiverio pueden vivir 40 o 50 años, casi una vida entera.
 - **globo:** Por eso cuidar sus bosques es cuidar un símbolo hondureño.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - La guara roja (Ara macao) es el ave nacional de Honduras — Instituto de Conservación Forestal (ICF), Honduras
@@ -546,7 +546,7 @@
 - **lluvia:** Pero el sistema falló después de la segunda letra, y solo llegó «LO».
 - **linea:** Desde entonces, internet creció por etapas.
 - **globo:** Hoy casi siete de cada diez personas del mundo usan internet.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Primer mensaje ARPANET: 29 de octubre de 1969, UCLA → SRI; falló tras «LO» — UCLA Samueli, «The first message sent over the ARPANET»
@@ -561,7 +561,7 @@
 - **linea:** Su nombre llegó a la tecnología mil años después.
 - **foco:** La idea era unir dispositivos de distintas marcas, como él unió pueblos.
 - **lluvia:** Y el logo mezcla las dos runas de sus iniciales, H y B.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Harald I «Bluetooth» Gormsson, rey de Dinamarca (c. 958-986) — Encyclopaedia Britannica, «Harald I Bluetooth»
@@ -578,7 +578,7 @@
 - **globo:** Es el planeta más caliente del sistema solar: unos 465 grados, más que cualquier horno.
 - **lluvia:** Su atmósfera de dióxido de carbono atrapa el calor como una olla tapada.
 - **gente:** Y la presión en su superficie equivale a estar casi un kilómetro bajo el mar.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Día en Venus: unos 243 días terrestres; año: unos 225 — NASA, «Venus Facts» (https://science.nasa.gov/venus/venus-facts/)
@@ -594,7 +594,7 @@
 - **comparacion:** Y pone el huevo más grande de todas las aves: como 24 huevos de gallina.
 - **lluvia:** Cuando de verdad hay peligro, corre: puede llegar a 70 kilómetros por hora.
 - **globo:** Es la mayor ave del mundo y no puede volar.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - No entierra la cabeza; pone la cabeza al ras del suelo y voltea sus huevos — Zoológico de San Diego, «Ostrich»
@@ -608,7 +608,7 @@
 - **foco:** Es la única ave que puede volar hacia atrás y quedarse quieta en el aire.
 - **comparacion:** El más pequeño pesa menos que una moneda.
 - **foco:** Come muchas veces al día: su cuerpo gasta energía muy rápido.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Aletea entre ≈ 50 y 80 veces por segundo y puede volar hacia atrás — Smithsonian National Zoo, «Hummingbirds»
@@ -625,7 +625,7 @@
 - **gente:** Sus raíces son africanas, arahuacas y caribes, y hoy viven en Honduras, Belice, Guatemala y Nicaragua.
 - **lluvia:** El casabe y el hudutu, con pescado y plátano, son parte de su comida más conocida.
 - **globo:** Los garífunas son uno de los orgullos culturales de Honduras.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Llegada a Roatán en 1797 tras su deportación de San Vicente — UNESCO, «Language, dance and music of the Garifuna»
@@ -638,7 +638,7 @@
 - **comparacion:** En el aire va a unos 343 metros por segundo; en el agua, a unos 1.480.
 - **foco:** Por eso bajo el agua cuesta saber de dónde viene un sonido: llega casi al mismo tiempo a los dos oídos.
 - **lluvia:** Las ballenas aprovechan que el sonido llega muy lejos en el mar para llamarse entre ellas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Sonido ≈ 343 m/s en el aire (20 °C), ≈ 1.480 m/s en el agua y ≈ 5.960 m/s en el acero — Encyclopaedia Britannica, «Speed of sound» y Discovery of Sound in the Sea (DOSITS)
@@ -652,7 +652,7 @@
 - **comparacion:** Es el animal terrestre más veloz: gana hasta a la persona más rápida.
 - **calle:** Pero solo mantiene esa carrera unos cientos de metros, y después tiene que descansar.
 - **foco:** Y aunque es un felino grande, no ruge: ronronea.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Aceleración 0-100 km/h en ≈ 3 s; velocidad máxima registrada ≈ 93-100 km/h — Wilson et al. (2013), Nature; San Diego Zoo
@@ -667,7 +667,7 @@
 - **globo:** Muchas, además de ver, usan el eco: emiten sonidos y escuchan cómo rebotan para cazar de noche.
 - **lluvia:** Los murciélagos que comen insectos se comen toneladas de plagas cada noche.
 - **cuadricula:** Y otros polinizan flores y dispersan semillas: sin ellos habría menos bosque.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Más de 1.400 especies (aprox. el 20 % de los mamíferos) — Bat Conservation International
@@ -682,7 +682,7 @@
 - **foco:** Y hay más de 15.000 especies de hormigas en el mundo.
 - **cuadricula:** Viven en todos los continentes menos en la Antártida.
 - **globo:** Una colonia puede tener desde unas decenas hasta millones de hormigas, y cada una tiene su trabajo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Unos 20 cuatrillones (2×10^16) de hormigas — Schultheiss et al. (2022), PNAS
@@ -699,7 +699,7 @@
 - **foco:** Lo que cambia es el tamaño: cada hueso de una jirafa puede medir unos 25 centímetros.
 - **lluvia:** Su corazón pesa unos 11 kilos para subir la sangre hasta la cabeza.
 - **foco:** Y su lengua mide hasta unos 45 centímetros, es oscura y agarra las hojas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Siete vértebras cervicales, como casi todos los mamíferos — Smithsonian National Zoo, «Giraffe»
@@ -716,7 +716,7 @@
 - **gente:** Allí viven pueblos indígenas misquitos, pech y tawahka, junto a jaguares, tapires y monos.
 - **lluvia:** Es Patrimonio Mundial de la UNESCO y Reserva de la Biosfera.
 - **globo:** Está en la Mosquitia hondureña, en el oriente del país.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Reserva del Río Plátano, Patrimonio Mundial de la UNESCO — UNESCO, «Río Plátano Biosphere Reserve» (https://whc.unesco.org/en/list/196)
@@ -730,7 +730,7 @@
 - **calendario:** Duerme unas 20 horas al día, porque comer hojas de eucalipto da muy poca energía.
 - **foco:** Esas hojas son tóxicas para la mayoría de los animales, y el koala las digiere con ayuda de microbios.
 - **gente:** Un bebé de koala nace del tamaño de una gominola y vive meses en la bolsa de su mamá.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Huellas dactilares casi indistinguibles de las humanas — Henneberg et al. (1997), Nature; Australian Koala Foundation
@@ -744,7 +744,7 @@
 - **comparacion:** Pero su mordida es la más fuerte que se ha medido en un animal vivo.
 - **foco:** Pueden pasar meses sin comer, porque guardan energía en la cola.
 - **gente:** Y su linaje es muy antiguo: sus parientes ya vivían junto a los dinosaurios.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Mordida de ≈ 16.400 newtons en el cocodrilo marino; ≈ 900 N en humanos — Erickson et al. (2012), PLoS ONE
@@ -759,7 +759,7 @@
 - **gente:** Sus soldados lo llamaban «el pequeño cabo», un apodo cariñoso, no una burla.
 - **globo:** Y los dibujos británicos de la época lo exageraban, para burlarse de él.
 - **lluvia:** Así nació la imagen del Napoleón enano que aún repetimos.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Napoleón medía unos 1,69 m (5 pies 2 pulgadas francesas) — Enciclopedia Británica y Fondation Napoléon
@@ -775,7 +775,7 @@
 - **gente:** Los marinos y sabios de la época de Colón también sabían que la Tierra era redonda.
 - **globo:** La discusión era otra: qué tan grande era, y si se podía llegar a Asia por el oeste.
 - **lluvia:** Colón subestimó la distancia, y por suerte se encontró con un continente en el camino.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Aristóteles argumentó la esfericidad de la Tierra (siglo IV a. C.) — Enciclopedia Británica, «Aristotle»
@@ -790,7 +790,7 @@
 - **foco:** Es el animal terrestre más viejo que se conoce.
 - **gente:** Ha vivido más que cualquier persona y ha visto pasar más de seis reyes y reinas del Reino Unido.
 - **foco:** Sigue comiendo hierba y zanahorias, aunque ya no ve y ha perdido el olfato.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Jonathan, tortuga gigante de las Seychelles, nacida hacia 1832 — Guinness World Records, «Oldest chelonian»
@@ -807,7 +807,7 @@
 - **lluvia:** Dicen que su nombre viene del náhuatl y significa «agua que cae con fuerza».
 - **cuadricula:** Se puede caminar por un sendero que pasa por detrás de la cascada.
 - **globo:** Está en San Buenaventura, Cortés, y es uno de los destinos naturales más visitados del país.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Catarata de unos 43 m de altura, en el río Amapa (cerca de Yojoa) — Instituto Hondureño de Turismo (IHT)
@@ -822,7 +822,7 @@
 - **foco:** No están en la boca como los nuestros, sino en una lengua rasposa llamada rádula.
 - **lluvia:** La usa como una lima para raspar hojas y otros alimentos.
 - **calendario:** Y cuando hace mucho calor o se seca todo, algunos caracoles duermen por meses, y hasta años.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - La rádula de algunos caracoles tiene miles de dientes (hasta ≈ 14.000) — Encyclopaedia Britannica, «Radula»; Smithsonian
@@ -838,7 +838,7 @@
 - **pila:** Por eso caminan balanceándose y, para abrigarse, se amontonan por miles.
 - **foco:** El pingüino emperador puede bucear a más de 500 metros de profundidad.
 - **gente:** Y puede aguantar la respiración por más de veinte minutos.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Rodillas y fémur dentro del cuerpo — Smithsonian National Zoo, «Penguins»
@@ -853,7 +853,7 @@
 - **comparacion:** Resisten desde casi el cero absoluto hasta unos 150 grados.
 - **lluvia:** Cuando se seca, se encoge y entra en un letargo que puede durar años.
 - **globo:** Existen en casi todo el planeta, de las montañas al fondo del mar.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Sobrevivieron al vacío y la radiación en el experimento FOTON-M3 (2007) — Jönsson et al. (2008), Current Biology; Agencia Espacial Europea (ESA)
@@ -868,7 +868,7 @@
 - **gente:** Pueden aprender a empujar una palanca para recibir comida, a una hora fija del día.
 - **lluvia:** Y en buenas condiciones pueden vivir más de diez años.
 - **globo:** El récord Guinness es de 43 años, el de un pez dorado llamado Tish, en Inglaterra.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Entrenamiento con palanca y horario (memoria de meses) — Universidad de Plymouth (Reino Unido), estudio de 2003
@@ -882,7 +882,7 @@
 - **linea:** Pero en 1893 la Corte Suprema de Estados Unidos decidió otra cosa, por una cuestión de impuestos.
 - **foco:** El argumento fue que se come en la cena, con el plato principal, y no de postre.
 - **gente:** Las dos cosas son ciertas: botánicamente es fruta, y en la cocina se usa como verdura.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Nix contra Hedden (1893): la Corte Suprema de EE. UU. lo clasificó como verdura para efectos de aranceles — Corte Suprema de EE. UU., Nix v. Hedden, 149 U.S. 304 (1893)
@@ -896,7 +896,7 @@
 - **gente:** Lo usó para burlarse de países dominados por las compañías fruteras.
 - **lluvia:** Honduras fue durante décadas uno de los mayores exportadores de banano del mundo.
 - **globo:** Hoy la frase se usa en todo el mundo, casi siempre con un tono de crítica.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - O. Henry acuñó «banana republic» en «Cabbages and Kings» (1904), tras vivir en Honduras (1896) — Enciclopedia Británica, «Banana republic» y Biblioteca del Congreso de EE. UU.
@@ -910,7 +910,7 @@
 - **cuadricula:** Además, crece bajo la tierra: la flor se dobla y entierra su fruto.
 - **lluvia:** Cada planta produce decenas de vainas, y cada vaina trae dos o tres semillas.
 - **gente:** Es una de las alergias alimentarias más comunes, así que siempre hay que leer las etiquetas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El cacahuate (Arachis hypogaea) es una leguminosa; sus frutos maduran bajo tierra — Encyclopaedia Britannica, «Peanut»
@@ -924,7 +924,7 @@
 - **linea:** Las naranjas se volvieron comunes mucho después.
 - **foco:** El color morado viene de unos pigmentos, las antocianinas, que también tienen los arándanos.
 - **lluvia:** Hoy se venden zanahorias moradas, blancas, rojas y amarillas en muchos mercados.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Zanahorias domesticadas en Asia Central (≈ siglo X), moradas y amarillas — Banga (1957); Iorizzo et al. (2016), BMC Genomics
@@ -941,7 +941,7 @@
 - **gente:** Por eso en el atardecer se ve rojizo: la luz atraviesa más aire.
 - **comparacion:** Y está caliente: su superficie ronda los 5.500 grados.
 - **lluvia:** Los astronautas lo ven blanco, sin amarillo, desde la órbita.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El Sol es blanco visto desde el espacio; la atmósfera lo hace parecer amarillo — NASA, «Why is the Sun Yellow? (It isn’t)» y Universidad de Cornell, Curiosidades de astronomía
@@ -956,7 +956,7 @@
 - **gente:** Un elefante africano pesa unas cinco toneladas, así que son como cien elefantes en el aire.
 - **globo:** No se cae porque el agua está en gotitas diminutas, sostenidas por el aire que sube.
 - **lluvia:** Cuando las gotas se juntan y pesan demasiado, caen como lluvia.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Una nube cúmulo de tamaño típico pesa unas 500 toneladas (1,1 millones de libras) — Peggy LeMone, científica del NCAR, citada por el Servicio Geológico de EE. UU. (USGS)
@@ -969,7 +969,7 @@
 - **comparacion:** Francia tiene 12 por sus territorios en todo el mundo; Rusia, 11; y Estados Unidos, 11.
 - **globo:** Un huso horario es una franja de la Tierra donde se usa la misma hora oficial.
 - **foco:** En cambio China, tan grande como Estados Unidos, usa una sola hora para todo el país.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Francia: 12 husos con sus territorios de ultramar (13 con la Antártida); Rusia: 11; EE. UU.: 11 — Encyclopaedia Britannica, «Time zone»; Time and Date
@@ -985,7 +985,7 @@
 - **linea:** Sus franjas azules y blancas vienen de esa unión.
 - **gente:** Según la tradición, el azul recuerda a los dos océanos y al cielo, y el blanco, a la paz.
 - **foco:** Honduras es de los pocos países con costa en el mar Caribe y en el océano Pacífico.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Las cinco estrellas simbolizan a los países de la Federación Centroamericana; la bandera actual se adoptó en 1866 — Encyclopaedia Britannica, «Flag of Honduras»
@@ -1001,7 +1001,7 @@
 - **lluvia:** Las aves no la sienten, y así llevan las semillas lejos sin dañarlas.
 - **comparacion:** El picante se mide en unidades Scoville: de un jalapeño al chile más picante del mundo.
 - **foco:** Lo que sientes no es un sabor: es una señal de dolor que le manda tu boca al cerebro.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Las aves son insensibles a la capsaicina y dispersan las semillas — Tewksbury y Nabhan (2001), Nature
@@ -1014,7 +1014,7 @@
 - **comparacion:** Mide unos 0,44 kilómetros cuadrados: cabe varias veces en Central Park.
 - **gente:** Tiene menos de mil habitantes.
 - **foco:** Aun así tiene su propia estación de tren, su emisora de radio y su oficina de correos.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Superficie ≈ 0,44 km²; menos de 1.000 habitantes — CIA World Factbook, «Holy See (Vatican City)»
@@ -1029,7 +1029,7 @@
 - **lluvia:** Para aguantar sin agua, sus glóbulos rojos son ovalados y soportan mucha deshidratación.
 - **cuadricula:** Y cuando por fin encuentran agua, pueden beber decenas de litros de una vez.
 - **globo:** Un camello puede perder una cuarta parte de su peso en agua y seguir caminando.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - La joroba guarda grasa, hasta unos 36 kg — Enciclopedia Británica, «Camel» y Zoológico de San Diego
@@ -1046,7 +1046,7 @@
 - **gente:** Los diamantes se forman a unos 150 kilómetros bajo tierra, con un calor y una presión enormes.
 - **lluvia:** Los trae a la superficie un tipo de erupción volcánica muy rápida, que forma tubos llamados kimberlitas.
 - **globo:** Y los primeros diamantes se formaron mucho antes de que existieran las plantas terrestres.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Los diamantes naturales tienen entre 1.000 y 3.500 millones de años; se forman a unos 150-200 km de profundidad — Instituto Gemológico de América (GIA), «How Diamonds Form»
@@ -1060,7 +1060,7 @@
 - **comparacion:** Del agua dulce del mundo, la mayoría es hielo y apenas una pequeña parte está en ríos y lagos.
 - **foco:** El hielo de la Antártida llega a medir casi cinco kilómetros de grosor.
 - **lluvia:** Si se derritiera todo, el nivel del mar subiría decenas de metros.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - ≈ 69 % del agua dulce está en glaciares y casquetes de hielo — USGS Water Science School, «Where is Earth’s water?»
@@ -1076,7 +1076,7 @@
 - **lluvia:** Según la tradición, su nombre significa «señor de la sierra».
 - **gente:** Hoy su nombre está en la moneda del país, en un departamento y en incontables calles y escuelas.
 - **pila:** Y cada vez que pagas, lo recuerdas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Lempira, líder lenca de la resistencia contra la conquista española (década de 1530) — Encyclopaedia Britannica, «Lempira»
@@ -1091,7 +1091,7 @@
 - **linea:** Durante miles de años el norte de África tuvo lagos, ríos y animales de sabana.
 - **foco:** Hay pinturas en las rocas del Sahara con jirafas, hipopótamos y gente nadando.
 - **lluvia:** Cambió por pequeños movimientos de la inclinación de la Tierra, que alteraron las lluvias.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El «Sahara verde» o Periodo Húmedo Africano, hace ≈ 14.500-5.000 años — NASA Earth Observatory, «The Green Sahara»; deMenocal et al. (2000), Quaternary Science Reviews
@@ -1106,7 +1106,7 @@
 - **comparacion:** Si fuera un cubo, mediría lo que un edificio de siete pisos por lado.
 - **foco:** Casi la mitad está en joyas y la otra parte, en barras guardadas por bancos centrales y por inversionistas.
 - **gente:** Cada año se extraen unas 3.000 toneladas más.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - ≈ 216.000 toneladas de oro extraídas hasta 2023 (un cubo de ≈ 22 m de lado) — World Gold Council, «How much gold has been mined?»
@@ -1122,7 +1122,7 @@
 - **gente:** Por esa sal el agua es tan densa que cualquiera flota, incluso sin saber nadar.
 - **lluvia:** Pero se está encogiendo: baja cerca de un metro cada año.
 - **globo:** Está entre Israel, Jordania y Cisjordania, y casi ningún pez puede vivir allí.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Punto más bajo de la superficie terrestre, unos 430 m bajo el nivel del mar — Enciclopedia Británica, «Dead Sea»
@@ -1140,7 +1140,7 @@
 - **lluvia:** Tienes miles de papilas gustativas, y cada una puede sentir los cinco sabores.
 - **globo:** El quinto sabor, el umami, lo describió en 1908 el científico japonés Kikunae Ikeda.
 - **cuadricula:** Y la mayor parte de lo que llamamos «sabor» viene del olfato, no de la lengua.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El mapa de la lengua viene de una mala lectura del estudio de Hänig (1901) — Smithsonian Magazine, «The Tongue Map: Tasteless Myth Debunked»
@@ -1155,7 +1155,7 @@
 - **foco:** Se llegaba por calzadas y había canales, como una ciudad con calles de agua.
 - **cuadricula:** Cultivaban en chinampas: islas artificiales de cañas, barro y tierra donde crecían maíz y flores.
 - **gente:** Cuando llegaron los españoles, era una de las ciudades más grandes del mundo, con unos 200.000 habitantes.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Fundada en 1325 en una isla del lago de Texcoco; ≈ 200.000 habitantes hacia 1519; cae en 1521 — Instituto Nacional de Antropología e Historia (México) y Encyclopaedia Britannica, «Tenochtitlán»
@@ -1170,7 +1170,7 @@
 - **foco:** Antes de 1880, la capital era Comayagua.
 - **lluvia:** Según una explicación, su nombre viene del náhuatl y significa «cerro de plata».
 - **gente:** Hoy el Distrito Central, con Comayagüela, es la ciudad más poblada del país junto con San Pedro Sula.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Fundada en 1578 como real de minas; capital desde 1880; unida a Comayagüela como Distrito Central en 1937 — Alcaldía Municipal del Distrito Central y Encyclopaedia Britannica, «Tegucigalpa»
@@ -1185,7 +1185,7 @@
 - **lluvia:** El imperio no tenía escritura como la nuestra, ni usaba la rueda para transportar cargas.
 - **comparacion:** Aun así construyó una red de caminos de más de 30.000 kilómetros.
 - **gente:** Los mensajeros corrían por esos caminos, relevándose, para llevar noticias muy rápido.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Los quipus registraban números con nudos; el imperio no usaba rueda para transporte — Museo Larco y Encyclopaedia Britannica, «Quipu»
@@ -1201,7 +1201,7 @@
 - **pila:** Tenía casi 17.500 tubos de vacío, que se calentaban y a veces se fundían.
 - **comparacion:** Hoy, un celular es millones de veces más potente y cabe en un bolsillo.
 - **gente:** Hacía unas 5.000 sumas por segundo; un celular actual hace miles de millones.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - ENIAC (1945): ≈ 27 toneladas, 17.468 tubos de vacío, ≈ 5.000 sumas por segundo — Smithsonian Institution y Universidad de Pensilvania, «ENIAC»
@@ -1214,7 +1214,7 @@
 - **comparacion:** La cabeza es cerca del 10 % de la superficie del cuerpo, y pierde un calor parecido a eso.
 - **gente:** Se pierde calor por cualquier parte que esté descubierta.
 - **foco:** Eso sí: taparte la cabeza ayuda, como taparte cualquier otra parte.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El mito del 40-45 % viene de un experimento de las Fuerzas Armadas de EE. UU. (1950) donde solo la cabeza estaba descubierta — Vreeman y Carroll (2008), British Medical Journal
@@ -1227,7 +1227,7 @@
 - **foco:** Para crecer, las células necesitan oxígeno y glucosa, y después de morir ya no las reciben.
 - **lluvia:** Lo que pasa es que la piel se deshidrata y se encoge, y deja ver más de la uña y del pelo.
 - **gente:** Por eso parece que crecieron, pero en realidad solo quedaron más a la vista.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Las uñas y el pelo no crecen después de la muerte; la piel se retrae — Vreeman y Carroll (2007), British Medical Journal, «Medical myths»
@@ -1239,7 +1239,7 @@
 - **foco:** Los satélites llevan relojes atómicos, y el tiempo corre un poco distinto allá arriba que en la Tierra.
 - **comparacion:** Por su velocidad atrasan un poco y por la menor gravedad adelantan más: el resultado final es una diferencia diaria.
 - **lluvia:** Sin corregirla, el GPS fallaría unos 10 kilómetros cada día.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Diferencia neta ≈ +38 microsegundos por día en los relojes de los satélites GPS; sin corrección el error crecería ≈ 10 km al día — Ashby (2003), Living Reviews in Relativity; GPS.gov
@@ -1252,7 +1252,7 @@
 - **lluvia:** Se cree que lo hicieron en España hace muchos siglos y que llegó a Honduras en la época colonial.
 - **gente:** Comayagua fue la capital de Honduras hasta 1880.
 - **foco:** Hoy sus campanadas siguen marcando las horas para quienes pasean por el centro histórico.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Reloj de la catedral de Comayagua, considerado el más antiguo en funcionamiento del continente — Instituto Hondureño de Antropología e Historia y Instituto Hondureño de Turismo
@@ -1267,7 +1267,7 @@
 - **comparacion:** Guardaba unos 5 millones de caracteres, menos que una sola foto de celular.
 - **foco:** Las empresas no lo vendían: lo alquilaban por unos 3.200 dólares al mes.
 - **gente:** Hoy un disco de bolsillo guarda millones de veces más.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - IBM 305 RAMAC (1956): 50 discos de 24 pulgadas, ≈ 5 MB, alquiler de ≈ 3.200 USD/mes — IBM Archives, «IBM 350 disk storage unit»
@@ -1280,7 +1280,7 @@
 - **linea:** Esa moda de abreviar con faltas de ortografía duró poco, pero «OK» sobrevivió.
 - **foco:** Un candidato a presidente, de apodo «Old Kinderhook», la usó como lema, y se volvió famosa.
 - **gente:** Hoy se entiende en casi todos los idiomas del mundo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - «OK» aparece en el Boston Morning Post (1839) como abreviatura de «oll korrect»; se populariza en 1840 — Read, A. W. (1963), American Speech; Merriam-Webster, «The history of OK»
@@ -1293,7 +1293,7 @@
 - **comparacion:** Las recomendaciones de agua total, contando la de los alimentos, son estas.
 - **foco:** Cerca del 20 % del agua que tomamos viene de la comida: frutas, verduras y sopas.
 - **gente:** Una buena señal es la sed, y que la orina salga clara o amarillo pálido.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Ingesta adecuada de agua total: ≈ 3,7 L (hombres) y 2,7 L (mujeres), incluida la de los alimentos — National Academies (2004), «Dietary Reference Intakes for Water»
@@ -1308,7 +1308,7 @@
 - **foco:** Un análisis de 23 estudios, publicado en 1995, no encontró ese efecto.
 - **lluvia:** En otro experimento, los padres a los que dijeron que su hijo había tomado azúcar lo vieron más inquieto… aunque no la había tomado.
 - **gente:** Las fiestas, los amigos y la emoción pueden explicar mucho de esa energía.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Metaanálisis de 23 estudios: el azúcar no afecta la conducta ni la cognición de los niños — Wolraich, Wilson y White (1995), JAMA
@@ -1324,7 +1324,7 @@
 - **lluvia:** Esa rayita se volvió la tilde que hoy ponemos sobre la n.
 - **gente:** Con el tiempo, la «ñ» se convirtió en una letra con su propio sonido.
 - **foco:** Es tan importante para el español que se convirtió en un símbolo de la lengua.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - La ñ proviene de la abreviatura medieval de «nn» con una tilde — Real Academia Española, «Ñ»
@@ -1337,7 +1337,7 @@
 - **cuadricula:** Su zona tiene bosques, ríos y montañas, y por eso atrae a tantas especies.
 - **foco:** Por eso es un destino conocido entre las personas que observan aves.
 - **gente:** Y muy cerca está la catarata de Pulhapanzak, otro lugar para visitar el mismo día.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Lago de Yojoa: el mayor lago natural de Honduras; más de 400 especies de aves en su zona — Instituto Hondureño de Turismo; Audubon / eBird (Lago de Yojoa)
@@ -1350,7 +1350,7 @@
 - **comparacion:** Solo el chino mandarín tiene más hablantes nativos.
 - **foco:** Con quienes lo hablan como segunda lengua, pasa de 600 millones de personas.
 - **gente:** Y en Estados Unidos hay más hispanohablantes que en España.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - ≈ 500 millones de hablantes nativos y > 600 millones en total — Instituto Cervantes, «El español: una lengua viva» (2023)
@@ -1366,7 +1366,7 @@
 - **foco:** Escribió un algoritmo para la máquina analítica, un diseño de computadora que nunca llegó a construirse.
 - **lluvia:** También pensó que algún día las máquinas podrían componer música.
 - **gente:** Hoy se le considera la primera programadora de la historia.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Notas de Ada Lovelace (1843) con un algoritmo para la máquina analítica de Charles Babbage — Science Museum (Londres) y Encyclopaedia Britannica, «Ada Lovelace»
@@ -1380,7 +1380,7 @@
 - **foco:** Al afeitar, la punta del vello queda cortada en seco, sin la punta fina, y se siente más áspera.
 - **lluvia:** Pero la raíz, que es lo que decide el grosor, no cambia.
 - **gente:** Varios estudios midieron el vello antes y después de afeitar y no encontraron diferencias.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Afeitar no cambia el grosor, el color ni la velocidad de crecimiento del vello — Lynfield y MacWilliams (1970), Journal of Investigative Dermatology; Mayo Clinic
@@ -1392,7 +1392,7 @@
 - **foco:** En realidad, el vidrio de esa época se hacía girando un disco, y quedaba desigual desde el principio.
 - **lluvia:** Los vidrieros lo colocaban con la parte más gruesa hacia abajo, porque era más estable.
 - **gente:** Y los cálculos dicen que el vidrio tardaría muchísimo más que la edad del universo en deformarse.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El vidrio de ventanas medievales (corona) era desigual de origen; no fluye de forma perceptible a temperatura ambiente — Zanotto (1998), American Journal of Physics
@@ -1405,7 +1405,7 @@
 - **comparacion:** Voló unos 37 metros: menos que el largo de un avión grande.
 - **foco:** Ese mismo día hicieron cuatro vuelos, y el más largo duró 59 segundos.
 - **gente:** Menos de 70 años después, personas caminaban sobre la Luna.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Primer vuelo: 17 de diciembre de 1903, 12 segundos y ≈ 37 m; el cuarto, 59 s y ≈ 260 m — Smithsonian National Air and Space Museum; Biblioteca del Congreso de EE. UU.
@@ -1418,7 +1418,7 @@
 - **foco:** El LiDAR mide el terreno con láser desde un avión y «ve» el suelo entre los árboles.
 - **lluvia:** Así aparecieron plazas, montículos y estructuras de una cultura antigua en La Mosquitia.
 - **gente:** La zona es muy difícil de recorrer: casi no hay caminos y gran parte es selva protegida.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Estudio LiDAR de 2012 y expedición de 2015 en La Mosquitia — National Geographic (2015), «Lost City Found in the Honduran Rain Forest»; Preston, D. (2017), «The Lost City of the Monkey God»
@@ -1432,7 +1432,7 @@
 - **linea:** Fue la primera mujer en ganar un Nobel, y la única en ganarlo en dos ciencias.
 - **foco:** Descubrió dos elementos, el polonio y el radio, y estudió la radiactividad.
 - **gente:** Durante la Primera Guerra Mundial, organizó unidades móviles de rayos X para ayudar a los heridos.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Nobel de Física 1903 (compartido) y Nobel de Química 1911 — NobelPrize.org, «Marie Curie – Facts» (https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts/)
@@ -1445,7 +1445,7 @@
 - **lluvia:** Su vuelo completo duró 108 minutos y dio una sola vuelta a la Tierra.
 - **foco:** Dicen que, al verla desde arriba, dijo que la Tierra era azul.
 - **gente:** Ocho años después, el Apolo 11 llevó personas a la Luna.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Vostok 1: 12 de abril de 1961, 108 minutos, una órbita — NASA History, «Yuri Gagarin»; Agencia Espacial Europea (ESA)
@@ -1457,7 +1457,7 @@
 - **foco:** La sangre siempre es roja: más brillante con oxígeno y rojo oscuro sin él.
 - **lluvia:** Las venas se ven azules por cómo la piel absorbe y refleja la luz, no por el color de la sangre.
 - **gente:** Cuando te sacan sangre, sale roja oscura, nunca azul.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - La sangre desoxigenada es rojo oscuro; el tono azul de las venas es un efecto óptico — Kienle et al. (1996), Applied Optics; Cleveland Clinic
@@ -1469,7 +1469,7 @@
 - **foco:** Las arañas detectan las vibraciones y el calor de una persona dormida, y se alejan.
 - **lluvia:** Tu respiración y tus ronquidos son como una alarma que las espanta.
 - **gente:** No hay ningún estudio que muestre que alguien se trague arañas dormido de forma habitual.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - No hay evidencia de que las personas se traguen arañas al dormir de forma habitual — Burke Museum of Natural History (Universidad de Washington); Snopes
@@ -1484,7 +1484,7 @@
 - **comparacion:** Asia produce más del 90 % del arroz del mundo.
 - **foco:** Los campos inundados, llamados arrozales, cambian el paisaje donde se cultiva.
 - **gente:** En Honduras, el arroz con frijoles acompaña casi cualquier comida.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El arroz es alimento básico de más de la mitad de la población mundial; Asia produce ≈ 90 % — FAO, «Rice market monitor»; Instituto Internacional de Investigación del Arroz (IRRI)
@@ -1497,7 +1497,7 @@
 - **cuadricula:** Es un bosque nublado: las nubes bajas dejan gotas de agua en las hojas todo el año.
 - **foco:** Esa agua alimenta quebradas que abastecen en parte a la capital.
 - **gente:** Y hay senderos para recorrerlo en una excursión de un día desde la ciudad.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Parque Nacional La Tigra: declarado en 1980, el primero del país; bosque nublado — Instituto de Conservación Forestal (ICF), Honduras
@@ -1511,7 +1511,7 @@
 - **comparacion:** Tenía unos 4 kilobytes de memoria de trabajo y unos 72 de almacenamiento fijo.
 - **foco:** Los astronautas la manejaban con un teclado de números muy sencillo.
 - **gente:** Con tan poco, hizo falta muchísimo ingenio y mucho trabajo de equipo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - AGC: ≈ 2.048 palabras de memoria borrable y ≈ 36.864 de memoria fija — NASA y MIT Instrumentation Laboratory, «Apollo Guidance Computer»
@@ -1524,7 +1524,7 @@
 - **pila:** Solo en los Andes se conservan más de 4.000 variedades nativas, de todos los colores.
 - **linea:** Llegó a Europa en el siglo XVI, y cambió la alimentación del mundo.
 - **gente:** Hoy es el tercer alimento más consumido del planeta, después del arroz y el trigo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Domesticada hace ≈ 8.000 años en los Andes; > 4.000 variedades nativas — Centro Internacional de la Papa (CIP)
@@ -1538,7 +1538,7 @@
 - **lluvia:** También cambian para regular su temperatura: más oscuros absorben más calor.
 - **foco:** El truco está en su piel: unos cristales diminutos que cambian de espacio y reflejan otros colores.
 - **gente:** Su color de reposo, verde o marrón, ya los esconde bastante bien.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El cambio de color sirve para comunicación y termorregulación; se produce con nanocristales de guanina — Teyssier et al. (2015), Nature Communications
@@ -1550,7 +1550,7 @@
 - **foco:** El efecto de la rotación de la Tierra, llamado Coriolis, es demasiado débil en algo tan pequeño como un lavabo.
 - **lluvia:** Lo que decide hacia dónde gira el agua es la forma del recipiente y cómo se movía antes de abrir el desagüe.
 - **gente:** El efecto sí importa en cosas enormes: los huracanes giran en un sentido en el norte y en otro en el sur.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El efecto Coriolis es despreciable en un lavabo; sí gobierna el giro de los huracanes — NASA y Shapiro (1962), Nature
@@ -1563,7 +1563,7 @@
 - **lluvia:** Pero también está unas 400 veces más lejos, así que en el cielo se ven casi del mismo tamaño.
 - **comparacion:** Esa proporción hace posible los eclipses totales.
 - **gente:** La Luna se aleja de la Tierra unos 3,8 centímetros cada año, y dentro de millones de años ya no podrá tapar el Sol por completo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Sol ≈ 400 veces más ancho y ≈ 400 veces más lejos que la Luna; la Luna se aleja ≈ 3,8 cm al año — NASA, «Eclipses» y «Moon Facts»
@@ -1576,7 +1576,7 @@
 - **lluvia:** La gente dice que pasa desde hace más de un siglo, y hay un festival que lo celebra.
 - **foco:** Algunos científicos creen que es una manga de agua que levanta peces; otros, que salen de aguas subterráneas con las crecidas.
 - **gente:** Nadie ha demostrado qué ocurre exactamente, y eso lo hace todavía más famoso.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Fenómeno anual de «lluvia de peces» en Yoro y festival local — Instituto Hondureño de Turismo; reportes de National Geographic y la BBC
@@ -1591,7 +1591,7 @@
 - **linea:** Los pueblos de Mesoamérica lo fueron mejorando generación tras generación.
 - **foco:** Hoy es uno de los tres cereales más cultivados del mundo, junto al trigo y el arroz.
 - **gente:** En Honduras, las tortillas, los tamales y las baleadas lo tienen de base… o de acompañante.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Maíz domesticado a partir del teosinte en el sur de México hace ≈ 9.000 años — Matsuoka et al. (2002), PNAS
@@ -1605,7 +1605,7 @@
 - **lluvia:** El campo magnético las guía hacia los polos, donde chocan con los gases a unos 100 kilómetros de altura.
 - **comparacion:** El color depende del gas: el oxígeno da verde y rojo, y el nitrógeno, azul y violeta.
 - **gente:** También hay auroras en Júpiter y Saturno.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Las auroras surgen por la colisión de partículas del viento solar con la atmósfera, a ≈ 100 km de altura — NASA, «What causes the northern lights?»; NOAA SWPC
@@ -1617,7 +1617,7 @@
 - **foco:** Son meteoroides, pedacitos de roca o hielo, muchos del tamaño de un grano de arena.
 - **lluvia:** Brillan al entrar a la atmósfera a decenas de kilómetros por segundo y se calientan hasta brillar.
 - **gente:** En agosto es la temporada de las Perseidas, cuando se pueden ver decenas por hora.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Los meteoros son meteoroides que se queman en la atmósfera, a ≈ 70-100 km de altura — NASA, «Meteors and Meteorites»
@@ -1629,7 +1629,7 @@
 - **foco:** El chicle no se digiere del todo, pero tampoco se queda: avanza por el intestino como otros restos.
 - **lluvia:** Normalmente sale en pocos días.
 - **gente:** Lo que sí conviene es no tragarlo a propósito, sobre todo en niños pequeños.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El chicle tragado pasa por el aparato digestivo y se elimina en días; casos de obstrucción son raros — Academia Estadounidense de Pediatría y Mayo Clinic
@@ -1642,7 +1642,7 @@
 - **cuadricula:** Por eso el hielo es menos denso que el agua líquida y flota.
 - **lluvia:** Si el hielo se hundiera, lagos y mares se congelarían de abajo hacia arriba, y la vida sería muy distinta.
 - **gente:** Es también la razón por la que una botella llena se rompe en el congelador.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El agua se expande ≈ 9 % al congelarse; el hielo flota — USGS Water Science School, «Water density» y Encyclopaedia Britannica
@@ -1655,7 +1655,7 @@
 - **cuadricula:** A la «sencilla» se le puede agregar huevo, aguacate, carne o pollo, y pasa a ser «especial».
 - **foco:** Nació en la costa norte, y hoy se vende en todo el país y entre la gente hondureña que vive fuera.
 - **gente:** Es barata, rápida y sabrosa: por eso se come a cualquier hora del día.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Descripción de la baleada y su origen en la costa norte — Instituto Hondureño de Turismo y Secretaría de Cultura, Artes y Deportes
@@ -1669,7 +1669,7 @@
 - **foco:** La luz llega casi al instante, pero el sonido tarda: viaja a unos 343 metros por segundo.
 - **comparacion:** Cada tres segundos entre el rayo y el trueno son aproximadamente un kilómetro.
 - **foco:** Si el trueno llega en menos de 30 segundos, la tormenta está cerca y conviene buscar refugio.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El sonido avanza ≈ 343 m/s: ≈ 3 s por km entre el relámpago y el trueno; regla de los 30 segundos — Servicio Meteorológico Nacional de EE. UU. (NOAA), «Lightning safety»
@@ -1682,7 +1682,7 @@
 - **lluvia:** En el vacío del espacio casi no hay materia que vibre, así que el sonido no se propaga.
 - **gente:** Los astronautas hablan por radio, que usa ondas que sí viajan por el vacío.
 - **foco:** Las explosiones espaciales de las películas son un efecto: en realidad serían silenciosas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El sonido no se propaga en el vacío; las ondas de radio sí — NASA, «Is there sound in space?»
@@ -1695,7 +1695,7 @@
 - **foco:** Da una vuelta completa en unos 90 minutos, a unos 400 kilómetros de altura.
 - **gente:** Por eso las personas a bordo ven unos 16 amaneceres y 16 atardeceres cada día.
 - **foco:** Y no se cae: está en caída libre constante, y la Tierra se curva debajo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - ISS: ≈ 28.000 km/h, una órbita cada ≈ 90 minutos, ≈ 400 km de altura — NASA, «International Space Station Facts and Figures»
@@ -1707,7 +1707,7 @@
 - **comparacion:** La Tierra gira sobre sí misma, da vueltas al Sol y viaja con todo el sistema solar por la galaxia.
 - **foco:** No lo notamos porque la velocidad es casi constante, y todo se mueve con nosotros.
 - **gente:** Solo sentimos los cambios de velocidad: las frenadas, los baches y las curvas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Velocidad orbital de la Tierra ≈ 29,8 km/s ≈ 107.000 km/h; giro en el ecuador ≈ 1.670 km/h — NASA, «Earth Fact Sheet»
@@ -1721,7 +1721,7 @@
 - **lluvia:** Su sangre no es roja: es azulada y se llama hemolinfa.
 - **foco:** Eso sí, no tiene tantas venas como nosotros: la sangre baña los órganos directamente.
 - **gente:** Cuando comas camarones, ya sabes dónde está su corazón.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El corazón del camarón se ubica en el cefalotórax y su hemolinfa es azulada — Encyclopaedia Britannica, «Shrimp» y Museo Americano de Historia Natural
@@ -1734,7 +1734,7 @@
 - **foco:** Según se cuenta, Colón dijo: «Gracias a Dios que hemos salido de esas honduras».
 - **lluvia:** «Honduras» significaba «profundidades»: las aguas hondas de la costa, no el país entero.
 - **gente:** De esa misma travesía viene el nombre del Cabo Gracias a Dios, en la frontera con Nicaragua.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Colón llegó a la costa de Honduras en 1502; el Cabo Gracias a Dios lleva ese nombre — Encyclopaedia Britannica, «Honduras: History»
@@ -1749,7 +1749,7 @@
 - **lluvia:** Cuando aterrizan sobre una flor, ya están «probando» el néctar.
 - **foco:** Beben con una trompa larga, enrollada como un resorte, llamada probóscide.
 - **gente:** Y pueden detectar olores a muchos metros con sus antenas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Las mariposas tienen receptores de gusto en los tarsos (patas) — Smithsonian Institution y Encyclopaedia Britannica, «Lepidoptera»
@@ -1762,7 +1762,7 @@
 - **lluvia:** En lugar de sangre, bombea agua de mar por unos canales para moverse y respirar.
 - **foco:** Si pierde un brazo, puede regenerarlo, y algunas especies hasta regeneran el cuerpo entero.
 - **gente:** Hay unas 2.000 especies de estrellas de mar en el mundo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Las estrellas de mar no tienen cerebro ni sangre; usan un sistema vascular acuífero y pueden regenerar brazos — Smithsonian National Museum of Natural History, «Sea stars»
@@ -1774,7 +1774,7 @@
 - **globo:** Se calcula que son entre 200.000 millones y más de un billón, según el estudio.
 - **pila:** Y solo la Vía Láctea tiene entre 100.000 y 400.000 millones de estrellas.
 - **foco:** Más estrellas que granos de arena en todas las playas, según un cálculo muy repetido.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Entre 100 y 400 mil millones de estrellas en la Vía Láctea — NASA, «Milky Way»
@@ -1790,7 +1790,7 @@
 - **lluvia:** El polvo fino del cielo marciano deja pasar la luz azul mejor cerca del Sol, al revés que en la Tierra.
 - **comparacion:** Un día en Marte dura casi lo mismo que uno en la Tierra.
 - **gente:** Y la gravedad allá es solo el 38 % de la nuestra: saltarías más del doble de alto.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Atardeceres azules fotografiados por Curiosity (2015) — NASA/JPL, «Curiosity Mars Rover: A Martian sunset»
@@ -1804,7 +1804,7 @@
 - **comparacion:** Y el elefantito nace pesando unos 100 kilos.
 - **foco:** Se pone de pie a los pocos minutos y camina con la manada al poco tiempo.
 - **gente:** Toda la manada, sobre todo las tías, ayuda a cuidarlo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Gestación de ≈ 22 meses; cría de ≈ 90-110 kg — WWF y San Diego Zoo, «Elephant»
@@ -1817,7 +1817,7 @@
 - **linea:** Se hizo oficial a principios del siglo XX.
 - **foco:** El himno tiene siete estrofas, pero en los actos oficiales casi siempre se canta el coro y una o dos estrofas.
 - **gente:** Cada año, millones de estudiantes lo cantan en los actos cívicos de septiembre.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Letra de Augusto C. Coello, música de Carlos Hartling; declarado himno nacional en 1915 — Secretaría de Cultura, Artes y Deportes de Honduras
@@ -1832,7 +1832,7 @@
 - **lluvia:** Cada mitad del cerebro duerme por turnos, y el ojo del lado dormido se mantiene cerrado.
 - **gente:** Así vigilan a los depredadores, nadan despacio y siguen respirando.
 - **foco:** Y los recién nacidos y sus mamás casi no duermen durante las primeras semanas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Los delfines tienen sueño unihemisférico: duermen con una mitad del cerebro a la vez — Lyamin et al. (2005), Neuroscience & Biobehavioral Reviews; Smithsonian
@@ -1845,7 +1845,7 @@
 - **lluvia:** Los machos tienen un espolón en las patas traseras que suelta veneno.
 - **foco:** Y su pico detecta los campos eléctricos que producen sus presas bajo el agua.
 - **gente:** Vive solo en Australia, y los científicos que lo vieron por primera vez pensaron que era un engaño.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Monotrema que pone huevos; machos con espolón venenoso; pico electrorreceptor — Australian Museum, «Platypus» y Smithsonian
@@ -1857,7 +1857,7 @@
 - **linea:** Plutón tarda 248 años en dar una vuelta alrededor del Sol.
 - **foco:** Cada estación en Plutón dura unas seis décadas terrestres.
 - **gente:** Lo vimos de cerca por primera vez en 2015, y descubrimos montañas de hielo y un corazón gigante.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Descubierto en 1930 por Clyde Tombaugh; periodo orbital ≈ 248 años; planeta enano desde 2006; sobrevuelo de New Horizons en 2015 — NASA, «Pluto Facts»
@@ -1869,7 +1869,7 @@
 - **comparacion:** Las placas se desplazan entre 2 y 10 centímetros al año.
 - **foco:** Es lento, pero en millones de años mueve continentes enteros.
 - **gente:** Hace 200 millones de años, casi todos los continentes estaban juntos.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Las placas tectónicas se mueven ≈ 2-10 cm al año — USGS, «Plate tectonics»
@@ -1883,7 +1883,7 @@
 - **foco:** Una parte de su cerebro dedicada a oler es, proporcionalmente, unas 40 veces mayor que la nuestra.
 - **lluvia:** Por eso detectan enfermedades, buscan personas perdidas y encuentran objetos escondidos.
 - **gente:** Cada vez que olfatea en un paseo, tu perro lee un periódico de olores.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - ≈ 300 millones de receptores olfativos en el perro frente a ≈ 6 millones en las personas — Horowitz (2016), «Being a Dog»; Universidad de Auburn y Scientific American
@@ -1898,7 +1898,7 @@
 - **lluvia:** Piratas como Henry Morgan las usaron como base en el siglo XVII para atacar a los barcos españoles.
 - **cuadricula:** Hoy esas aguas son famosas por sus arrecifes de coral y por el buceo.
 - **gente:** Roatán recibe cada año miles de turistas, entre ellos visitantes de los cruceros.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Las Islas de la Bahía fueron refugio y base de piratas y corsarios en los siglos XVII y XVIII — Encyclopaedia Britannica, «Bay Islands»
@@ -1913,7 +1913,7 @@
 - **lluvia:** Los gatitos maúllan para llamar a su mamá, pero de grandes mantienen el maullido solo con nosotros.
 - **foco:** Cada gato aprende qué maullido le funciona con su persona.
 - **gente:** Es una especie de dialecto entre tú y tu gato.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Los gatos adultos maúllan principalmente a las personas — Nicastro (2004), Journal of the Acoustical Society of America; Bradshaw (2013), «Cat Sense»
@@ -1928,7 +1928,7 @@
 - **comparacion:** El reloj atómico del NIST, en Estados Unidos, se atrasaría solo un segundo cada 300 millones de años.
 - **foco:** Desde 1967, el segundo se define con los átomos de cesio y no con el giro de la Tierra.
 - **gente:** Gracias a ellos funcionan el GPS, los bancos y la hora de tu celular.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - NIST-F2: se atrasaría 1 s en ≈ 300 millones de años; el segundo se define desde 1967 con el cesio-133 — NIST, «NIST-F2 Cesium Fountain Atomic Clock»; BIPM
@@ -1942,7 +1942,7 @@
 - **pila:** Se calcula que son unos 500.000 los que registran los instrumentos.
 - **comparacion:** Pero solo una parte se siente, y muy pocos hacen daño.
 - **gente:** Honduras, Guatemala y El Salvador están en una zona sísmica activa, por eso conviene conocer el plan de emergencia de tu familia.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - ≈ 500.000 terremotos detectables al año, ≈ 100.000 se sienten y ≈ 100 causan daños — USGS, «How many earthquakes occur each year?»
@@ -1954,7 +1954,7 @@
 - **comparacion:** Rusia mide unos 17,1 millones de kilómetros cuadrados; Plutón, unos 16,7.
 - **foco:** Plutón es un mundo pequeño: menos de la mitad de ancho que la Tierra.
 - **gente:** Y Honduras cabría más de 150 veces dentro de Rusia.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Superficie de Rusia ≈ 17,1 M km²; de Honduras ≈ 112.492 km² — CIA World Factbook
@@ -1968,7 +1968,7 @@
 - **linea:** Antes se escribía en seda, bambú, piedra y pergamino, que eran pesados o muy caros.
 - **foco:** Con el tiempo, el papel hizo posible la imprenta y la difusión de los libros.
 - **gente:** Hoy se producen más de 400 millones de toneladas de papel y cartón al año.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Cai Lun presentó el papel al emperador en el año 105; llegó a Europa ≈ siglo XII — Encyclopaedia Britannica, «Paper»; Biblioteca Británica
@@ -1984,7 +1984,7 @@
 - **comparacion:** Es mucho más bajo que el Everest, pero alto para Centroamérica.
 - **foco:** El bosque nublado de Celaque guarda quebradas que dan agua a muchas comunidades.
 - **gente:** Es un destino para quienes disfrutan de las caminatas largas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Cerro Las Minas: ≈ 2.870 m, el punto más alto de Honduras (parque nacional Celaque) — Instituto de Conservación Forestal (ICF), Honduras; Encyclopaedia Britannica, «Honduras»
@@ -1997,7 +1997,7 @@
 - **lluvia:** Contaban en base 20 y combinaban puntos y rayas: un punto valía uno y una raya, cinco.
 - **linea:** El cero apareció en varios lugares del mundo por separado.
 - **gente:** Con ese sistema registraban fechas que alcanzaban millones de años.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Los mayas usaban un signo para el cero en su sistema vigesimal, en inscripciones de hace más de 1.500 años — Smithsonian National Museum of the American Indian y Encyclopaedia Britannica, «Maya numerals»
@@ -2012,7 +2012,7 @@
 - **pila:** Se cree que imprimió unas 180 copias de su Biblia, y hoy sobreviven menos de cincuenta.
 - **linea:** En pocas décadas, la imprenta se extendió por toda Europa.
 - **gente:** Los libros se volvieron mucho más baratos, y las ideas viajaron más rápido.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - La Biblia de Gutenberg (≈ 1455): ≈ 180 copias, ≈ 49 sobreviven — Biblioteca Británica y Biblioteca del Congreso de EE. UU., «Gutenberg Bible»
@@ -2026,7 +2026,7 @@
 - **foco:** Siempre vemos la misma cara de la Luna, porque tarda lo mismo en girar sobre sí misma que en dar una vuelta a la Tierra.
 - **lluvia:** Pero la otra cara sí recibe luz del Sol: se llama lado lejano, no lado oscuro.
 - **gente:** Durante la luna nueva, el lado que no vemos está completamente iluminado.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - La Luna tiene rotación sincrónica; su cara oculta recibe luz solar — NASA, «Moon Facts» y «Far Side of the Moon»
@@ -2038,7 +2038,7 @@
 - **foco:** Esa sombra solo aparece en los eclipses de Luna, que son raros.
 - **lluvia:** Las fases dependen de cuánta parte de la cara iluminada de la Luna vemos desde la Tierra, mientras da la vuelta.
 - **gente:** Por eso la Luna completa sus fases en unos 29 días y medio.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Las fases se deben a la posición relativa Sol-Tierra-Luna; ciclo de ≈ 29,5 días — NASA, «Moon Phases»
@@ -2051,7 +2051,7 @@
 - **lluvia:** Pocas semanas después, tomó la imagen de la mano de su esposa, donde se veían los huesos y su anillo.
 - **linea:** El descubrimiento se difundió por el mundo en meses.
 - **gente:** Hoy se usan para ver huesos, dientes y también el interior de las maletas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Descubrimiento de los rayos X (1895); primer Nobel de Física (1901) para Röntgen — NobelPrize.org, «Wilhelm Conrad Röntgen – Facts» (https://www.nobelprize.org/prizes/physics/1901/rontgen/facts/)
@@ -2064,7 +2064,7 @@
 - **comparacion:** Honduras tiene mucha más costa en el Caribe que en el Pacífico.
 - **foco:** Allí está Amapala, un puerto en la isla del Tigre, un antiguo volcán dentro del golfo.
 - **gente:** Esa pequeña costa es la salida de Honduras al océano Pacífico.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El golfo de Fonseca lo comparten Honduras, El Salvador y Nicaragua; Amapala está en la isla del Tigre — Encyclopaedia Britannica, «Gulf of Fonseca»
@@ -2080,7 +2080,7 @@
 - **lluvia:** Ese moho producía una sustancia que mata bacterias: la penicilina.
 - **linea:** Pasaron más de diez años antes de convertirla en medicina.
 - **gente:** Salvó millones de vidas, sobre todo después de la Segunda Guerra Mundial.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Fleming descubrió la penicilina en 1928; Florey y Chain la desarrollaron; Nobel de Medicina 1945 — NobelPrize.org, «The Nobel Prize in Physiology or Medicine 1945» (https://www.nobelprize.org/prizes/medicine/1945/summary/)
@@ -2093,7 +2093,7 @@
 - **lluvia:** Sus lentes ampliaban hasta unas 270 veces, mucho más que los microscopios de la época.
 - **linea:** Con ellas descubrió un mundo que nadie había visto.
 - **gente:** Los llamó «animalículos», y hoy sabemos que son microbios.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Leeuwenhoek observó microorganismos con lentes de hasta ≈ 270 aumentos (1670-1680) — Museo Boerhaave y Encyclopaedia Britannica, «Antonie van Leeuwenhoek»
@@ -2105,7 +2105,7 @@
 - **foco:** El sonido viene de burbujas de gas en el líquido de la articulación, no de que se desgaste el hueso.
 - **lluvia:** Un médico se crujió los nudillos de una sola mano por más de 60 años y no desarrolló artritis, ni en esa mano ni en la otra.
 - **gente:** Varios estudios no encontraron relación entre el hábito y la artritis.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Experimento de Donald Unger durante más de 60 años; estudios sin relación con artritis — Unger (1998), Arthritis & Rheumatism; Deweber et al. (2011), Journal of the American Board of Family Medicine
@@ -2119,7 +2119,7 @@
 - **foco:** No hay evidencia de que comer y nadar provoque ahogamientos por la digestión.
 - **lluvia:** Lo que sí puede pasar es un malestar o un calambre leve si comes mucho y haces un esfuerzo fuerte.
 - **gente:** Los riesgos más serios en el agua son el alcohol, el cansancio y nadar sin vigilancia.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - No hay evidencia de que nadar tras comer cause calambres peligrosos — Cruz Roja Estadounidense y Mayo Clinic
@@ -2132,7 +2132,7 @@
 - **lluvia:** El número siete lo escogió Isaac Newton, quizá porque eran siete las notas musicales.
 - **linea:** Antes de él, se hablaba de menos colores.
 - **gente:** Cuántos colores ves en un arcoíris depende también de tu idioma y de tu cultura.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El espectro es continuo; Newton propuso siete colores en su «Opticks» (1704) — Royal Society y Encyclopaedia Britannica, «Rainbow»
@@ -2145,7 +2145,7 @@
 - **gente:** Cada pueblo tiene su lengua, su música, su comida y su forma de ver el mundo.
 - **foco:** Los maya chortí viven en el occidente, cerca de Copán, y los miskito, en La Mosquitia.
 - **lluvia:** Muchas de esas lenguas están en peligro, y varias comunidades trabajan para conservarlas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Honduras reconoce nueve pueblos indígenas y afrohondureños — Secretaría de Desarrollo e Inclusión Social y Secretaría de Cultura de Honduras
@@ -2158,7 +2158,7 @@
 - **lluvia:** Según su cuaderno, le dijo: «Señor Watson, venga aquí, quiero verlo».
 - **linea:** Bell había patentado el teléfono solo unas semanas antes.
 - **gente:** Hoy hay más celulares que personas en el planeta.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Primera llamada: 10 de marzo de 1876; patente de Bell: 7 de marzo de 1876 — Biblioteca del Congreso de EE. UU., «Alexander Graham Bell Family Papers»
@@ -2171,7 +2171,7 @@
 - **lluvia:** Al chocar con las moléculas del aire, la luz azul se dispersa mucho más que la roja, y llega a tus ojos desde todas partes.
 - **foco:** Por eso los atardeceres son rojizos: la luz atraviesa más aire y el azul se dispersa por el camino.
 - **gente:** En la Luna, sin aire, el cielo se ve negro aun de día.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Dispersión de Rayleigh: la luz azul se dispersa mucho más que la roja en la atmósfera — NASA, «Why is the sky blue?»
@@ -2183,7 +2183,7 @@
 - **foco:** Cansa la vista y puede dar dolor de cabeza, pero no causa un daño permanente.
 - **lluvia:** Con poca luz, parpadeamos menos y forzamos los músculos del ojo, y por eso se cansan.
 - **gente:** Una buena luz ayuda a leer más cómodo, aunque no cambia la salud de tus ojos a largo plazo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Leer con poca luz no causa daño permanente a los ojos; produce fatiga visual — American Academy of Ophthalmology
@@ -2195,7 +2195,7 @@
 - **foco:** Ven menos colores que nosotros: distinguen sobre todo azules y amarillos.
 - **lluvia:** El rojo y el verde se ven para ellos como tonos de gris o de amarillo apagado.
 - **gente:** Por eso una pelota roja sobre el pasto verde puede ser difícil de ver para un perro.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Los perros tienen visión dicromática (azul y amarillo) — Neitz, Geist y Jacobs (1989), Visual Neuroscience; American Kennel Club
@@ -2208,7 +2208,7 @@
 - **foco:** En 1980, la Organización Mundial de la Salud declaró que la viruela había desaparecido del mundo.
 - **gente:** Antes mataba a millones de personas cada año.
 - **foco:** Hoy ya no hay casos, y solo se conservan muestras del virus en dos laboratorios.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Viruela erradicada: declaración de la OMS el 8 de mayo de 1980 — Organización Mundial de la Salud (OMS), «Smallpox»
@@ -2222,7 +2222,7 @@
 - **foco:** Una denominación de origen certifica que un producto viene de una zona específica y cumple ciertas reglas de calidad.
 - **cuadricula:** Allí se cultiva a gran altura, y sus cafés se conocen por ser dulces y de buen cuerpo.
 - **gente:** Honduras es el mayor productor de café de Centroamérica.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Café Marcala: primera denominación de origen para el café en Honduras y en Centroamérica (2005) — Instituto Hondureño del Café (IHCAFE) y Secretaría de Agricultura
@@ -2238,7 +2238,7 @@
 - **linea:** En 1884 se coronó el Monumento a Washington con una pieza de aluminio, como un lujo.
 - **foco:** Hoy se hacen latas, aviones y bicicletas con él, y es uno de los metales más reciclados.
 - **gente:** Reciclar aluminio gasta alrededor de un 5 % de la energía de producirlo desde cero.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - En 1884 se colocó una punta de aluminio de ≈ 2,8 kg en el Monumento a Washington; en 1886 se inventó el proceso Hall-Héroult — Servicio de Parques Nacionales de EE. UU. y Encyclopaedia Britannica, «Aluminum»
@@ -2251,7 +2251,7 @@
 - **foco:** Los cuervos de Nueva Caledonia doblan ramas y alambres para hacer ganchos y sacar insectos de los troncos.
 - **lluvia:** Una cuerva llamada Betty, en un experimento en 2002, dobló un alambre recto para formar un gancho y alcanzar comida.
 - **gente:** Los cuervos reconocen caras, resuelven rompecabezas y recuerdan a quien los trató mal.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Cuervos de Nueva Caledonia fabrican herramientas; experimento con «Betty» (2002) — Weir, Chappell y Kacelnik (2002), Science, «Shaping of hooks in New Caledonian crows»
@@ -2263,7 +2263,7 @@
 - **foco:** A la altura de la Estación Espacial, la gravedad todavía es cerca del 90 % de la que sentimos en el suelo.
 - **lluvia:** Flotan porque están en caída libre: la Estación cae sin parar alrededor de la Tierra, y ellos con ella.
 - **gente:** Se llama microgravedad: es como un ascensor que cae, pero nunca llega al suelo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - A ≈ 400 km de altura la gravedad es ≈ 90 % de la de la superficie; la sensación de ingravidez es caída libre — NASA, «What is microgravity?»
@@ -2275,7 +2275,7 @@
 - **foco:** El tejido del cerebro no tiene receptores de dolor, y por eso no siente nada si lo tocan.
 - **lluvia:** El dolor de cabeza viene de los vasos sanguíneos, los músculos y las membranas que lo rodean.
 - **gente:** Por eso se puede operar el cerebro con el paciente despierto, y sin que le duela.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El tejido cerebral no tiene nociceptores; el dolor de cabeza se origina en estructuras vecinas — American Migraine Foundation y Mayo Clinic
@@ -2288,7 +2288,7 @@
 - **comparacion:** Tiene 14 huesos en el cuello, el doble que una persona.
 - **foco:** Además tiene vasos sanguíneos especiales que evitan que se corte el flujo de sangre al cerebro.
 - **gente:** Así vigila en todas direcciones sin mover el cuerpo y sin hacer ruido.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Los búhos giran el cuello ≈ 270°; tienen 14 vértebras cervicales y adaptaciones vasculares — Krings et al. (2017), Science; Smithsonian
@@ -2301,7 +2301,7 @@
 - **lluvia:** Un manatí adulto puede medir unos tres metros y pesar cerca de 500 kilos, y se alimenta de plantas acuáticas.
 - **gente:** Están en peligro, y la principal amenaza son los choques con lanchas y la pérdida de su hábitat.
 - **cuadricula:** Los recorridos en bote por los canales del refugio permiten ver monos, aves y, con suerte, un manatí.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Refugio de Vida Silvestre Cuero y Salado, hábitat del manatí antillano — Instituto de Conservación Forestal (ICF) y Fundación Cuero y Salado (FUCSA)
@@ -2315,7 +2315,7 @@
 - **comparacion:** Ven mejor porque sus ojos son grandes y tienen muchas más células sensibles a la luz.
 - **foco:** Cada ojo es casi tan grande como el de una persona, aunque la cabeza es mucho más pequeña.
 - **gente:** Cazan con la vista: ven la presa a gran distancia, y bajan en picada.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - La agudeza visual de algunas águilas es hasta ≈ 4 veces la humana — Reymond (1985), Vision Research; Audubon Society
@@ -2330,7 +2330,7 @@
 - **cuadricula:** Los machos y las hembras, el resto del tiempo, se alimentan del néctar de las flores.
 - **lluvia:** Cada hembra puede poner cientos de huevos en un pequeño charco de agua.
 - **gente:** Eliminar el agua estancada de macetas y llantas es la forma más sencilla de reducir los mosquitos.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Solo las hembras se alimentan de sangre, para el desarrollo de los huevos — Organización Mundial de la Salud (OMS) y Centros para el Control de Enfermedades (CDC), «Mosquito life cycle»
@@ -2342,7 +2342,7 @@
 - **foco:** Las lenguas inuit arman palabras largas pegando partes, así que cuentan las palabras de otra forma.
 - **lluvia:** Tienen varios términos para nieve, y también el español, el inglés y otras lenguas: «nevada», «ventisca», «aguanieve».
 - **gente:** La cifra de cien se fue inflando con el tiempo, sin base en un estudio.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El mito de las «cien palabras» para nieve no tiene respaldo lingüístico — Pullum (1991), «The Great Eskimo Vocabulary Hoax»; Martin (1986), American Anthropologist
@@ -2356,7 +2356,7 @@
 - **foco:** Eso se midió en perezosos en cautiverio, donde se mueven poco.
 - **lluvia:** En la selva, los perezosos duermen cerca de 9 o 10 horas.
 - **gente:** Son lentos porque comen hojas, que dan poca energía, y no porque duerman todo el día.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Perezosos silvestres: ≈ 9,6 h de sueño al día frente a ≈ 16 h en cautiverio — Rattenborg et al. (2008), Biology Letters
@@ -2369,7 +2369,7 @@
 - **lluvia:** Hay especies con menos de treinta patas y otras con más de trescientas.
 - **foco:** Los milpiés, que se parecen, tienen dos pares de patas por segmento y caminan más despacio.
 - **gente:** El nombre es un poco exagerado, pero algunos tienen muchas más de cien.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Los ciempiés (quilópodos) siempre tienen un número impar de pares de patas (de 15 a 191) — Museo de Historia Natural de Londres y Arkive
@@ -2382,7 +2382,7 @@
 - **foco:** En su debut empató 1 a 1 con España, que jugaba en casa.
 - **lluvia:** Honduras logró otros dos empates en esa fase, y volvió a un Mundial recién en 2010.
 - **gente:** Aquella selección es recordada con cariño por los aficionados hondureños.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Mundial de 1982: Honduras empató 1-1 con España; participó también en 2010 y 2014 — FIFA, historial de participación de Honduras
@@ -2397,7 +2397,7 @@
 - **lluvia:** Lo logra con una proteína elástica, la resilina, que funciona como un resorte y suelta la energía de golpe.
 - **comparacion:** Si una persona saltara igual, llegaría a la altura de un edificio de 60 pisos.
 - **gente:** Por eso es tan difícil atrapar a una.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Las pulgas saltan ≈ 100 veces su longitud con ayuda de resilina — Sutton y Burrows (2011), Journal of Experimental Biology
@@ -2412,7 +2412,7 @@
 - **lluvia:** Cuando es adulta, vuelve a la misma zona, y hasta décadas después.
 - **foco:** Se orientan con el campo magnético de la Tierra y con el olor del agua.
 - **gente:** Solo una de cada mil tortugas llega a adulta, por eso cuidar sus nidos es tan importante.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Las tortugas marinas regresan a su playa natal; usan el campo magnético para navegar — Lohmann et al. (2008), Journal of Experimental Biology; NOAA Fisheries
@@ -2427,7 +2427,7 @@
 - **foco:** No hay ninguna prueba de que lo hagan: es un cuento popular que se repite desde hace siglos.
 - **lluvia:** Cuando un experimento puso ratones en el camino de los elefantes, ellos casi no reaccionaron.
 - **gente:** Lo que sí les molesta son animales más grandes que pueden amenazar a las crías, y las abejas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - No hay evidencia de que los elefantes teman a los ratones; sí reaccionan a las abejas — King, Douglas-Hamilton y Vollrath (2007), Current Biology; Smithsonian National Zoo
@@ -2439,7 +2439,7 @@
 - **foco:** No hay estudios que muestren que el café reduzca la estatura final.
 - **lluvia:** Lo que sí puede hacer en niños y adolescentes es quitarles el sueño y ponerlos nerviosos.
 - **gente:** Por eso se recomienda que no tomen mucha cafeína, aunque no afecte los huesos.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - No hay evidencia de que el café afecte la estatura; sí puede alterar el sueño — Academia Estadounidense de Pediatría y Mayo Clinic
@@ -2451,7 +2451,7 @@
 - **foco:** Allí no viven mosquitos de forma estable, aunque sí hay moscas y otros insectos.
 - **lluvia:** Una posible razón es el clima: los cambios bruscos entre helada y deshielo les cuesta mucho.
 - **gente:** La Antártida tampoco los tiene, y casi todo el resto del planeta sí.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Islandia no tiene mosquitos residentes — Instituto Islandés de Historia Natural y Encyclopaedia Britannica, «Iceland»
@@ -2466,7 +2466,7 @@
 - **lluvia:** La procesión del Viernes Santo pasa por encima de ellas, y en unas horas desaparecen.
 - **gente:** Cientos de familias y jóvenes trabajan durante la noche para terminarlas a tiempo.
 - **foco:** Es una de las tradiciones religiosas más conocidas de Honduras.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Alfombras de aserrín de la Semana Santa en Comayagua — Instituto Hondureño de Turismo (IHT) y alcaldía de Comayagua
@@ -2479,7 +2479,7 @@
 - **lluvia:** Tiene un hueso en la garganta, el hioides, grande y hueco, que amplifica el sonido.
 - **foco:** Vive en los bosques de Honduras, y grita al amanecer y antes de la lluvia.
 - **gente:** Con esos gritos, cada grupo avisa a los vecinos que ese territorio ya está ocupado.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El aullido del mono aullador se oye a ≈ 5 km; hioides agrandado — Smithsonian National Zoo, «Howler monkey»; Encyclopaedia Britannica
@@ -2493,7 +2493,7 @@
 - **comparacion:** Tiene más agua que todos los Grandes Lagos de Norteamérica juntos.
 - **foco:** Es también uno de los más antiguos: se calcula que tiene unos 25 millones de años.
 - **gente:** Su agua es tan transparente que, en invierno, se puede ver el fondo a través del hielo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Baikal: ≈ 1.642 m de profundidad, ≈ 20 % del agua dulce líquida superficial, ≈ 25 millones de años — UNESCO, «Lake Baikal» (https://whc.unesco.org/en/list/754)
@@ -2505,7 +2505,7 @@
 - **comparacion:** El Sol está a unos 150 millones de kilómetros de la Tierra.
 - **lluvia:** A 900 kilómetros por hora, el viaje duraría casi 19 años seguidos, sin parar.
 - **gente:** La luz, en cambio, llega en poco más de 8 minutos.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Distancia media Tierra-Sol ≈ 149,6 millones de km; a 900 km/h son ≈ 19 años — NASA, «Sun Fact Sheet»; cálculo directo
@@ -2517,7 +2517,7 @@
 - **foco:** Viaja a más de 700.000 kilómetros por hora alrededor del centro de la Vía Láctea.
 - **linea:** La última vez que estuvo en este punto de la galaxia, había dinosaurios.
 - **gente:** Desde que nació, el Sol ha dado unas 20 vueltas a la galaxia.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El Sol da una vuelta a la Vía Láctea en ≈ 225-250 millones de años — NASA, «Milky Way Galaxy»; Reid et al. (2014), The Astrophysical Journal
@@ -2532,7 +2532,7 @@
 - **comparacion:** En el pueblo de Arica llueven apenas 0,5 milímetros al año.
 - **foco:** Es tan árido que los científicos lo usan para probar equipos de la NASA para Marte.
 - **gente:** Y como casi no hay nubes, tiene uno de los cielos más claros para ver estrellas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Arica promedia ≈ 0,5 mm de lluvia al año; Atacama es el desierto no polar más seco — Servicio Meteorológico de Chile y NASA (Atacama como análogo de Marte)
@@ -2548,7 +2548,7 @@
 - **gente:** El gran desfile reúne comparsas, carrozas y bailarines en la avenida San Isidro.
 - **foco:** Atrae a miles de visitantes de Honduras y de otros países.
 - **lluvia:** Y la ciudad es la puerta de entrada a Pico Bonito, las playas y las Islas de la Bahía.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Feria y Gran Carnaval de La Ceiba en mayo, en honor a San Isidro Labrador — Instituto Hondureño de Turismo y municipalidad de La Ceiba
@@ -2560,7 +2560,7 @@
 - **comparacion:** De este a oeste, Australia mide unos 4.000 kilómetros; la Luna, unos 3.474 de diámetro.
 - **foco:** Es un continente casi tan grande como Estados Unidos sin Alaska.
 - **gente:** Aun así, vive allí una población parecida a la de Honduras y Guatemala juntas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Ancho de Australia ≈ 4.000 km; diámetro de la Luna ≈ 3.474 km — Geoscience Australia y NASA, «Moon Fact Sheet»
@@ -2574,7 +2574,7 @@
 - **cuadricula:** Son unas 118 islitas unidas por unos 400 puentes y separadas por canales.
 - **foco:** La ciudad se levantó sobre troncos clavados en el fondo de una laguna.
 - **gente:** Cada año, la crecida del agua, llamada «acqua alta», inunda sus calles.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Venecia: ≈ 118 islas y ≈ 400 puentes — UNESCO, «Venice and its Lagoon» (https://whc.unesco.org/en/list/394)
@@ -2586,7 +2586,7 @@
 - **foco:** Es de hierro, y el hierro se dilata con el calor: en un día muy caliente, la torre se alarga.
 - **lluvia:** En invierno vuelve a encogerse, y el sol también la inclina unos centímetros hacia el lado opuesto.
 - **comparacion:** Mide unos 330 metros de alto, casi como un edificio de 80 pisos.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - La torre puede crecer hasta ≈ 15 cm por la dilatación térmica; mide ≈ 330 m — Sociedad de Explotación de la Torre Eiffel (SETE)
@@ -2598,7 +2598,7 @@
 - **lluvia:** Cada año, unos 180 millones de toneladas de polvo salen del Sahara sobre el Atlántico.
 - **foco:** Unos 28 millones de toneladas caen sobre el Amazonas, y llevan fósforo, un nutriente que la selva necesita.
 - **gente:** El polvo viene de un lago seco, la depresión de Bodélé, y cruza el océano en una semana.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - ≈ 182 Mt de polvo salen del Sahara y ≈ 27,7 Mt caen en el Amazonas; fertilizan con fósforo — NASA, estudio CALIPSO (Yu et al., 2015), Geophysical Research Letters
@@ -2611,7 +2611,7 @@
 - **comparacion:** Cuando la Estación Espacial pasa por encima, los astronautas están más cerca que cualquier persona en tierra.
 - **foco:** Allí van a parar los restos de satélites y naves que ya no se usan.
 - **gente:** Se le puso el nombre del capitán Nemo, de las novelas de Julio Verne.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Punto Nemo: ≈ 2.688 km de la tierra más cercana; cementerio de naves espaciales — NOAA y Agencia Espacial Europea (ESA), «Point Nemo»
@@ -2624,7 +2624,7 @@
 - **foco:** Cada barco sube unos 26 metros por esclusas hasta el lago Gatún, y luego baja del otro lado.
 - **lluvia:** Mide unos 80 kilómetros y cruzarlo toma entre 8 y 10 horas.
 - **gente:** Cada año cruzan por allí miles de barcos de todo el mundo.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Canal inaugurado en 1914; los barcos suben ≈ 26 m hasta el lago Gatún; ≈ 80 km — Autoridad del Canal de Panamá (ACP)
@@ -2637,7 +2637,7 @@
 - **foco:** El mapa más usado, llamado Mercator, estira las zonas cercanas a los polos.
 - **lluvia:** Se hizo en 1569 para ayudar a los marinos a navegar con rumbo recto, no para comparar tamaños.
 - **gente:** Hoy hay mapas que respetan mejor las áreas, y otros que muestran el mundo con su verdadera proporción.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - África ≈ 30,4 M km²; Groenlandia ≈ 2,17 M km²; proyección de Mercator, 1569 — Encyclopaedia Britannica, «Mercator projection»; CIA World Factbook
@@ -2649,7 +2649,7 @@
 - **pila:** Se llaman alvéolos, y es donde el oxígeno pasa a tu sangre.
 - **foco:** Si los estiraras, tendrían una superficie de unos 70 metros cuadrados, más que un departamento pequeño.
 - **gente:** Respiras unas 20.000 veces al día, sin pensar en ello.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - ≈ 480 millones de alvéolos y ≈ 70 m² de superficie — Ochs et al. (2004), The Anatomical Record; American Lung Association
@@ -2663,7 +2663,7 @@
 - **linea:** El Shinkansen empezó a funcionar en 1964, justo antes de los Juegos Olímpicos de Tokio.
 - **foco:** Hoy algunos trenes superan los 300 kilómetros por hora.
 - **gente:** Sale cada pocos minutos y casi siempre llega a su hora exacta.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Shinkansen desde 1964; retraso medio < 1 minuto en la línea Tokaido; velocidad > 300 km/h — JR Central, «Shinkansen» y Encyclopaedia Britannica
@@ -2675,7 +2675,7 @@
 - **foco:** La Luna frena la rotación de la Tierra con las mareas, y cada siglo el día dura unos 2 milisegundos más.
 - **linea:** Hace mucho, los días eran más cortos.
 - **gente:** Pero es tan lento que ni siquiera lo notamos en toda una vida.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El día se alarga ≈ 1,7-2 ms por siglo por la fricción de las mareas — NASA y Observatorio Real de Bélgica; Stephenson, Morrison y Hohenkerk (2016)
@@ -2689,7 +2689,7 @@
 - **lluvia:** Pero no se repara solo: si se desgasta o se pica, el cuerpo no fabrica esmalte nuevo.
 - **foco:** Por eso cuidarlo con cepillado, flúor y menos azúcar es tan importante.
 - **gente:** El esmalte protege la parte blanda de adentro, donde están los nervios.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El esmalte dental es la sustancia más dura del cuerpo humano, ≈ 96 % mineral — American Dental Association y Encyclopaedia Britannica, «Tooth enamel»
@@ -2701,7 +2701,7 @@
 - **comparacion:** Cubre unos 165 millones de kilómetros cuadrados; todos los continentes juntos, unos 149.
 - **foco:** Es tan grande que ocupa casi un tercio de la superficie de la Tierra.
 - **gente:** Y tiene el punto más profundo del planeta: la fosa de las Marianas.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - Pacífico ≈ 165 M km²; superficie terrestre ≈ 149 M km² — NOAA, «How big is the Pacific Ocean?»
@@ -2714,7 +2714,7 @@
 - **lluvia:** Junto con el martillo y el yunque, pasa las vibraciones del sonido al oído interno.
 - **comparacion:** El hueso más largo, el fémur, mide unos 45 centímetros: casi 150 veces más.
 - **gente:** Tienes tres huesecillos en cada oído, y están completamente formados desde antes de nacer.
-- **cierre:** ¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.
+- **cierre:** ¿Lo sabías? Síguenos para uno nuevo cada día.
 
 **Fuentes:**
 - El estribo mide ≈ 3 mm y pesa ≈ 2-4 mg; es el hueso más pequeño del cuerpo humano — Encyclopaedia Britannica, «Stapes» y Cleveland Clinic

@@ -207,7 +207,7 @@
     },
     {
       "tipo": "cierre",
-      "texto": "Si ves borroso de lejos, pide un examen de la vista: es rápido y no duele. Cuéntanos en los comentarios si usas lentes.",
+      "texto": "Si ves borroso de lejos, pide un examen de la vista: es rápido y no duele.",
       "objeto": "personajes/aid-glasses"
     }
   ],

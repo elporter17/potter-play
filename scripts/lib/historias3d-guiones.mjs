@@ -30,7 +30,7 @@ const HISTORIAS = [
     H('Su papá le contó que a él le pasaba igual: es hereditario y viaja en el cromosoma equis.', 'interior', [A('male-d', -1.4, 0.4, { accion: 'emote-yes' }), A('male-a', 1.2, 0.8, { escala: 1.4 })], { camara: 'frente' }),
     H('Cambiaron los colores del equipo: azul contra amarillo. Y Mateo volvió a pasar el balón sin dudar.', 'cancha', [
       A('male-a', 0, 1.6, { escala: 1.4, marca: AZUL, accion: [[0, 'idle'], [2.6, 'jump']] }), A('male-b', -2.4, 0, { marca: AZUL }), A('female-a', 2.4, 0, { marca: AMARILLO }), A('female-b', 1.2, -1, { marca: AMARILLO })], { camara: 'orbita', foco: [0, 1, 0.6] }),
-    C('¿Conocías el daltonismo? Cuéntanos en los comentarios y compártelo con alguien que quiera saber cómo se ve el mundo así.', 'balon')
+    C('¿Conocías el daltonismo? Síguenos para más historias así.', 'balon')
   ], fuentes: [
     { dato: 'Daltonismo: afecta a 1 de cada 12 hombres y a 1 de cada 200 mujeres', fuente: 'National Eye Institute (EE. UU.), «Color blindness»', url: 'https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness' },
     { dato: 'Es hereditario y los genes están en el cromosoma X', fuente: 'MedlinePlus (NIH), «Color vision deficiency»' }],
@@ -46,7 +46,7 @@ const HISTORIAS = [
     H('Con los lentes, la pizarra apareció nítida. Ana sonrió: tenía miopía, y tenía solución.', 'aula', [A('female-d', 0.8, 1.4, { escala: 1.4, accion: [[0, 'idle'], [1.8, 'jump']] }), A('male-c', -1.8, -0.4, { accion: 'emote-yes' })], { pizarra: 'LA LUNA', camara: 'frente' }),
     { tipo: 'globo', texto: 'Se calcula que para el año 2050 la mitad de las personas del mundo tendrá miopía.', modo: 'luces' },
     H('Y los estudios sugieren que jugar al aire libre ayuda a que los niños desarrollen menos miopía.', 'parque', [A('female-d', -1, 1, { escala: 1.4, accion: 'sprint', camina: { a: [2.4, 0.4], t0: 0.2, t1: 3.6 } }), A('male-e', 2.2, -0.4, { escala: 1.4, accion: 'jump' })], { camara: 'orbita', foco: [0, 1, 0.4] }),
-    C('Si ves borroso de lejos, pide un examen de la vista: es rápido y no duele. Cuéntanos en los comentarios si usas lentes.', 'personajes/aid-glasses')
+    C('Si ves borroso de lejos, pide un examen de la vista: es rápido y no duele.', 'personajes/aid-glasses')
   ], fuentes: [
     { dato: 'Para 2050 se proyecta que cerca de la mitad de la población mundial tendrá miopía (≈ 49,8 %)', fuente: 'Holden et al. (2016), Ophthalmology, «Global prevalence of myopia and high myopia and temporal trends from 2000 through 2050»' },
     { dato: 'El tiempo al aire libre se asocia con menos miopía en niños', fuente: 'Xiong et al. (2017), Acta Ophthalmologica (metaanálisis)' },
@@ -61,7 +61,7 @@ const HISTORIAS = [
     H('Pero una fuga de gas lo hizo explotar en 1869 y hirió al policía que lo manejaba.', 'calle', [A('male-b', -1.4, 0.4, { accion: 'emote-no' }), A('female-e', 1.4, 0.4, { accion: 'emote-no' })], { camara: 'cerca', foco: [0, 1.3, 0] }),
     H('Casi medio siglo después, en 1914, Cleveland instaló el primer semáforo eléctrico.', 'calle', [A('female-e', -2, 0.6, { accion: 'walk', camina: { a: [2, 0.6], t0: 0.3, t1: 3 } }), A('male-d', 1.6, -0.2, { accion: 'idle' })], { camara: 'orbita', foco: [0, 1.2, 0] }),
     H('El rojo significa alto porque los ferrocarriles ya usaban ese color para el peligro. Y siempre va arriba, para que quien no distingue bien el rojo del verde se guíe por la posición.', 'calle', [A('male-d', -1.6, 1, { escala: 1.5 })], { camara: 'cerca', foco: [3.2, 1.9, -0.9], fov: 36, vision: { tipo: 'deutan', desde: 0.55, hasta: 0.7 } }),
-    C('¿Te habías fijado que el rojo siempre va arriba? Cuéntanos en los comentarios y compártelo.', 'autos/taxi')
+    C('¿Te habías fijado que el rojo siempre va arriba? Síguenos para más.', 'autos/taxi')
   ], fuentes: [
     { dato: 'Primer semáforo, Londres, 1868 (ingeniero ferroviario John Peake Knight); explotó en 1869', fuente: 'Enciclopedia Británica, «Traffic light»' },
     { dato: 'Primer semáforo eléctrico: Cleveland (Ohio), 1914', fuente: 'Enciclopedia Británica y Biblioteca del Congreso de EE. UU.' },
@@ -76,7 +76,7 @@ const HISTORIAS = [
     H('Eso produce un gas que sube hasta tus ojos, y tu cuerpo responde con lágrimas para protegerlos.', 'cocina', [A('female-e', 0, -2.4, { accion: 'emote-no' })], { props: [{ objeto: 'comida/onion-half', x: -0.5, y: 1.06, z: -1.6, escala: 0.6 }], camara: 'cerca', foco: [0, 1.5, -2], vision: { tipo: 'miopia', desde: 0.5, hasta: 0.7 } }),
     H('En 2002, un equipo japonés descubrió la enzima que fabrica ese gas.', 'cocina', [A('female-e', 0, -2.4, { accion: 'emote-yes' })], { props: [{ objeto: 'comida/onion', x: -0.5, y: 1.06, z: -1.6, escala: 0.6, gira: 1 }], camara: 'orbita', foco: [0, 1.2, -1.6] }),
     H('Un truco que puede ayudar: enfriar la cebolla antes de cortarla y usar un cuchillo bien afilado.', 'cocina', [A('female-e', 0, -2.4, { accion: 'interact-right' })], { props: [{ objeto: 'comida/onion', x: -0.5, y: 1.06, z: -1.6, escala: 0.6 }, { objeto: 'comida/cooking-knife-chopping', x: 0.5, y: 1.06, z: -1.6, escala: 0.8 }], camara: 'frente', foco: [0, 1.2, -1.6] }),
-    C('¿Cuál es tu truco para no llorar con la cebolla? Cuéntanos en los comentarios.', 'comida/onion')
+    C('¿Cuál es tu truco para no llorar con la cebolla? Síguenos para más.', 'comida/onion')
   ], fuentes: [
     { dato: 'Una enzima («lachrymatory-factor synthase») fabrica el gas que irrita los ojos al cortar cebolla', fuente: 'Imai et al. (2002), Nature, «An onion enzyme that makes the eyes water»' },
     { dato: 'Enfriar la cebolla y usar un cuchillo afilado reducen el gas (consejo habitual)', fuente: 'Scientific American, «Why do onions make you cry?»' }],
@@ -91,7 +91,7 @@ const HISTORIAS = [
     { tipo: 'gente', texto: 'Los estudios dicen que cerca de la mitad de las personas lo contagia.', cantidad: 24 },
     H('Hasta los perros se contagian: en un estudio de 2008, la mayoría bostezó al ver bostezar a una persona.', 'parque', [A('male-e', -1, 1, { accion: [[0, 'idle'], [1.5, 'emote-yes']] }), A('female-a', 1.2, 0.4, { accion: 'idle' })], { camara: 'orbita', foco: [0, 1, 0.6] }),
     H('Nadie sabe con certeza por qué pasa. Una idea es que tiene que ver con la empatía; otra, con enfriar el cerebro.', 'interior', [A('female-c', -1.2, 0.6, { accion: 'idle' }), A('male-b', 1.2, 0.6, { accion: 'emote-no' })], { camara: 'frente' }),
-    C('¿Ya bostezaste? Cuéntanos en los comentarios y compártelo con alguien que tenga sueño.', 'comida/cup-coffee')
+    C('¿Ya bostezaste? Síguenos para más.', 'comida/cup-coffee')
   ], fuentes: [
     { dato: 'Bostezo contagioso: también se dispara al leer o pensar en bostezar', fuente: 'Provine (1986), Ethology, «Yawning as a stereotyped action pattern and releasing stimulus»' },
     { dato: 'Perros que bostezan al ver bostezar a una persona (21 de 29)', fuente: 'Joly-Mascheroni, Senju y Shepherd (2008), Biology Letters' },

@@ -8,6 +8,7 @@
     "node": ">=20"
   },
   "scripts": {
+    "test": "node --test",
     "render": "node scripts/render.mjs",
     "pick": "node scripts/pick.mjs",
     "caption": "node scripts/caption.mjs",

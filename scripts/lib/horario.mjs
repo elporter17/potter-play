@@ -82,11 +82,13 @@ const SOLO_TT = new Set(['nombres', 'famosos']);
 // 6 videos de datos al día (desde 2026-11-21), todos distintos: tres 3D (12:17 → Instagram, 15:30 → TikTok, 18:30 → Facebook, este con
 // los de Honduras primero) y tres 2D sin IA (10:20 → Facebook, 18:00 → TikTok, 21:10 → Instagram). Así cada red saca uno 3D y uno 2D al
 // día. YouTube publica los tres 3D y dos 2D (los de Facebook e Instagram): 5 subidas, unas 8.000 unidades de las 10.000 de cuota.
+// 2026-12-15: igual que la tabla «programacion» de Supabase (decisiones del dueño: sin GTA, sin «¿Lo recuerdas?», sin noticias,
+// sin 2D de datos; Instagram con un solo explicador y el resto retos; YouTube solo los 3 explicadores, banderas rindió 0 allí)
 const PLAN = {
-  fb: { '07:45': 'noticiashn', '10:20': 'video2d1', '12:00': 'gtaguias', '12:45': 'retos', '15:30': 'debate', '18:30': 'video3d2', '21:00': 'geo' },
-  ig: { '08:30': 'banderas', '12:00': 'gtaguias', '12:17': 'video3d1', '15:00': 'retos', '17:30': 'prefieres', '19:45': 'emojis', '21:10': 'video2d2' },
-  tt: { '07:30': 'noticias', '10:00': 'banderas', '12:00': 'gtaguias', '13:00': 'debate', '15:30': 'video3d3', '18:00': 'video2d3', '21:30': 'estrella' },
-  yt: { '10:20': 'video2d1', '12:00': 'gtaguias', '12:17': 'video3d1', '15:30': 'video3d3', '18:30': 'video3d2', '21:10': 'video2d2' }
+  fb: { '12:17': 'video3d1', '12:45': 'variado', '15:30': 'debate', '18:30': 'video3d2', '21:00': 'banderas' },
+  ig: { '08:30': 'banderas', '12:17': 'video3d1', '15:00': 'variado', '17:30': 'dilemas', '19:45': 'emojis', '21:10': 'estrella' },
+  tt: { '10:00': 'banderas', '13:00': 'debate', '15:30': 'video3d3', '18:30': 'video3d2', '21:30': 'estrella' },
+  yt: { '12:17': 'video3d1', '15:30': 'video3d3', '18:30': 'video3d2' }
 };
 // Junta los planes: una corrida por hora y pieza, con las redes que la piden
 function juntarPlanes() {
@@ -133,17 +135,10 @@ export const HORARIO = [
   { hora: '01:47', workflow: 'video3d.yml', que: 'Video 3D: render del de la tarde', inputs: { modo: 'render', turno: 'tarde' } },
   // Respaldo: si el render falló (p. ej. npm ci con 504), se intenta otra vez; si ya hay uno listo, sale en 3-5 min
   { hora: '02:57', workflow: 'video3d.yml', que: 'Video 3D: render del de las 15:30', inputs: { modo: 'render', turno: 'noche' } },
-  // Los 2D se renderizan en 3-5 min cada uno, después de los 3D (GitHub solo deja una corrida esperando por grupo: 12 min entre una y otra)
-  { hora: '04:00', workflow: 'video3d.yml', que: 'Video 2D: render del de la mañana', inputs: { modo: 'render', turno: 'dos1' } },
-  { hora: '04:12', workflow: 'video3d.yml', que: 'Video 2D: render del de la noche', inputs: { modo: 'render', turno: 'dos2' } },
-  { hora: '04:24', workflow: 'video3d.yml', que: 'Video 2D: render del de las 18:00', inputs: { modo: 'render', turno: 'dos3' } },
   // Respaldos (si ya hay video listo, salen en 3-5 min sin hacer nada)
   { hora: '05:00', workflow: 'video3d.yml', que: 'Video 3D: respaldo del render de mediodía', inputs: { modo: 'render', turno: 'mediodia' } },
   { hora: '05:12', workflow: 'video3d.yml', que: 'Video 3D: respaldo del render de la tarde', inputs: { modo: 'render', turno: 'tarde' } },
   { hora: '05:24', workflow: 'video3d.yml', que: 'Video 3D: respaldo del render de las 15:30', inputs: { modo: 'render', turno: 'noche' } },
-  { hora: '05:36', workflow: 'video3d.yml', que: 'Video 2D: respaldo del render de la mañana', inputs: { modo: 'render', turno: 'dos1' } },
-  { hora: '05:48', workflow: 'video3d.yml', que: 'Video 2D: respaldo del render de la noche', inputs: { modo: 'render', turno: 'dos2' } },
-  { hora: '06:00', workflow: 'video3d.yml', que: 'Video 2D: respaldo del render de las 18:00', inputs: { modo: 'render', turno: 'dos3' } },
   { hora: '06:23', workflow: 'noticias.yml', que: 'Juntar noticias del día' },
   { hora: '23:25', workflow: 'vistas.yml', que: 'Vistas de lo publicado → Supabase (para reenviar lo que tuvo pocas)' },
   ...juntarPlanes()

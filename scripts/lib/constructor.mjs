@@ -152,7 +152,7 @@ export function aGuion(b) {
     escenas: [
       { tipo: 'portada', texto: b.gancho || `¿Qué tanto sabes de ${tema.toLowerCase()}?`, objeto },
       ...escenas,
-      { tipo: 'cierre', texto: '¿Cuál dato te sorprendió más? Escríbelo en los comentarios y síguenos para más.', objeto }
+      { tipo: 'cierre', texto: '¿Cuál dato te sorprendió más? Síguenos para más.', objeto }
     ],
     fuentes: usados.map((o) => ({ dato: o.texto.slice(0, 110), fuente: `Wikipedia: «${tema}»`, url: b.url })),
     origen: { idea: b.idea, articulo: tema, url: b.url }

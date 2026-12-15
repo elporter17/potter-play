@@ -13,7 +13,7 @@ export const formato = {
   iconos: ['🔺', '⭐', '🔵', '❤️', '🧠'],
   descripcion: '👀 Cuenta rápido: salen figuras unos segundos y desaparecen. ¿Cuántas había? Cada nivel con más figuras y menos tiempo.',
   tags: ['retos', 'retomental', 'memoria', 'agilidadmental', 'juegosmentales'],
-  cta: 'Comenta tu puntaje 👇'
+  cta: '¿Cuántas sacaste? 👀'
 };
 
 // Formas (con su plural y género) y colores (con el adjetivo en plural masculino y femenino)

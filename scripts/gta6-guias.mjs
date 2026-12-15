@@ -3,7 +3,7 @@
 // de data/gta6-guias.json (para empezar, dinero, walkthrough sin spoilers, secretos, errores…), con un paso por escena.
 // Fondo de cada paso: un clip propio de la PS5 si existe (assets/gta6/clips/<clip>, ignorado por git; se usa solo la
 // imagen, nunca el audio del juego: la radio tiene música con licencia) y si no, el arte oficial de Rockstar con crédito.
-// Nada de clips de otros canales ni tráilers (Content ID). Va a Facebook e Instagram (Reel + historia), a TikTok como
+// Nada de clips de otros canales ni tráilers (Content ID). Va a Facebook e Instagram (Reel; historia solo con --historia), a TikTok como
 // borrador sin sonido y a YouTube como Short privado, igual que gta6.mjs. Historial: data/gta6-guias-historial.json.
 //   node scripts/gta6-guias.mjs --lista                  (guías y si tienen clips propios)
 //   node scripts/gta6-guias.mjs --dry-run [--id dinero-temprano]   (solo el video, en out/)
@@ -22,9 +22,10 @@ import { publishInstagramSeguro, instagramReady } from './instagram.mjs';
 import { publishVideo } from './publish.mjs';
 import { logUpload } from './tiktok-status.mjs';
 import { subirYouTube, youtubeReady } from './lib/youtube.mjs';
+import { anotarFormato } from './lib/envios.mjs';
 import { fondosVerticales, CIERRE_GTA, CREDITO_GTA, hayArte } from './lib/gta-arte.mjs';
 
-const o = parseCli({ id: { type: 'string' }, lista: { type: 'boolean', default: false }, 'dry-run': { type: 'boolean', default: false }, voz: { type: 'string', default: 'si' }, tiktok: { type: 'string', default: 'draft' }, facebook: { type: 'string', default: 'si' }, instagram: { type: 'string', default: 'si' }, youtube: { type: 'string', default: 'si' } });
+const o = parseCli({ id: { type: 'string' }, lista: { type: 'boolean', default: false }, 'dry-run': { type: 'boolean', default: false }, voz: { type: 'string', default: 'si' }, tiktok: { type: 'string', default: 'draft' }, facebook: { type: 'string', default: 'si' }, instagram: { type: 'string', default: 'si' }, youtube: { type: 'string', default: 'si' }, historia: { type: 'boolean', default: false } });
 const D = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'gta6-guias.json'), 'utf8'));
 const HIST = path.join(ROOT, 'data', 'gta6-guias-historial.json');
 const hist = (() => { try { return JSON.parse(fs.readFileSync(HIST, 'utf8')); } catch { return { hechas: [] }; } })();
@@ -75,18 +76,21 @@ console.error(`${guia.titulo} · ${r.duration.toFixed(1)} s${r.narrado ? ' · na
 
 const tags = ['#gta6', '#gtavi', '#guiagta6', '#gta', '#videojuegos', '#gaming', '#ps5', '#potterplay'];
 let texto = `${guia.emoji || '🎮'} ${guia.titulo} (sin spoilers)\n\n${guia.pasos.map((p, i) => `${i + 1}. ${p.titulo}: ${p.texto}`).join('\n')}\n\n${guia.siguiente ? `Siguiente guía: ${guia.siguiente}.\n\n` : ''}${tags.join(' ')}`;
-const meta = { kind: 'gta6-guia', id: guia.id, title: guia.titulo, file: path.basename(video), duration: r.duration, clipsPropios: propios, post: { text: texto }, fuentes: guia.fuentes, createdAt: new Date().toISOString() };
+// El formato real en la base (videos.formato = «gta6-guias>categoría», videos.meta con la guía)
+const registro = anotarFormato({ formato: 'gta6-guias', subformato: guia.categoria || null, guion_id: guia.id, categoria: guia.categoria || null, titulo: guia.titulo, clips_propios: propios, pasos: guia.pasos.length, narrado: !!r.narrado, duracion: Math.round(r.duration * 10) / 10 });
+const meta = { registro, kind: 'gta6-guia', id: guia.id, title: guia.titulo, file: path.basename(video), duration: r.duration, clipsPropios: propios, post: { text: texto }, fuentes: guia.fuentes, createdAt: new Date().toISOString() };
 
 if (!o['dry-run']) {
   const link = await publicarEnlace(video).catch(() => null);
   if (link) { meta.videoUrl = link.url; meta.videoDownload = link.downloadUrl; }
   if (o.facebook !== 'no' && facebookReady()) {
     try { meta.facebook = await publishReel({ video, description: texto }); } catch (e) { meta.facebook = { status: 'error', error: e.message }; }
-    try { meta.facebookStory = await publishStory({ video }); } catch (e) { meta.facebookStory = { status: 'error', error: e.message }; }
+    // Historia solo con --historia (2026-12-14: las historias daban ~0 vistas)
+    if (o.historia) try { meta.facebookStory = await publishStory({ video }); } catch (e) { meta.facebookStory = { status: 'error', error: e.message }; }
   }
   if (o.instagram !== 'no' && meta.videoUrl && await instagramReady()) {
     meta.instagram = await publishInstagramSeguro({ tipo: 'reel', url: meta.videoUrl, caption: texto });
-    meta.instagramStory = await publishInstagramSeguro({ tipo: 'historia', url: meta.videoUrl });
+    if (o.historia) meta.instagramStory = await publishInstagramSeguro({ tipo: 'historia', url: meta.videoUrl });
   }
   // TikTok: borrador sin sonido (ahí se le pone una canción del momento)
   if (o.tiktok !== 'no') {

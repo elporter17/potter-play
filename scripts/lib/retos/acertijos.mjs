@@ -18,7 +18,7 @@ export const formato = {
   iconos: ['🧠', '🍎', '⚖️', '⏰', '🚆'],
   descripcion: '🧠 6 acertijos de lógica, de difícil a GOD 💀: ecuaciones con dibujos, edades, balanzas y relojes. Todos tienen trampa. ¿Cuántos sacas?',
   tags: ['acertijos', 'retos', 'logica', 'retomental', 'adivinanzas'],
-  cta: 'Comenta tu puntaje 👇'
+  cta: '¿Cuántas sacaste? 👀'
 };
 
 const BANCO = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'retos', 'acertijos.json'), 'utf8'));

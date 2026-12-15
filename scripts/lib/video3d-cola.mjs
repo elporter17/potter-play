@@ -44,7 +44,7 @@ export const pendientes = (estado = leerEstado(), motor) => { const hechos = new
 // Avisos extra para Telegram (los lee scripts/aviso.mjs al final de la corrida)
 export function avisoExtra(texto) { fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true }); fs.appendFileSync(path.join(ROOT, 'out', 'aviso-extra.txt'), texto.trim() + '\n'); }
 
-// Texto para las redes: el título, los datos del video en viñetas, una pregunta y hashtags según la categoría
+// Texto para las redes: el título, los datos del video en viñetas, una pregunta (sin pedir comentarios) y hashtags según la categoría
 const ETIQUETAS = { ciencia: ['ciencia', 'datoscientificos'], historia: ['historia', 'sabiasque'], datos: ['datos', 'datoscuriosos'], curiosidad: ['curiosidades', 'sabiasque'], noticia: ['explicado', 'actualidad'], especial: ['gta6', 'videojuegos'], mito: ['mito', 'verdadomito', 'sabiasque'], honduras: ['honduras', 'orgullohondureno', 'catracho'], minihistoria: ['historia', 'minihistoria', 'sabiasque'] };
 // La primera línea lleva el tono del video (scripts/lib/tono.mjs: coloquial o picante; los «explicados», solo coloquial)
 export function textoPost(g) {
@@ -59,7 +59,7 @@ ${g.descripcion}
 ${[...(g.etiquetas || ETIQUETAS[g.categoria] || ['datoscuriosos']), 'potterplay', 'shorts'].map((t) => `#${t}`).join(' ')}`;
   const datos = g.escenas.filter((e) => e.tipo !== 'portada' && e.tipo !== 'cierre').slice(0, 5).map((e) => `• ${e.texto}`);
   const tags = [...(g.etiquetas || ETIQUETAS[g.categoria] || ['datoscuriosos']), 'aprende', 'potterplay', 'reels'].map((t) => `#${t}`).join(' ');
-  return `${g.titulo} 🤯\n\n${datos.join('\n')}\n\n¿Lo sabías? Cuéntanos en los comentarios 👇\n\n${tags}`;
+  return `${g.titulo} 🤯\n\n${datos.join('\n')}\n\n¿Lo sabías? 👀\n\n${tags}`;
 }
 
 // Las fuentes de un guion («fuentes»: [{ dato, fuente, url? }], y «nota» si algo del video se puede malentender), para

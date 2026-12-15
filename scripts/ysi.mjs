@@ -54,7 +54,7 @@ const r = await renderLargo({ escenas, out: video, emojiFont, estilo: 'lofi', se
 await miniatura(mini);
 const mmss = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 const capitulos = r.capitulos.map((c) => `${mmss(c.t)} ${c.titulo}`).join('\n');
-const descripcion = `${G.titulo}\n\nUn día despiertas y puedes ver, encima de la cabeza de cada persona, cuántas mentiras ha dicho en su vida. Tu mamá, tu mejor amigo, la persona que te gusta… y tú.\n\nCapítulos:\n${capitulos}\n\n💬 ¿Cuántas mentiras crees que tendrías? Escríbelo en los comentarios.\n🔔 Suscríbete a Potter Play: una historia nueva de «¿Y si pudieras ver…?» cada semana.\n\nHistoria de ficción. Todo dibujado por Potter Play.\n\n#ysipudierasver #historias #animacion #potterplay`;
+const descripcion = `${G.titulo}\n\nUn día despiertas y puedes ver, encima de la cabeza de cada persona, cuántas mentiras ha dicho en su vida. Tu mamá, tu mejor amigo, la persona que te gusta… y tú.\n\nCapítulos:\n${capitulos}\n\n💬 ¿Cuántas mentiras crees que tendrías?\n🔔 Suscríbete a Potter Play: una historia nueva de «¿Y si pudieras ver…?» cada semana.\n\nHistoria de ficción. Todo dibujado por Potter Play.\n\n#ysipudierasver #historias #animacion #potterplay`;
 const meta = { kind: 'ysi', title: G.titulo, file: path.basename(video), duration: r.duration, post: { text: descripcion }, createdAt: new Date().toISOString() };
 console.error(`${G.titulo} · ${(r.duration / 60).toFixed(1)} min\n${capitulos}`);
 
@@ -77,7 +77,7 @@ if (casos.length) {
     const ff = spawnSync(ffmpegPath, ['-hide_banner', '-loglevel', 'error', '-y', '-ss', c.t.toFixed(2), '-t', dur.toFixed(2), '-i', video, '-i', over, '-filter_complex', filtro, '-map', '[v]', '-map', '0:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', archivoP], { stdio: ['ignore', 'ignore', 'pipe'] });
     if (ff.status !== 0) { console.error(`Aviso: parte ${n}: ${String(ff.stderr).slice(0, 200)}`); continue; }
     const texto = `${G.titulo} · Parte ${n} de ${casos.length}
-💬 ¿Qué harías tú en este caso? Comenta 👇
+💬 ¿Qué harías tú en este caso?
 
 El episodio completo, en YouTube: Potter Play.
 

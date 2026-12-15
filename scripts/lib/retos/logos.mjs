@@ -15,7 +15,7 @@ export const formato = {
   iconos: ['🍔', '📱', '🚗', '👟', '🥤'],
   descripcion: '🏷️ Adivina la marca solo con sus colores y una forma simple. Primero fácil… al final, solo la silueta o tapada.',
   tags: ['retos', 'adivinalamarca', 'marcas', 'logos', 'quiz', 'trivia'],
-  cta: 'Comenta tu puntaje 👇'
+  cta: '¿Cuántas sacaste? 👀'
 };
 
 // ---------- banco de marcas ----------

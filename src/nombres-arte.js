@@ -22,16 +22,16 @@ export const STYLE_HOOKS = {
     en: ['Which name is hiding in this mirror? 👀', 'A name in a mirror makes a creature… whose is it? 🤔', 'I wrote a name and mirrored it. Can you guess it? 👇', 'Watch to the end: the name shows up below 😳']
   },
   mandala: {
-    es: ['Un nombre, varias veces, solo con círculos ✨', '¿Qué nombre forma este mandala? 👀', 'Solo círculos girando… espera el mandala completo 🌀', 'Etiqueta a alguien con este nombre 👇'],
-    en: ['One name, many times, only with circles ✨', 'Which name makes this mandala? 👀', 'Just circles spinning… wait for the full mandala 🌀', 'Tag someone with this name 👇']
+    es: ['Un nombre, varias veces, solo con círculos ✨', '¿Qué nombre forma este mandala? 👀', 'Solo círculos girando… espera el mandala completo 🌀'],
+    en: ['One name, many times, only with circles ✨', 'Which name makes this mandala? 👀', 'Just circles spinning… wait for the full mandala 🌀']
   },
   hilos: {
     es: ['Un hilo, cientos de clavos… ¿qué nombre sale? 🧵', '¿Cuántos hilos hacen falta para escribir un nombre? 👀', 'Mira cómo aparece el nombre entre los hilos 😳', 'Solo hilo y clavos, de clavo en clavo 🧵'],
     en: ['One thread, hundreds of pins… which name appears? 🧵', 'How many threads does it take to write a name? 👀', 'Watch the name appear between the threads 😳', 'Just thread and pins, from pin to pin 🧵']
   },
   anillos: {
-    es: ['Cuando los anillos se alineen, aparece un nombre 🔒', '¿Adivinas el nombre antes del último anillo? 👀', 'Gira, gira… ¡clic! ¿Qué nombre es? 🔐', 'Comenta el nombre antes de que se abra 👇'],
-    en: ['When the rings line up, a name appears 🔒', 'Can you guess the name before the last ring? 👀', 'Spin, spin… click! Which name is it? 🔐', 'Comment the name before it opens 👇']
+    es: ['Cuando los anillos se alineen, aparece un nombre 🔒', '¿Adivinas el nombre antes del último anillo? 👀', 'Gira, gira… ¡clic! ¿Qué nombre es? 🔐'],
+    en: ['When the rings line up, a name appears 🔒', 'Can you guess the name before the last ring? 👀', 'Spin, spin… click! Which name is it? 🔐']
   },
   costura: {
     es: ['Bordando un nombre a mano, puntada por puntada 🪡', '¿Adivinas el nombre antes de la última puntada? 👀', 'Una aguja, un hilo y mucha paciencia 🧵', 'Mira cómo aparece el nombre en la tela 😳'],
@@ -41,18 +41,19 @@ export const STYLE_HOOKS = {
 // Parejas («Ana & Luis»): anillos o costura fuera del estilo clásico
 const PAIR_HOOKS = {
   anillos: {
-    es: ['Cuando los anillos se alineen, aparece una pareja 🔒💞', '¿Adivinas la pareja antes del último anillo? 👀', 'Gira, gira… ¡clic! ¿Qué pareja es? 💘', 'Comenta la pareja antes de que se abra 👇'],
-    en: ['When the rings line up, a couple appears 🔒💞', 'Can you guess the couple before the last ring? 👀', 'Spin, spin… click! Which couple is it? 💘', 'Comment the couple before it opens 👇']
+    es: ['Cuando los anillos se alineen, aparece una pareja 🔒💞', '¿Adivinas la pareja antes del último anillo? 👀', 'Gira, gira… ¡clic! ¿Qué pareja es? 💘'],
+    en: ['When the rings line up, a couple appears 🔒💞', 'Can you guess the couple before the last ring? 👀', 'Spin, spin… click! Which couple is it? 💘']
   },
   costura: {
     es: ['Bordando una pareja a mano, puntada por puntada 🪡💞', '¿Adivinas la pareja antes de la última puntada? 👀', 'Un regalo bordado a mano para una pareja 💘', 'Mira qué pareja aparece en la tela 😳'],
     en: ['Stitching a couple by hand, one stitch at a time 🪡💞', 'Can you guess the couple before the last stitch? 👀', 'A hand-stitched gift for a couple 💘', 'Watch which couple appears on the fabric 😳']
   }
 };
-const PAIR_PROMPTS = { es: ['Etiqueta a tu pareja 👇', 'Si son ustedes, comenta 💞', '¿Los adivinaste antes del final? 👀'], en: ['Tag your partner 👇', 'If it is you two, comment 💞', 'Did you guess them before the end? 👀'] };
+// Frase de abajo: una pregunta, sin pedir comentarios ni etiquetar (2026-12-14)
+const PAIR_PROMPTS = { es: ['¿Los adivinaste antes del final? 👀', '¿Quiénes serán? 💞', 'Mira hasta el final 😳'], en: ['Did you guess them before the end? 👀', 'Who could they be? 💞', 'Watch until the end 😳'] };
 const STYLE_PROMPTS = {
-  es: ['Comenta si es tu nombre 👇', 'Etiqueta a alguien que se llame así 👇', '¿Lo adivinaste antes del final? 👀'],
-  en: ['Comment if it is your name 👇', 'Tag someone with this name 👇', 'Did you guess it before the end? 👀']
+  es: ['¿Lo adivinaste antes del final? 👀', '¿De quién será este nombre? 🤔', 'Mira hasta el final 😳'],
+  en: ['Did you guess it before the end? 👀', 'Whose name could it be? 🤔', 'Watch until the end 😳']
 };
 export const styleHook = (style, lang, seed, pair = false) => { const l = ((pair && PAIR_HOOKS[style]) || STYLE_HOOKS[style])?.[lang === 'en' ? 'en' : 'es']; return l ? l[(seed >>> 0) % l.length] : ''; };
 const stylePrompt = (lang, seed, pair) => { const l = (pair ? PAIR_PROMPTS : STYLE_PROMPTS)[lang === 'en' ? 'en' : 'es']; return l[Math.floor((seed >>> 0) / 5) % l.length]; };

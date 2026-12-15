@@ -35,7 +35,22 @@ function huellaDe({ file, url, urls, tipo }) {
   return null;
 }
 const primeraLinea = (t) => String(t || '').split('\n').map((x) => x.trim()).find(Boolean)?.slice(0, 160) || null;
-const formato = () => { const c = process.env.CATS_INPUT || '', f = process.env.FIGURA_INPUT || ''; return c ? `${c}${f && !/[,|]/.test(f) && f.length < 30 ? `:${f}` : ''}` : process.env.GITHUB_WORKFLOW || null; };
+// Lo que pidió la corrida (CATS_INPUT[:FIGURA_INPUT]): con «auto», «variado» o un turno no dice qué salió de verdad
+const pedido = () => { const c = process.env.CATS_INPUT || '', f = process.env.FIGURA_INPUT || ''; return c ? `${c}${f && !/[,|]/.test(f) && f.length < 30 ? `:${f}` : ''}` : process.env.GITHUB_WORKFLOW || null; };
+// El formato REAL lo anota quien publica, antes de publicar: anotarFormato({ formato, subformato, guion_id, categoria,
+// duracion, … }). En la base: videos.formato = «formato>subformato» (p. ej. «variado>vasos», «video3d:dos2>curiosidad»)
+// y videos.meta = todo lo anotado + lo pedido. Sin anotación queda lo pedido, como antes.
+let formatoReal = null;
+export function anotarFormato(m) {
+  formatoReal = m?.formato ? Object.fromEntries(Object.entries(m).filter(([, v]) => v != null && v !== '')) : null;
+  return formatoReal;
+}
+export function formatoVideo() {
+  const f = formatoReal;
+  if (!f) return { formato: pedido(), meta: null };
+  const texto = f.subformato && f.subformato !== f.formato ? `${f.formato}>${f.subformato}` : f.formato;
+  return { formato: texto, meta: { ...f, pedido: pedido(), workflow: process.env.GITHUB_WORKFLOW || null } };
+}
 const avisar = (e) => { console.error(`Aviso: envíos (Supabase): ${e.message}`); return null; };
 
 // El video en la base (una vez por huella). Si el archivo no está en out/, se copia ahí para que quede en el
@@ -49,7 +64,8 @@ async function guardarVideo(file, huella, texto) {
     rel = `videos/${huella.slice(0, 12)}.mp4`;
     try { fs.mkdirSync(path.join(out, 'videos'), { recursive: true }); fs.copyFileSync(file, path.join(out, rel)); } catch (e) { avisar(e); rel = null; }
   }
-  await db('video-guardar', { video: { huella, formato: formato(), titulo: primeraLinea(texto), descripcion: texto || null, run_id: process.env.GITHUB_RUN_ID, artefacto: `video-${process.env.GITHUB_RUN_ID}`, archivo: rel?.split(path.sep).join('/') || null } }).catch(avisar);
+  const { formato, meta } = formatoVideo();
+  await db('video-guardar', { video: { huella, formato, meta, titulo: primeraLinea(texto), descripcion: texto || null, run_id: process.env.GITHUB_RUN_ID, artefacto: `video-${process.env.GITHUB_RUN_ID}`, archivo: rel?.split(path.sep).join('/') || null } }).catch(avisar);
 }
 
 // info: { red: fb|ig|tt|yt, tipo, file?, url?, urls?, texto? } · publicar: () => promesa del resultado ·

@@ -64,7 +64,7 @@ function error() {
     tipo: 'error', gancho: [['Mi profe me lo marcó', false], ['MAL', true], ['y yo digo que está', false], ['BIEN', true]],
     voz: 'Mi profe me marcó esto mal. Yo digo que está bien. ¿Quién tiene razón?',
     correcta: bien, comun: malo, explica, pregunta: mate ? `${pregunta} ${bien}` : pregunta,
-    texto: `😤 Mi profe me lo marcó MAL… y yo digo que está BIEN. ¿Quién tiene razón: yo o el profe? Explícalo en los comentarios 👇${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #tarea #profe`,
+    texto: `😤 Mi profe me lo marcó MAL… y yo digo que está BIEN. ¿Quién tiene razón: yo o el profe? 🤔${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #tarea #profe`,
     revelar: `✅ La respuesta: ${bien}. ${explica} Tenían razón los que corrigieron 👏 (y el profe 😅)`,
     dibujar(ctx, b, p = 1) {
       hoja(ctx, b, sello);
@@ -118,7 +118,7 @@ function divide() {
     tipo: 'divide', gancho: [['El', false], ['90 %', true], ['falla esta.', false], ['¿Y tú?', true]],
     voz: corta ? 'Casi todos fallan esta. ¿Cuánto te da?' : 'Casi todos fallan este acertijo. ¿Tú qué dices?',
     correcta: bien, comun: malo, explica, pregunta,
-    texto: `🤯 El 90 % falla esta: ${pregunta}\n¿${opciones[0]} o ${opciones[1]}? Comenta tu respuesta y defiéndela 👇${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #logica #acertijo`,
+    texto: `🤯 El 90 % falla esta: ${pregunta}\n¿${opciones[0]} o ${opciones[1]}? 🤔${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #logica #acertijo`,
     revelar: `✅ La respuesta: ${bien}. ${explica}`,
     dibujar(ctx, b, p = 1) {
       pizarron(ctx, b, sello);
@@ -175,7 +175,7 @@ function cuenta() {
     tipo: 'cuenta', gancho: [['¿Cuántos', false], [que, true], ['ves?', false]],
     voz: `¿Cuántos ${que} ves? Casi nadie acierta.`,
     correcta: String(total), comun: String(comun), explica, pregunta: `¿Cuántos ${que} hay?`,
-    texto: `👀 ¿Cuántos ${que} ves? Solo 1 de cada 10 acierta a la primera. Comenta tu número 👇${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #observacion #cuantosves`,
+    texto: `👀 ¿Cuántos ${que} ves? Solo 1 de cada 10 acierta a la primera 👀${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #observacion #cuantosves`,
     revelar: `✅ Son ${total} ${que}. ${explica}`,
     dibujar(ctx, b, p = 1) {
       hoja(ctx, b, sello, { cuadricula: true });
@@ -296,7 +296,7 @@ export function gancho(ctx, partes, { W = 1080, y = 90, max = 92, ancho = W - 12
   });
   return y + size * lineas.length * 1.1;
 }
-// Imagen para Facebook/Instagram (4:5) o vertical: gancho, la hoja o el pizarrón y el llamado a comentar
+// Imagen para Facebook/Instagram (4:5) o vertical: gancho, la hoja o el pizarrón y una pregunta (sin pedir comentarios)
 export function dibujarDebate(d, { W = 1080, H = 1350 } = {}) {
   const cv = createCanvas(W, H), ctx = cv.getContext('2d');
   escritorio(ctx, W, H);
@@ -304,7 +304,7 @@ export function dibujarDebate(d, { W = 1080, H = 1350 } = {}) {
   const pie = H > 1500 ? 330 : 150, b = { x: 70, y: fin + 50, w: W - 140, h: H - fin - 50 - pie };
   d.dibujar(ctx, b, 1);
   ctx.font = `400 46px ${BLACK}`; ctx.fillStyle = AMARILLO; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-  ctx.fillText('COMENTA TU RESPUESTA', W / 2, H - pie + 92);
+  ctx.fillText('¿YA LA TIENES?', W / 2, H - pie + 92);
   ctx.font = `500 30px ${SANS}`; ctx.fillStyle = 'rgba(255,255,255,0.75)'; ctx.fillText(MARCA + ' · la respuesta, en unas horas en los comentarios', W / 2, H - pie + 140);
   return cv;
 }

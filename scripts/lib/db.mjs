@@ -102,7 +102,7 @@ export async function opDirecta(accion, d = {}) {
     }
     case 'videos-lista': {
       const desde = new Date(Date.now() - (d.dias || 30) * 864e5).toISOString();
-      return rest('GET', `videos?select=*&creado=gte.${desde}&order=creado.desc&limit=${Math.min(+d.limite || 200, 500)}`);
+      return rest('GET', `videos?select=*&creado=gte.${desde}&order=creado.desc&limit=${Math.min(+d.limite || 200, 1000)}`);
     }
     case 'video-de': return d.id ? (await rest('GET', `videos?select=*&id=eq.${+d.id}`))?.[0] || null : null;
     case 'video-vistas': {

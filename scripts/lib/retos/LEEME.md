@@ -44,3 +44,28 @@ Reglas:
 - Nada de imágenes de internet ni logos reales de marcas: todo se dibuja con canvas.
 - Texto en español neutro (con algo de Honduras si el reto es de Honduras). Revisa con `--still`:
   `node --env-file=.env scripts/curiosidades-video.mjs --dry-run --formato <id> --still 8`
+  (`--still 4,9,13.5` saca varios cuadros y muestra la línea de tiempo de escenas).
+
+## Opciones nuevas (2026-12-14, rama `feat/retos-ig`)
+
+En `formato`:
+- `sinRepaso: true`: sin la escena final de respuestas (para retos que revelan en cada ronda); quita también «Las respuestas, al final».
+- `voz` / `cierre: [titulo, subtitulo, voz]`: narración de la intro y cierre propio.
+- `consulta` (intro y cierre) y `consultaRondas`: búsqueda de Pixabay para poner un clip de fondo (necesita `PIXABAY_API_KEY`).
+- `variante(h)`: se llama una vez por video (por ejemplo para elegir y no repetir trucos).
+
+En lo que devuelve `crear()`:
+- `fijo: true`: el modo difícil no acorta `piensa`. `finExtra`: segundos después de `piensa` (por defecto 0.8 en difícil, 1.6 normal). `pisoDur`: duración mínima de la escena.
+- `revelaEnRonda: true`: la ronda se revela en la escena aunque sea modo difícil (sin «¿LA TIENES?»). Para `A.botones`, pasa `{ ...e, ocultar: false }`.
+- `sello`: texto del sello si «¡ES LA B!» no sirve; `selloTras`: segundos que espera tras `piensa` (para que termine la animación).
+- `sinReloj: true`: ni reloj ni sello. `yReloj`: dónde va el reloj (1340 por defecto).
+- `voz` + `vozEn: [t…]`: varias frases, cada una empieza en su tiempo o al acabar la anterior; en `dibujar`, `e._vozIni` trae cuándo empezó cada una de verdad.
+- Sonidos con argumentos: `[t, 'nota', midi, dur]`, `[t, 'redoble', dur]`, `[t, 'zumbido', dur]`, `'tada'`, `'brillo'`, `'clic'`, `'boom'`.
+
+Efectos (`scripts/lib/efectos.mjs`, también en `A`): `suave`, `suave5`, `elastico`, `campana`, `tramo`, `lerp`, `azarDe(semilla)`,
+`ruido`, `bezier`, `arco(a, b, alto, u)`, `curva(puntos)`, `puntoEn(poly, u)`, `trazo(ctx, poly, u0, u1)`, `confeti`, `chispas`, `onda`,
+`destello`, `brillo`, `revelar` (destello + onda + confeti), `temblor(ctx, amp, t, fn)`, `sacudida`, `foco`, `zoom(ctx, z, x, y, fn, hx, hy)`,
+`entrar(ctx, u, fn, { dx, dy, escala })` y `escribir(texto, t, cps)`. Todo es determinista (mismo cuadro, mismo dibujo).
+
+Ojo con los caracteres: el texto con `font()` cae al emoji si la fuente no tiene el carácter, pero algunos (por ejemplo ✓ U+2713)
+salen como cuadro. Usa ✅ o dibújalo con canvas; nada de flechas ni ≈.

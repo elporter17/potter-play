@@ -7,7 +7,7 @@ import { DIR_COLA } from './video3d-cola.mjs';
 import { variarEscenas } from './variar-escenas.mjs';
 
 const P = (texto, objeto) => ({ tipo: 'portada', texto, objeto });
-const C = (texto, objeto) => ({ tipo: 'cierre', texto: texto || '¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.', objeto });
+const C = (texto, objeto) => ({ tipo: 'cierre', texto: texto || '¿Lo sabías? Síguenos para uno nuevo cada día.', objeto });
 const F = (texto, objeto, cantidad = 1) => ({ tipo: 'foco', texto, objeto, cantidad });
 const G = (texto, cantidad = 24) => ({ tipo: 'gente', texto, cantidad });
 const GL = (texto) => ({ tipo: 'globo', texto, modo: 'luces' });
