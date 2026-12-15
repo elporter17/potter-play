@@ -37,7 +37,7 @@ H.forEach((c, k) => {
   escenas.push({ tipo: 'capitulo', dur: 3.6, tema: 'gta', num: c.anio, total: H.length, idx: k + 1, titulo: c.titulo, icono: c.icono, etiqueta: `CAPÍTULO ${k + 1} DE ${H.length}`, capitulo: `${c.anio} · ${c.titulo}`, voz: `${c.anio}: ${c.titulo}.` });
   for (const d of c.datos) escenas.push({ tipo: 'dato', dur: 6.5, tema: 'gta', texto: d.dato, icono: c.icono, etiqueta: c.titulo.toUpperCase(), voz: d.dato });
 });
-escenas.push({ tipo: 'cierre', dur: 6, tema: 'gta', titulo: '¿Cuál fue tu primer GTA?', sub: 'Escríbelo en los comentarios · Suscríbete a Potter Play', capitulo: 'Cierre', voz: '¿Y tú? ¿Cuál fue tu primer GTA? Escríbelo en los comentarios, y suscríbete a Potter Play para no perderte nada del lanzamiento de GTA VI.' });
+escenas.push({ tipo: 'cierre', dur: 6, tema: 'gta', titulo: '¿Cuál fue tu primer GTA?', sub: 'Suscríbete a Potter Play', capitulo: 'Cierre', voz: '¿Y tú? ¿Cuál fue tu primer GTA? Suscríbete a Potter Play para no perderte nada del lanzamiento de GTA VI.' });
 
 // Fondos: el arte oficial de GTA VI (con crédito) en la intro, el capítulo de GTA VI y el cierre; en los juegos de antes,
 // fotos reales de la ciudad en la que se inspiran (Pixabay)
@@ -62,7 +62,7 @@ await renderMiniatura({ out: miniatura, palabras: mini, iconos: ['🌴', '🕹�
 const mmss = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 const capitulos = r.capitulos.map((c) => `${mmss(c.t)} ${c.titulo}`).join('\n');
 const fuentes = [...new Set(H.flatMap((c) => c.datos.map((d) => d.fuente)))];
-const descripcion = `🎮 Antes de que salga GTA VI (19 de noviembre de 2026), repasamos toda la historia de Grand Theft Auto: de 1997 a hoy.\n\nCapítulos:\n${capitulos}\n\n💬 ¿Cuál fue tu primer GTA? Escríbelo en los comentarios.\n🔔 Suscríbete a Potter Play: todo el lanzamiento de GTA VI, datos y retos cada día.\n\nFuentes:\n${fuentes.join('\n')}\n\n#gta6 #gtavi #gta #historia #videojuegos #rockstar #potterplay`;
+const descripcion = `🎮 Antes de que salga GTA VI (19 de noviembre de 2026), repasamos toda la historia de Grand Theft Auto: de 1997 a hoy.\n\nCapítulos:\n${capitulos}\n\n💬 ¿Cuál fue tu primer GTA?\n🔔 Suscríbete a Potter Play: todo el lanzamiento de GTA VI, datos y retos cada día.\n\nFuentes:\n${fuentes.join('\n')}\n\n#gta6 #gtavi #gta #historia #videojuegos #rockstar #potterplay`;
 const meta = { kind: 'youtube-largo', title: titulo, miniatura: mini, file: path.basename(video), duration: r.duration, post: { text: descripcion }, createdAt: new Date().toISOString() };
 console.error(`${titulo} · ${(r.duration / 60).toFixed(1)} min\n${capitulos}`);
 

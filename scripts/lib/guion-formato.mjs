@@ -28,7 +28,7 @@ export const ESPEC = {
   gente: { que: 'Un grupo de personas (porcentajes, «1 de cada N»)', campos: { 'texto*': 'el dato', cantidad: '6 a 36 personas' }, ej: { tipo: 'gente', texto: 'Le pasa a 1 de cada 12 hombres.', cantidad: 24 } },
   vision: { que: 'Una mesa de frutas (o un semáforo) que cambia a como la ve alguien con daltonismo', campos: { 'texto*': 'el dato', modo: 'mesa | semaforo', 'vision*': '{ tipo: deutan | protan | tritan, desde: 0.35, hasta: 0.55 } (parte de la escena en que cambia)', objetos: 'lista de objetos de comida para la mesa' }, ej: { tipo: 'vision', texto: 'Así ves tú esta mesa… y así la ve una persona daltónica.', vision: { tipo: 'deutan', desde: 0.38, hasta: 0.58 } } },
   ishihara: { que: 'Lámina de puntos de colores con un número escondido', campos: { 'texto*': 'la pregunta', 'numero*': 'de 2 dígitos', revelar: '0.8 (parte de la escena en que se marca)' }, ej: { tipo: 'ishihara', texto: 'Haz la prueba: ¿qué número ves?', numero: 74 } },
-  cierre: { que: 'Última escena: pregunta para comentar', campos: { 'texto*': 'la pregunta', objeto: 'objeto 3D' }, ej: { tipo: 'cierre', texto: '¿Qué número viste? Escríbelo en los comentarios.', objeto: 'comida/apple' } }
+  cierre: { que: 'Última escena: una pregunta o «síguenos para más» (sin pedir comentarios, compartir ni etiquetar)', campos: { 'texto*': 'la pregunta', objeto: 'objeto 3D' }, ej: { tipo: 'cierre', texto: '¿Qué número viste? Síguenos para más.', objeto: 'comida/apple' } }
 };
 const CATEGORIAS = ['ciencia', 'historia', 'datos', 'curiosidad', 'noticia', 'especial'];
 

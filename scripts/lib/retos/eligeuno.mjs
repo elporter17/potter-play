@@ -14,11 +14,11 @@ export const formato = {
   tema: 'prefieres',
   // Sin respuesta no hay modo difícil: intro 2.6 + 8 × 6.3 + cierre 3.2 ≈ 56.2 s
   n: 8,
-  lineas: [{ texto: 'ELIGE UNO', size: 140, color: 'acento' }, { texto: 'ELIMINA UNO', size: 120 }, { texto: 'Comenta: A, B, C o D 👇', size: 58, color: 'rgba(255,255,255,0.85)' }],
+  lineas: [{ texto: 'ELIGE UNO', size: 140, color: 'acento' }, { texto: 'ELIMINA UNO', size: 120 }, { texto: '¿Con cuál te quedas? 🤔', size: 58, color: 'rgba(255,255,255,0.85)' }],
   iconos: ['✅', '❌', '🍕', '⚽', '🦸'],
-  descripcion: '✅❌ Elige uno, elimina uno: comida catracha, superpoderes, apps, futbolistas y más. Comenta cuál te quedas y cuál eliminas de cada uno.',
+  descripcion: '✅❌ Elige uno, elimina uno: comida catracha, superpoderes, apps, futbolistas y más. ¿Con cuál te quedas y cuál eliminas de cada uno? 🤔',
   tags: ['eligeuno', 'queprefieres', 'retos', 'tuopinion'],
-  cta: 'Comenta cuál eliminas 👇'
+  cta: '¿Cuál eliminas? 🤔'
 };
 
 // Los grupos de Honduras (catracho, -hn) en pausa desde 2026-12-05; con HONDURAS=1 vuelven

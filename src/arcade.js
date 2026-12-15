@@ -50,27 +50,27 @@ export const ARCADE_HOOKS = {
     en: ['Which color wins? Pick one before it starts 👀', 'A {n}-color race: who gets there first? 🏁', 'Pick your color and keep your eyes on it 🎯', 'Does your color win or lose? 🤔', 'Last place is going to surprise you 😳', 'Turn the sound up and pick a color 🔊']
   },
   paises: {
-    es: ['¿Qué país gana? Comenta el tuyo 👇', 'Carrera de {n} países: ¿quién llega primero? 🏁', 'Si gana tu país, comenta 🙌', '¿Tu país gana o queda último? 😳', 'Elige tu bandera antes de que empiece 🎯', '¿Quién gana esta carrera? 🌎'],
-    en: ['Which country wins? Comment yours 👇', 'A {n}-country race: who gets there first? 🏁', 'If your country wins, comment 🙌', 'Does your country win or come last? 😳', 'Pick your flag before it starts 🎯', 'Who wins this race? 🌎']
+    es: ['Carrera de {n} países: ¿quién llega primero? 🏁', '¿Tu país gana o queda último? 😳', 'Elige tu bandera antes de que empiece 🎯', '¿Quién gana esta carrera? 🌎'],
+    en: ['A {n}-country race: who gets there first? 🏁', 'Does your country win or come last? 😳', 'Pick your flag before it starts 🎯', 'Who wins this race? 🌎']
   },
   muros: {
     es: ['¿Romperá todos los muros? 💥', 'Cada golpe agrieta un muro… ¿sale? 👀', '¿Cuántos golpes necesita para escapar? 🤔', 'El último muro es el más duro 😳', 'Apuesta: ¿escapa o se queda adentro? 🎯', 'Sube el volumen: cada golpe es una nota 🔊'],
     en: ['Will it break every wall? 💥', 'Every hit cracks a wall… does it get out? 👀', 'How many hits does it need to escape? 🤔', 'The last wall is the toughest 😳', 'Bet: does it escape or stay inside? 🎯', 'Turn the sound up: every hit is a note 🔊']
   },
   batalla: {
-    es: ['¿Quién gana: {a} o {b}? ⚔️', '{a} contra {b}: elige tu bando 👇', 'Cada golpe hace crecer su arma… ¿quién gana? 😳', '¿{a} o {b}? Comenta antes del final 🎯', 'Esta batalla tiene un final inesperado 🤯', 'Sube el volumen y elige un arma 🔊'],
-    en: ['Who wins: {a} or {b}? ⚔️', '{a} vs {b}: pick your side 👇', 'Every hit makes its weapon grow… who wins? 😳', '{a} or {b}? Comment before the end 🎯', 'This battle has an unexpected ending 🤯', 'Turn the sound up and pick a weapon 🔊']
+    es: ['¿Quién gana: {a} o {b}? ⚔️', '{a} contra {b}: elige tu bando 👇', 'Cada golpe hace crecer su arma… ¿quién gana? 😳', 'Esta batalla tiene un final inesperado 🤯', 'Sube el volumen y elige un arma 🔊'],
+    en: ['Who wins: {a} or {b}? ⚔️', '{a} vs {b}: pick your side 👇', 'Every hit makes its weapon grow… who wins? 😳', 'This battle has an unexpected ending 🤯', 'Turn the sound up and pick a weapon 🔊']
   }
 };
-// Frase de abajo: pide comentar o predecir
+// Frase de abajo: una pregunta o una predicción; nunca pide comentar ni etiquetar (2026-12-14)
 export const ARCADE_PROMPTS = {
-  embudos: { es: ['Comenta cuántas crees que salen 👇', 'Escribe tu apuesta antes del final 👇', 'Etiqueta a alguien que necesite ver esto'], en: ['Comment how many you think get out 👇', 'Write your bet before the end 👇', 'Tag someone who needs to see this'] },
-  anillos: { es: ['Comenta en qué anillo crees que se queda 👇', 'Escribe «sí» o «no» antes del final 👇', 'Etiqueta a alguien que no aguante el suspenso'], en: ['Comment which ring you think it gets stuck in 👇', 'Write «yes» or «no» before the end 👇', 'Tag someone who can\'t handle the suspense'] },
-  plinko: { es: ['Comenta tu casilla 👇', 'Escribe tu número de casilla antes del final 👇', 'Etiqueta a alguien a quien le encante esto'], en: ['Comment your slot 👇', 'Write your slot number before the end 👇', 'Tag someone who would love this'] },
-  carrera: { es: ['Comenta tu color antes del final 👇', '¿Qué color elegiste? Comenta 👇', 'Etiqueta a alguien y que elija un color'], en: ['Comment your color before the end 👇', 'Which color did you pick? Comment 👇', 'Tag someone and make them pick a color'] },
-  paises: { es: ['Comenta tu país antes del final 👇', '¿De qué país me ves? Comenta 👇', 'Etiqueta a alguien de tu país'], en: ['Comment your country before the end 👇', 'Where are you watching from? Comment 👇', 'Tag someone from your country'] },
-  muros: { es: ['Comenta cuántos muros rompe 👇', 'Escribe «sale» o «no sale» antes del final 👇', 'Etiqueta a alguien que no aguante el suspenso'], en: ['Comment how many walls it breaks 👇', 'Write «out» or «stuck» before the end 👇', 'Tag someone who can\'t handle the suspense'] },
-  batalla: { es: ['Comenta tu arma antes del final 👇', '¿Quién crees que gana? Comenta 👇', 'Etiqueta a alguien y que elija bando'], en: ['Comment your weapon before the end 👇', 'Who do you think wins? Comment 👇', 'Tag someone and make them pick a side'] }
+  embudos: { es: ['¿Cuántas crees que salen? 🤔', 'Haz tu apuesta antes del final 🎯', 'Mira hasta el final 👀'], en: ['How many do you think get out? 🤔', 'Make your bet before the end 🎯', 'Watch until the end 👀'] },
+  anillos: { es: ['¿En qué anillo se queda? 🤔', '¿Sale o no sale? 👀', 'El último anillo es el más difícil 😳'], en: ['Which ring does it get stuck in? 🤔', 'Does it get out or not? 👀', 'The last ring is the hardest 😳'] },
+  plinko: { es: ['¿En qué casilla caen más? 🎯', 'Elige tu casilla antes del final 👀', '¿Izquierda, centro o derecha? 🤔'], en: ['Which slot gets the most? 🎯', 'Pick your slot before the end 👀', 'Left, center or right? 🤔'] },
+  carrera: { es: ['¿Qué color gana? 🏁', 'Elige tu color antes del final 🎯', '¿Tu color gana o queda último? 😳'], en: ['Which color wins? 🏁', 'Pick your color before the end 🎯', 'Does your color win or come last? 😳'] },
+  paises: { es: ['¿Qué país gana? 🏁', 'Elige tu país antes del final 🎯', '¿Tu país gana o queda último? 😳'], en: ['Which country wins? 🏁', 'Pick your country before the end 🎯', 'Does your country win or come last? 😳'] },
+  muros: { es: ['¿Cuántos muros rompe? 🧱', '¿Sale o no sale? 👀', 'El último muro es el más duro 😳'], en: ['How many walls does it break? 🧱', 'Does it get out or not? 👀', 'The last wall is the toughest 😳'] },
+  batalla: { es: ['¿Quién gana? ⚔️', 'Elige tu bando antes del final 🎯', 'El final está más reñido de lo que crees 😳'], en: ['Who wins? ⚔️', 'Pick your side before the end 🎯', 'The ending is closer than you think 😳'] }
 };
 
 /* ---------------- Física ---------------- */

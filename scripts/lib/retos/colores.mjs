@@ -13,7 +13,7 @@ export const formato = {
   iconos: ['🎨', '🧠', '👀', '⚡'],
   descripcion: '🎨 Colores engañosos: di de qué color está escrita la palabra, no lo que dice. Tu cerebro te va a querer engañar.',
   tags: ['retos', 'efectostroop', 'agilidadmental', 'juegosmentales', 'retomental'],
-  cta: 'Comenta tu puntaje 👇'
+  cta: '¿Cuántas sacaste? 👀'
 };
 
 // Tintas pensadas para leerse sobre fondo oscuro y sobre otro color (con contorno oscuro)

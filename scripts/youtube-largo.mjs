@@ -55,8 +55,8 @@ elegidos.forEach((p, k) => {
   escenas.push({ tipo: 'linea', dur: 7.8 * p.pasos.length, tema: T, etiqueta: `CÓMO SE ${hace(p).toUpperCase()} ${p.titulo.toUpperCase()}`, pasos: p.pasos, voz: p.pasos.map((x) => x.texto) });
   escenas.push({ tipo: 'dato', dur: 6.5, tema: T, texto: p.dato, icono: p.icono, voz: `¿Sabías que…? ${p.dato}` });
 });
-escenas.push({ tipo: 'cierre', dur: 6, tema: elegidos.at(-1).tema, titulo: '¿Cuál te sorprendió más?', sub: 'Escríbelo en los comentarios · Suscríbete a Potter Play',
-  voz: '¿Cuál te sorprendió más? Escríbelo en los comentarios, y suscríbete para ver cómo se hacen muchas cosas más.' });
+escenas.push({ tipo: 'cierre', dur: 6, tema: elegidos.at(-1).tema, titulo: '¿Cuál te sorprendió más?', sub: 'Suscríbete a Potter Play',
+  voz: '¿Cuál te sorprendió más? Suscríbete para ver cómo se hacen muchas cosas más.' });
 
 // Título corto (menos de 6 palabras, curiosidad) y miniatura de 3 palabras que no repite ninguna palabra del título
 const TITULOS = [`Así se fabrica lo que usas`, `Cómo se hacen estas ${n} cosas`, `${n} fábricas que nunca viste`, `Lo que nadie te muestra`, `Dentro de ${n} fábricas reales`];

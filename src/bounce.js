@@ -33,12 +33,12 @@ export const BOUNCE_HOOKS = {
     en: ['Every bounce draws a line… watch the final shape ✨', 'What shape forms at the end? 👀', 'Art with a single ball 🎨', 'Every bounce gets faster… how far? 😳', 'Watch one ball draw this 🤯', 'Turn the sound up: every bounce is a note 🔊']
   }
 };
-// Frase de abajo (en lugar de un contador): pide comentar o predecir
+// Frase de abajo (en lugar de un contador): una pregunta o una predicción; nunca pide comentar ni etiquetar (2026-12-14)
 export const BOUNCE_PROMPTS = {
-  crece: { es: ['Comenta cuántos rebotes crees que da 👇', 'Escribe tu apuesta antes del final 👇', '¿Lo llena o no? Dímelo en los comentarios', 'Etiqueta a alguien que no aguante el suspenso'], en: ['Comment how many bounces you think it takes 👇', 'Write your bet before the end 👇', 'Does it fill it or not? Tell me in the comments', 'Tag someone who can\'t handle the suspense'] },
-  multiplica: { es: ['Comenta en qué segundo se llena 👇', 'Escribe tu color favorito 👇', '¿Cuántas crees que caben? Comenta 👇', 'Etiqueta a alguien a quien le encante esto'], en: ['Comment at what second it fills up 👇', 'Write your favorite color 👇', 'How many do you think fit? Comment 👇', 'Tag someone who would love this'] },
-  escape: { es: ['Comenta cuántas crees que escapan 👇', 'Escribe tu apuesta antes del final 👇', 'Elige un color y dime si escapó 👇', 'Etiqueta a alguien que necesite ver esto'], en: ['Comment how many you think escape 👇', 'Write your bet before the end 👇', 'Pick a color and tell me if it escaped 👇', 'Tag someone who needs to see this'] },
-  lineas: { es: ['Comenta qué figura ves 👇', 'Escribe a qué se parece al final 👇', 'Etiqueta a alguien a quien le encante esto'], en: ['Comment what shape you see 👇', 'Write what it looks like at the end 👇', 'Tag someone who would love this'] }
+  crece: { es: ['¿Cuántos rebotes crees que da? 🤔', '¿Lo llena o no? 👀', 'Haz tu apuesta antes del final 🎯'], en: ['How many bounces do you think it takes? 🤔', 'Does it fill it or not? 👀', 'Make your bet before the end 🎯'] },
+  multiplica: { es: ['¿En qué segundo se llena? 🤔', '¿Cuántas crees que caben? 👀', 'Elige un color y no lo pierdas de vista 🎯'], en: ['At what second does it fill up? 🤔', 'How many do you think fit? 👀', 'Pick a color and keep your eyes on it 🎯'] },
+  escape: { es: ['¿Cuántas crees que escapan? 🤔', 'Haz tu apuesta antes del final 🎯', 'Elige un color: ¿escapa o no? 👀'], en: ['How many do you think escape? 🤔', 'Make your bet before the end 🎯', 'Pick a color: does it escape? 👀'] },
+  lineas: { es: ['¿Qué figura ves? 👀', '¿A qué se parece al final? 🤔', 'Espera el final ✨'], en: ['What shape do you see? 👀', 'What does it look like at the end? 🤔', 'Wait for the end ✨'] }
 };
 
 const CFG = {

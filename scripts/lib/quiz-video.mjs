@@ -468,7 +468,7 @@ const ESCENAS = {
     else sello(ctx, v.corta, VERDE, rt, 1345);
   },
   // Reto de debate (scripts/lib/debate.mjs): el gancho arriba, la hoja o el pizarrón que se escribe a mano, la cuenta
-  // atrás y el llamado a comentar. La respuesta NO se dice: la publica el bot de comentarios unas horas después
+  // atrás y una pregunta («¿Ya la tienes?», sin pedir comentarios). La respuesta NO se dice: la publica el bot de comentarios unas horas después
   debate(ctx, e, lt) {
     const d = e.debate, escribe = e.escribe || 2.6, rt = lt - escribe;
     escritorio(ctx, W, H); cabecera(ctx, e.tema, e.idx, e.total, lt / e.dur);
@@ -480,7 +480,7 @@ const ESCENAS = {
     else if (rt >= e.piensa) {
       const s = back((rt - e.piensa) / 0.35), pulso = 1 + 0.04 * Math.sin((rt - e.piensa) * 6);
       escala(ctx, s * pulso, W / 2, 1600, () => {
-        ctx.font = font(400, 54, BLACK + EMOJI); const txt = '👇 COMENTA TU RESPUESTA', w = ctx.measureText(txt).width + 90;
+        ctx.font = font(400, 54, BLACK + EMOJI); const txt = '🤔 ¿YA LA TIENES?', w = ctx.measureText(txt).width + 90;
         caja(ctx, (W - w) / 2, 1545, w, 110, 55, e.tema.acento);
         ctx.fillStyle = '#111'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, W / 2, 1602);
       });

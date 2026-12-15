@@ -13,7 +13,7 @@ export const formato = {
   iconos: ['🥤', '⚪', '👀', '🔄', '💀'],
   descripcion: '👀 Sigue la bolita: los vasos se mezclan cada vez más rápido. ¿Dónde quedó? No le quites el ojo.',
   tags: ['retos', 'siguelabolita', 'trilero', 'atencion', 'juegos', 'acertijos'],
-  cta: 'Comenta hasta qué nivel llegaste 👇'
+  cta: '¿Hasta qué nivel llegaste? 👀'
 };
 
 // Por nivel: vasos, cambios, cambios dobles (dos parejas a la vez) y segundos por paso

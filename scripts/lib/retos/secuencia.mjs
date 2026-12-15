@@ -11,7 +11,7 @@ export const formato = {
   iconos: ['🔢', '🧠', '❓', '➕', '✖️'],
   descripcion: '🔢 Completa la secuencia: ¿qué número sigue? Cada una con un patrón más escondido que la anterior.',
   tags: ['retos', 'logica', 'secuencias', 'matematicas', 'acertijos'],
-  cta: 'Comenta tu puntaje 👇'
+  cta: '¿Cuántas sacaste? 👀'
 };
 
 const PRIMOS = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43];

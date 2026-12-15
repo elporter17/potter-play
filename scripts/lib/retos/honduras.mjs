@@ -19,7 +19,7 @@ export const formato = {
   iconos: ['🇭🇳', '🗿', '🌯', '🏝️', '🦜'],
   descripcion: '🇭🇳 Reto catracho: departamentos, palabras catrachas, datos de Honduras y verdadero o falso. ¿Cuántas sacas, maje?',
   tags: ['honduras', 'catracho', 'hondureños', 'trivia', 'retos'],
-  cta: 'Comenta tu puntaje 👇'
+  cta: '¿Cuántas sacaste? 👀'
 };
 
 const BANCO = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'retos', 'honduras.json'), 'utf8'));

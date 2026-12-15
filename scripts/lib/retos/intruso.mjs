@@ -13,7 +13,7 @@ export const formato = {
   iconos: ['🔍', '👀', '🧠', '❓'],
   descripcion: '🔍 Encuentra el intruso: entre muchos símbolos iguales hay uno distinto. ¿En qué fila y columna está? Cada nivel con más casillas y más parecidos.',
   tags: ['retos', 'encuentraelintruso', 'retovisual', 'agilidadmental', 'juegosmentales'],
-  cta: 'Comenta tu puntaje 👇'
+  cta: '¿Cuántas sacaste? 👀'
 };
 
 // [base, intruso] por nivel: del más fácil de ver al más escondido. Ojo: solo pares que se distinguen en la fuente

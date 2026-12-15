@@ -35,7 +35,7 @@
     },
     {
       "tipo": "ishihara",
-      "texto": "Haz la prueba: ¿qué número ves en estos puntos? Si te cuesta verlo, cuéntanos.",
+      "texto": "Haz la prueba: ¿qué número ves en estos puntos?",
       "numero": 74,
       "revelar": 0.8
     },
@@ -55,7 +55,7 @@
     },
     {
       "tipo": "cierre",
-      "texto": "¿Qué número viste en la prueba? Escríbelo en los comentarios y síguenos para más.",
+      "texto": "¿Qué número viste en la prueba? Síguenos para más.",
       "objeto": "comida/apple"
     }
   ],

@@ -20,7 +20,7 @@ const CO = (texto, barras) => ({ tipo: 'comparacion', texto, barras });
 const LI = (texto, hitos) => ({ tipo: 'linea', texto, hitos });
 const CAL = (texto, contador) => ({ tipo: 'calendario', texto, contador });
 const CA = (texto, objeto, cantidad = 8) => ({ tipo: 'calle', texto, objeto, cantidad });
-const C = (objeto) => ({ tipo: 'cierre', texto: '¿Lo sabías? Cuéntanos en los comentarios y síguenos para uno nuevo cada día.', objeto });
+const C = (objeto) => ({ tipo: 'cierre', texto: '¿Lo sabías? Síguenos para uno nuevo cada día.', objeto });
 const B = (etiqueta, valor, texto, objeto) => ({ etiqueta, valor, texto, ...(objeto ? { objeto } : {}) });
 const H = (anio, texto, extra = {}) => ({ anio, texto, ...extra });
 
