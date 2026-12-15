@@ -275,7 +275,7 @@ jobs:
                 gta) node scripts/gta-largo.mjs ${PRUEBA_INPUT:+--dry-run} ;;
                 *) node scripts/youtube-largo.mjs ${PRUEBA_INPUT:+--dry-run} ;;
               esac; exit 0 ;;
-            curiosidades-video) node scripts/curiosidades-video.mjs --facebook "$R_FB" --instagram "$R_IG" --youtube "$R_YT" --formato "${FIGURA_INPUT:-auto}" ${HISTORIA_INPUT:+--historia} ${PRUEBA_INPUT:+--dry-run} --tiktok "$R_TT"; exit 0 ;;
+            curiosidades-video) FMT="${FIGURA_INPUT%%:*}"; VAR=""; case "$FIGURA_INPUT" in *:*) VAR="${FIGURA_INPUT#*:}" ;; esac; node scripts/curiosidades-video.mjs --facebook "$R_FB" --instagram "$R_IG" --youtube "$R_YT" --formato "${FMT:-auto}" ${VAR:+--variante "$VAR"} ${HISTORIA_INPUT:+--historia} ${PRUEBA_INPUT:+--dry-run} --tiktok "$R_TT"; exit 0 ;;
           esac
           # Solo consultar el estado de subidas anteriores
           if [ -n "$ESTADO_INPUT" ]; then

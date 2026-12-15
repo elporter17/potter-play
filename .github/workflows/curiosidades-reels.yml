@@ -28,6 +28,10 @@ on:
         description: Publicar también como historia (Facebook e Instagram)
         type: boolean
         default: true
+      prueba:
+        description: Solo generar el video (sin publicar, sin avisos y sin gastar el historial); se baja de los artefactos de la corrida. En «formato» puedes poner «banderas:capital» para una variante
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -40,6 +44,7 @@ jobs:
       cats: curiosidades-video
       # El formato viaja en «figura»; los horarios de noticias lo fijan, los demás siguen la rotación
       figura: ${{ inputs.formato != 'auto' && inputs.formato || '' }}
+      prueba: ${{ inputs.prueba == true }}
       publish: ${{ (inputs.tiktok == 'si' || contains(inputs.redes, 'tt')) && 'draft' || 'none' }}
       facebook: si
       redes: ${{ inputs.redes }}
