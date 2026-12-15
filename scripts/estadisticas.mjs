@@ -6,6 +6,7 @@
 import { parseCli } from './lib/cli.mjs';
 import { graph, facebookReady } from './facebook.mjs';
 import { instagramReady } from './instagram.mjs';
+import { vistasReelFb, valores, IG_REEL } from './lib/metricas.mjs';
 
 const o = parseCli({ dias: { type: 'string', default: '7' }, json: { type: 'string' } });
 const desde = Math.floor(Date.now() / 1000) - +o.dias * 86400;
@@ -37,10 +38,11 @@ async function facebook() {
   if (reels.error) console.error(`Reels: ${reels.error}`);
   for (const r of reels.data || []) {
     if (Date.parse(r.created_time) / 1000 < desde) continue;
-    const ins = (await graph('GET', `/${r.id}/video_insights`, {}).catch(() => ({ data: [] }))).data || [];
+    // Vistas: la mayor de las métricas de Reels que Meta todavía entrega (scripts/lib/metricas.mjs), no la primera
+    const { vistas, ins } = await vistasReelFb(r.id);
     filas.push({
       red: 'Facebook', tipo: 'video', fecha: r.created_time, texto: r.description || '', enlace: r.permalink_url ? `https://www.facebook.com${r.permalink_url}` : '',
-      vistas: num(valor(ins, 'fb_reels_total_plays', 'blue_reels_play_count', 'post_video_views')), alcance: num(valor(ins, 'post_impressions_unique')),
+      vistas: num(vistas), alcance: num(valor(ins, 'post_impressions_unique')),
       reacciones: r.likes?.summary?.total_count || 0, comentarios: r.comments?.summary?.total_count || 0, compartidos: num(valor(ins, 'post_video_social_actions')?.SHARE)
     });
   }
@@ -75,14 +77,14 @@ async function instagram() {
     if (Date.parse(m.timestamp) / 1000 < desde) continue;
     // Una métrica por consulta: si una no existe para ese tipo de publicación, las demás igual llegan
     const ins = [];
-    for (const metric of ['views', 'reach', 'shares']) {
+    for (const metric of [...IG_REEL, 'shares']) {
       const d = await graph('GET', `/${m.id}/insights`, { metric }).catch((e) => { if (!errIG.has(metric)) { console.error(`Instagram ${metric}: ${e.message}`); errIG.add(metric); } return null; });
       if (d?.data) ins.push(...d.data);
     }
     const tipo = m.media_type === 'VIDEO' ? 'video' : 'imagen';
     filas.push({
       red: 'Instagram', tipo, fecha: m.timestamp, texto: m.caption || '', enlace: m.permalink,
-      vistas: num(valor(ins, 'views')), alcance: num(valor(ins, 'reach')), reacciones: m.like_count || 0, comentarios: m.comments_count || 0, compartidos: num(valor(ins, 'shares'))
+      vistas: Math.max(0, ...Object.values(valores(ins, IG_REEL))), alcance: num(valor(ins, 'reach')), reacciones: m.like_count || 0, comentarios: m.comments_count || 0, compartidos: num(valor(ins, 'shares'))
     });
   }
   return filas;
