@@ -34,6 +34,7 @@ import { ponerFondos, guardarStock } from './lib/stock.mjs';
 import { textoConTono, vozConTono, tonoDe } from './lib/tono.mjs';
 import * as GEO from './lib/geo-retos.mjs';
 import { RETOS } from './lib/retos/index.mjs';
+import { elegirReto } from './lib/rotacion-retos.mjs';
 import { hayArte, fondosVerticales, recortesAlAzar, CIERRE_GTA, CREDITO_GTA } from './lib/gta-arte.mjs';
 
 const DIR = path.join(ROOT, 'data', 'curiosidades');
@@ -689,19 +690,17 @@ async function main() {
   // Nunca dos formatos iguales seguidos (por ejemplo, después de una prueba a mano)
   let paso = hist.total;
   if (ROTACION[paso % ROTACION.length] === hist.formatos.at(-1)) paso++;
-  // «estrella»: los dos formatos que más vistas tienen en Instagram (Banderas y Retos, ~1.250 de mediana), un día cada uno
-  const diaHN = Math.floor((Date.now() - 6 * 3600e3) / 86400e3);
-  // «estrella»: retos un día y los retos de geografía (geo) el otro; las banderas (ya más difíciles) quedan a las 9:00
   // Turno que va SOLO a Instagram (sin Facebook): ahí los retos nuevos tienen prioridad, también en «estrella» (21:10)
   const soloIG = o.instagram !== 'no' && o.facebook === 'no';
-  let formato = o.formato === 'estrella' && soloIG ? 'variado' : o.formato === 'estrella' ? ['retos', 'geo', 'memoria'][diaHN % 3] : o.formato !== 'auto' ? o.formato : ROTACION[paso % ROTACION.length];
+  let formato = o.formato === 'estrella' ? 'variado' : o.formato !== 'auto' ? o.formato : ROTACION[paso % ROTACION.length];
   // «variado» (2026-11-29): en cada turno sale el reto que hace más tiempo que no sale; «dilemas»: ¿qué prefieres? o
   // «elige uno, elimina uno», el que toque
   const masViejo = (lista) => lista.map((f, i) => [hist.formatos.lastIndexOf(f), i, f]).sort((a, b) => a[0] - b[0] || a[1] - b[1])[0][2];
   if (formato === 'variado') {
     const hay = (f) => ['mixto', 'retos', 'memoria'].includes(f) || RETOS[f];
-    const nuevos = RETOS_NUEVOS.filter(hay);
-    formato = masViejo(soloIG && nuevos.length ? nuevos : VARIADO.filter(hay));
+    // lib/rotacion-retos.mjs: nada repetido ni parecido en ~2 días, mezcla de nuevos y anteriores (la «estrella» suma geografía)
+    const disponibles = [...VARIADO.filter(hay), ...(o.formato === 'estrella' ? ['geo'] : [])];
+    formato = elegirReto({ formatos: hist.formatos, disponibles, nuevos: RETOS_NUEVOS.filter(hay), soloIG, turno: hist.total }) || masViejo(VARIADO.filter(hay));
   }
   if (formato === 'dilemas') formato = masViejo(['prefieres', ...(RETOS.eligeuno ? ['eligeuno'] : [])]);
   const base = cargarDatos();
