@@ -456,15 +456,19 @@ function subirNivel(p) {
     e.resp = respuestaDe(e);
     if (e.etiqueta) { const [niv, ...resto] = e.etiqueta.split(' · '); e.etiqueta = [SUBE[niv] || niv, ...resto].join(' · '); }
     if (i === c.length - 1) e.etiqueta = ['SOLO EL 1 % 💀', ...String(e.etiqueta || '').split(' · ').slice(1)].join(' · ');
-    if (e.tipo !== 'memoria' && !(e.tipo === 'nuevo' && e.relojDesde)) { e.piensa = Math.max(2.5, Math.round(e.piensa * 0.8 * 2) / 2); e.sonidos = cuenta(e.piensa, 'pop'); }
-    e.dur = e.piensa + 0.8; e.ocultar = true;
+    if (e.tipo !== 'memoria' && !(e.tipo === 'nuevo' && (e.relojDesde || e.fijo))) { e.piensa = Math.max(2.5, Math.round(e.piensa * 0.8 * 2) / 2); e.sonidos = cuenta(e.piensa, 'pop'); }
+    e.dur = e.piensa + (e.finExtra ?? 0.8); e.ocultar = true;
   });
   const n = c.length, paso = 0.45, a = Math.floor(n * 0.4);
   p.escenas.splice(fin, 1,
     { tipo: 'respuestas', dur: 0.4 + n * paso + 2.4, paso, tema: intro.tema, voz: 'Ahora sí: las respuestas.', lista: c.map((e, i) => ({ n: i + 1, texto: e.resp })), sonidos: [[0, 'whoosh'], ...c.map((_, i) => [0.4 + i * paso, 'pop'])] },
     { tipo: 'cierre', dur: 4.2, tema: intro.tema, y0: 470, sonidos: [[0, 'final']], voz: '¿Cuántas sacaste? Comenta tu puntaje.',
       lineas: [{ texto: '¿CUÁNTAS SACASTE?', size: 96, color: acento }, { texto: `0 a ${a}: normal 😅`, size: 60 }, { texto: `${a + 1} a ${n - 1}: genio 🧠`, size: 60 }, { texto: `${n} de ${n}: mientes 🤥`, size: 60 }, { texto: 'Comenta tu puntaje 👇', size: 54, color: acento }] });
+  // Retos que ya revelan en cada ronda (vasos, cuerdas…: formato.sinRepaso): sin la escena de respuestas del final
+  if (p.sinRepaso) p.escenas.splice(fin, 1);
+  if (p.sinRepaso) { intro.voz = intro.voz.replace(/ *Las respuestas, hasta el final\./, ''); intro.lineas[intro.lineas.length - 1].texto = '¿Hasta qué nivel llegas? 👀'; }
   p.texto = `😏 Dijeron que estaban muy fáciles… subimos el nivel. Las respuestas, al final del video.\n${p.texto}`;
+  if (p.sinRepaso) p.texto = p.texto.replace(' Las respuestas, al final del video.', '');
   return p;
 }
 
@@ -472,7 +476,7 @@ function subirNivel(p) {
 const AZAR = { azar, mezclar, entre };
 function escenaNueva(mod, r, i, n) {
   const piensa = r.piensa ?? 5;
-  return { dur: piensa + 1.6, sonidos: cuenta(piensa, 'bien'), etiqueta: mod.conRespuesta === false ? undefined : NIVEL(i, n), ...r, tipo: 'nuevo', modulo: mod.id, piensa, idx: i, total: n, tema: r.tema || mod.formato.tema };
+  return { dur: piensa + (r.finExtra ?? 1.6), sonidos: cuenta(piensa, 'bien'), etiqueta: mod.conRespuesta === false ? undefined : NIVEL(i, n), ...r, tipo: 'nuevo', modulo: mod.id, piensa, idx: i, total: n, tema: r.tema || mod.formato.tema };
 }
 const usadosDe = (hist, id) => new Set((hist.retosNuevos || {})[id] || []);
 const portada = (f) => f.lineas.map((l) => ({ ...l, color: l.color === 'acento' ? TEMAS[f.tema].acento : l.color }));
@@ -484,15 +488,19 @@ function videoReto(mod, hist) {
     return escenaNueva(mod, r, i, n);
   });
   const escenas = [
-    { tipo: 'intro', dur: INTRO, tema: f.tema, portada: true, sonidos: introSonidos, iconos: f.iconos, lineas: portada(f), ...(f.voz ? { voz: f.voz } : {}) },
+    { tipo: 'intro', dur: INTRO, tema: f.tema, portada: true, sonidos: introSonidos, iconos: f.iconos, lineas: portada(f), ...(f.voz ? { voz: f.voz } : {}), ...(f.consulta ? { consulta: [f.consulta].flat()[0] } : {}) },
     ...rondas,
     f.cierre ? { ...cierre(f.tema, f.cierre[0], f.cierre[1]), ...(f.cierre[2] ? { voz: f.cierre[2] } : {}) }
       : cierre(f.tema, mod.conRespuesta === false ? '¿CUÁL FUE LA MÁS DIFÍCIL?' : '¿CUÁNTAS SACASTE?', mod.conRespuesta === false ? 'Comenta tus respuestas 👇' : `Comenta tu puntaje de ${n}`)
   ];
+  // Fondos reales de Pixabay (2026-12-14): formato.consulta (texto o lista) para la portada y el cierre, y
+  // formato.consultaRondas (lista) para las rondas que no traigan su propia «consulta» desde crear()
+  if (f.consulta) escenas.at(-1).consulta ||= [f.consulta].flat().at(-1);
+  if (f.consultaRondas) rondas.forEach((e, i) => { e.consulta ||= f.consultaRondas[i % f.consultaRondas.length]; });
   if (mod.pantalla) for (const e of escenas) e.propio = mod.id; // cara propia: el módulo dibuja todo el cuadro
   const resp = mod.conRespuesta === false ? '' : `${OCULTAR}Respuestas:\n${rondas.map((e, i) => `${i + 1}. ${e.resp}`).join('\n')}`;
   const texto = `${f.descripcion}${resp}${mod.extraTexto ? mod.extraTexto(rondas) : ''}\n\n${tags(...(f.tags || ['retos']))}`;
-  return { formato: mod.id, titulo: f.titulo, escenas, texto, retosNuevos: { [mod.id]: nuevos }, clave: mod.conRespuesta === false ? undefined : { modo: 'puntaje', max: n } };
+  return { formato: mod.id, titulo: f.titulo, escenas, texto, sinRepaso: !!f.sinRepaso, retosNuevos: { [mod.id]: nuevos }, clave: mod.conRespuesta === false ? undefined : { modo: 'puntaje', max: n } };
 }
 // «Mixto»: 8 retos de tipos distintos, de difícil a GOD (uno de cada módulo mezclable, al azar)
 function mixtoVideo(hist) {
@@ -500,7 +508,7 @@ function mixtoVideo(hist) {
   if (mods.length < 4) return null;
   // Se agregan rondas mientras quepan en 59 s (en modo difícil: intro 5 s, repaso 2,8 s + 0,45 por ronda y cierre 4,2 s);
   // las largas (vasos, acertijos) dejan lugar a menos rondas. Entre 5 y 8.
-  const nuevos = {}, elegidas = [], durDe = (r) => (r.relojDesde ? r.piensa : Math.max(2.5, Math.round((r.piensa ?? 5) * 0.8 * 2) / 2)) + 0.8;
+  const nuevos = {}, elegidas = [], durDe = (r) => (r.relojDesde || r.fijo ? r.piensa : Math.max(2.5, Math.round((r.piensa ?? 5) * 0.8 * 2) / 2)) + (r.finExtra ?? 0.8);
   let usado = 5 + 4.2 + 2.8;
   for (const mod of mods) {
     if (elegidas.length >= 8) break;
@@ -703,9 +711,14 @@ async function main() {
   const nombre = `quiz-${pieza.formato}-${new Date().toISOString().slice(0, 10)}-${(hist.total + 1)}`;
   const melodia = MELODIA_IDS[hist.total % MELODIA_IDS.length];
   if (o.still != null) {
-    const png = path.join(outDir, `${nombre}-${o.still}s.png`);
-    await renderQuiz({ escenas: pieza.escenas, out: png, emojiFont, still: o.still, melodia });
-    console.log(png); return;
+    // Varios cuadros del mismo video: --still 4,9,13.5 (y la línea de tiempo de las escenas, para saber dónde mirar)
+    for (const s of String(o.still).split(',')) {
+      const png = path.join(outDir, `${nombre}-${s}s.png`);
+      await renderQuiz({ escenas: pieza.escenas, out: png, emojiFont, still: s, melodia });
+      console.log(png);
+    }
+    let t = 0; console.error(pieza.escenas.map((e) => { const r = `${t.toFixed(1)}s ${e.tipo}${e.modulo ? `:${e.modulo}` : ''} (${e.dur.toFixed(1)} s${e.piensa != null ? `, reloj hasta ${e.piensa}` : ''})`; t += e.dur; return r; }).join('\n') + `\nTotal: ${t.toFixed(1)} s`);
+    return;
   }
   const video = path.join(outDir, `${nombre}.mp4`);
   const estilo = azar(ESTILO[pieza.formato] || ['pop']);
