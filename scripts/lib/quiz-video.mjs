@@ -637,8 +637,9 @@ const ESCENAS = {
     else if (m.conRespuesta !== false && (e.respuesta != null || e.sello)) {
       // e.sello: el texto de la revelación si «¡ES LA B!» no sirve (por ejemplo «¡VASO C!» cuando las letras de las
       // opciones no son las de los vasos); con confeti al revelar
-      FX.confeti(ctx, W / 2, y, lt - e.piensa, { n: 45, semilla: (e.idx || 0) + 3 });
-      sello(ctx, e.sello || `¡ES LA ${'ABCD'[e.respuesta]}!`, VERDE, lt - e.piensa, y);
+      // e.selloTras: el sello espera a que termine la animación de la revelación (la chispa de las cuerdas, el zoom…)
+      const rs = lt - e.piensa - (e.selloTras || 0);
+      if (rs >= 0) { FX.confeti(ctx, W / 2, y, rs, { n: 45, semilla: (e.idx || 0) + 3 }); sello(ctx, e.sello || `¡ES LA ${'ABCD'[e.respuesta]}!`, VERDE, rs, y); }
     } else if (m.conRespuesta === false) sello(ctx, e.sello || '¿CUÁL ELEGISTE?', '#7b4bb7', lt - e.piensa, y);
   },
   cierre(ctx, e, lt) { ESCENAS.intro(ctx, { ...e, y0: e.y0 || 560 }, lt); }
