@@ -189,7 +189,7 @@ async function publicar() {
     if (!seco) { fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true }); fs.writeFileSync(path.join(ROOT, 'out', `serie2d-${clave.replace('#', '-')}.json`), JSON.stringify(meta, null, 2) + '\n'); }
   }
   const quedan = diasRestantes(partes(), estado, fecha);
-  console.log(JSON.stringify({ fecha, hechos: hechos.map(({ red, clave, status, ok, omitido, motivo }) => ({ red, clave, status, ok, ...(omitido ? { omitido, motivo } : {}) })), cola: `${quedan} día(s) contando hoy` }, null, 2));
+  console.log(JSON.stringify({ fecha, hechos: hechos.map(({ red, clave, status, ok, omitido, motivo }) => ({ red, clave, status, ok, ...(omitido ? { omitido, motivo } : {}) })), cola: `${quedan} parte(s) por salir (contando la de hoy si aún no salió en ninguna red)` }, null, 2));
 }
 
 async function mostrarCola() {
