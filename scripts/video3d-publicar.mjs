@@ -16,6 +16,7 @@ import { publishVideo } from './publish.mjs';
 import { logUpload } from './tiktok-status.mjs';
 import { subirYouTube, youtubeReady } from './lib/youtube.mjs';
 import { registrarRespuesta } from './lib/respuestas.mjs';
+import { anotarFormato } from './lib/envios.mjs';
 import { leerEstado, guardarEstado, avisoExtra, textoPost, textoFuentes, hoyHN, DIR_COLA, TURNOS } from './lib/video3d-cola.mjs';
 
 const o = parseCli({ turno: { type: 'string', default: 'mediodia' }, tiktok: { type: 'string', default: 'si' }, youtube: { type: 'string', default: 'si' }, facebook: { type: 'string', default: 'si' }, instagram: { type: 'string', default: 'si' } });
@@ -28,7 +29,9 @@ console.error(`Publicando: ${l.titulo}${l.fecha !== hoyHN() ? ` (renderizado par
 fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true });
 const video = path.join(ROOT, 'out', `video3d-${l.id}.mp4`);
 if (!fs.existsSync(video)) { const r = await fetch(l.download || l.url); if (!r.ok) throw new Error(`No se pudo bajar el video (${r.status})`); fs.writeFileSync(video, Buffer.from(await r.arrayBuffer())); }
-const meta = { kind: 'video3d', title: l.titulo, file: path.basename(video), duration: l.duracion, videoUrl: l.url, videoDownload: l.download, post: { text: texto }, createdAt: new Date().toISOString() };
+// El formato real en la base (videos.formato = «video3d:<turno>>categoría», videos.meta con el guion)
+const registro = anotarFormato({ formato: `video3d:${turno}`, subformato: g.categoria || null, guion_id: l.id, categoria: g.categoria || null, motor: g.motor || '3d', guion_formato: g.formato || null, titulo: l.titulo, duracion: l.duracion ?? null, fecha_render: l.fecha || null });
+const meta = { registro, kind: 'video3d', title: l.titulo, file: path.basename(video), duration: l.duracion, videoUrl: l.url, videoDownload: l.download, post: { text: texto }, createdAt: new Date().toISOString() };
 
 if (o.facebook !== 'no' && facebookReady()) { try { meta.facebook = await publishReel({ video, description: texto }); } catch (e) { meta.facebook = { status: 'error', error: e.message }; console.error(`Aviso: Facebook: ${e.message}`); } }
 registrarRespuesta({ red: 'facebook', id: meta.facebook?.video_id, clave: { modo: 'charla', guion: l.id }, titulo: l.titulo });

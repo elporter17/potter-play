@@ -19,6 +19,7 @@ import { publishReel, publishStory, facebookReady } from './facebook.mjs';
 import { publishInstagramSeguro, instagramReady } from './instagram.mjs';
 import { registrarRespuesta } from './lib/respuestas.mjs';
 import { publishVideo } from './publish.mjs';
+import { anotarFormato } from './lib/envios.mjs';
 import { logUpload } from './tiktok-status.mjs';
 import { subirYouTube, youtubeReady } from './lib/youtube.mjs';
 import { MELODIA_IDS } from '../src/melodias.js';
@@ -717,6 +718,9 @@ async function main() {
   pieza.texto = conCta(pieza.texto, pieza.formato);
   const meta = { kind: 'quiz', formato: pieza.formato, title: pieza.titulo, file: path.basename(video), duration: r.duration, post: { text: pieza.texto }, ...(pieza.clave?.revelar ? { revelar: pieza.clave.revelar } : {}), createdAt: new Date().toISOString() };
   const sidecar = video.replace(/\.mp4$/, '.json');
+  // El formato real en la base (videos.formato/meta): lo pedido (auto, estrella, variado, dilemas o uno concreto) y lo
+  // que salió de verdad (si no había material, un quiz)
+  meta.registro = anotarFormato({ formato: o.formato, subformato: pieza.formato, titulo: pieza.titulo, tema: pieza.tema5 || o.tema, variante: pieza.variante, musica: estilo, narrado: !!r.narrado, duracion: Math.round(r.duration * 10) / 10 });
 
   if (o.perfil) await mandarAlPerfil({ video, pieza, duracion: r.duration });
   if (!o['dry-run'] && !o.perfil) {

@@ -22,6 +22,7 @@ import { publishInstagramSeguro, instagramReady } from './instagram.mjs';
 import { publishVideo } from './publish.mjs';
 import { logUpload } from './tiktok-status.mjs';
 import { subirYouTube, youtubeReady } from './lib/youtube.mjs';
+import { anotarFormato } from './lib/envios.mjs';
 import { fondosVerticales, CIERRE_GTA, CREDITO_GTA, hayArte } from './lib/gta-arte.mjs';
 
 const o = parseCli({ id: { type: 'string' }, lista: { type: 'boolean', default: false }, 'dry-run': { type: 'boolean', default: false }, voz: { type: 'string', default: 'si' }, tiktok: { type: 'string', default: 'draft' }, facebook: { type: 'string', default: 'si' }, instagram: { type: 'string', default: 'si' }, youtube: { type: 'string', default: 'si' } });
@@ -75,7 +76,9 @@ console.error(`${guia.titulo} · ${r.duration.toFixed(1)} s${r.narrado ? ' · na
 
 const tags = ['#gta6', '#gtavi', '#guiagta6', '#gta', '#videojuegos', '#gaming', '#ps5', '#potterplay'];
 let texto = `${guia.emoji || '🎮'} ${guia.titulo} (sin spoilers)\n\n${guia.pasos.map((p, i) => `${i + 1}. ${p.titulo}: ${p.texto}`).join('\n')}\n\n${guia.siguiente ? `Siguiente guía: ${guia.siguiente}.\n\n` : ''}${tags.join(' ')}`;
-const meta = { kind: 'gta6-guia', id: guia.id, title: guia.titulo, file: path.basename(video), duration: r.duration, clipsPropios: propios, post: { text: texto }, fuentes: guia.fuentes, createdAt: new Date().toISOString() };
+// El formato real en la base (videos.formato = «gta6-guias>categoría», videos.meta con la guía)
+const registro = anotarFormato({ formato: 'gta6-guias', subformato: guia.categoria || null, guion_id: guia.id, categoria: guia.categoria || null, titulo: guia.titulo, clips_propios: propios, pasos: guia.pasos.length, narrado: !!r.narrado, duracion: Math.round(r.duration * 10) / 10 });
+const meta = { registro, kind: 'gta6-guia', id: guia.id, title: guia.titulo, file: path.basename(video), duration: r.duration, clipsPropios: propios, post: { text: texto }, fuentes: guia.fuentes, createdAt: new Date().toISOString() };
 
 if (!o['dry-run']) {
   const link = await publicarEnlace(video).catch(() => null);
