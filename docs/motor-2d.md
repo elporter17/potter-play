@@ -210,13 +210,25 @@ Ejemplos completos:
 - **Texto**: sin flechas, ≈ ni emojis; el validador los rechaza porque salen como cuadros. Todo el texto va dentro de la zona segura y el render avisa si algún subtítulo se sale.
 - **Planos cerrados**: llevan luz de relleno, así que la cara se ve aunque el cuarto esté a oscuras.
 
-## Cómo encaja en la cola de publicación (propuesta, sin hacer)
-1. **Render**: un workflow `historias2d.yml` (solo `workflow_dispatch`, lanzado por el relojero como los demás) instala Kokoro igual que `daily.yml`, exporta `VOZ_PYTHON` y `VOZ_KOKORO` y corre `node scripts/motor2d.mjs historias2d/<slug>.json --parte N`. El número de parte sale del historial de la serie, igual que el de las demás series.
-2. **Publicación**: el MP4 y su `.json` (descripción y hashtags) pasan por las funciones que ya existen:
-   - TikTok: borrador o directo con la API oficial.
-   - Facebook: `publishReel`.
-   - Instagram: `publishInstagram` con tipo `reel`.
+## Publicación automática (serie2d.yml)
 
-   Las partes salen en orden, una por día, para que «Parte N+1 en mi perfil» sea cierto cuando se publica la parte N.
-3. **Horario**: se agrega la entrada a `scripts/lib/horario.mjs`, o a la tabla `programacion` de Supabase si es la que manda. La tarjeta del tablero la toma de ahí.
-4. **Tiempos**: una parte de unos 95 s se renderiza en algunos minutos en esta PC. En Actions sería más lento, pero cabe en una corrida.
+Las series salen solas, **una parte por día**, en el orden de `historias2d/cola.json` (todas las partes de una serie antes de pasar a la siguiente). La misma parte sale en las 4 redes, cada red a su hora.
+
+- **Piezas** (tabla `programacion` de Supabase, `scripts/lib/horario.mjs`):
+  - `renderserie2d` lanza `serie2d.yml` con `modo: render`. Va de madrugada; un segundo renglón más tarde sirve de respaldo y termina en 2-3 min si el video ya está listo.
+  - `serie2d` lanza `modo: publicar` y lleva `redes` como las demás piezas. Hay un renglón por red, cada uno a su hora.
+- **Estado**: en Supabase, kv `serie2d:estado` (por `/api/datos` desde Actions). Su forma: `dias[AAAA-MM-DD] = { clave: 'slug#n', url, duracion, redes: { fb: { ok, status, … } } }`.
+- **Reglas** (`scripts/lib/serie2d-cola.mjs`, con pruebas en `serie2d-cola.test.mjs`):
+  - La parte del día se decide una vez y queda guardada. Es la primera de la cola que no salió en ninguna red.
+  - Si un día no salió en ningún lado, al siguiente se repite esa parte. Si salió en al menos una, sigue la próxima.
+  - Cada red publica las partes de los últimos 2 días que ella todavía no tiene, en orden. Nunca repite una parte.
+  - Si el relojero se saltó una red porque otra del mismo workflow venía detrás, la corrida siguiente publica también en las redes cuya hora ya pasó.
+- **Video**: `renderParte` lo comprime a ≤ 24 MB (H.264 a ~1,8 Mbps en dos pasadas, AAC 128k) y lo sube al almacén por 3 días con `publicarEnlace`. Si no hay video cuando toca publicar, la corrida lo renderiza ahí mismo.
+- **Textos**: título · Parte N de M, el gancho y `#suspenso #misterio #historiasdeterror #parteN`, sin pedir comentarios. YouTube lleva «<Título> · Parte N #Shorts». TikTok va como borrador, con la descripción por Telegram. Sin historias.
+- **Duración**: Facebook acepta Reels de 3 a 90 s por la API. Las partes de más de 90 s no van a Facebook: queda «omitido» y llega un aviso. `SERIE2D_FB_MAX_SEG` sube ese tope para probar. Instagram acepta hasta 15 min, YouTube Shorts hasta 3 min y TikTok hasta 10 min.
+- **Avisos**: cuando quedan ≤ 3 días de cola, y cuando la cola está vacía (ese día no sale nada).
+- **Comandos**:
+  - `node scripts/serie2d.mjs --cola` muestra qué salió en cada red y cuántos días quedan.
+  - `--render --dry-run [--fecha AAAA-MM-DD] [--parte slug#n]` y `--publicar --redes fb,ig --dry-run` hacen todo en local, sin subir ni publicar. El estado queda en `out/serie2d-estado.json`.
+- **Agregar una serie**: su JSON en `historias2d/<slug>.json` (ver arriba) y su slug al final de `historias2d/cola.json`.
+

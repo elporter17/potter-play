@@ -1,0 +1,38 @@
+# Series de suspenso del motor 2D (scripts/motor2d.mjs, sin IA, voz Kokoro), UNA parte por día en el orden de
+# historias2d/cola.json, la misma parte en las 4 redes. El relojero (scripts/lib/horario.mjs, tabla «programacion»)
+# lanza «render» de madrugada (pieza renderserie2d: decide la parte del día, la renderiza, la comprime a ≤ 24 MB y la
+# deja en el almacén) y «publicar» una vez por red, cada una a su hora (pieza serie2d con «redes»): Reel en Facebook
+# e Instagram, borrador en TikTok y Short en YouTube. El estado (qué parte toca y dónde salió) vive en Supabase (kv
+# «serie2d:estado»). «prueba» renderiza la parte del día en seco: no guarda estado ni publica; el MP4 queda en los
+# artefactos de la corrida. Reutiliza daily.yml (estado cifrado, voz y avisos de Telegram).
+name: Series 2D
+
+on:
+  workflow_dispatch:
+    inputs:
+      redes:
+        description: Solo en modo publicar, las redes (fb,ig,tt,yt). Lo pone el renglón de «programacion» de cada red
+        type: string
+        default: ''
+      modo:
+        description: render (madrugada) · publicar (a la hora de cada red) · prueba (solo renderizar, sin publicar)
+        type: choice
+        options: ['render', 'publicar', 'prueba']
+        default: 'prueba'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  serie2d:
+    uses: ./.github/workflows/daily.yml
+    with:
+      cats: ${{ inputs.modo == 'publicar' && 'serie2d-publicar' || 'serie2d-render' }}
+      publish: draft
+      facebook: si
+      aviso: false
+      historia: false
+      prueba: ${{ inputs.modo == 'prueba' }}
+      redes: ${{ inputs.redes }}
+    secrets: inherit

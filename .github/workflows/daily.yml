@@ -17,7 +17,7 @@ on:
       cats:
         description: Qué tipo de video
         type: choice
-        options: [dibujos, nombres, famosos, curiosidades-facebook, curiosidades-tiktok, curiosidades-video, youtube-largo, video3d-render, video3d-publicar, idea-render, idea-publicar, comentarios, noticias, gta6, gta6-guias, fisica, juegos, pelotas, nuevos]
+        options: [dibujos, nombres, famosos, curiosidades-facebook, curiosidades-tiktok, curiosidades-video, youtube-largo, video3d-render, video3d-publicar, serie2d-render, serie2d-publicar, idea-render, idea-publicar, comentarios, noticias, gta6, gta6-guias, fisica, juegos, pelotas, nuevos]
         default: dibujos
       lang:
         description: Idioma del video y la descripción
@@ -99,7 +99,8 @@ jobs:
   daily:
     runs-on: ubuntu-latest
     # El video largo de YouTube (8 a 10 min, 1080p) y el video 3D (Remotion con la CPU, ~40-55 min) tardan más
-    timeout-minutes: ${{ (inputs.cats == 'video3d-render' || inputs.cats == 'idea-render') && 120 || inputs.cats == 'youtube-largo' && 55 || 30 }}
+    # Series 2D: el render (~10-25 min) y la publicación, que renderiza si el de la madrugada falló
+    timeout-minutes: ${{ (inputs.cats == 'video3d-render' || inputs.cats == 'idea-render') && 120 || (inputs.cats == 'serie2d-render' || inputs.cats == 'serie2d-publicar') && 70 || inputs.cats == 'youtube-largo' && 55 || 30 }}
     # Los dos workflows (dibujos y física) comparten el token de TikTok: nunca corren a la vez
     concurrency:
       # Los videos de ideas se renderizan en su propia cola (tardan ~50 min y no deben frenar las publicaciones)
@@ -162,20 +163,20 @@ jobs:
 
       # Voz del narrador de los Reels (Kokoro, local y sin API; scripts/lib/voz.mjs). El modelo (≈350 MB) va en caché
       - name: Modelo de voz (en caché)
-        if: env.CATS_INPUT == 'curiosidades-video' || env.CATS_INPUT == 'gta6-guias' || env.CATS_INPUT == 'youtube-largo' || env.CATS_INPUT == 'video3d-render' || env.CATS_INPUT == 'idea-render'
+        if: env.CATS_INPUT == 'curiosidades-video' || env.CATS_INPUT == 'gta6-guias' || env.CATS_INPUT == 'youtube-largo' || env.CATS_INPUT == 'video3d-render' || env.CATS_INPUT == 'idea-render' || env.CATS_INPUT == 'serie2d-render' || env.CATS_INPUT == 'serie2d-publicar'
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
         with:
           path: .tools/kokoro
           key: voz-kokoro-v1.0
       # Kokoro aún no tiene versión para Python 3.14 (el de ubuntu-latest): se usa 3.12
       - name: Python para la voz
-        if: env.CATS_INPUT == 'curiosidades-video' || env.CATS_INPUT == 'gta6-guias' || env.CATS_INPUT == 'youtube-largo' || env.CATS_INPUT == 'video3d-render' || env.CATS_INPUT == 'idea-render'
+        if: env.CATS_INPUT == 'curiosidades-video' || env.CATS_INPUT == 'gta6-guias' || env.CATS_INPUT == 'youtube-largo' || env.CATS_INPUT == 'video3d-render' || env.CATS_INPUT == 'idea-render' || env.CATS_INPUT == 'serie2d-render' || env.CATS_INPUT == 'serie2d-publicar'
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
       - name: Instalar la voz
         continue-on-error: true
-        if: env.CATS_INPUT == 'curiosidades-video' || env.CATS_INPUT == 'gta6-guias' || env.CATS_INPUT == 'youtube-largo' || env.CATS_INPUT == 'video3d-render' || env.CATS_INPUT == 'idea-render'
+        if: env.CATS_INPUT == 'curiosidades-video' || env.CATS_INPUT == 'gta6-guias' || env.CATS_INPUT == 'youtube-largo' || env.CATS_INPUT == 'video3d-render' || env.CATS_INPUT == 'idea-render' || env.CATS_INPUT == 'serie2d-render' || env.CATS_INPUT == 'serie2d-publicar'
         run: |
           python -m venv .tools/voz
           .tools/voz/bin/python -m pip install -q kokoro-onnx==${KOKORO_VERSION}
@@ -229,7 +230,7 @@ jobs:
 
       - name: Generar y enviar
         # El render 3D tiene su propio límite: si se pasa, la corrida igual llega al aviso de Telegram
-        timeout-minutes: ${{ (env.CATS_INPUT == 'video3d-render' || env.CATS_INPUT == 'idea-render') && 105 || 28 }}
+        timeout-minutes: ${{ (env.CATS_INPUT == 'video3d-render' || env.CATS_INPUT == 'idea-render') && 105 || (env.CATS_INPUT == 'serie2d-render' || env.CATS_INPUT == 'serie2d-publicar') && 60 || 28 }}
         run: |
           # Redes de esta corrida: con «redes» manda el plan de cada red; sin él, lo de siempre
           en_red() { case ",$REDES_INPUT," in *",$1,"*) echo si ;; *) echo no ;; esac; }
@@ -263,6 +264,9 @@ jobs:
             idea-publicar) node scripts/idea.mjs --publicar "$FIGURA_INPUT" --redes "${REDES_INPUT:-fb,ig,tt,yt}"; exit 0 ;;
             video3d-render) node scripts/video3d-render.mjs --turno "${FIGURA_INPUT:-mediodia}" ${GUION_INPUT:+--guion "$GUION_INPUT"} ${PRUEBA_INPUT:+--dry-run}; exit 0 ;;
             video3d-publicar) node scripts/video3d-publicar.mjs --turno "${FIGURA_INPUT:-mediodia}" --tiktok "$( [ "$R_TT" = draft ] && echo si || echo no )" --youtube "$R_YT" --facebook "$R_FB" --instagram "$R_IG"; exit 0 ;;
+            # Series 2D de suspenso (serie2d.yml): render de la parte del día y publicación en las redes de esta corrida
+            serie2d-render) node scripts/serie2d.mjs --render ${PRUEBA_INPUT:+--dry-run}; exit 0 ;;
+            serie2d-publicar) node scripts/serie2d.mjs --publicar --redes "${REDES_INPUT:-fb,ig,tt,yt}"; exit 0 ;;
             youtube-largo)
               # «ysi» o «ysi:<episodio>»: historias «¿Y si pudieras ver…?» (data/ysi); «gta»: historia de GTA; si no, Cómo se hace
               EP="${FIGURA_INPUT#ysi:}"; [ "$EP" = ysi ] && EP=mentiras
