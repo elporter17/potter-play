@@ -692,13 +692,14 @@ async function main() {
   // «estrella»: los dos formatos que más vistas tienen en Instagram (Banderas y Retos, ~1.250 de mediana), un día cada uno
   const diaHN = Math.floor((Date.now() - 6 * 3600e3) / 86400e3);
   // «estrella»: retos un día y los retos de geografía (geo) el otro; las banderas (ya más difíciles) quedan a las 9:00
-  let formato = o.formato === 'estrella' ? ['retos', 'geo', 'memoria'][diaHN % 3] : o.formato !== 'auto' ? o.formato : ROTACION[paso % ROTACION.length];
+  // Turno que va SOLO a Instagram (sin Facebook): ahí los retos nuevos tienen prioridad, también en «estrella» (21:10)
+  const soloIG = o.instagram !== 'no' && o.facebook === 'no';
+  let formato = o.formato === 'estrella' && soloIG ? 'variado' : o.formato === 'estrella' ? ['retos', 'geo', 'memoria'][diaHN % 3] : o.formato !== 'auto' ? o.formato : ROTACION[paso % ROTACION.length];
   // «variado» (2026-11-29): en cada turno sale el reto que hace más tiempo que no sale; «dilemas»: ¿qué prefieres? o
   // «elige uno, elimina uno», el que toque
   const masViejo = (lista) => lista.map((f, i) => [hist.formatos.lastIndexOf(f), i, f]).sort((a, b) => a[0] - b[0] || a[1] - b[1])[0][2];
   if (formato === 'variado') {
     const hay = (f) => ['mixto', 'retos', 'memoria'].includes(f) || RETOS[f];
-    const soloIG = o.instagram !== 'no' && o.facebook === 'no';
     const nuevos = RETOS_NUEVOS.filter(hay);
     formato = masViejo(soloIG && nuevos.length ? nuevos : VARIADO.filter(hay));
   }
