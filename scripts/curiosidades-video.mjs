@@ -31,7 +31,8 @@ import { cambiosDe, noticiasConCambios, noticiasGuardadas, guardarNoticias, tele
 import { mandarVideoATelegram, mandarDescripcion } from './lib/tg-video.mjs';
 import { hoyHN } from './lib/video3d-cola.mjs';
 import { ponerFondos, guardarStock } from './lib/stock.mjs';
-import { textoConTono, vozConTono, tonoDe } from './lib/tono.mjs';
+import { textoConTono, vozConTono, tonoDe, nivelReto } from './lib/tono.mjs';
+import { avisoExtra } from './lib/video3d-cola.mjs';
 import * as GEO from './lib/geo-retos.mjs';
 import { RETOS } from './lib/retos/index.mjs';
 import { elegirReto } from './lib/rotacion-retos.mjs';
@@ -520,6 +521,16 @@ function respuestaDe(e) {
   if (e.tipo === 'visual') return e.visual.corta.replace(/[¡!]/g, '');
   return '';
 }
+// Tono (2026-12-15): cada tipo de video tiene sus propias frases (scripts/lib/tono.mjs) y la misma sale en la voz del
+// principio y en la primera línea de la descripción. La clave lleva la fecha de la corrida; EVITAR, las últimas frases usadas
+const TIPO_TONO = { top10: 'dato', datos5: 'dato', comosehace: 'proceso', prefieres: 'eleccion', eligeuno: 'eleccion', mentalista: 'truco', carta: 'truco' };
+const FECHA_TONO = new Date().toISOString().slice(0, 10);
+let EVITAR_TONO = [];
+const tipoTono = (p) => TIPO_TONO[p.formato] || 'reto';
+const claveTono = (p) => `${FECHA_TONO}|${p.titulo}|${p.formato}`;
+const opTonoDe = (p) => ({ tipo: tipoTono(p), evitar: EVITAR_TONO });
+const fraseTono = (p) => tonoDe(claveTono(p), opTonoDe(p)).frase;
+const ganchoVoz = (p) => { const f = fraseTono(p).replace(/…$/, ''); return /[?!.]$/.test(f) ? f : `${f}.`; };
 function subirNivel(p) {
   const intro = p.escenas.find((e) => e.tipo === 'intro'), fin = p.escenas.findIndex((e) => e.tipo === 'cierre');
   const c = p.escenas.filter((e) => e.piensa != null && ['vf', 'opciones', 'cuadros', 'emoji', 'visual', 'memoria', 'nuevo'].includes(e.tipo));
@@ -527,14 +538,16 @@ function subirNivel(p) {
   const acento = (TEMAS[intro.tema] || TEMAS.inventos).acento;
   intro.dur = Math.max(intro.dur, 5);
   intro.y0 = 430;
-  intro.voz = 'Dijeron que estaban muy fáciles… así que subimos el nivel. A ver si le atinas. Las respuestas, hasta el final.';
+  const nv = nivelReto(claveTono(p));
+  intro._nivel = true;
+  intro.voz = `${ganchoVoz(p)} ${nv.voz} Las respuestas, hasta el final.`;
   intro.lineas = [{ texto: '«MUY FÁCILES», DIJERON 😏', size: 56, color: 'rgba(255,255,255,0.85)' }, ...intro.lineas.filter((l) => l.size > 60), { texto: 'SUBIMOS EL NIVEL', size: 84, color: acento }, { texto: 'Respuestas al final 👀', size: 54, color: 'rgba(255,255,255,0.85)' }];
   // Trivias, banderas, geo, GTA, Honduras, logos y acertijos (no las de cálculo ni las visuales): sin opciones; solo la
   // pregunta y el reloj, y la respuesta en el repaso del final (pedido del 2026-12-05). RETOS_CON_OPCIONES=1 las regresa.
   const TRIVIA = ['honduras', 'logos', 'acertijos'];
   if (process.env.RETOS_CON_OPCIONES !== '1') for (const e of c) if ((e.opciones?.length ?? 0) > 2 && ((e.tipo === 'opciones' && e.tema !== 'matematicas') || (e.tipo === 'nuevo' && TRIVIA.includes(e.modulo)))) e.sinOpciones = true;
   const sinOps = c.some((e) => e.sinOpciones);
-  if (sinOps) { intro.voz = intro.voz.replace('A ver si le atinas.', 'Y ahora sin opciones. A ver si le atinas.'); intro.lineas[intro.lineas.length - 1].texto = 'Sin opciones 😈 · respuestas al final'; }
+  if (sinOps) { intro.voz = intro.voz.replace(' Las respuestas', ' Y ahora sin opciones. Las respuestas'); intro.lineas[intro.lineas.length - 1].texto = 'Sin opciones 😈 · respuestas al final'; }
   c.forEach((e, i) => {
     e.resp = respuestaDe(e);
     if (e.etiqueta) { const [niv, ...resto] = e.etiqueta.split(' · '); e.etiqueta = [SUBE[niv] || niv, ...resto].join(' · '); }
@@ -550,7 +563,7 @@ function subirNivel(p) {
   // Retos que ya revelan en cada ronda (vasos, cuerdas…: formato.sinRepaso): sin la escena de respuestas del final
   if (p.sinRepaso) p.escenas.splice(fin, 1);
   if (p.sinRepaso) { intro.voz = intro.voz.replace(/ *Las respuestas, hasta el final\./, ''); intro.lineas[intro.lineas.length - 1].texto = '¿Hasta qué nivel llegas? 👀'; }
-  p.texto = `😏 Dijeron que estaban muy fáciles… subimos el nivel. Las respuestas, al final del video.\n${p.texto}`;
+  p.texto = `${nv.texto} Las respuestas, al final del video.\n${p.texto}`;
   if (p.sinRepaso) p.texto = p.texto.replace(' Las respuestas, al final del video.', '');
   return p;
 }
@@ -663,7 +676,8 @@ function prefieresVideo(hist) {
   const escenas = [
     { tipo: 'intro', dur: INTRO, tema: 'prefieres', portada: true, sonidos: introSonidos, iconos: elegidos.slice(0, 3).flatMap((x) => [x.icono_a, x.icono_b]).slice(0, 5),
       lineas: [{ texto: '¿QUÉ', size: 150, color: TEMAS.prefieres.acento }, { texto: 'PREFIERES?', size: 130 }, { texto: '8 decisiones imposibles', size: 58, color: 'rgba(255,255,255,0.85)' }] },
-    ...elegidos.map((x, i) => ({ tipo: 'prefieres', dur: 6.3, piensa: 4.5, idx: i, total: 8, tema: 'prefieres', a: x.a, b: x.b, icono_a: x.icono_a, icono_b: x.icono_b, consultaA: x.foto_a, consultaB: x.foto_b, sonidos: cuenta(4.5, 'bien') })),
+    ...elegidos.map((x, i) => ({ tipo: 'prefieres', dur: 6.3, piensa: 4.5, idx: i, total: 8, tema: 'prefieres', a: x.a, b: x.b, icono_a: x.icono_a, icono_b: x.icono_b, consultaA: x.foto_a, consultaB: x.foto_b, sonidos: cuenta(4.5, 'bien'),
+      voz: `${i === 0 ? '¿Qué prefieres? ' : ''}${x.a}… o ${x.b}?` })),
     cierre('prefieres', '¿CUÁL FUE LA MÁS DIFÍCIL?', 'Seguro hubo una que te hizo dudar 🤔')
   ];
   const texto = `🤔 ¿Qué prefieres? 8 decisiones imposibles en menos de un minuto.\n\n${elegidos.map((x, i) => `${i + 1}. ${x.icono_a} ${x.a} o ${x.icono_b} ${x.b}`).join('\n')}\n\n¿Cuál fue la más difícil para ti?\n\n${tags('queprefieres', 'dilemas', 'preguntas', 'juegos')}`;
@@ -760,7 +774,7 @@ async function main() {
     formato: { type: 'string', default: 'auto' }, tema: { type: 'string' }, facebook: { type: 'string', default: 'si' },
     historia: { type: 'boolean', default: true }, instagram: { type: 'string', default: 'si' },
     // TikTok: draft = también como borrador (la copia con solo efectos: allí se le pone la canción del momento)
-    variante: { type: 'string' }, tiktok: { type: 'string', default: 'no' }, youtube: { type: 'string', default: 'si' }, 'dry-run': { type: 'boolean', default: false }, perfil: { type: 'boolean', default: false }, still: { type: 'string' }
+    variante: { type: 'string' }, tiktok: { type: 'string', default: 'no' }, youtube: { type: 'string', default: 'si' }, 'dry-run': { type: 'boolean', default: false }, perfil: { type: 'boolean', default: false }, still: { type: 'string' }, 'solo-texto': { type: 'boolean', default: false }
   });
   const fx = setupNode(), emojiFont = fx.emoji ? `"${fx.emoji}"` : '';
   const hist = { ids: [], retos: [], banderas: [], formatos: [], prefieres: [], emojis: [], noticias: [], total: 0, ...leer(HIST, {}) };
@@ -787,9 +801,22 @@ async function main() {
   if (!hacer[formato]) throw new Error(`--formato debe ser ${Object.keys(hacer).join(', ')} o auto`);
   // Si un formato no tiene material (sin noticias frescas, por ejemplo), sale un quiz
   const pieza = (await hacer[formato]()) || quiz(base, hist);
+  EVITAR_TONO = hist.tonos || [];
   const conNivel = CON_NIVEL.has(pieza.formato) || pieza.formato === 'mixto' || (RETOS[pieza.formato] && RETOS[pieza.formato].conRespuesta !== false);
   if (conNivel && process.env.RETOS_FACILES !== '1') subirNivel(pieza);
   console.error(`Formato: ${pieza.titulo}`);
+  // Gancho hablado del tipo de video al empezar (los retos con «subimos el nivel» ya lo traen en su intro)
+  const introT = pieza.escenas.find((e) => e.tipo === 'intro');
+  if (pieza.formato !== 'noticias' && introT && !introT._nivel) {
+    const cierreIntro = { prefieres: '¡Ocho decisiones imposibles!', eligeuno: 'Elige uno de cada grupo y elimina otro.' }[pieza.formato];
+    introT.voz = [ganchoVoz(pieza), introT.voz || cierreIntro].filter(Boolean).join(' ');
+  }
+  if (o['solo-texto']) { // revisión de textos: descripción final y lo que se narra en cada escena, sin renderizar
+    const txt = pieza.formato !== 'noticias' ? textoConTono(pieza.texto, claveTono(pieza), opTonoDe(pieza)) : pieza.texto;
+    console.log(JSON.stringify({ formato: pieza.formato, variante: pieza.variante, titulo: pieza.titulo, texto: txt, voz: pieza.escenas.map((e, i) => [i, e.tipo, [e.voz].flat().filter(Boolean).join(' | ')]) }));
+    return;
+  }
+
   const fondos = await ponerFondos(pieza.escenas);
   if (fondos) console.error(`Fotos y videos reales: ${fondos}`);
   guardarStock();
@@ -813,7 +840,11 @@ async function main() {
   console.error(`Música: ${estilo}`);
   console.error(`${pieza.titulo} · ${r.duration.toFixed(1)} s · ${video}`);
   // Tono (scripts/lib/tono.mjs): la primera línea de la descripción, coloquial o picante; las noticias, limpias
-  if (pieza.formato !== 'noticias') pieza.texto = textoConTono(pieza.texto, `${new Date().toISOString().slice(0, 10)}|${pieza.titulo}|${pieza.formato}`);
+  if (pieza.formato !== 'noticias') pieza.texto = textoConTono(pieza.texto, claveTono(pieza), opTonoDe(pieza));
+  if (pieza.escenas.some((e) => [e.voz].flat().some(Boolean)) && !r.narrado) {
+    console.error('AVISO: el video salió SIN narración (falló la voz)');
+    if (process.env.GITHUB_ACTIONS) avisoExtra(`⚠️ «${pieza.titulo}» salió sin narración: falló la voz (Kokoro). Revisa la corrida.`);
+  }
   const meta = { kind: 'quiz', formato: pieza.formato, title: pieza.titulo, file: path.basename(video), duration: r.duration, post: { text: pieza.texto }, ...(pieza.clave?.revelar ? { revelar: pieza.clave.revelar } : {}), createdAt: new Date().toISOString() };
   const sidecar = video.replace(/\.mp4$/, '.json');
   // El formato real en la base (videos.formato/meta): lo pedido (auto, estrella, variado, dilemas o uno concreto) y lo
@@ -868,6 +899,7 @@ async function main() {
     if (pieza.noticiasItems?.length) await marcarPublicadas(pieza.noticiasItems, { formato: 'reel', redes: [o.facebook !== 'no' && 'fb', o.instagram !== 'no' && 'ig', o.tiktok === 'draft' && 'tt', o.youtube !== 'no' && 'yt'].filter(Boolean) });
     hist.prefieres = hist.prefieres.slice(-150); hist.emojis = hist.emojis.slice(-160); hist.noticias = hist.noticias.slice(-300);
     hist.formatos.push(pieza.formato); hist.total++;
+    if (pieza.formato !== 'noticias') hist.tonos = [...(hist.tonos || []), fraseTono(pieza)].slice(-40);
     for (const [k, v] of Object.entries(pieza.usos || {})) hist[k] = [...(hist[k] || []), ...v].slice(-60);
     if (pieza.formato === 'banderas' && pieza.variante) hist.banderasVar = [...(hist.banderasVar || []), pieza.variante].slice(-12);
     if (pieza.tema5) hist.temas5 = [...(hist.temas5 || []), pieza.tema5].slice(-10);

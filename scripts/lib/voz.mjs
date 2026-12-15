@@ -88,7 +88,18 @@ function narrarSapi(textos, nombre, velocidad, SR, log) {
 }
 
 // textos → [Float32Array] en el mismo orden, o null si no hay Piper/voz
-export function narrar(textos, { SR = 44100, voz = process.env.VOZ || VOZ_DEFECTO, velocidad = 1.0, log = (m) => process.stderr.write(m) } = {}) {
+// Hasta 3 intentos si el motor falla (2026-12-15: un video sin voz al principio es peor que 6 s de espera); null si el
+// motor no está instalado o si los 3 intentos fallan
+export function narrar(textos, op = {}) {
+  for (let i = 1; i <= 3; i++) {
+    const a = narrarUna(textos, op);
+    if (a !== undefined) return a;
+    (op.log || ((m) => process.stderr.write(m)))(`Reintento ${i}/3 de la voz\n`);
+    if (i < 3) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 3000);
+  }
+  return null;
+}
+function narrarUna(textos, { SR = 44100, voz = process.env.VOZ || VOZ_DEFECTO, velocidad = 1.0, log = (m) => process.stderr.write(m) } = {}) {
   if (voz.startsWith('sapi:')) return process.platform === 'win32' ? narrarSapi(textos, voz.slice(5), velocidad, SR, log) : null;
   const py = python(), { pedido, archivo } = motor(voz);
   if (!py || !fs.existsSync(archivo)) { log(`Sin narración: falta ${py ? `la voz ${voz}` : 'Piper'} (ver scripts/lib/voz.mjs)\n`); return null; }
@@ -97,7 +108,7 @@ export function narrar(textos, { SR = 44100, voz = process.env.VOZ || VOZ_DEFECT
     const r = spawnSync(py, [path.join(ROOT, 'scripts', 'voz.py')], { input: JSON.stringify({ ...pedido, dir, textos: textos.map(paraLeer), velocidad }), encoding: 'utf8', maxBuffer: 16 << 20,
       // Sin modo UTF-8, Python en Windows lee «á» como «Ã¡» y la voz «lee las tildes»
       env: { ...process.env, PYTHONUTF8: '1', PYTHONIOENCODING: 'utf-8' } });
-    if (r.status !== 0) { log(`Sin narración: Piper falló (${String(r.stderr).trim().slice(-300)})\n`); return null; }
+    if (r.status !== 0) { log(`Sin narración: Piper falló (${String(r.stderr).trim().slice(-300)})\n`); return undefined; }
     return textos.map((_, i) => leerWav(path.join(dir, `${String(i).padStart(3, '0')}.wav`), SR));
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 }

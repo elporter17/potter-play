@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from './node-env.mjs';
-import { textoConTono } from './tono.mjs';
+import { textoConTono, opTono } from './tono.mjs';
 
 export const DIR_COLA = path.join(ROOT, 'video3d', 'guiones', 'cola');
 export const ESTADO = path.join(ROOT, 'data', 'video3d-cola.json');
@@ -49,7 +49,7 @@ const ETIQUETAS = { ciencia: ['ciencia', 'datoscientificos'], historia: ['histor
 // La primera línea lleva el tono del video (scripts/lib/tono.mjs: coloquial o picante; los «explicados», solo coloquial)
 export function textoPost(g) {
   if (g.formato === 'corto') return textoPostBase(g); // los cortos traen su propia descripción, sin muletilla de tono
-  return textoConTono(textoPostBase(g), g.id, { suave: g.categoria === 'noticia' || g.categoria === 'minihistoria' });
+  return textoConTono(textoPostBase(g), g.id, opTono(g));
 }
 function textoPostBase(g) {
   if (g.descripcion) return `${g.titulo} ${g.emoji || '🤯'}

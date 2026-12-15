@@ -37,6 +37,7 @@ export function crear(nivel, usados, h) {
   return {
     id: g.id, piensa: PIENSA, dur: DUR,
     pregunta: g.cat, opciones: items.map((x) => x[1]), respuesta: null, sello: '¿CUÁL ELIMINAS?',
+    voz: `${g.cat}. ${items.slice(0, 3).map((x) => x[1]).join(', ')} o ${items[3][1]}.`,
     datos: { cat: g.cat, items }
   };
 }
