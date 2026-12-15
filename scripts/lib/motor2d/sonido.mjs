@@ -151,11 +151,21 @@ export function filtrarVoz(x, tipo) {
   const lp = (c) => { let a = 0; return (v) => (a += c * (v - a)); }, hp = (c) => { let a = 0, p = 0; return (v) => { a = c * (a + v - p); p = v; return a; }; };
   if (tipo === 'telefono') { const f1 = hp(0.96), f2 = lp(0.38), f3 = lp(0.38); for (let i = 0; i < x.length; i++) y[i] = Math.tanh(f3(f2(f1(x[i]))) * 2.6) * 0.55; }
   else if (tipo === 'pared') { const f1 = lp(0.07), f2 = lp(0.07); for (let i = 0; i < x.length; i++) y[i] = f2(f1(x[i])) * 1.9; for (const [d, g] of [[0.045, 0.35], [0.11, 0.2], [0.19, 0.12]]) { const D = Math.floor(d * SR); for (let i = 0; i + D < y.length && i < x.length; i++) y[i + D] += y[i] * g; } }
+  else if (tipo === 'casete') {
+    const f1 = hp(0.93), f2 = lp(0.3), f3 = lp(0.3); let pos = 0, sem = 12345; const rnd = () => ((sem = (sem * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff);
+    let corte = 0;
+    for (let i = 0; i < x.length; i++) {
+      pos += 1 + 0.009 * Math.sin(2 * Math.PI * 0.55 * i / SR) + 0.003 * Math.sin(2 * Math.PI * 5.1 * i / SR);
+      const j = Math.min(x.length - 2, Math.floor(pos)), fr = pos - j, v = pos < x.length - 1 ? x[j] * (1 - fr) + x[j + 1] * fr : 0;
+      if (corte <= 0 && rnd() < 0.6 / SR) corte = Math.floor(SR * (0.03 + rnd() * 0.08)); const g = corte-- > 0 ? 0.25 : 1;
+      y[i] = Math.tanh(f3(f2(f1(v))) * 3.2) * 0.5 * g + (rnd() - 0.5) * 0.035;
+    }
+  }
   else if (tipo === 'eco') { y.set(x); for (const [d, g] of [[0.16, 0.42], [0.33, 0.26], [0.5, 0.14]]) { const D = Math.floor(d * SR); for (let i = 0; i < x.length && i + D < y.length; i++) y[i + D] += x[i] * g; } }
   else return x;
   return y;
 }
-export const FILTROS_VOZ = ['telefono', 'pared', 'eco'];
+export const FILTROS_VOZ = ['telefono', 'pared', 'eco', 'casete'];
 
 /* ---------- mezcla ---------- */
 // voces: [{ t, audio }] · efectos: [{ t, nombre, v }] · ambientes: [{ a, b, tipo, v }] · intensidad(t) para la música

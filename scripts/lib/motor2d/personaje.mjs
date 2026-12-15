@@ -169,6 +169,10 @@ function objetoMano(ctx, nombre, Hp, Ep, t, alOido = false) {
     ctx.rotate(-an - Math.PI / 2 + Math.PI / 2); ctx.fillStyle = '#e9e2cf'; ctx.fillRect(-2, -13, 4, 13); ctx.strokeRect(-2, -13, 4, 13);
     const f = 1 + 0.15 * Math.sin(t * 23) + 0.1 * Math.sin(t * 37); ctx.fillStyle = '#ffcf6b'; ctx.beginPath(); ctx.ellipse(0, -16, 1.6, 3.2 * f, 0, 0, PI2); ctx.fill();
     luz = { tipo: 'brillo', local: [0, -16], alcance: 190, color: '#ffb35c', fuerza: 0.9, parpadeo: true };
+  } else if (nombre === 'celular_rojo') { // celular viejo de tapa, abierto
+    ctx.rotate(-Math.PI / 2); ctx.fillStyle = '#a3171c'; ctx.beginPath(); ctx.roundRect(-3.2, -1, 6.4, 7, 1.2); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.roundRect(-3.2, 6.4, 6.4, 7.5, 1.2); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#8fd0b8'; ctx.fillRect(-2.2, 7.6, 4.4, 4.2);
+    luz = { tipo: 'brillo', local: [0, 9], alcance: 48, color: '#ff6a5a', fuerza: 0.6 };
   } else if (nombre === 'taza') {
     ctx.rotate(-an); ctx.fillStyle = '#d9d4c7'; ctx.beginPath(); ctx.roundRect(-3, -8, 8, 9, 1.5); ctx.fill(); ctx.stroke();
   } else if (nombre === 'llave') {

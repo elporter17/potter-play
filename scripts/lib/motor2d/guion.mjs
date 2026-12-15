@@ -8,7 +8,7 @@ import { POSES_TODAS, EXPRESIONES, CICLOS } from './poses.mjs';
 import { normalizar, PELOS, ROPAS, ACCESORIOS, EDADES, PIELES } from './personaje.mjs';
 import { FONDOS, NOMBRES_OBJETOS } from './fondos.mjs';
 import { NOMBRES_SONIDOS, AMBIENTES, cambiarTono, recortar, filtrarVoz, FILTROS_VOZ } from './sonido.mjs';
-import { PANTALLAS } from './pantallas.mjs';
+import { PANTALLAS, INSERTOS } from './pantallas.mjs';
 import { SR, hash, azar } from './util.mjs';
 import { narrar, hayVozLocal, VOZ_DEFECTO } from '../voz.mjs';
 
@@ -52,23 +52,27 @@ export function validar(g) {
   partes.forEach((p, i) => { if (p !== i + 1) E.push(`Los episodios deben ir numerados 1..N en orden (el ${i + 1}.º dice parte ${p}).`); });
   for (const ep of g.episodios || []) {
     const P = `Parte ${ep.parte}`;
+    for (const k of ['sello', 'cierre']) if (ep[k] && /[←-⇿≈\p{Extended_Pictographic}]/u.test(ep[k])) E.push(`${P}: «${k}» tiene flechas, ≈ o emojis.`);
     if (!ep.gancho) E.push(`${P}: falta «gancho» (texto de los primeros 3 s).`);
     else if (palabrasDe(ep.gancho).length > 12) A.push(`${P}: el gancho tiene ${palabrasDe(ep.gancho).length} palabras; mejor ≤ 10 para leerlo en 3 s.`);
     if (!Array.isArray(ep.escenas) || !ep.escenas.length) { E.push(`${P}: no tiene escenas.`); continue; }
     let palabras = 0, pausas = 0;
     ep.escenas.forEach((es, k) => {
       const S = `${P}, escena ${k + 1}`;
-      if (es.inserto) { if (es.inserto.tipo !== 'celular') E.push(`${S}: inserto «${es.inserto.tipo}» no existe (celular).`); if (es.inserto.pantalla && !PANTALLAS.includes(es.inserto.pantalla)) E.push(`${S}: pantalla «${es.inserto.pantalla}» no existe (${PANTALLAS.join(', ')}).`); if (es.inserto.mano && !ids.has(es.inserto.mano)) E.push(`${S}: la mano del inserto es de «${es.inserto.mano}», que no está en «personajes».`); }
-      else if (!FONDOS[es.fondo]) E.push(`${S}: fondo «${es.fondo}» no existe (${Object.keys(FONDOS).join(', ')}).`);
+      const enEscena = new Set(), fondoDe = {};
+      // Una «vista»: fondo con objetos, actores y cámara, o un inserto a pantalla completa
+      const vista = (v, S) => {
+        if (v.inserto) { if (!INSERTOS.includes(v.inserto.tipo)) E.push(`${S}: inserto «${v.inserto.tipo}» no existe (${INSERTOS.join(', ')}).`); if (v.inserto.pantalla && !PANTALLAS.includes(v.inserto.pantalla)) E.push(`${S}: pantalla «${v.inserto.pantalla}» no existe (${PANTALLAS.join(', ')}).`); if (v.inserto.mano && !ids.has(v.inserto.mano)) E.push(`${S}: la mano del inserto es de «${v.inserto.mano}», que no está en «personajes».`); }
+        else if (!FONDOS[v.fondo]) E.push(`${S}: fondo «${v.fondo}» no existe (${Object.keys(FONDOS).join(', ')}).`);
+        for (const o of v.objetos || []) if (!NOMBRES_OBJETOS.includes(o.id)) E.push(`${S}: objeto «${o.id}» no existe (${NOMBRES_OBJETOS.join(', ')}).`);
+        for (const a of v.actores || []) { if (!ids.has(a.id)) E.push(`${S}: el actor «${a.id}» no está en «personajes».`); enEscena.add(a.id); fondoDe[a.id] = v.fondo; revisarEstado(a, S, a.id, E, v.fondo); }
+        camara(v.camara, S, new Set((v.actores || []).map((a) => a.id)), E);
+      };
+      const subs = es.repaso || es.dividida;
+      if (subs) { if (!Array.isArray(subs) || !subs.length) E.push(`${S}: «${es.repaso ? 'repaso' : 'dividida'}» debe ser una lista de vistas.`); else { if (es.dividida && subs.length !== 2) E.push(`${S}: «dividida» lleva exactamente 2 vistas (izquierda y derecha).`); subs.forEach((v, i) => vista(v, `${S}, ${es.repaso ? 'repaso' : 'mitad'} ${i + 1}`)); } }
+      else vista(es, S);
       if (es.transicion && !TRANSICIONES.includes(es.transicion)) E.push(`${S}: transición «${es.transicion}» no existe (${TRANSICIONES.join(', ')}).`);
       if (es.ambiente && !AMBIENTES[es.ambiente]) E.push(`${S}: ambiente «${es.ambiente}» no existe (${Object.keys(AMBIENTES).join(', ')}).`);
-      for (const o of es.objetos || []) if (!NOMBRES_OBJETOS.includes(o.id)) E.push(`${S}: objeto «${o.id}» no existe (${NOMBRES_OBJETOS.join(', ')}).`);
-      const enEscena = new Set();
-      for (const a of es.actores || []) {
-        if (!ids.has(a.id)) E.push(`${S}: el actor «${a.id}» no está en «personajes».`);
-        enEscena.add(a.id); revisarEstado(a, S, a.id, E, es.fondo);
-      }
-      camara(es.camara, S, enEscena, E);
       if (!Array.isArray(es.lineas) || !es.lineas.length) A.push(`${S}: no tiene líneas (solo dura su «cola»).`);
       for (const [j, l] of (es.lineas || []).entries()) {
         const L = `${S}, línea ${j + 1}`;
@@ -81,15 +85,17 @@ export function validar(g) {
         for (const ac of l.acciones || []) {
           const T = `${L}, acción`;
           if (typeof ac.en === 'string' && ac.en.startsWith('@') && !palabrasDe(l.texto).some((w) => limpia(w) === limpia(ac.en.slice(1)))) E.push(`${T}: «${ac.en}» no es una palabra de la línea.`);
-          if (ac.quien) { if (!enEscena.has(ac.quien)) E.push(`${T}: «${ac.quien}» no está en «actores» de la escena.`); revisarEstado(ac, T, ac.quien, E, es.fondo); }
+          if (ac.quien) { if (!enEscena.has(ac.quien)) E.push(`${T}: «${ac.quien}» no está en «actores» de la escena.`); revisarEstado(ac, T, ac.quien, E, fondoDe[ac.quien]); }
           if (ac.efecto && !EFECTOS.includes(ac.efecto)) E.push(`${T}: efecto «${ac.efecto}» no existe (${EFECTOS.join(', ')}).`);
           if (ac.sonido && !NOMBRES_SONIDOS.includes(ac.sonido)) E.push(`${T}: sonido «${ac.sonido}» no existe (${NOMBRES_SONIDOS.join(', ')}).`);
           if (ac.camara) camara(ac.camara, T, enEscena, E);
+          if (ac.mitad != null && !(es.dividida && [0, 1].includes(ac.mitad))) E.push(`${T}: «mitad» (0 o 1) solo vale en una escena «dividida».`);
           if (ac.pantalla && (!es.inserto || !PANTALLAS.includes(ac.pantalla))) E.push(`${T}: «pantalla» solo vale en una escena con inserto (${PANTALLAS.join(', ')}).`);
           if (ac.cambia) { const hay = new Set([...(FONDOS[es.fondo]?.fijos || []), ...(es.objetos || [])].map((o) => o.id)); for (const id of Object.keys(ac.cambia)) if (!hay.has(id)) E.push(`${T}: «cambia» apunta a «${id}», que no es un objeto de la escena.`); }
         }
       }
       pausas += es.cola ?? 0.6;
+      if (es.video && es.video.hora && !/^\d\d:\d\d(:\d\d)?$/.test(es.video.hora)) E.push(`${S}: «video.hora» va como 03:16:58.`);
       if (es.rotulo && /[←-⇿≈\p{Extended_Pictographic}]/u.test(es.rotulo)) E.push(`${S}: el rótulo tiene flechas, ≈ o emojis.`);
     });
     const est = palabras * SEG_POR_PALABRA + pausas + (g.tipo === 'serie' ? 3.2 : 2.4);

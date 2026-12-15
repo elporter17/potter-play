@@ -31,7 +31,7 @@ function aZ(v, z, fondo) { if (typeof v === 'string' && fondo.puntos?.[v]) retur
 function pistaActor(a, escena, eventos, S) {
   const F = escena.fondo, z0 = aZ(a.x, a.z, F);
   let st = { x: aPx(a.x, F), z: z0, pose: a.pose || 'de_pie', posePrev: a.pose || 'de_pie', poseT: -9, expr: a.expresion || 'neutral', exprPrev: a.expresion || 'neutral', exprT: -9,
-    mira: a.mira === 'izq' ? -1 : 1, mirada: a.mirada || 'frente', objeto: a.objeto ?? null, visible: a.visible !== false, mov: null, saltoT: -9, sentado: !!a.sentado, ondas: !!a.ondas };
+    mira: a.mira === 'izq' ? -1 : 1, mirada: a.mirada || 'frente', objeto: a.objeto ?? null, visible: a.visible !== false, mov: null, saltoT: -9, sentado: !!a.sentado, ondas: !!a.ondas, desvT: null, desvDur: 1.5 };
   const marcas = [];
   // «entra»: arranca fuera de cuadro y camina a su x
   if (a.entra) { const x1 = st.x, x0 = a.entra === 'izq' ? -160 : W + 160; st.x = x0; eventos = [{ t: escena.ini + (a.en ?? 0.3), a: x1 / W, z: a.z, pose: a.andar || 'caminar', luego: a.pose || 'de_pie', _abs: true }, ...eventos]; }
@@ -48,6 +48,7 @@ function pistaActor(a, escena, eventos, S) {
     if (ev.salto) n.saltoT = ev.t;
     if (ev.sentado !== undefined) n.sentado = !!ev.sentado;
     if (ev.ondas !== undefined) n.ondas = !!ev.ondas;
+    if (ev.desvanece) { n.desvT = ev.t; n.desvDur = ev.desvanece === true ? 1.5 : ev.desvanece; }
     const destino = ev.sale ? (ev.sale === 'izq' ? -200 / W : (W + 200) / W) : ev.a;
     if (destino != null) {
       const x1 = ev._abs ? destino * W : aPx(destino, F), z1 = ev.z ?? (typeof destino === 'string' ? aZ(destino, z, F) : z);
@@ -78,7 +79,7 @@ function pistaActor(a, escena, eventos, S) {
     const sa = t - s.saltoT; if (sa >= 0 && sa < 0.9) { poseQ = { ...poseQ, salto: poseQ.salto + (sa < 0.35 ? 12 * Math.sin(Math.PI * sa / 0.35) : 0), torso: poseQ.torso - 6 * Math.exp(-sa * 4) }; x += sa < 0.9 ? Math.sin(sa * 60) * 2 * (1 - sa) : 0; }
     const expr = mezclarExpr(s.exprPrev, s.expr, easeInOut((t - s.exprT) / 0.3));
     let parp = 0; for (const b of parpados) { const d = t - b; if (d >= 0 && d < 0.16) parp = 1 - Math.abs(d - 0.08) / 0.08; }
-    return { x, z, pose: poseQ, expr, mira: s.mira, mirada: s.mirada, objeto: s.objeto, visible: s.visible, parpadeo: clamp(parp), ondas: s.ondas };
+    return { x, z, pose: poseQ, expr, mira: s.mira, mirada: s.mirada, objeto: s.objeto, visible: s.visible, parpadeo: clamp(parp), ondas: s.ondas, desv: s.desvT != null ? clamp((t - s.desvT) / s.desvDur) : 0 };
   };
 }
 
@@ -122,11 +123,15 @@ export function crearRender(C, { root }) {
   const { g, ep, escenas, lineas, personajes } = C, estilo = g.estilo || {};
   const cv = createCanvas(W, H), ctx = cv.getContext('2d'), aux = createCanvas(W, H), actx = aux.getContext('2d');
   const caches = new Map();
-  const fondoCache = (nombre) => { if (!caches.has(nombre)) { const c = createCanvas(W * CACHE_ESC, H * CACHE_ESC), x = c.getContext('2d'); x.scale(CACHE_ESC, CACHE_ESC); FONDOS[nombre].pintar(x, {}); caches.set(nombre, c); } return caches.get(nombre); };
-  // Pistas por escena
-  for (const e of escenas) {
+  const fondoCache = (nombre, dia) => { const k = nombre + (dia ? ':dia' : ''); if (!caches.has(k)) { const c = createCanvas(W * CACHE_ESC, H * CACHE_ESC), x = c.getContext('2d'); x.scale(CACHE_ESC, CACHE_ESC); FONDOS[nombre].pintar(x, { dia: !!dia }); caches.set(k, c); } return caches.get(k); };
+  const subCv = createCanvas(W, H), sctx = subCv.getContext('2d'), tmpCv = createCanvas(W, H), tctx = tmpCv.getContext('2d');
+  // Ruido (grano de video y estática): 4 baldosas que se alternan por cuadro
+  const ruidos = [0, 1, 2, 3].map((k) => { const c = createCanvas(256, 256), x = c.getContext('2d'), img = x.createImageData(256, 256), r = azar(77 + k); for (let i = 0; i < img.data.length; i += 4) { const v = r() * 255; img.data[i] = img.data[i + 1] = img.data[i + 2] = v; img.data[i + 3] = 255; } x.putImageData(img, 0, 0); return c; });
+  function grano(c, t, fuerza, modo = 'overlay') { const r = azar(hash('g' + Math.floor(t * FPS))); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = modo; c.globalAlpha = fuerza; c.fillStyle = c.createPattern(ruidos[Math.floor(r() * 4)], 'repeat'); c.translate(-r() * 256, -r() * 256); c.fillRect(0, 0, W + 256, H + 256); c.restore(); }
+  function rayas(c, a = 0.1) { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = `rgba(0,0,0,${a})`; for (let y = 0; y < H; y += 4) c.fillRect(0, y, W, 2); c.restore(); }
+  function desaturar(c, k, tinte, aTinte) { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = 'saturation'; c.globalAlpha = k; c.fillStyle = '#808080'; c.fillRect(0, 0, W, H); if (tinte) { c.globalCompositeOperation = 'color'; c.globalAlpha = aTinte; c.fillStyle = tinte; c.fillRect(0, 0, W, H); } c.restore(); }
+  function prepararEscena(e, evs) {
     e.pistas = {};
-    const evs = C.eventos.filter((v) => v.escena === e.k);
     for (const a of e.spec.actores || []) e.pistas[a.id] = pistaActor(a, e, evs.filter((v) => v.quien === a.id), personajes[a.id]);
     e.camaras = [{ t: e.ini, ...(e.spec.camara || { plano: 'general' }), dur: 0 }, ...evs.filter((v) => v.camara).map((v) => ({ dur: 1.4, ...v.camara, t: v.t }))];
     e.efs = evs.filter((v) => v.efecto);
@@ -136,7 +141,11 @@ export function crearRender(C, { root }) {
     const fijos = (e.fondo?.fijos || []).map((o) => ({ ...o })), propios = e.spec.objetos || [];
     for (const o of propios) { const i = fijos.findIndex((x) => x.id === o.id && !o.nuevo); if (i >= 0) fijos[i] = { ...fijos[i], ...o }; else fijos.push({ ...o }); }
     e.objetos = fijos;
+    const sub = (spec, i, ini, fin, filtro) => { const s = { k: e.k + '.' + i, spec, ini, fin, fondo: FONDOS[spec.fondo] }; prepararEscena(s, evs.filter(filtro)); return s; };
+    if (e.spec.repaso) { const d = (e.fin - e.ini) / e.spec.repaso.length; e.subs = e.spec.repaso.map((x, i) => sub(x, i, e.ini + i * d, e.ini + (i + 1) * d, () => false)); }
+    if (e.spec.dividida) e.subs = e.spec.dividida.map((x, i) => sub(x, i, e.ini, e.fin, (v) => v.mitad === i || (v.mitad == null && !v.camara && (!v.quien || (x.actores || []).some((a) => a.id === v.quien)))));
   }
+  for (const e of escenas) prepararEscena(e, C.eventos.filter((v) => v.escena === e.k));
   // Boca: envolvente de cada línea
   for (const l of lineas) l.env = l.audio ? envolvente(l.audio, FPS) : null;
   const hablaDe = (id, t) => {
@@ -184,6 +193,20 @@ export function crearRender(C, { root }) {
 
   function dibujarEscena(c, e, t) {
     const F = e.fondo, sp = e.spec, I = relampago(C.relampagos, t);
+    const nada = { cam: { cx: W / 2, cy: H / 2, z: 1 }, estados: {} };
+    if (sp.repaso) { // «Anteriormente»: cuadros cortos de partes anteriores, sin color, con grano y un destello en cada corte
+      const n = e.subs.length, d = (e.fin - e.ini) / n, i = clamp(Math.floor((t - e.ini) / d), 0, n - 1), s = e.subs[i];
+      dibujarEscena(c, s, t); desaturar(c, 0.85, '#b08a5a', 0.18); grano(c, t, 0.22); rayas(c, 0.08);
+      const k = t - s.ini; if (k < 0.18) { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = `rgba(255,255,255,${0.7 * (1 - k / 0.18)})`; c.fillRect(0, 0, W, H); c.restore(); }
+      return nada;
+    }
+    if (sp.dividida) { // pantalla dividida: dos escenas en mitades verticales con un leve desfase
+      e.subs.forEach((s, i) => { sctx.setTransform(1, 0, 0, 1, 0, 0); sctx.globalAlpha = 1; sctx.globalCompositeOperation = 'source-over'; sctx.fillStyle = '#000'; sctx.fillRect(0, 0, W, H);
+        const dy = Math.sin(t * 0.8 + i * Math.PI) * 12 - 24, cx0 = clamp((s.spec.centro ?? 0.5) * W - 270, 0, W - 540); s.recorte = [cx0, cx0 + 540]; dibujarEscena(sctx, s, t);
+        c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.beginPath(); c.rect(i * 540, 0, 540, H); c.clip(); c.drawImage(subCv, cx0, 0, 540, H, i * 540, dy, 540, H + 48); c.restore(); });
+      c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = '#000'; c.fillRect(533, 0, 14, H); c.fillStyle = 'rgba(255,255,255,0.35)'; c.fillRect(539, 0, 2, H); c.restore();
+      return nada;
+    }
     if (sp.inserto) {
       let est = { pantalla: sp.inserto.pantalla, desde: 0, piel: sp.inserto.mano ? personajes[sp.inserto.mano]?.piel : null };
       for (const p of e.pantallas) if (p.t <= t) est = { ...est, pantalla: p.pantalla, desde: p.t - e.ini };
@@ -199,7 +222,7 @@ export function crearRender(C, { root }) {
     const M = [z * Math.cos(cam.rot), z * Math.sin(cam.rot), -z * Math.sin(cam.rot), z * Math.cos(cam.rot), W / 2 - cam.cx * z + cam.ox, H / 2 - cam.cy * z + cam.oy];
     const aplicar = (x) => x.setTransform(...M);
     c.save(); aplicar(c);
-    c.drawImage(fondoCache(sp.fondo), 0, 0, W, H);
+    c.drawImage(fondoCache(sp.fondo, sp.dia), 0, 0, W, H);
     if (sp.lluvia && F.ventanas?.length) lluviaVentana(c, F.ventanas, t, typeof sp.lluvia === 'number' ? sp.lluvia : 1);
     if (I > 0) for (const [x, y, w, h] of F.ventanas || []) { c.fillStyle = `rgba(225,235,255,${0.85 * I})`; c.fillRect(x, y, w, h); }
     const luces = [];
@@ -214,22 +237,51 @@ export function crearRender(C, { root }) {
       const otro = typeof s.mirada === 'string' && estados[s.mirada];
       const g0 = s.pose.giro, mir = s.mirada === 'camara' ? [-0.55 * g0, 0] : s.mirada === 'arriba' ? [0.2, -1] : s.mirada === 'abajo' ? [0.2, 0.9] : s.mirada === 'izq' ? [-s.mira, 0] : s.mirada === 'der' ? [s.mira, 0] : otro ? [Math.sign(otro.x - s.x) * s.mira, 0] : [0.5, 0];
       mir[0] += (ruido1(t * 1.3, hash(id) % 97) - 0.5) * 0.25;
-      const r = dibujarPersonaje(c, s.S, { pose: s.pose, expr: s.expr, mira: s.mira, mirada: mir, parpadeo: s.parpadeo, habla: hablaDe(id, t), objeto: s.objeto, t, luzLado: -1 }, s.x, s.y, s.px);
+      const args = { pose: s.pose, expr: s.expr, mira: s.mira, mirada: mir, parpadeo: s.parpadeo, habla: hablaDe(id, t), objeto: s.objeto, t, luzLado: -1 };
+      if (s.desv >= 1) continue;
+      if (s.desv > 0) { // se deshace en estática: el personaje se dibuja aparte, se llena de ruido y se corta en franjas desplazadas
+        tctx.setTransform(1, 0, 0, 1, 0, 0); tctx.globalAlpha = 1; tctx.clearRect(0, 0, W, H); aplicar(tctx); dibujarPersonaje(tctx, s.S, args, s.x, s.y, s.px);
+        const r = azar(hash('st' + Math.floor(t * FPS))), k = s.desv;
+        tctx.setTransform(1, 0, 0, 1, 0, 0); tctx.globalCompositeOperation = 'source-atop'; tctx.globalAlpha = Math.min(1, 0.25 + k * 1.4); tctx.fillStyle = tctx.createPattern(ruidos[Math.floor(r() * 4)], 'repeat'); tctx.fillRect(0, 0, W, H); tctx.globalCompositeOperation = 'source-over'; tctx.globalAlpha = 1;
+        c.save(); c.setTransform(1, 0, 0, 1, 0, 0); for (let y = 0; y < H; y += 6) { const big = r() < 0.1, off = (r() - 0.5) * (8 + k * (big ? 260 : 60)); c.globalAlpha = clamp((1 - k) * (0.5 + 0.5 * r())); c.drawImage(tmpCv, 0, y, W, 6, off, y, W, 6); } c.restore();
+        continue;
+      }
+      const r = dibujarPersonaje(c, s.S, args, s.x, s.y, s.px);
       if (r.emisor) luces.push(r.emisor.tipo === 'cono' ? r.emisor : { ...r.emisor, tipo: 'punto', radio: r.emisor.alcance * 1.5 });
       if (s.ondas && r.emisor) ondasDe(c, r.emisor.x, r.emisor.y, s.px, s.mira, t);
     }
     objetos(true);
+    // Luz de relleno en planos cerrados: la cara se ve aunque el cuarto esté a oscuras
+    const relleno = clamp((z - 1.35) / 0.9);
+    if (relleno > 0) for (const s of Object.values(estados)) if (s.visible && s.desv < 1) luces.push({ tipo: 'punto', x: s.cabeza[0], y: s.cabeza[1] + 3 * s.px, radio: 70 * s.px, color: '#c4d2ee', fuerza: 0.34 * relleno });
     const exterior = !!F.exterior;
     if (sp.niebla || (exterior && sp.niebla !== 0)) niebla(c, t, { fuerza: typeof sp.niebla === 'number' ? sp.niebla : 0.7, y: exterior ? 1300 : 1450 });
     if (sp.fondo === 'atico') polvo(c, t, [380, 520, 400, 900]);
     c.restore();
     // Luces del fondo (se apagan con «apagon»)
     let on = sp.apagado ? 0 : 1; for (const f of e.efs) { const d = t - f.t; if (d < 0) continue; if (f.efecto === 'apagon') on = d < 0.5 ? (Math.floor(d * 20) % 2 ? 0.5 : 0.05) : 0; if (f.efecto === 'encender') on = d < 0.4 ? (Math.floor(d * 16) % 2 ? 0.2 : 0.8) : 1; }
-    const base = F.luces({}).filter((_, i) => !(sp.apagar || []).includes(i)).map((l) => ({ ...l, fuerza: (l.fuerza ?? 0.7) * (l.tipo === 'rect' ? 1 : on) }));
-    iluminar(c, { cam: aplicar, luces: [...base, ...(sp.luces || []), ...luces], oscuridad: (sp.oscuridad ?? F.oscuridad) + (1 - on) * 0.12, t, flash: I });
+    const base = F.luces({ dia: !!sp.dia }).filter((_, i) => !(sp.apagar || []).includes(i)).map((l) => ({ ...l, fuerza: (l.fuerza ?? 0.7) * (l.tipo === 'rect' ? 1 : on) }));
+    iluminar(c, { cam: aplicar, luces: [...base, ...(sp.luces || []), ...luces], oscuridad: (sp.oscuridad ?? F.oscuridad) + (1 - on) * 0.12 - 0.07 * relleno, t, flash: I });
     if (exterior && sp.lluvia) lluviaAfuera(c, t, typeof sp.lluvia === 'number' ? sp.lluvia : 1);
     for (const f of e.efs) if (f.efecto === 'flash' && t >= f.t && t < f.t + 0.3) { c.fillStyle = `rgba(255,255,255,${0.8 * (1 - (t - f.t) / 0.3)})`; c.fillRect(0, 0, W, H); }
+    if (sp.video) videoCamara(c, sp.video, t - e.ini, t, e.recorte);
     return { cam, estados };
+  }
+
+  // Video de cámara de seguridad: sin color, verdoso, grano fuerte, rayas, hora que avanza y «REC»
+  function videoCamara(c, V, ts, t, [xa, xb] = [0, W]) {
+    const xl = Math.max(SEGURA.x0, xa + 30) + 10, xr = Math.min(SEGURA.x1, xb - 30) - 14;
+    desaturar(c, 0.92, '#7fae8c', 0.3);
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = 'screen'; c.fillStyle = 'rgba(30,48,36,0.55)'; c.fillRect(0, 0, W, H); c.restore();
+    grano(c, t, 0.3); rayas(c, 0.12);
+    const r = azar(hash('v' + Math.floor(t * 6))); if (r() < 0.18) { const y = r() * H, h = 20 + r() * 90; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.drawImage(c.canvas, 0, y, W, h, (r() - 0.5) * 50, y, W, h); c.restore(); }
+    const [hh, mm, ss] = String(V.hora || '03:16:58').split(':').map(Number), tot = hh * 3600 + mm * 60 + (ss || 0) + Math.floor(ts * (V.ritmo ?? 1)), p2 = (x) => String(x).padStart(2, '0');
+    const hora = `${p2(Math.floor(tot / 3600) % 24)}:${p2(Math.floor(tot / 60) % 60)}:${p2(tot % 60)}`;
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.font = '800 40px Montserrat'; c.textBaseline = 'middle'; c.fillStyle = 'rgba(235,245,235,0.92)'; c.shadowColor = '#000'; c.shadowBlur = 8;
+    c.textAlign = 'left'; c.fillText(V.etiqueta || 'CAM 1', xl, 300); c.fillText(V.fecha || '', xl, 352); c.font = '800 54px Montserrat'; c.fillText(hora, xl, 416);
+    c.textAlign = 'right'; c.font = '800 40px Montserrat'; c.fillText('REC', xr, 300); if (Math.floor(t * 1.6) % 2) { c.fillStyle = '#ff3030'; c.beginPath(); c.arc(xr - 106, 300, 14, 0, PI2); c.fill(); }
+    c.strokeStyle = 'rgba(235,245,235,0.6)'; c.lineWidth = 4; for (const [x, y, sx, sy] of [[xa + 70, 220, 1, 1], [xb - 70, 220, -1, 1], [xa + 70, 1440, 1, -1], [xb - 70, 1440, -1, -1]]) { c.beginPath(); c.moveTo(x, y + sy * 60); c.lineTo(x, y); c.lineTo(x + sx * 60, y); c.stroke(); }
+    c.restore();
   }
 
   const sceneAt = (t) => { let i = 0; for (let k = 0; k < escenas.length; k++) if (escenas[k].ini <= t) i = k; return i; };
@@ -249,20 +301,20 @@ export function crearRender(C, { root }) {
     ctx.save(); ctx.globalAlpha = k;
     const gr = ctx.createLinearGradient(0, 0, 0, 900); gr.addColorStop(0, 'rgba(0,0,0,0.78)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, 900);
     // Título grande (serif) con brillo rojo
-    const pal = titulo.split(/\s+/); let size = 132, filas;
+    const pal = titulo.split(/\s+/); let size = ep.portada?.reloj ? 118 : 132, filas;
     for (; size >= 70; size -= 4) { ctx.font = `900 ${size}px "Playfair Display"`; filas = []; let cur = ''; for (const w of pal) { const p = cur ? cur + ' ' + w : w; if (ctx.measureText(p).width > SEGURA.x1 - SEGURA.x0 - 20 && cur) { filas.push(cur); cur = w; } else cur = p; } filas.push(cur); if (filas.length <= 3 && filas.every((f) => ctx.measureText(f).width <= SEGURA.x1 - SEGURA.x0 - 20)) break; }
     const cx = (SEGURA.x0 + SEGURA.x1) / 2; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     if (ep.portada?.reloj) { // reloj rojo enorme
       ctx.fillStyle = 'rgba(0,0,0,0.82)'; ctx.beginPath(); ctx.roundRect(cx - 400, 830, 800, 330, 40); ctx.fill(); ctx.strokeStyle = 'rgba(255,40,40,0.35)'; ctx.lineWidth = 4; ctx.stroke();
       relojDigital(ctx, ep.portada.reloj, cx, 995, 230); }
-    filas.forEach((f, i) => { const y = 400 + i * size * 1.02; ctx.shadowColor = 'rgba(200,20,30,0.9)'; ctx.shadowBlur = 40; ctx.lineWidth = 12; ctx.strokeStyle = '#000'; ctx.strokeText(f, cx, y); ctx.fillStyle = '#F4EFE6'; ctx.fillText(f, cx, y); ctx.shadowBlur = 0; });
+    filas.forEach((f, i) => { const y = (ep.portada?.reloj ? 318 : 400) + i * size * 1.02; ctx.shadowColor = 'rgba(200,20,30,0.9)'; ctx.shadowBlur = 40; ctx.lineWidth = 12; ctx.strokeStyle = '#000'; ctx.strokeText(f, cx, y); ctx.fillStyle = '#F4EFE6'; ctx.fillText(f, cx, y); ctx.shadowBlur = 0; });
     ctx.restore();
   }
   function pastillaParte(t) {
     if (g.tipo !== 'serie' || t > 3.3 || C.fragmento) return;
-    const a = t < 3 ? 1 : 1 - (t - 3) / 0.3, txt = `PARTE ${ep.parte}`;
+    const a = t < 3 ? 1 : 1 - (t - 3) / 0.3, txt = ep.sello || `PARTE ${ep.parte}`;
     ctx.save(); ctx.globalAlpha = a; ctx.font = '900 46px Montserrat'; const w = ctx.measureText(txt).width + 60, cx = (SEGURA.x0 + SEGURA.x1) / 2;
-    ctx.fillStyle = 'rgba(190,18,40,0.95)'; ctx.beginPath(); ctx.roundRect(cx - w / 2, 205, w, 76, 38); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, cx, 245); ctx.restore();
+    const py = ep.portada?.reloj ? 176 : 205; ctx.fillStyle = 'rgba(190,18,40,0.95)'; ctx.beginPath(); ctx.roundRect(cx - w / 2, py, w, 70, 35); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, cx, py + 37); ctx.restore();
   }
   function tarjeta(t) {
     const a = t - C.finHistoria; if (a < 0 || C.fragmento) return;
@@ -273,7 +325,8 @@ export function crearRender(C, { root }) {
       ctx.font = '900 150px Montserrat'; ctx.lineWidth = 18; ctx.strokeStyle = '#000'; ctx.save(); ctx.translate(cx, 760); ctx.scale(0.8 + 0.2 * k, 0.8 + 0.2 * k); ctx.strokeText(`PARTE ${ep.parte + 1}`, 0, 0); ctx.fillStyle = '#FFD23C'; ctx.fillText(`PARTE ${ep.parte + 1}`, 0, 0); ctx.restore();
       ctx.font = '900 74px Montserrat'; ctx.strokeText('EN MI PERFIL', cx, 900); ctx.fillStyle = '#fff'; ctx.fillText('EN MI PERFIL', cx, 900);
     } else {
-      ctx.font = '900 180px "Playfair Display"'; ctx.shadowColor = 'rgba(200,20,30,0.9)'; ctx.shadowBlur = 40; ctx.fillStyle = '#F4EFE6'; ctx.fillText('FIN', cx, 800);
+      ctx.font = '900 180px "Playfair Display"'; ctx.shadowColor = 'rgba(200,20,30,0.9)'; ctx.shadowBlur = 40; ctx.fillStyle = '#F4EFE6'; ctx.fillText('FIN', cx, 760); ctx.shadowBlur = 0;
+      if (ep.cierre) { ctx.textAlign = 'left'; const L = maquetar(ctx, ep.cierre.toLocaleUpperCase('es').split(/\s+/), { size: 58, min: 40 }); textoFilas(ctx, L, 960, { color: '#FFD23C', trazo: 10, alfa: clamp((a - 0.5) / 0.4) }); }
     }
     ctx.restore();
   }
@@ -298,6 +351,8 @@ export function crearRender(C, { root }) {
     // Textos
     portada(t); pastillaParte(t);
     if (t < 3.35 && !C.fragmento && gancho) { const a = t < 3 ? 1 : 1 - (t - 3) / 0.35; textoFilas(ctx, gancho, t < 1.6 ? 720 : lerp(720, 470, ease((t - 1.6) / 0.4)), { color: '#FFD23C', trazo: 12, alfa: a, escala: 0.94 + 0.06 * ease(t / 0.2) }); }
+    if (e.spec.repaso && !C.fragmento) { const a = clamp((t - 1.5) / 0.3) * clamp((e.fin - t) / 0.3); if (a > 0) { ctx.save(); ctx.globalAlpha = a; ctx.font = '900 58px Montserrat'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; const cx = (SEGURA.x0 + SEGURA.x1) / 2, tx = 'ANTERIORMENTE';
+      ctx.lineWidth = 10; ctx.strokeStyle = '#000'; ctx.strokeText(tx, cx, 1110); ctx.fillStyle = '#F4EFE6'; ctx.fillText(tx, cx, 1110); const w = ctx.measureText(tx).width; ctx.fillStyle = 'rgba(200,30,40,0.95)'; ctx.fillRect(cx - w / 2, 1150, w, 6); ctx.restore(); } }
     if (e.spec.rotulo && ts < 2.6) { const a = ts < 0.3 ? ts / 0.3 : ts > 2.2 ? 1 - (ts - 2.2) / 0.4 : 1; ctx.save(); ctx.globalAlpha = clamp(a); ctx.font = '900 112px "Playfair Display"'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       const txt = String(e.spec.rotulo).toLocaleUpperCase('es'), y = 330, cx = (SEGURA.x0 + SEGURA.x1) / 2; ctx.shadowColor = 'rgba(0,0,0,0.9)'; ctx.shadowBlur = 30; ctx.fillStyle = '#F4EFE6'; ctx.fillText(txt, cx, y); ctx.shadowBlur = 0;
       const w = ctx.measureText(txt).width * Math.min(1, ts / 0.8); ctx.fillStyle = 'rgba(200,30,40,0.9)'; ctx.fillRect(cx - w / 2, y + 70, w, 6); ctx.restore(); }
