@@ -1389,11 +1389,12 @@
       {
        "id": "camioneta",
        "x": 0.5,
-       "z": 0.02,
-       "escala": 0.75,
+       "z": 0,
+       "escala": 1.15,
        "cruza": 0,
        "mira": "izq",
-       "oculto": true
+       "oculto": true,
+       "delante": true
       }
      ],
      "actores": [
@@ -1458,14 +1459,14 @@
          "cambia": {
           "camioneta": {
            "oculto": false,
-           "cruza": 0.9
+           "cruza": 1.9
           }
          }
         },
         {
          "en": "@pasara",
          "sonido": "vehiculo",
-         "dur": 1.4
+         "dur": 1.8
         },
         {
          "en": "@pasara",
@@ -1476,9 +1477,6 @@
          "cambia": {
           "pelota": {
            "aplastada": true
-          },
-          "camioneta": {
-           "oculto": true
           }
          }
         },
