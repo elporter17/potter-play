@@ -202,7 +202,7 @@ function quiz(base, hist) {
   return { formato: 'quiz', titulo: '5 preguntas: ¿cuántas aciertas?', escenas, texto, ids: vf.map((d) => d.id), retos: [reto.id] };
 }
 
-function banderas(hist) {
+function banderasClasica(hist) {
   const recientes = new Set(hist.banderas.slice(-80));
   const elegir = (lista, n, ya) => mezclar(lista.filter((c) => !ya.has(c) && !recientes.has(c))).concat(mezclar(lista.filter((c) => !ya.has(c)))).filter((c, i, a) => a.indexOf(c) === i).slice(0, n);
   const ya = new Set();
@@ -228,7 +228,80 @@ function banderas(hist) {
       lineas: [{ texto: '¿CUÁNTAS ADIVINASTE?', size: 100, color: TEMAS.historia.acento }, { texto: '¿Cuántas de las 10 sacaste?', size: 64 }, { texto: `Sigue a ${MARCA} para más`, size: 50, color: 'rgba(255,255,255,0.8)' }] }
   ];
   const texto = `🌎 Adivina las 10 banderas: de fácil a GOD 💀\n\nMenos de 4 segundos por bandera, una pixelada y la última en 2 segundos. Si sacas 10 de 10, eres GOD 💀${OCULTAR}Respuestas:\n${paises.map((c, i) => `${i + 1}. ${bandera(c)} ${nombrePais(c)}`).join('\n')}\n\n#banderas #geografia #quiz #trivia #paises #curiosidades #reels #potterplay`;
-  return { formato: 'banderas', titulo: 'Adivina las 10 banderas', escenas, texto, banderas: paises };
+  return { formato: 'banderas', variante: 'clasica', titulo: 'Adivina las 10 banderas', escenas, texto, banderas: paises };
+}
+
+// ---------- banderas variadas (2026-12-15, pedido del dueño: que no sea siempre el mismo reto) ----------
+// Cada video de banderas es de una variante distinta, y una variante no vuelve hasta pasar ~2 días (salen 2 al día):
+//  · clasica: 10 banderas de medio a GOD con 3 opciones (la de siempre; la última, 2 segundos);
+//  · zoom: solo un pedacito de la bandera que se va alejando;
+//  · pixel: pixeladas que se van aclarando;
+//  · gris: sin colores, en blanco y negro (al responder se ven en color);
+//  · real: «¿cuál es la bandera REAL?» entre la verdadera, una al revés, un espejo y una con colores cambiados;
+//  · relampago: 12 banderas con 2 segundos cada una;
+//  · gemelas: banderas casi iguales, ¿cuál es cuál?;
+//  · capital: ves la bandera y eliges la capital (con la ciudad famosa de trampa);
+//  · tapada: un cuadro «?» tapa el centro de la bandera (escudos y estrellas);
+//  · mitad: solo la mitad de la bandera, izquierda o derecha;
+//  · sinreloj: banderas normales pero sin el reloj en pantalla (el tiempo corre igual).
+export const VARIANTES_BANDERAS = ['clasica', 'zoom', 'pixel', 'gris', 'real', 'relampago', 'gemelas', 'capital', 'tapada', 'mitad', 'sinreloj'];
+function banderas(hist, emojiFam = '', pedida) {
+  const usadas = (hist.banderasVar || []).slice(-4);
+  const libres = VARIANTES_BANDERAS.filter((v) => !usadas.includes(v));
+  const variante = VARIANTES_BANDERAS.includes(pedida) ? pedida : azar(libres.length ? libres : VARIANTES_BANDERAS);
+  if (variante === 'clasica') return banderasClasica(hist);
+  const conBandera = (l) => l.filter((c) => GEO.banderaValida(c, emojiFam));
+  const ya = new Set(), n = variante === 'relampago' ? 12 : variante === 'real' ? 8 : 10;
+  const uno = (lista, k = 1) => nuevoUso(hist, 'banderas', conBandera(lista), k, ya).map((c) => { ya.add(c); return c; });
+  const retos = [], usos = {};
+  let titulo, lineas, texto0;
+  if (variante === 'gemelas') {
+    const grupos = nuevoUso(hist, 'gemelas', GEO.GEMELAS.map((g) => g.join('-')), 8).map((g) => g.split('-'));
+    usos.gemelas = grupos.map((g) => g.join('-'));
+    grupos.forEach((g, i) => retos.push(RETO.gemelas(g, i, grupos.length, i < 3 ? 4.5 : 4)));
+    titulo = 'Banderas gemelas: ¿cuál es cuál?';
+    lineas = [{ texto: 'BANDERAS', size: 130 }, { texto: 'GEMELAS', size: 150, color: TEMAS.geografia.acento }, { texto: '¿CUÁL ES CUÁL?', size: 96 }];
+    texto0 = '👯 Banderas gemelas: casi iguales, pero no. ¿Cuántas distingues? El 90 % falla la última 👀';
+  } else if (variante === 'capital') {
+    const lista = nuevoUso(hist, 'capitalesB', GEO.CAPITALES.map((x) => x[0]), 10);
+    usos.capitalesB = lista;
+    lista.forEach((c, i) => retos.push(RETO.banderaCapital(GEO.CAPITALES.find((x) => x[0] === c), i, lista.length, [4.5, 4.5, 4, 4, 4, 4, 3.5, 3.5, 3.5, 3][i])));
+    titulo = 'Ves la bandera: ¿cuál es la capital?';
+    lineas = [{ texto: 'BANDERA', size: 130 }, { texto: '¿CAPITAL?', size: 160, color: TEMAS.geografia.acento }, { texto: 'Casi todos dicen la ciudad famosa', size: 50, color: 'rgba(255,255,255,0.85)' }];
+    texto0 = '🏛️ Ves la bandera y tienes que decir la capital. Ojo: casi nunca es la ciudad más famosa. ¿Cuántas sacas? 👀';
+  } else if (variante === 'real') {
+    const lista = [...uno(FACILES, 3), ...uno(GEO.MEDIOS, 4), ...uno(GEO.DIFICILES, 3)];
+    for (const c of lista) { const fs = GEO.falsas(c, emojiFam); if (fs && retos.length < n) retos.push(RETO.real(c, fs, retos.length, n, retos.length < 2 ? 5 : 4.5)); }
+    titulo = '¿Cuál es la bandera REAL?';
+    lineas = [{ texto: '¿CUÁL ES', size: 120 }, { texto: 'LA REAL?', size: 170, color: TEMAS.geografia.acento }, { texto: 'Hay trampas: al revés, espejo y colores', size: 50, color: 'rgba(255,255,255,0.85)' }];
+    texto0 = '🪞 ¿Cuál es la bandera REAL? Una está bien y las otras tienen trampa: al revés, en espejo o con los colores cambiados. ¿Cuántas aciertas? 👀';
+  } else {
+    const modo = { zoom: 'zoom', pixel: 'pixel', gris: 'gris', relampago: 'bandera', tapada: 'tapada', mitad: 'mitad', sinreloj: 'bandera' }[variante];
+    const lista = variante === 'relampago' ? [...uno(FACILES, 4), ...uno(GEO.MEDIOS, 5), ...uno(GEO.DIFICILES, 3)]
+      : [...uno(FACILES, 2), ...uno(GEO.MEDIOS, 3), ...uno(GEO.DIFICILES, 3), ...uno(GEO.GOD, 2)];
+    const lento = [4.5, 4.5, 4, 4, 4, 4, 3.5, 3.5, 3.5, 3];
+    const piensas = { zoom: [4.5, 4.5, 4.5, 4, 4, 4, 3.5, 3.5, 3.5, 3], pixel: lento, gris: [4, 4, 4, 4, 3.5, 3.5, 3.5, 3, 3, 3], tapada: lento, mitad: lento, sinreloj: [3.5, 3.5, 3.5, 3.5, 3.5, 3, 3, 3, 3.5, 2.5] }[variante];
+    const extra = { zoom: ' · ZOOM', pixel: ' · PIXELADA', gris: ' · SIN COLOR', relampago: ' · RELÁMPAGO ⚡', tapada: ' · TAPADA', mitad: ' · MITAD', sinreloj: ' · SIN RELOJ' }[variante];
+    lista.forEach((c, i) => {
+      const r = RETO.bandera(c, i, n, variante === 'relampago' ? 2 : piensas[i], modo, extra);
+      if (variante === 'mitad') r.escena.geo.lado = Math.random() < 0.5 ? 0 : 1;
+      if (variante === 'sinreloj') r.escena.sinReloj = true;
+      retos.push(r);
+    });
+    const T = { zoom: ['ZOOM', 'Solo ves un pedacito'], pixel: ['PIXELADAS', 'Se van aclarando'], gris: ['SIN COLOR', 'Solo la forma y las sombras'], relampago: ['RELÁMPAGO', '2 segundos por bandera'], tapada: ['TAPADA', 'Falta el centro de la bandera'], mitad: ['A MEDIAS', 'Solo ves la mitad'], sinreloj: ['SIN RELOJ', 'El tiempo corre aunque no lo veas'] }[variante];
+    titulo = variante === 'relampago' ? 'Adivina las 12 banderas en 2 segundos' : `Adivina las 10 banderas: ${T[0].toLowerCase()}`;
+    lineas = [{ texto: 'BANDERAS', size: 130 }, { texto: T[0], size: variante === 'relampago' ? 130 : 150, color: TEMAS.geografia.acento }, { texto: T[1], size: 56, color: 'rgba(255,255,255,0.85)' }];
+    texto0 = { zoom: '🔍 Adivina las 10 banderas con zoom: solo ves un pedacito y se va alejando. De fácil a GOD 💀', pixel: '🟦 Adivina las 10 banderas pixeladas: se van aclarando, pero el tiempo corre. De fácil a GOD 💀', gris: '⚫⚪ Adivina las 10 banderas sin colores: solo la forma y las sombras. De fácil a GOD 💀', relampago: '⚡ 12 banderas, 2 segundos cada una. ¿Cuántas sacas? 👀', tapada: '❓ Adivina las 10 banderas con el centro tapado: sin escudos ni estrellas. De fácil a GOD 💀', mitad: '✂️ Adivina las 10 banderas viendo solo la mitad. De fácil a GOD 💀', sinreloj: '⏱️ Adivina las 10 banderas sin reloj: el tiempo corre aunque no lo veas. De fácil a GOD 💀' }[variante];
+  }
+  const total = retos.length;
+  const escenas = [
+    { tipo: 'intro', dur: INTRO, tema: 'geografia', portada: true, sonidos: introSonidos, iconos: mezclar(FACILES).slice(0, 5).map(bandera), lineas },
+    ...retos.map((r) => r.escena),
+    { tipo: 'cierre', dur: CIERRE, tema: 'geografia', sonidos: [[0, 'final']],
+      lineas: [{ texto: '¿CUÁNTAS ADIVINASTE?', size: 100, color: TEMAS.geografia.acento }, { texto: `¿Cuántas de las ${total} sacaste?`, size: 64 }, { texto: `Sigue a ${MARCA} para más`, size: 50, color: 'rgba(255,255,255,0.8)' }] }
+  ];
+  const texto = `${texto0}${OCULTAR}Respuestas:\n${retos.map((r, i) => `${i + 1}. ${r.respuesta}`).join('\n')}\n\n#banderas #geografia #quiz #trivia #paises #curiosidades #reels #potterplay`;
+  return { formato: 'banderas', variante, titulo, escenas, texto, banderas: [...ya], usos };
 }
 
 // ---------- retos de geografía difíciles (2026-11-10; scripts/lib/geo-retos.mjs) ----------
@@ -269,6 +342,10 @@ const RETO = {
   capital([c, ok, ...trampas], i, n, piensa = 4.5) {
     const ops = mezclar([ok, ...trampas.slice(0, 2)]);
     return { escena: { tipo: 'opciones', dur: piensa + 2.2, piensa, idx: i, total: n, tema: 'geografia', etiqueta: `${NIVEL(i, n)} · CAPITAL`, texto: `¿Cuál es la capital de ${nombrePais(c)}? ${bandera(c)}`, opciones: ops, respuesta: ops.indexOf(ok), explicacion: `La capital de ${nombrePais(c)} es ${ok}, no ${trampas[0]}.`, sonidos: cuenta(piensa, 'bien') }, respuesta: `Capital de ${nombrePais(c)}: ${ok}` };
+  },
+  banderaCapital([c, ok, ...trampas], i, n, piensa = 4.5) {
+    const ops = mezclar([ok, ...trampas.slice(0, 2)]);
+    return { escena: { tipo: 'opciones', dur: piensa + 2, piensa, idx: i, total: n, tema: 'geografia', etiqueta: `${NIVEL(i, n)} · CAPITAL`, pregunta: '¿Cuál es su capital?', revela: `Es ${ok}`, geo: { c, modo: 'bandera' }, opciones: ops, respuesta: ops.indexOf(ok), sonidos: cuenta(piensa, 'bien') }, respuesta: `${bandera(c)} ${nombrePais(c)}: ${ok}` };
   },
   continente(c, i, n, piensa = 4) {
     const ok = GEO.continenteDe(c), ops = mezclar([ok, ...mezclar(Object.keys(GEO.CONTINENTE_DIFICIL).filter((x) => x !== ok)).slice(0, 2)]);
@@ -683,7 +760,7 @@ async function main() {
     formato: { type: 'string', default: 'auto' }, tema: { type: 'string' }, facebook: { type: 'string', default: 'si' },
     historia: { type: 'boolean', default: true }, instagram: { type: 'string', default: 'si' },
     // TikTok: draft = también como borrador (la copia con solo efectos: allí se le pone la canción del momento)
-    tiktok: { type: 'string', default: 'no' }, youtube: { type: 'string', default: 'si' }, 'dry-run': { type: 'boolean', default: false }, perfil: { type: 'boolean', default: false }, still: { type: 'string' }
+    variante: { type: 'string' }, tiktok: { type: 'string', default: 'no' }, youtube: { type: 'string', default: 'si' }, 'dry-run': { type: 'boolean', default: false }, perfil: { type: 'boolean', default: false }, still: { type: 'string' }
   });
   const fx = setupNode(), emojiFont = fx.emoji ? `"${fx.emoji}"` : '';
   const hist = { ids: [], retos: [], banderas: [], formatos: [], prefieres: [], emojis: [], noticias: [], total: 0, ...leer(HIST, {}) };
@@ -704,7 +781,7 @@ async function main() {
   }
   if (formato === 'dilemas') formato = masViejo(['prefieres', ...(RETOS.eligeuno ? ['eligeuno'] : [])]);
   const base = cargarDatos();
-  const hacer = { debate: debateVideo, comosehace: () => comoSeHace(hist), top10: () => top10(base, hist, o.tema), datos5: () => datos5(base, hist, o.tema), geo: () => geoVideo(hist, emojiFont, o.tema), gtaquiz: () => gtaQuiz(hist), quiz: () => quiz(base, hist), banderas: () => banderas(hist), retos: retosVideo, memoria: memoriaVideo, prefieres: () => prefieresVideo(hist), emojis: () => emojisVideo(hist), noticias: () => noticiasVideo(hist), noticiashn: () => noticiasVideo(hist, 'honduras') };
+  const hacer = { debate: debateVideo, comosehace: () => comoSeHace(hist), top10: () => top10(base, hist, o.tema), datos5: () => datos5(base, hist, o.tema), geo: () => geoVideo(hist, emojiFont, o.tema), gtaquiz: () => gtaQuiz(hist), quiz: () => quiz(base, hist), banderas: () => banderas(hist, emojiFont, o.variante), retos: retosVideo, memoria: memoriaVideo, prefieres: () => prefieresVideo(hist), emojis: () => emojisVideo(hist), noticias: () => noticiasVideo(hist), noticiashn: () => noticiasVideo(hist, 'honduras') };
   hacer.mixto = () => mixtoVideo(hist);
   for (const m of Object.values(RETOS)) hacer[m.id] ||= () => videoReto(m, hist);
   if (!hacer[formato]) throw new Error(`--formato debe ser ${Object.keys(hacer).join(', ')} o auto`);
@@ -791,6 +868,8 @@ async function main() {
     if (pieza.noticiasItems?.length) await marcarPublicadas(pieza.noticiasItems, { formato: 'reel', redes: [o.facebook !== 'no' && 'fb', o.instagram !== 'no' && 'ig', o.tiktok === 'draft' && 'tt', o.youtube !== 'no' && 'yt'].filter(Boolean) });
     hist.prefieres = hist.prefieres.slice(-150); hist.emojis = hist.emojis.slice(-160); hist.noticias = hist.noticias.slice(-300);
     hist.formatos.push(pieza.formato); hist.total++;
+    for (const [k, v] of Object.entries(pieza.usos || {})) hist[k] = [...(hist[k] || []), ...v].slice(-60);
+    if (pieza.formato === 'banderas' && pieza.variante) hist.banderasVar = [...(hist.banderasVar || []), pieza.variante].slice(-12);
     if (pieza.tema5) hist.temas5 = [...(hist.temas5 || []), pieza.tema5].slice(-10);
     for (const [k, ids] of Object.entries(pieza.retosNuevos || {})) { hist.retosNuevos ||= {}; hist.retosNuevos[k] = [...(hist.retosNuevos[k] || []), ...ids].slice(-200); }
     if (pieza.gtaquiz) hist.gtaquiz = [...(hist.gtaquiz || []), ...pieza.gtaquiz].slice(-40);

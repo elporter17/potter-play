@@ -159,14 +159,17 @@ function reloj(ctx, cx, cy, r, restante, total, tema) {
 
 // ---------- geografía (scripts/lib/geo-retos.mjs) ----------
 // Una bandera (imagen ya recortada) dentro de un rectángulo, con sombra y esquinas redondeadas
-function dibujarImagen(ctx, img, cx, cy, maxW, maxH, { pixel = 0, zoom = 1, foco = [0.5, 0.5], borde = null } = {}) {
+function dibujarImagen(ctx, img, cx, cy, maxW, maxH, { pixel = 0, zoom = 1, foco = [0.5, 0.5], borde = null, mitad = null } = {}) {
   if (!img) return null;
-  const k = Math.min(maxW / img.width, maxH / img.height), w = img.width * k, h = img.height * k, x = cx - w / 2, y = cy - h / 2;
+  const k = Math.min(maxW / img.width, maxH / img.height), h = img.height * k, y = cy - h / 2;
+  // mitad: 0 = solo la mitad izquierda, 1 = la derecha (a su tamaño, sin estirar)
+  const w = img.width * k * (mitad == null ? 1 : 0.5), x = cx - w / 2;
   ctx.save();
   ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12;
   ctx.beginPath(); ctx.roundRect(x, y, w, h, 18); ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.fill();
   ctx.shadowColor = 'transparent'; ctx.clip();
-  if (pixel > 0) {
+  if (mitad != null) ctx.drawImage(img, mitad * img.width / 2, 0, img.width / 2, img.height, x, y, w, h);
+  else if (pixel > 0) {
     // Pixelada: se dibuja en pocos píxeles y se agranda sin suavizar
     const pw = Math.max(2, Math.round(pixel)), ph = Math.max(2, Math.round(pixel * img.height / img.width));
     const tmp = createCanvas(pw, ph); tmp.getContext('2d').drawImage(img, 0, 0, pw, ph);
@@ -188,6 +191,14 @@ function visualGeo(ctx, e, lt, revela, rt, cy) {
       dibujarSilueta(ctx, g.c, W / 2, cy, 400, { relleno: '#ffffff', borde: e.tema.acento, ancho: 7 });
       if (revela) dibujarImagen(ctx, e.imgGeo, W / 2 + 330, cy - 160, 210, 140);
     } else if (g.modo === 'pixel') dibujarImagen(ctx, e.imgGeo, W / 2, cy, 780, 420, { pixel: revela ? 0 : 5 + 30 * p ** 1.8 });
+    else if (g.modo === 'gris') dibujarImagen(ctx, revela ? e.imgGeo : e.imgGris, W / 2, cy, 780, 420);
+    else if (g.modo === 'mitad') dibujarImagen(ctx, e.imgGeo, W / 2, cy, 780, 420, { mitad: revela ? null : g.lado });
+    else if (g.modo === 'tapada') {
+      const r = dibujarImagen(ctx, e.imgGeo, W / 2, cy, 780, 420);
+      // Un cuadro «?» tapa el centro (donde van los escudos y las estrellas); al responder se quita
+      const a = revela ? 1 - ease(rt / 0.4) : 1;
+      if (r && a > 0.01) { alfa(ctx, a); caja(ctx, r.x + r.w * 0.27, r.y + r.h * 0.12, r.w * 0.46, r.h * 0.76, 28, '#0f2a3f', 'rgba(255,255,255,0.5)', 4); ctx.font = font(900, 150); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('?', r.x + r.w / 2, r.y + r.h / 2 + 6); alfa(ctx, 1); }
+    }
     else if (g.modo === 'zoom') dibujarImagen(ctx, e.imgGeo, W / 2, cy, 780, 420, { zoom: revela ? 1 + 3 * (1 - ease(rt / 0.5)) : 9 - 4.5 * ease(p), foco: g.foco });
     else dibujarImagen(ctx, e.imgGeo, W / 2, cy, 780, 420);
   });
@@ -343,7 +354,7 @@ const ESCENAS = {
       });
     });
     alfa(ctx, 1);
-    if (!revela) reloj(ctx, W / 2, 1335 + (e.bandera || e.geo ? 25 : 0), 62, e.piensa - lt, e.piensa, e.tema);
+    if (!revela && !e.sinReloj) reloj(ctx, W / 2, 1335 + (e.bandera || e.geo ? 25 : 0), 62, e.piensa - lt, e.piensa, e.tema);
     else sello(ctx, `¡ES LA ${'ABC'[e.respuesta]}!`, VERDE, rt, 1335 + (e.bandera || e.geo ? 25 : 0));
   },
   // Elegir entre banderas: gemelas («¿cuál es Rumania?») o «¿cuál es la real?» (las otras están al revés, en espejo o
@@ -785,7 +796,7 @@ export async function renderQuiz({ escenas, out, melodia, estilo = 'pop', semill
   // Banderas de los retos de geografía (el emoji dibujado aparte; en «cuadros», cada una con su variante)
   const fam = EMOJI ? EMOJI.slice(2) : '';
   for (const e of lista) {
-    if (e.geo) e.imgGeo = banderaCanvas(e.geo.c, fam);
+    if (e.geo) { e.imgGeo = banderaCanvas(e.geo.c, fam); if (e.geo.modo === 'gris') e.imgGris = variante(e.imgGeo, 'gris'); }
     if (e.items) for (const it of e.items) it.img = variante(banderaCanvas(it.c, fam), it.v || 'real');
   }
   // Imagen de fondo (e.imagen) y recortes de la portada (e.recortes)

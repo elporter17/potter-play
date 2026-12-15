@@ -108,8 +108,17 @@ function colores(img, modo) {
   g.putImageData(im, 0, 0);
   return out;
 }
+// Sin colores: solo la forma y las sombras (la bandera en blanco y negro)
+function grises(img) {
+  const out = createCanvas(img.width, img.height), g = out.getContext('2d'); g.drawImage(img, 0, 0);
+  const im = g.getImageData(0, 0, img.width, img.height), d = im.data;
+  for (let i = 0; i < d.length; i += 4) { const y = Math.round(0.3 * d[i] + 0.59 * d[i + 1] + 0.11 * d[i + 2]); d[i] = d[i + 1] = d[i + 2] = y; }
+  g.putImageData(im, 0, 0);
+  return out;
+}
 export function variante(img, v) {
   if (!img || v === 'real') return img;
+  if (v === 'gris') return grises(img);
   if (v === 'colores' || v === 'colores2') return colores(img, v === 'colores' ? 1 : 2);
   const out = createCanvas(img.width, img.height), g = out.getContext('2d');
   g.translate(v === 'espejo' || v === 'giro' ? img.width : 0, v === 'volteada' || v === 'giro' ? img.height : 0);
