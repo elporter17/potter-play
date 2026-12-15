@@ -1,8 +1,10 @@
 #!/usr/bin/env node
-// Contesta los comentarios de los retos y quiz de los últimos 3 días en Facebook e Instagram: «¡Correcto! ✅» a quien
-// acierta (y en Facebook le da «me gusta»), un ánimo a quien falla y el puntaje a quien lo comparte en los quiz.
-// Las respuestas se arman con partes al azar (lib/respuestas.mjs): ninguna se repite en un mismo video y las últimas
-// 400 de todos los videos tampoco (data/respuestas-usadas.json, en el estado cifrado).
+// Contesta los comentarios de los últimos 3 días en Facebook e Instagram como lo haría una persona de la comunidad
+// (lib/respuestas.mjs, sin IA): a quien acierta o dice su puntaje, a quien saluda (y de dónde), se ríe, elogia, recuerda,
+// propone un tema, dice que estuvo fácil o difícil, escribe en inglés o portugués… Los emojis sueltos en Facebook solo
+// llevan «me gusta». El spam no se toca. Ninguna frase se repite en un mismo video, ni entre las últimas 400 de la
+// cuenta (data/respuestas-usadas.json), ni a la misma persona (data/respuestas-por-persona.json); como mucho 2
+// respuestas por persona en cada corrida. Al final imprime cuántos comentarios hubo de cada tipo (solo números).
 // Cada comentario se mira una sola vez (data/comentarios-respondidos.json) y no se contesta lo que no es una respuesta.
 // Los delicados (dudas, correcciones, temas sensibles…: delicado() en lib/respuestas.mjs) y lo que alguien sigue
 // escribiendo debajo de una respuesta de la cuenta NO se contestan solos: llegan por Telegram y los contestas tú
@@ -15,7 +17,7 @@ import { parseCli } from './lib/cli.mjs';
 import { ROOT } from './lib/node-env.mjs';
 import { graph, facebookReady } from './facebook.mjs';
 import { instagramReady } from './instagram.mjs';
-import { publicacionesRecientes, evaluar, mensaje, firma, inferirClave, comentarioNormal, delicado } from './lib/respuestas.mjs';
+import { publicacionesRecientes, decidir, mensaje, firma, inferirClave, comentarioNormal, delicado } from './lib/respuestas.mjs';
 import { telegram, esc, comentariosEnCola, quitarDeCola } from './lib/control.mjs';
 import { sugerirRespuesta, guionDe } from './lib/video3d-cola.mjs';
 
@@ -24,6 +26,9 @@ const VISTOS = path.join(ROOT, 'data', 'comentarios-respondidos.json');
 const vistos = new Set((() => { try { return JSON.parse(fs.readFileSync(VISTOS, 'utf8')); } catch { return []; } })());
 const USADAS = path.join(ROOT, 'data', 'respuestas-usadas.json');
 const recientes = (() => { try { return JSON.parse(fs.readFileSync(USADAS, 'utf8')); } catch { return []; } })();
+// Lo que ya se le dijo a cada persona (red:id → firmas), para no repetirle nunca la misma frase
+const POR_PERSONA = path.join(ROOT, 'data', 'respuestas-por-persona.json');
+const porPersona = (() => { try { return JSON.parse(fs.readFileSync(POR_PERSONA, 'utf8')); } catch { return {}; } })();
 // Comentarios que ya te mandé por Telegram (para no repetir el aviso)
 const AVISADOS = path.join(ROOT, 'data', 'comentarios-avisados.json');
 const avisados = new Set((() => { try { return JSON.parse(fs.readFileSync(AVISADOS, 'utf8')); } catch { return []; } })());
@@ -42,14 +47,14 @@ async function comentarios(p) {
     const d = await graph('GET', `/${p.id}/comments`, { filter: 'toplevel', limit: 100, fields: 'id,message,permalink_url,from{id,name},created_time,comments.limit(25){id,from{id,name},message,created_time}' });
     return (d.data || []).filter((c) => c.from?.id !== page).map((c) => {
       const hilo = c.comments?.data || [], propias = hilo.filter((r) => r.from?.id === page), ultima = hilo.map((r) => r.from?.id === page).lastIndexOf(true);
-      return { id: c.id, texto: c.message || '', usuario: pila(c.from?.name), enlace: c.permalink_url, respondido: propias.length > 0, propias: propias.map((r) => r.message || ''),
+      return { id: c.id, texto: c.message || '', usuario: pila(c.from?.name), autor: c.from?.id || null, enlace: c.permalink_url, respondido: propias.length > 0, propias: propias.map((r) => r.message || ''),
         siguen: ultima < 0 ? [] : hilo.slice(ultima + 1).filter((r) => r.from?.id !== page).map((r) => ({ id: r.id, texto: r.message || '', usuario: pila(r.from?.name) })) };
     });
   }
   const d = await graph('GET', `/${p.id}/comments`, { limit: 100, fields: 'id,text,username,timestamp,replies{id,username,text,timestamp}' });
   return (d.data || []).filter((c) => c.username !== igUser).map((c) => {
     const hilo = c.replies?.data || [], propias = hilo.filter((r) => r.username === igUser), ultima = hilo.map((r) => r.username === igUser).lastIndexOf(true);
-    return { id: c.id, texto: c.text || '', usuario: c.username ? `@${c.username}` : null, respondido: propias.length > 0, propias: propias.map((r) => r.text || ''),
+    return { id: c.id, texto: c.text || '', usuario: c.username ? `@${c.username}` : null, autor: c.username || null, respondido: propias.length > 0, propias: propias.map((r) => r.text || ''),
       siguen: ultima < 0 ? [] : hilo.slice(ultima + 1).filter((r) => r.username !== igUser).map((r) => ({ id: r.id, texto: r.text || '', usuario: r.username ? `@${r.username}` : null })) };
   });
 }
@@ -133,8 +138,8 @@ if (o.diagnostico) {
     if (m.comments_count) {
       try {
         for (const c of await comentarios({ red: 'instagram', id: m.id })) {
-          const v = r ? evaluar(r.clave, c.texto) || (comentarioNormal(c.texto) ? { charla: true } : null) : null;
-          const k = !r ? 'sin-registrar' : c.respondido ? 'ya-respondido' : !v ? 'ignorado' : v.charla ? 'charla' : v.puntaje != null ? 'puntaje' : v.bien ? 'bien' : v;
+          const d = decidir(c.texto, r.clave, { red: 'instagram' });
+          const k = c.respondido ? 'ya-respondido' : d.accion === 'responder' ? d.tipo : d.accion === 'telegram' ? 'para-ti' : d.accion === 'nada' ? 'ignorado' : d.accion;
           cuenta[k] = (cuenta[k] || 0) + 1;
         }
       } catch (e) { cuenta.error = e.message.slice(0, 120); }
@@ -157,8 +162,8 @@ if (!o.diagnostico && !o['dry-run']) {
   fs.writeFileSync(REVELADOS, JSON.stringify([...revelados].slice(-500)) + '\n');
 }
 
-let hechas = 0, revisados = 0;
-const errores = new Map();
+let hechas = 0, revisados = 0, likes = 0;
+const errores = new Map(), tipos = {}, porCorrida = new Map();
 // Lo registrado al publicar, más lo de Instagram de los últimos 3 días que no está registrado (publicado antes de que
 // existiera el registro): su clave se deduce de la descripción
 const publicaciones = publicacionesRecientes(3);
@@ -180,30 +185,47 @@ for (const p of publicaciones) {
     if (hechas >= +o.max) break;
     // Alguien sigue escribiendo debajo de una respuesta de la cuenta: eso lo contestas tú
     if (!o['dry-run']) for (const r of c.siguen || []) if (!avisados.has(r.id) && comentarioNormal(r.texto)) await avisarDelicado(p, r, { motivo: delicado(r.texto) || 'sigue la conversación', raiz: c, sigue: true });
-    // Ya contestado, o ignorado antes y sigue sin ser algo que se conteste (spam, vacío)
-    if (c.respondido) continue;
+    // Ya contestado o ya mirado (spam, «me gusta», ignorado): no se vuelve a tocar
+    if (c.respondido || vistos.has(c.id)) continue;
     revisados++;
-    // Si no es una respuesta al reto pero es un comentario normal, se agradece igual (más conversación)
-    const v = evaluar(p.clave, c.texto) || (comentarioNormal(c.texto) ? { charla: true } : null);
-    // Dudas, correcciones, temas delicados…: no se contestan solos, te llegan por Telegram (una vez)
-    const motivo = v?.charla ? delicado(c.texto) : v?.debate ? (delicado(c.texto) === 'insulto o grosería' ? 'insulto o grosería' : null) : null;
-    if (motivo) { if (!avisados.has(c.id) && !o['dry-run']) await avisarDelicado(p, c, { motivo }); console.log(`${p.red} · ${p.titulo} → para ti (${motivo})`); continue; }
-    const msg = v && mensaje(v, p.clave, { usadas, usuario: c.usuario, contexto: p.titulo });
-    if (!msg) { if (!vistos.has(c.id)) vistos.add(c.id); continue; }
+    // Qué es (lib/respuestas.mjs): respuesta al reto, saludo, risa, elogio, nostalgia…; spam; o algo que contestas tú
+    const d = decidir(c.texto, p.clave, { red: p.red });
+    tipos[d.tipo || d.accion] = (tipos[d.tipo || d.accion] || 0) + 1;
+    // Dudas, correcciones, temas delicados, críticas…: no se contestan solos, te llegan por Telegram (una vez)
+    if (d.accion === 'telegram') { if (!avisados.has(c.id) && !o['dry-run']) await avisarDelicado(p, c, { motivo: d.motivo }); console.log(`${p.red} · ${p.titulo} → para ti (${d.motivo})`); continue; }
+    if (d.accion === 'nada') { vistos.add(c.id); console.log(`${p.red} · ${p.titulo} → sin respuesta (${d.motivo})`); continue; }
+    // Como mucho 2 respuestas por persona en cada corrida (lo demás, en la próxima): nadie recibe una ráfaga
+    const persona = c.autor ? `${p.red}:${c.autor}` : null;
+    if (persona && (porCorrida.get(persona) || 0) >= 2) continue;
+    if (persona) porCorrida.set(persona, (porCorrida.get(persona) || 0) + 1);
+    if (d.accion === 'like') {
+      if (!o['dry-run']) { try { await graph('POST', `/${c.id}/likes`); likes++; await pausa(); } catch (e) { errores.set(`${p.red}: me gusta`, e.message); continue; } }
+      console.log(`${p.red} · ${p.titulo} → 👍 (solo me gusta)`); vistos.add(c.id); continue;
+    }
+    // Sin repetir: lo dicho en este video, lo reciente de la cuenta y todo lo que ya se le dijo a esta persona
+    const yaDichas = persona ? porPersona[persona] || [] : [];
+    const msg = mensaje(d.v, p.clave, { usadas: new Set([...usadas, ...yaDichas]), usuario: c.usuario, contexto: p.titulo });
+    if (!msg) { vistos.add(c.id); continue; }
     // Sin el texto ni el nombre de quien comentó: los registros son públicos
     console.log(`${p.red} · ${p.titulo} → ${c.usuario ? msg.replace(c.usuario, '[nombre]') : msg}`);
     if (!o['dry-run']) {
-      try { await contestar(p, c, msg, v === 'bien' || !!v.bien); hechas++; await pausa(); }
+      try { await contestar(p, c, msg, d.v === 'bien' || !!d.v.bien || d.v.puntaje != null); hechas++; await pausa(); }
       catch (e) { errores.set(`${p.red}: contestar`, e.message); continue; } // sin permiso: se reintenta en la próxima corrida
     }
     vistos.add(c.id);
+    usadas.add(firma(msg));
     recientes.push(firma(msg));
+    if (persona) porPersona[persona] = [...yaDichas, firma(msg)].slice(-30);
   }
 }
 if (!o['dry-run']) {
   fs.writeFileSync(VISTOS, JSON.stringify([...vistos].slice(-5000)) + '\n');
   fs.writeFileSync(USADAS, JSON.stringify(recientes.slice(-400)) + '\n');
   fs.writeFileSync(AVISADOS, JSON.stringify([...avisados].slice(-3000)) + '\n');
+  // Las 3000 personas más recientes
+  fs.writeFileSync(POR_PERSONA, JSON.stringify(Object.fromEntries(Object.entries(porPersona).slice(-3000))) + '\n');
 }
-console.log(`Comentarios nuevos revisados: ${revisados} · respuestas: ${hechas} · avisos por Telegram (para ti): ${avisosHoy}`);
+console.log(`Comentarios nuevos revisados: ${revisados} · respuestas: ${hechas} · solo «me gusta»: ${likes} · avisos por Telegram (para ti): ${avisosHoy}`);
+// Qué tipos de comentario llegan (solo números: sirve para ir afinando el banco de respuestas)
+if (revisados) console.log(`Tipos: ${Object.entries(tipos).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(' · ')}`);
 for (const [k, e] of errores) console.log(`Aviso (${k}): ${e}`);

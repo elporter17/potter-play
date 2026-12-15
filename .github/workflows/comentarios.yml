@@ -1,5 +1,6 @@
-# Contesta los comentarios de los retos y quiz de Facebook e Instagram (scripts/comentarios.mjs): «¡Correcto! ✅» a
-# quien acierta, un ánimo a quien falla y el puntaje en los quiz en video. Máximo 25 respuestas por corrida.
+# Contesta los comentarios de Facebook e Instagram (scripts/comentarios.mjs + scripts/lib/respuestas.mjs, sin IA):
+# aciertos y puntajes, saludos, risas, elogios, nostalgia, ideas… con frases que no se repiten; spam no, y lo delicado
+# (preguntas, correcciones, temas sensibles, críticas) te llega por Telegram. Máximo 25 respuestas por corrida.
 # Reutiliza daily.yml por el estado cifrado: ahí están las respuestas correctas (data/respuestas.json) y los
 # comentarios ya vistos (data/comentarios-respondidos.json). Nunca corre a la vez que las publicaciones.
 name: Respuestas a comentarios
