@@ -145,7 +145,7 @@ export function dibujar(ctx, e, lt, A) {
       if (i > actual) return;
       const u = lt - ti(i), es = i === actual, prev = actual - i;
       if (!es && prev > 2) return;
-      const y = es ? y0 + 140 : y0 + 140 - 110 - (prev - 1) * 72, alto = es ? 200 : 62;
+      const y = es ? y0 + 220 : y0 + 65 - (prev - 1) * 72, alto = es ? 200 : 62;
       A.entrar(ctx, u / 0.4, () => {
         ctx.globalAlpha *= es ? 1 : 0.65 - 0.15 * prev;
         caja(ctx, 80, y - alto / 2, W - 160, alto, es ? 40 : 31, es ? 'rgba(255,255,255,0.95)' : 'rgba(255,255,255,0.12)', es ? e.tema.acento : null, 5);
@@ -160,7 +160,7 @@ export function dibujar(ctx, e, lt, A) {
     if (lt >= d.finPasos) {
       // Suspenso: «Leyendo tu mente…» con puntitos
       const pts = '.'.repeat(1 + (Math.floor(lt * 4) % 3));
-      A.entrar(ctx, (lt - d.finPasos) / 0.3, () => { ctx.font = font(400, 64, BLACK); ctx.fillStyle = '#fff'; ctx.fillText(`Leyendo tu mente${pts}`, W / 2, 1260); });
+      A.entrar(ctx, (lt - d.finPasos) / 0.3, () => { ctx.font = font(400, 64, BLACK); ctx.fillStyle = '#fff'; ctx.fillText(`Leyendo tu mente${pts}`, W / 2, 1300); });
     }
   } else {
     // Revelación: destello, el resultado dentro de la bola y el texto abajo
