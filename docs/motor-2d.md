@@ -93,25 +93,117 @@ Salida en `out/motor2d/<slug>/`:
 **Acciones de actor**:
 - `pose` y `luego`: la pose al llegar.
 - `expresion`, `mirada` (frente, camara, izq, der, arriba, abajo o el id de otro actor) y `mira`.
+- `cambia` dentro de una acción acepta los objetos de la escena, del `reflejo` y de las dos mitades de `dividida`.
 - `objeto`: telefono, celular_rojo, linterna, taza, carta, vela o llave.
 - `visible`, `sentado` y `ondas` (arcos de sonido junto a la cabeza).
 - `a`, `z` y `velocidad`: caminar a un punto o a una x. Con `sale` sale por la izquierda o la derecha.
 - `salto`.
 - `desvanece: 1.6`: se deshace en estática durante esos segundos.
 
-**Efectos**: relampago, sacudida, apagon, encender, flash, golpe, puerta (`abrir` 0–1, para el objeto `puerta`) y subida.
+**Efectos**: relampago, sacudida, apagon, encender, flash, golpe, puerta (`abrir` 0–1, para el objeto `puerta`), subida, corte e incendio.
 
 **Sonidos**: trueno, golpe, subida, puerta, toques, toc, paso, pasos, telefono, reloj (`dur`), latido, susurro, caida, vidrio, tono_llamada (`grave` en semitonos, `veces`, `distorsion`), vibra, contestar, respiracion, estatica (`dur`), zumbido (`dur`) y cierre.
 
 **Filtros de voz**: telefono, pared, eco y casete.
 
+**Más vistas y efectos** (biblioteca del barrio, 2026-12-15):
+- `"reflejo": { vista, "alfa": 0.45, "espejo": true, "rect": [x, y, w, h] }`: otra vista encima de la escena, en espejo y semitransparente (modo pantalla), como el reflejo de un cuarto en el vidrio. Las acciones con `"reflejo": true` (por ejemplo `cambia`) se aplican a esa vista.
+- `"inserto": { "tipo": "foto", "vista": {…}, "zoom": [x, y, k], "desde": 0.4, "dur": 2, "titulo": "Fotos" }`: una foto del celular que se amplía (con pixelado y grano) hasta el punto `x, y` con aumento `k`.
+- `"inserto": { "tipo": "identificacion", "nombre": "Clara Ibáñez", "foto": "clara", "numero": "…", "fecha": "…" }`: credencial con el retrato del personaje `foto`.
+- `"inserto": { "tipo": "cuaderno", "titulo": "…", "lineas": ["…"], "marca": 3, "marcaEn": 3.6 }`: hoja de cuaderno; la línea `marca` se encierra en rojo a los `marcaEn` segundos.
+- `"cintillo": { "hora": "7:15", "texto": "Panadería…", "etiqueta": "NOTICIAS DE MAÑANA", "y": 1010 }`: barra de noticias de TV que entra desde un lado.
+- `"humo": 0.8` o `{ "fuerza", "x", "y", "ancho", "color" }`: columnas de humo encima de la escena.
+- Efecto `corte` (`dur` 0,9): parpadeo a negro con su zumbido; sirve para que alguien aparezca o desaparezca. Con `"silencioso": true` no suena.
+- Efecto `incendio` (`x`, `y`): destello naranja de 4 s con temblor, estallido y fuego.
+
+**Actores, más campos**: `alfa` (0–1), `silueta: true` (todo negro, para un intruso sin cara), `escala` (fija el tamaño sin importar `z`), `y` (fracción de alto; con `escala` coloca al actor fuera del suelo) y `detras: true`, que lo recorta al hueco del fondo para que se vea solo a través de la ventana (`ventana_cerca`). Para otro recorte, usa `recorte: [x, y, w, h]` en fracciones.
+
+**Objetos, más campos**: `oculto` (aparece con `cambia`), `voz: "locutor"` (el objeto se ilumina con el volumen de esa voz, por ejemplo la radio), `retrato: "abuelo"` (`foto_marco` dibuja el busto de ese personaje). Cada objeto recibe además el tiempo desde su último `cambia`, que usan las animaciones (vaho que se escribe, camioneta que cruza, pelota que rueda).
+
+**Portadas**: `{ "reloj": "3:17" }` (reloj digital rojo), `{ "numero": "7" }` (ventana encendida con el número escrito) o `{ "icono": "radio", "hora": "12:00" }` (radio y reloj de pared).
+
+**Sonidos nuevos**: chirrido (`dur`, dedo en el vidrio), cortinilla (`grave`), clic, crujido (`dur`), campanadas (`veces`), sirena (`dur`), fuego (`dur`), estallido, corte y vehiculo (`dur`). Ambiente nuevo: `calle`. **Filtro de voz** nuevo: `radio` (banda AM con estática y zumbido).
+
 ### Catálogo
-- **Fondos**: cuarto_noche, pasillo, sala (con `dia`), cocina, escalera (con `dia`; foco que falla, puerta 2B), depto_arturo, puerta_entrada (cadena y mirilla), dormitorio, estudio, ventana_lluvia, oficina, hospital, atico, casa_noche, bosque, carretera y sotano. Cada fondo tiene `puntos` con nombre (por ejemplo `cama` o `sofa_der`) que sirven en `x` y `a`.
-- **Objetos**: puerta, puerta_principal (`cadena`, `tiembla`, `abierta`), cajon (`abierto`, `dentro`), celular_rojo (`suena`), grabadora (`suena`), reloj_digital (`hora`), celular (`vibra`, `encendido`), laptop, camara_seguridad, silla, mesa, caja, carta, vela, reloj, telefono_mesa, coche, farola y espejo.
-- **Poses, expresiones, pelos, ropas y accesorios**: `--validar` lista los válidos cuando uno no existe.
+- **Fondos de casa y suspenso**: cuarto_noche, pasillo, sala (con `dia`), cocina, escalera (con `dia`; foco que falla, puerta 2B), depto_arturo, puerta_entrada (cadena y mirilla), dormitorio, estudio, ventana_lluvia, oficina, hospital, atico, casa_noche, bosque, carretera y sotano.
+- **Fondos del barrio**:
+  - Apartamento con ventanal: sala_ventanal (escritorio, trampilla y pasillo), edificio_noche, ventana_cerca, porteria, depto_vacio, entretecho y calle_noche.
+  - Casa vieja: sala_vieja (radio, foto y reloj de pared), cocina_vieja (estufa) y comedor.
+  - Exteriores: panaderia, calle_barrio, cruce_escuela y casa_quemada (de día, sin niebla).
+  - Otros: depto_moderno.
+  - Puntos y objetos fijos de cada uno: `scripts/lib/motor2d/fondos-barrio.mjs`.
+
+  Cada fondo tiene `puntos` con nombre (por ejemplo `cama`, `sofa` o `trampilla`) que sirven en `x` y `a`.
+- **Objetos de casa y suspenso**: puerta, puerta_principal (`cadena`, `tiembla`, `abierta`), cajon (`abierto`, `dentro`), celular_rojo (`suena`), grabadora (`suena`), reloj_digital (`hora`), celular (`vibra`, `encendido`), laptop, camara_seguridad, silla, mesa, caja, carta, vela, reloj, telefono_mesa, coche, farola y espejo.
+- **Objetos del barrio**:
+  - Ventanas y vidrio:
+    - `ventana_luz` (`encendida`, `figura`, `numero`);
+    - `marco_ventana`;
+    - `vaho` (`texto` con `\n`, `dur` para escribirlo, `espejo`, `marcas`, `w`, `h`).
+  - Casa:
+    - `trampilla` (`abierta` 0–1, `pie` 0–1, `luz`);
+    - `radio` (`encendida`, `debil`, `voz`);
+    - `foto_marco` (`retrato`, `sepia`);
+    - `reloj_pared` (`hora`, `moderno`);
+    - `estufa` (`cerrada`, `fuga`);
+    - `taza` (`humo`), `harina` (`huellas` 0–1, `hacia`), `cartera`, `dibujo` y `lampara`.
+  - Calle:
+    - `patrulla` (`luces`);
+    - `camioneta` (`cruza` 0–1, `mira`);
+    - `pelota` (`rueda`, `hasta`, `aplastada`);
+    - `fuego` (`w`, `alto`);
+    - `camion_bomberos`.
+- **Personajes**:
+  - Pieles: palida, clara, media, trigueña, morena y oscura.
+  - Pelos: corto, despeinado, raya, largo, cola, moño, rizado, rapado, calvo, flequillo, melena, ondulado, suelto y recogido.
+  - Ropas: camisa, sueter, chaqueta, sudadera, bata, vestido, abrigo, uniforme, cardigan, chaleco, policia, blusa, mezclilla, bombero, harapos y delantal. Chaleco y delantal usan `interior` como color de la camisa.
+  - Accesorios: lentes, lentes_redondos, barba, barba_corta, bigote, gorra, gorra_reves, casco, sombrero, bufanda, panuelo, collar, reloj, arrugas, cicatriz, ojeras, tizne, curita, radio_hombro, mochila, llavero y descalzo. El color de cada uno va en `colores: { mochila: "#…" }`.
+  - Otros campos: `silueta: true` (siempre negro), `parpadeo: false` y `soloVoz: true` (un personaje que solo se oye, como el locutor; no sale en la hoja).
+- **Poses**:
+  - de_pie, de_perfil, de_espaldas, brazos_cruzados, abrazarse, abrazar, manos_bolsillos, encoger_hombros, saludar;
+  - señalar, señalar_arriba, manos_cara, boca_tapada, asustado, retroceder, encogido, pensar, grito, caer, esconderse;
+  - telefono, telefono_miedo, bajar_telefono, mirar_telefono, laptop, leer, instalar, abrir_cajon, sostener, cargar, sujetar, echar, girar_perilla;
+  - linterna, linterna_arriba, tocar_puerta, abrir_puerta, mirar_ventana, tocar_vidrio, escribir_vidrio, escuchar, alcanzar, subir;
+  - agacharse, de_rodillas, sentado, sentado_brazos, sentado_miedo, acostado_despierta.
+- **Ciclos** (se repiten mientras dura la pose): caminar, caminar_lento, caminar_linterna, correr, escribir, tocar_puerta, temblar, respirar_agitado, escribir_vidrio, forcejear y buscar.
+- **Expresiones**: neutral, serio, miedo, terror, sorpresa, triste, llanto, enojo, sospecha, alivio, sonrisa, sonrisa_rara, pensativo, decidido, cansado, dormido, confundido, angustiado e inexpresivo.
+
+## Cómo armar una serie nueva solo con JSON
+No hace falta tocar código mientras la historia quepa en el catálogo.
+
+1. **Biblia**: copia `historias2d/ventana-de-enfrente.json` y deja `episodios: []`. Define:
+   - `titulo`;
+   - `narrador`;
+   - `personajes` (aspecto, voz y color de subtítulo);
+   - `pronunciar` para cifras y siglas;
+   - `muestra`: poses, expresiones y fondos de ejemplo. Un fondo de ejemplo puede llevar `{ fondo, dia, titulo, objetos, actores }` para mostrar una escena armada.
+2. **Hoja**: `node scripts/motor2d.mjs historias2d/<slug>.json --hoja --forzar` hace `out/motor2d/<slug>/<slug>-hoja-personajes.png` y `-hoja-fondos.png`, para que el dueño apruebe el reparto antes de escribir episodios (`--forzar` las hace aunque aún no haya episodios).
+3. **Episodios**: escribe una entrada por parte con:
+   - `parte`, `gancho` (3 s) y `portada`;
+   - `sello` y `cierre` solo en la última parte;
+   - `descripcion` y `hashtags`, sin pedir comentarios;
+   - `escenas`.
+
+   Usa una escena por cada fila de la tabla del guion. Pasos para cada escena:
+   1. Elige el fondo y coloca los actores en los puntos del fondo.
+   2. Escribe las líneas.
+   3. Agrega las acciones, atadas a palabras (`"@palabra"`), para que todo pase cuando la voz lo dice.
+
+   Para series largas conviene un script que arme el JSON con funciones para las vistas que se repiten. Así se hicieron las dos series de ejemplo.
+4. **Revisión**: haz estos pasos en orden.
+   1. `--validar` comprueba ids, poses, objetos, `cambia`, texto prohibido y duración estimada.
+   2. Revisa cuadros sueltos con `--parte N --cuadros 0,2,30` (PNG de esos segundos) o una muestra con `--escenas 3,5-8`.
+   3. Renderiza con `--parte all`.
+   4. Revisa la portada (cuadro 0), el gancho (2 s) y la tarjeta final (último segundo) de cada MP4.
+5. Si falta algo (un fondo, una pose, un objeto), agrégalo a la biblioteca genérica (`fondos-barrio.mjs`, `poses.mjs`, `personaje.mjs`), no a la serie, y documéntalo aquí.
+
+Ejemplos completos:
+- `historias2d/llamada-317.json` (4 partes);
+- `historias2d/ventana-de-enfrente.json` (4 partes; vaho, reflejo, foto ampliada, identificación y cuaderno);
+- `historias2d/radio-de-las-doce.json` (3 partes; radio con voz propia, cintillos, incendio y pantalla dividida).
 
 ## Reglas que aplica el motor
-- **Portada (primer cuadro)**: reloj rojo (`portada.reloj`), título, pastilla «PARTE N» y gancho. Con `--escenas` no hay portada.
+- **Portada (primer cuadro)**: reloj rojo (`portada.reloj`), número en la ventana (`portada.numero`) o radio (`portada.icono`), título, pastilla «PARTE N» y gancho. Con `--escenas` no hay portada.
 - **Gancho**: los primeros 3 s llevan el texto del gancho. En esta serie, además, suena el tono de llamada.
 - **Duración**: cada parte dura al menos 60 s; si no, el render se detiene.
 - **Tarjeta final**: «PARTE N+1 EN MI PERFIL». En la última parte va «FIN» y el `cierre`. Nunca se pide comentar ni compartir.
