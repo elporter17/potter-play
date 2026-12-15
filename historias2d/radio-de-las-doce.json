@@ -2667,17 +2667,19 @@
      "objetos": [
       {
        "id": "radio",
-       "x": 0.5,
-       "z": 0.4,
-       "escala": 0.55
+       "x": 0.6,
+       "z": 0.36,
+       "escala": 0.75,
+       "delante": true
       }
      ],
      "actores": [
       {
        "id": "bombero",
-       "x": "der",
+       "x": 0.62,
+       "z": 0.45,
        "pose": "de_pie",
-       "mira": "izq"
+       "mira": "der"
       },
       {
        "id": "ines",
@@ -2709,24 +2711,25 @@
        "antes": 0.4,
        "acciones": [
         {
-         "en": "@cenizas,",
+         "en": "@Los",
          "quien": "bombero",
-         "a": 0.6,
-         "z": 0.38,
-         "pose": "caminar"
+         "a": 0.88,
+         "z": 0.32,
+         "pose": "caminar",
+         "luego": "agacharse"
         },
         {
-         "en": "@cenizas,",
+         "en": "@encontró",
          "quien": "bombero",
-         "luego": "agacharse"
+         "mira": "izq"
         },
         {
          "en": "@radio",
          "camara": {
-          "plano": "detalle",
+          "plano": "medio",
           "a": [
-           0.5,
-           0.75
+           0.78,
+           0.72
           ],
           "dur": 2
          }
