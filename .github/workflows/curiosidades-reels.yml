@@ -1,5 +1,5 @@
 # Reels de quiz y curiosidades para Facebook e Instagram (scripts/curiosidades-video.mjs, sin IA), de 40 a 59 s.
-# Publicados como Reel (sin historia salvo que se marque «historia» al lanzarlo; 2026-12-14: las historias daban ~0 vistas), sin TikTok ni aviso por correo. Rotan: banderas, 5 retos visuales,
+# Publicados como Reel y como historia (salvo que se lance con historia: false), sin TikTok ni aviso por correo. Rotan: banderas, 5 retos visuales,
 # quiz de 5 preguntas, ¿qué prefieres?, adivina con emojis y top 10 (las banderas, lo que más vistas tiene, 2 de cada
 # 10). A las 7:57 y 18:57 salen las noticias del día (las junta noticias.yml).
 # Reutiliza daily.yml (estado cifrado: historial para no repetir) y nunca corre a la vez que los demás.
@@ -25,9 +25,9 @@ on:
         options: ['no', 'si']
         default: 'no'
       historia:
-        description: Publicar también como historia (Facebook e Instagram). Apagado por defecto
+        description: Publicar también como historia (Facebook e Instagram)
         type: boolean
-        default: false
+        default: true
 
 permissions:
   contents: read
@@ -43,8 +43,8 @@ jobs:
       publish: ${{ (inputs.tiktok == 'si' || contains(inputs.redes, 'tt')) && 'draft' || 'none' }}
       facebook: si
       redes: ${{ inputs.redes }}
-      # Solo si se pide (el relojero manda historia: "false" en la programación)
-      historia: ${{ inputs.historia == true || inputs.historia == 'true' }}
+      # Encendida salvo que el input diga false (el relojero manda historia: "true" o "false" según la programación)
+      historia: ${{ inputs.historia != false && inputs.historia != 'false' }}
       # El correo con la descripción solo hace falta cuando va a TikTok (allí se pega a mano)
       aviso: ${{ inputs.tiktok == 'si' }}
     secrets: inherit

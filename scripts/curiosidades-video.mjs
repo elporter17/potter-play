@@ -5,7 +5,7 @@
 //   banderas  «Adivina las 10 banderas» (de fácil a difícil, tres opciones del mismo continente)
 //   node scripts/curiosidades-video.mjs --dry-run --formato quiz        (solo el video, en out/)
 //   node scripts/curiosidades-video.mjs --dry-run --formato top10 --still 5   (un cuadro en PNG)
-//   node scripts/curiosidades-video.mjs --facebook si [--historia]      (elige el formato que toca y publica; historia solo si se pide)
+//   node scripts/curiosidades-video.mjs --facebook si [--no-historia]   (elige el formato que toca y publica; también como historia salvo --no-historia)
 // Datos: data/curiosidades/*.json. Historial (no repetir): data/curiosidades-video-historial.json (estado de Actions).
 import { MARCA } from './lib/marca.mjs';
 import fs from 'node:fs';
@@ -668,7 +668,7 @@ function comoSeHace(hist) {
 async function main() {
   const o = parseCli({
     formato: { type: 'string', default: 'auto' }, tema: { type: 'string' }, facebook: { type: 'string', default: 'si' },
-    historia: { type: 'boolean', default: false }, instagram: { type: 'string', default: 'si' },
+    historia: { type: 'boolean', default: true }, instagram: { type: 'string', default: 'si' },
     // TikTok: draft = también como borrador (la copia con solo efectos: allí se le pone la canción del momento)
     tiktok: { type: 'string', default: 'no' }, youtube: { type: 'string', default: 'si' }, 'dry-run': { type: 'boolean', default: false }, perfil: { type: 'boolean', default: false }, still: { type: 'string' }
   });
