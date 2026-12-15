@@ -20,6 +20,7 @@ import { cargarObjetos } from './objetos3d.mjs';
 import { narrar } from './voz.mjs';
 import { banderaCanvas, variante, dibujarSilueta } from './geo-retos.mjs';
 import { RETOS } from './retos/index.mjs';
+import * as FX from './efectos.mjs';
 
 export const W = 1080, H = 1920;
 const SR = 44100, FPS = 30;
@@ -460,8 +461,17 @@ const ESCENAS = {
     const topT = v.nivel != null ? insigniaNivel(ctx, v.nivel, W / 2, 240, { emoji: EMOJI.slice(2) || 'sans-serif', size: 36 }) + 18 : 250;
     const fin = tituloVisual(ctx, v, { W, top: topT, emoji: EMOJI.slice(2) || 'sans-serif', maxSize: 80 });
     const zona = { x: 70, y: fin + 30, w: W - 140, h: 1250 - fin - 30 };
-    v.cuerpo(ctx, zona, EMOJI.slice(2) || 'sans-serif');
-    if (revela) v.revelar(ctx, rt);
+    // Entrada (2026-12-14): el reto aparece con un barrido circular desde el centro, que sube un poco y se asienta
+    const ent = clamp((lt - 0.1) / 0.55);
+    ctx.save();
+    if (ent < 1) {
+      const cx = zona.x + zona.w / 2, cy = zona.y + zona.h / 2, r = Math.hypot(zona.w, zona.h) / 2 * FX.suave(ent);
+      ctx.beginPath(); ctx.arc(cx, cy, Math.max(1, r), 0, Math.PI * 2); ctx.clip();
+      ctx.translate(0, 40 * (1 - ease(ent)));
+    }
+    if (ent > 0) v.cuerpo(ctx, zona, EMOJI.slice(2) || 'sans-serif');
+    ctx.restore();
+    if (revela) { v.revelar(ctx, rt); FX.confeti(ctx, W / 2, 1300, rt, { n: 50, semilla: e.idx + 1 }); }
     alfa(ctx, 1);
     // El reloj se pensó para fondo oscuro: un disco oscuro debajo para que se lea sobre el claro
     if (!revela) { ctx.fillStyle = '#26221d'; ctx.beginPath(); ctx.arc(W / 2, 1345, 84, 0, Math.PI * 2); ctx.fill(); reloj(ctx, W / 2, 1345, 66, e.piensa - lt, e.piensa, e.tema); }
@@ -624,8 +634,13 @@ const ESCENAS = {
     if (e.sinReloj) return; // escenas sin cuenta atrás (por ejemplo «¿Lo recuerdas?»)
     const y = e.yReloj ?? 1340, ini = e.relojDesde ?? 0;
     if (lt < e.piensa) { if (lt >= ini) reloj(ctx, W / 2, y, 58, e.piensa - lt, e.piensa - ini, e.tema); }
-    else if (m.conRespuesta !== false && e.respuesta != null) sello(ctx, `¡ES LA ${'ABCD'[e.respuesta]}!`, VERDE, lt - e.piensa, y);
-    else if (m.conRespuesta === false) sello(ctx, e.sello || '¿CUÁL ELEGISTE?', '#7b4bb7', lt - e.piensa, y);
+    else if (m.conRespuesta !== false && (e.respuesta != null || e.sello)) {
+      // e.sello: el texto de la revelación si «¡ES LA B!» no sirve (por ejemplo «¡VASO C!» cuando las letras de las
+      // opciones no son las de los vasos); con confeti al revelar
+      // e.selloTras: el sello espera a que termine la animación de la revelación (la chispa de las cuerdas, el zoom…)
+      const rs = lt - e.piensa - (e.selloTras || 0);
+      if (rs >= 0) { FX.confeti(ctx, W / 2, y, rs, { n: 45, semilla: (e.idx || 0) + 3 }); sello(ctx, e.sello || `¡ES LA ${'ABCD'[e.respuesta]}!`, VERDE, rs, y); }
+    } else if (m.conRespuesta === false) sello(ctx, e.sello || '¿CUÁL ELEGISTE?', '#7b4bb7', lt - e.piensa, y);
   },
   cierre(ctx, e, lt) { ESCENAS.intro(ctx, { ...e, y0: e.y0 || 560 }, lt); }
 };
@@ -667,7 +682,10 @@ function botones(ctx, e, lt, y0, { alto = 120, sep = 145 } = {}) {
   alfa(ctx, 1);
 }
 // Lo que reciben los retos nuevos para dibujar
-const AYUDA = { W, H, VERDE, ROJO, SANS, BLACK, font, caja, fit, bloque, back, ease, clamp, emoji, escala, alfa, botones, forma, panel, wrap };
+// Desde 2026-12-14 también los efectos de scripts/lib/efectos.mjs: suave, suave5, elastico, campana, tramo, lerp, azarDe,
+// ruido, bezier, arco, curva, puntoEn, trazo, largo, confeti, chispas, onda, destello, brillo, revelar, temblor,
+// sacudida, foco, zoom, entrar y escribir; y A.sello (el sello verde o morado del motor)
+const AYUDA = { ...FX, W, H, VERDE, ROJO, SANS, BLACK, font, caja, fit, bloque, back, ease, clamp, emoji, escala, alfa, botones, forma, panel, wrap, sello: (...a) => sello(...a), reloj: (...a) => reloj(...a) };
 function sello(ctx, texto, color, rt, y = 1335) {
   const s = back(rt / 0.3);
   escala(ctx, s, W / 2, y, () => {
@@ -702,8 +720,22 @@ const SONIDOS = {
   whoosh: (b, t) => ruido(b, t, 0.35, 0.5),
   bien: (b, t) => { tono(b, t, midiFreq(84), 0.5, 0.25, { caida: 0.18 }); tono(b, t + 0.09, midiFreq(91), 0.7, 0.25, { caida: 0.25 }); },
   mal: (b, t) => { tono(b, t, 220, 0.35, 0.22, { tipo: 'tri', barrido: -80, caida: 0.15 }); },
-  final: (b, t) => [72, 76, 79, 84].forEach((m, i) => tono(b, t + i * 0.11, midiFreq(m), 0.9, 0.2, { caida: 0.3 }))
+  final: (b, t) => [72, 76, 79, 84].forEach((m, i) => tono(b, t + i * 0.11, midiFreq(m), 0.9, 0.2, { caida: 0.3 })),
+  // 2026-12-14 (retos nuevos). Los sonidos aceptan argumentos: [t, 'nota', 64, 0.4] = la nota MIDI 64 durante 0,4 s
+  nota: (b, t, midi = 69, dur = 0.4) => { tono(b, t, midiFreq(midi), dur, 0.26, { tipo: 'tri', caida: dur * 0.6 }); tono(b, t, midiFreq(midi + 12), dur * 0.6, 0.08, { caida: dur * 0.3 }); },
+  // Redoble de tambor (ruido en golpecitos cada vez más seguidos) para el suspenso antes de revelar
+  redoble: (b, t, dur = 1.4) => { let x = 0; for (let k = 0; x < dur; k++) { ruidoCorto(b, t + x, 0.05, 0.14 + 0.18 * (x / dur)); x += Math.max(0.035, 0.09 - 0.05 * (x / dur)); } },
+  tada: (b, t) => { [60, 64, 67].forEach((m) => tono(b, t, midiFreq(m), 0.25, 0.16, { caida: 0.08 })); [72, 76, 79, 84].forEach((m) => tono(b, t + 0.18, midiFreq(m), 1.2, 0.15, { caida: 0.45 })); },
+  brillo: (b, t) => [88, 91, 95, 100].forEach((m, i) => tono(b, t + i * 0.05, midiFreq(m), 0.35, 0.07, { caida: 0.12 })),
+  clic: (b, t) => tono(b, t, 2600, 0.025, 0.2, { caida: 0.006 }),
+  boom: (b, t) => { tono(b, t, 90, 0.6, 0.45, { barrido: -50, caida: 0.2 }); ruidoCorto(b, t, 0.25, 0.3); },
+  zumbido: (b, t, dur = 0.35) => tono(b, t, 140, dur, 0.18, { tipo: 'tri', caida: dur })
 };
+// Golpe de ruido corto (sin el filtro del «whoosh»): tambor, choque
+function ruidoCorto(buf, t, dur, vol) {
+  const i0 = Math.floor(t * SR), n = Math.floor(dur * SR);
+  for (let i = 0; i < n && i0 + i < buf.length; i++) buf[i0 + i] += vol * (Math.random() * 2 - 1) * Math.exp(-i / (n * 0.25));
+}
 
 // ---------- duración ----------
 // En Facebook los Reels de 45 a 60 s tienen unas 7 veces más vistas que los de 15 a 30, así que ninguno baja de 55 s.
@@ -718,7 +750,8 @@ export function ajustarDuracion(escenas, { min = DURACION_MIN, max = DURACION_MA
   const antes = total(escenas);
   if (antes < min) { const extra = (min + 0.3 - antes) / contenido.length; for (const e of contenido) e.dur += extra; }
   else if (antes > max) {
-    const piso = (e) => Math.max(e.pisoVoz || 0, e.piensa != null ? e.piensa + (e.ocultar ? 0.8 : 1.4) : 3.5), holgura = contenido.reduce((a, e) => a + Math.max(0, e.dur - piso(e)), 0);
+    // e.finExtra: segundos que necesita la revelación después del reloj (vasos, cuerdas…); e.pisoDur: mínimo fijo
+    const piso = (e) => Math.max(e.pisoVoz || 0, e.pisoDur || 0, e.piensa != null ? e.piensa + (e.finExtra ?? (e.ocultar ? 0.8 : 1.4)) : 3.5), holgura = contenido.reduce((a, e) => a + Math.max(0, e.dur - piso(e)), 0);
     const quitar = Math.min(antes - (max - 0.3), holgura);
     for (const e of contenido) e.dur -= (Math.max(0, e.dur - piso(e)) / (holgura || 1)) * quitar;
   }
@@ -781,7 +814,9 @@ export async function renderQuiz({ escenas, out, melodia, estilo = 'pop', semill
     alfa(ctx, 1);
     // Modo difícil (e.ocultar): la respuesta no se muestra aquí; la escena se queda quieta sin reloj y sale «¿LA TIENES?».
     // Todas las respuestas van juntas al final (escena «respuestas»)
-    if (e.ocultar && lt >= e.piensa) {
+    // e.revelaEnRonda (2026-12-14): retos cuya gracia es ver la respuesta (el vaso que se levanta, la cuerda que se
+    // recorre, el zoom al panda): el módulo la anima aunque sea modo difícil
+    if (e.ocultar && lt >= e.piensa && !e.revelaEnRonda) {
       SIN_RELOJ = true; ESCENAS[e.tipo](ctx, e, e.piensa - 0.001); SIN_RELOJ = false; alfa(ctx, 1);
       const yS = e.tipo === 'nuevo' ? (e.yReloj ?? 1340) : { emoji: 1050, visual: 1345, cuadros: 1350, memoria: 1400, vf: 1335 }[e.tipo] ?? (e.geo || e.bandera ? 1360 : 1335);
       sello(ctx, '¿LA TIENES? 👀', '#7b4bb7', lt - e.piensa, yS);
@@ -802,13 +837,14 @@ export async function renderQuiz({ escenas, out, melodia, estilo = 'pop', semill
 
   // Audio: música propia + efectos de cada escena (por separado, para la copia de Instagram); limitador suave al final
   const largo = Math.ceil((dur + 0.5) * SR), efectos = new Float32Array(largo), mus = new Float32Array(largo);
-  for (const e of lista) for (const [t, s] of e.sonidos || []) SONIDOS[s]?.(efectos, e.t0 + t);
+  for (const e of lista) for (const [t, s, ...args] of e.sonidos || []) SONIDOS[s]?.(efectos, e.t0 + t, ...args);
   pistaMusical(mus, dur, { estilo, semilla, SR });
   // Narración: cada frase en su momento; la música baja mientras habla (y vuelve a subir despacio)
   const narra = new Float32Array(largo), baja = new Float32Array(largo);
   if (narrado) {
     for (const e of lista) (e._audios || []).forEach((a, i) => {
-      const ini = Math.round((e.t0 + (e.tipo === 'linea' ? i * (e.dur / e.pasos.length) + VOZ_PASO : VOZ_INI)) * SR);
+      // e.vozEn: el segundo (dentro de la escena) en que empieza cada frase (por ejemplo, los pasos del mentalista)
+      const ini = Math.round((e.t0 + (e._vozIni ? e._vozIni[i] : e.tipo === 'linea' ? i * (e.dur / e.pasos.length) + VOZ_PASO : VOZ_INI)) * SR);
       for (let k = 0; k < a.length && ini + k < largo; k++) narra[ini + k] += a[k];
       // Se queda abajo 0,7 s después de cada frase: en las pausas cortas no vuelve a subir de golpe
       for (let k = Math.max(0, ini - 0.2 * SR); k < Math.min(largo, ini + a.length + 0.7 * SR); k++) baja[k] = 1;
@@ -881,7 +917,11 @@ function prepararVoz(escenas, log) {
   for (const e of con) {
     const n = Array.isArray(e.voz) ? e.voz.length : 1; e._audios = audios.slice(k, k += n);
     const largo = Math.max(...e._audios.map((a) => a.length / SR));
-    e.pisoVoz = e.tipo === 'linea' ? n * (VOZ_PASO + largo + 1.8) : VOZ_INI + largo + 0.6;
+    if (Array.isArray(e.vozEn)) {
+      // Cada frase en su segundo; si la anterior todavía suena, espera a que termine (y se corre todo lo que sigue)
+      let fin = 0; e._vozIni = e._audios.map((a, i) => { const t = Math.max(e.vozEn[i] ?? fin + 0.2, fin + 0.15); fin = t + a.length / SR; return t; });
+      e.pisoVoz = fin + 0.6;
+    } else e.pisoVoz = e.tipo === 'linea' ? n * (VOZ_PASO + largo + 1.8) : VOZ_INI + largo + 0.6;
     e.dur = Math.max(e.dur, e.pisoVoz);
   }
   log(`Narración: ${textos.length} frases en ${((Date.now() - ti) / 1000).toFixed(1)} s
