@@ -52,7 +52,8 @@ const OCULTAR = '\n\n.\n.\n.\n\n'; // lo que sigue queda debajo de «Ver más»
 const ESTILO = { debate: ['lofi', 'pop'], comosehace: ['lofi', 'electro', 'pop'], banderas: ['pop', 'dembow', 'electro'], retos: ['electro', 'synthwave'], memoria: ['electro', 'synthwave'], quiz: ['pop', 'electro'], prefieres: ['lofi', 'pop'], emojis: ['dembow', 'pop'], top10: ['lofi', 'pop', 'synthwave'], noticias: ['electro', 'synthwave'] };
 // «Cómo se hace» tiene su propio workflow (como-se-hace.yml, 2 al día): no entra en la rotación de los Reels
 // Lo que rota en los turnos «variado» (de los retos nuevos, los que existan en scripts/lib/retos)
-const VARIADO = ['mixto', 'intruso', 'memoria', 'vasos', 'acertijos', 'retos', 'secuencia', 'logos', 'cuenta', 'colores']; // 'honduras' en pausa (2026-12-05)
+const VARIADO = ['mixto', 'intruso', 'memoria', 'vasos', 'acertijos', 'retos', 'secuencia', 'logos', 'cuenta', 'colores', // 'honduras' en pausa (2026-12-05)
+  'mentalista', 'carta', 'cuerdas', 'simon', 'cronometro', 'escondido', 'sombra', 'ilusion', 'cuentamov']; // retos nuevos para Instagram (2026-12-14); los que no existan se saltan
 const ROTACION = ['banderas', 'retos', 'quiz', 'prefieres', 'emojis', 'banderas', 'top10', 'retos', 'prefieres', 'memoria'];
 const TEMAS_DATOS = ['animales', 'cuerpo', 'ciencia', 'geografia', 'historia', 'comida', 'deportes', 'tecnologia', 'inventos'];
 
