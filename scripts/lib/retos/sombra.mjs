@@ -18,9 +18,6 @@ export const formato = {
 
 // Grupos de formas parecidas: [emoji, nombre]; de más fácil a más difícil
 const GRUPOS = [
-  [['🐘', 'Elefante'], ['🦒', 'Jirafa'], ['🐢', 'Tortuga']],
-  [['🦅', 'Águila'], ['🐧', 'Pingüino'], ['🦩', 'Flamenco']],
-  [['🎸', 'Guitarra'], ['🎺', 'Trompeta'], ['🥁', 'Tambor']],
   [['🐇', 'Conejo'], ['🐿️', 'Ardilla'], ['🐁', 'Ratón']],
   [['🦈', 'Tiburón'], ['🐬', 'Delfín'], ['🐋', 'Ballena']],
   [['🐈', 'Gato'], ['🐕', 'Perro'], ['🦊', 'Zorro']],
@@ -29,18 +26,19 @@ const GRUPOS = [
   [['🦒', 'Jirafa'], ['🦙', 'Llama'], ['🐪', 'Camello']],
   [['🦏', 'Rinoceronte'], ['🦛', 'Hipopótamo'], ['🐃', 'Búfalo']],
   [['🍎', 'Manzana'], ['🍅', 'Tomate'], ['🍑', 'Durazno']],
-  [['🐌', 'Caracol'], ['🦔', 'Erizo'], ['🐢', 'Tortuga']],
   [['🦆', 'Pato'], ['🦢', 'Cisne'], ['🕊️', 'Paloma']],
   [['🐅', 'Tigre'], ['🐆', 'Leopardo'], ['🐈', 'Gato']],
   [['🎻', 'Violín'], ['🎸', 'Guitarra'], ['🪕', 'Banjo']]
 ];
 // Qué grupos tocan por nivel y cómo se deforma la sombra
+// Dificultad (2026-12-15, con la vara del escondido nuevo): solo grupos de formas casi iguales, opciones solo con el
+// nombre (sin el emoji para comparar), y desde el primer nivel volteada; luego girada y de cerca
 const NIVELES = [
-  { grupos: [0, 4], espejo: false, giro: 0, cerca: 1, piensa: 5 },
-  { grupos: [3, 9], espejo: false, giro: 0, cerca: 1, piensa: 5 },
-  { grupos: [5, 12], espejo: true, giro: 0, cerca: 1, piensa: 5.5 },
-  { grupos: [6, 14], espejo: true, giro: 0.45, cerca: 1, piensa: 5.5 },
-  { grupos: [8, 14], espejo: true, giro: 0.35, cerca: 1.55, piensa: 6 }
+  { grupos: [0, 6], espejo: true, giro: 0.3, cerca: 1, piensa: 5 },
+  { grupos: [2, 9], espejo: true, giro: 0.45, cerca: 1, piensa: 5 },
+  { grupos: [3, 10], espejo: true, giro: 0.6, cerca: 1.35, piensa: 5 },
+  { grupos: [4, 10], espejo: true, giro: 0.8, cerca: 1.55, piensa: 5 },
+  { grupos: [5, 10], espejo: true, giro: 1.0, cerca: 1.75, piensa: 5 }
 ];
 const CX = 540, CY = 650, TAM = 330, BARRE = 0.8;
 
@@ -61,9 +59,9 @@ export function crear(nivel, usados, h) {
   const sonidos = [[0, 'whoosh'], [0.15, 'zumbido', 0.5], [piensa - 3, 'tock'], [piensa - 2, 'tick'], [piensa - 1, 'tick'], [piensa, 'brillo'], [piensa + BARRE, 'bien']];
   return {
     id: 'g' + gi, piensa, fijo: true, finExtra: 2.0, revelaEnRonda: true, sello: `¡${grupo[bueno][1].toUpperCase()}!`, selloTras: BARRE * 0.7,
-    pregunta: '¿De quién es la sombra?', opciones: ops.map((i) => `${grupo[i][0]}  ${grupo[i][1]}`), respuesta: ops.indexOf(bueno),
+    pregunta: '¿De quién es la sombra?', opciones: ops.map((i) => grupo[i][1]), respuesta: ops.indexOf(bueno),
     resp: `${grupo[bueno][0]} ${grupo[bueno][1]}`,
-    datos: { emo: grupo[bueno][0], espejo: L.espejo && Math.random() < 0.7, giro, cerca: L.cerca, dx: (Math.random() - 0.5) * 0.5 }, sonidos
+    datos: { emo: grupo[bueno][0], espejo: L.espejo && Math.random() < 0.8, giro, cerca: L.cerca, dx: (Math.random() - 0.5) * 0.5 }, sonidos
   };
 }
 

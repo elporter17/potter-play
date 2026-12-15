@@ -22,7 +22,8 @@ const PADS = [
   { base: '#1d3f8f', luz: '#4d9bff', forma: 'estrella', emo: '🔵', nota: 72 },
   { base: '#8a6d0b', luz: '#ffe14d', forma: 'corazon', emo: '🟡', nota: 76 }
 ];
-const NIVELES = [{ largo: 4, on: 0.45, gap: 0.14 }, { largo: 5, on: 0.4, gap: 0.12 }, { largo: 6, on: 0.36, gap: 0.1 }, { largo: 7, on: 0.32, gap: 0.09 }, { largo: 8, on: 0.28, gap: 0.08 }];
+// Dificultad (2026-12-15): de 6 a 10 luces y más rápidas (con 4 era fácil para un adulto)
+const NIVELES = [{ largo: 6, on: 0.36, gap: 0.1 }, { largo: 7, on: 0.32, gap: 0.09 }, { largo: 8, on: 0.28, gap: 0.08 }, { largo: 9, on: 0.25, gap: 0.07 }, { largo: 10, on: 0.22, gap: 0.06 }];
 const INICIO = 0.7, PIENSA = 3.5;
 
 export function crear(nivel, usados, h) {

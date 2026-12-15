@@ -17,21 +17,22 @@ export const formato = {
 };
 
 // [buscado, parecidos…] por dificultad
+// Dificultad (2026-12-15, con la vara del escondido nuevo): siempre emojis casi iguales, muchos y rápidos
 const GRUPOS = [
-  [['🐟', '🐙', '🦀'], ['🍓', '🍌', '🍇']],
-  [['🐞', '🐜', '🦋'], ['⚽', '🏀', '🎾']],
-  [['🐟', '🐠', '🐡'], ['🍓', '🍒', '🍎']],
-  [['🔴', '🟠', '🟣'], ['🐥', '🐤', '🐔']],
-  [['🐥', '🐤', '🐣'], ['😀', '😃', '😄']]
+  [['🐟', '🐠', '🐡'], ['🍓', '🍒', '🍎'], ['🔴', '🟠', '🟣']],
+  [['🐟', '🐠', '🐡'], ['🔴', '🟠', '🟣'], ['🐥', '🐤', '🐔']],
+  [['🐥', '🐤', '🐣'], ['🟠', '🟡', '🟤'], ['🍊', '🍑', '🍋']],
+  [['🐥', '🐤', '🐣'], ['😀', '😃', '😄'], ['🟠', '🟡', '🟤']],
+  [['😀', '😃', '😄'], ['🙂', '😊', '☺️'], ['🐥', '🐤', '🐣']]
 ];
 const NIVELES = [
-  { total: 9, buscados: [3, 5], vel: 260, mover: 4.5 },
-  { total: 11, buscados: [4, 6], vel: 300, mover: 4.5 },
-  { total: 13, buscados: [5, 7], vel: 340, mover: 5 },
-  { total: 15, buscados: [5, 8], vel: 380, mover: 5 },
-  { total: 17, buscados: [6, 9], vel: 430, mover: 5 }
+  { total: 14, buscados: [5, 7], vel: 340, mover: 4.5 },
+  { total: 15, buscados: [6, 8], vel: 380, mover: 4.5 },
+  { total: 17, buscados: [6, 9], vel: 420, mover: 4.5 },
+  { total: 18, buscados: [7, 9], vel: 460, mover: 4.5 },
+  { total: 20, buscados: [7, 9], vel: 500, mover: 4.5 }
 ];
-const BX = [205, 875], BY = [505, 795], INICIO = 0.5, CORTINA = 0.35, PIENSA = 3.5, SUBE = 0.4, PASO = 0.2, TAM = 82;
+const BX = [205, 875], BY = [505, 795], INICIO = 0.5, CORTINA = 0.35, PIENSA = 3.5, SUBE = 0.4, PASO = 0.2, TAM = 70;
 
 const rebote = (v, a, b) => { const L = b - a, m = (((v - a) % (2 * L)) + 2 * L) % (2 * L); return a + (m <= L ? m : 2 * L - m); };
 
