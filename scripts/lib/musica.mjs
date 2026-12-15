@@ -135,3 +135,37 @@ export function pistaMusical(buf, dur, { estilo = 'pop', semilla = Date.now(), S
   const ini = Math.floor((dur - 1.5) * SR), finS = Math.floor(dur * SR);
   for (let i = Math.max(0, ini); i < Math.min(buf.length, finS + SR); i++) buf[i] *= Math.max(0, (finS - i) / (finS - ini));
 }
+
+// ---------- suspenso (motor 2D: historias y series de misterio) ----------
+// Sin ritmo de baile: un colchón grave y disonante que respira, notas de «cristal» sueltas en escala menor y un latido
+// (el bombo de arriba, muy grave) que aparece cuando sube la tensión. intensidad(t) → 0 (calma) … 1 (clímax); 'silencio' = 0 sin música.
+export function pistaSuspenso(buf, dur, { semilla = 7, SR = 44100, volumen = 1, intensidad = () => 0.4 } = {}) {
+  const r = rng(semilla), I = crear(buf, SR), raiz = 45 + Math.floor(r() * 4); // La1–Do2
+  const notas = [0, 3, 5, 7, 8, 12, 15].map((x) => raiz + 24 + x);
+  // Colchón: bloques de 8 s que se encadenan (tónica + quinta + una segunda menor que inquieta)
+  for (let t0 = 0; t0 < dur; t0 += 7) {
+    const k = intensidad(t0 + 3.5); if (k < 0) continue;
+    const acorde = [raiz, raiz + 7, raiz + 12 + (k > 0.55 ? 1 : 3)];
+    I.colchon(t0, acorde, Math.min(9, dur - t0), volumen * (0.55 + 0.6 * k));
+  }
+  // Grave que sube y baja (sub senoidal)
+  const n = Math.floor(dur * SR), f0 = hz(raiz - 12);
+  for (let i = 0, fase = 0; i < n && i < buf.length; i++) {
+    const t = i / SR, k = Math.max(0, intensidad(t)); fase += 2 * Math.PI * f0 / SR;
+    buf[i] += volumen * 0.06 * (0.5 + k) * Math.sin(fase) * (0.6 + 0.4 * Math.sin(2 * Math.PI * t / 9));
+  }
+  // Cristal: notas sueltas con eco
+  for (let t = 1.5 + r() * 2; t < dur - 1; t += 2.2 + r() * 3.5) {
+    const k = intensidad(t); if (k < 0) continue;
+    const m = notas[Math.floor(r() * notas.length)];
+    for (const [d, v] of [[0, 1], [0.38, 0.45], [0.76, 0.2]]) I.rhodes(t + d, [m], 1.8, volumen * 0.55 * v * (0.6 + 0.6 * (1 - k)));
+  }
+  // Latido cuando hay tensión (dos golpes: «pum-pum»)
+  for (let t = 0; t < dur - 0.5;) {
+    const k = intensidad(t), bpm = 58 + 40 * Math.max(0, k);
+    if (k > 0.45) { I.bombo(t, volumen * 0.55 * k); I.bombo(t + 0.18, volumen * 0.35 * k); }
+    t += 60 / bpm;
+  }
+  const ini = Math.floor((dur - 1.5) * SR), finS = Math.floor(dur * SR);
+  for (let i = Math.max(0, ini); i < Math.min(buf.length, finS + SR); i++) buf[i] *= Math.max(0, (finS - i) / (finS - ini));
+}

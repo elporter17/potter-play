@@ -67,8 +67,29 @@ function leerWav(file, SR) {
   return out;
 }
 
+// Respaldo solo para pruebas locales en Windows sin Kokoro: la voz del sistema (SAPI, p. ej. «sapi:Microsoft Sabina Desktop»).
+// Suena peor que Kokoro; los videos que se publican usan Kokoro (Actions lo instala).
+export function hayVozLocal(voz = process.env.VOZ || VOZ_DEFECTO) {
+  if (voz.startsWith('sapi:')) return process.platform === 'win32';
+  const { archivo } = motor(voz); return !!python() && fs.existsSync(archivo);
+}
+function narrarSapi(textos, nombre, velocidad, SR, log) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'voz-sapi-'));
+  try {
+    const pedido = path.join(dir, 'pedido.json');
+    fs.writeFileSync(pedido, JSON.stringify({ voz: nombre, rate: Math.round(Math.max(-10, Math.min(10, (velocidad - 1) * 10))), textos: textos.map(paraLeer), dir }), 'utf8');
+    const ps = `Add-Type -AssemblyName System.Speech; $p = Get-Content -Raw -Encoding UTF8 '${pedido.replace(/'/g, "''")}' | ConvertFrom-Json; ` +
+      '$s = New-Object System.Speech.Synthesis.SpeechSynthesizer; if ($p.voz) { $s.SelectVoice($p.voz) }; $s.Rate = $p.rate; $i = 0; ' +
+      "foreach ($t in $p.textos) { $s.SetOutputToWaveFile((Join-Path $p.dir ('{0:D3}.wav' -f $i))); $s.Speak($t); $i++ }; $s.SetOutputToNull()";
+    const r = spawnSync('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', ps], { encoding: 'utf8', maxBuffer: 16 << 20 });
+    if (r.status !== 0) { log(`Sin narración: SAPI falló (${String(r.stderr).trim().slice(-300)})\n`); return null; }
+    return textos.map((_, i) => leerWav(path.join(dir, `${String(i).padStart(3, '0')}.wav`), SR));
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+}
+
 // textos → [Float32Array] en el mismo orden, o null si no hay Piper/voz
 export function narrar(textos, { SR = 44100, voz = process.env.VOZ || VOZ_DEFECTO, velocidad = 1.0, log = (m) => process.stderr.write(m) } = {}) {
+  if (voz.startsWith('sapi:')) return process.platform === 'win32' ? narrarSapi(textos, voz.slice(5), velocidad, SR, log) : null;
   const py = python(), { pedido, archivo } = motor(voz);
   if (!py || !fs.existsSync(archivo)) { log(`Sin narración: falta ${py ? `la voz ${voz}` : 'Piper'} (ver scripts/lib/voz.mjs)\n`); return null; }
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'voz-'));

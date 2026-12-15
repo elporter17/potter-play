@@ -1,0 +1,96 @@
+// Poses, ciclos y expresiones del personaje articulado (scripts/lib/motor2d/personaje.mjs).
+// Unidades: un adulto mide ~187 u (cadera a 96 u del suelo). Ángulos en grados, vistos con el personaje mirando a la
+// derecha (+x); si mira a la izquierda, el dibujo se refleja entero.
+//   giro      0 = de frente … 1 = de perfil (los rasgos de la cara y el ancho del cuerpo se acomodan)
+//   torso     inclinación del tronco (+ hacia delante) · cabeza: inclinación de la cabeza (+ hacia delante/abajo)
+//   bN / bF   brazo cercano / lejano: [hombro, codo] en grados (0 = colgando, + hacia delante)
+//             o { ik: [x, y] } = dónde va la mano, en unidades respecto del cuello y del tronco (y < 0 hacia arriba)
+//   pN / pF   pierna cercana / lejana: [cadera, rodilla] (cadera + hacia delante; rodilla + dobla la pierna hacia atrás)
+//   manoN / manoF: 'abierta' | 'puño' | 'señala' | 'agarra'
+//   objeto    lo que tiene en la mano cercana: 'linterna' | 'telefono' | 'carta' | 'vela' | 'taza' | 'llave' (o el guion lo pone)
+//   salto     unidades que sube el cuerpo (saltos, sobresaltos)
+// Un ciclo es una función de la fase (0–1 por paso doble) que devuelve una pose; «ritmo» = ciclos por segundo.
+
+const P = (o) => ({ giro: 0.25, torso: 0, cabeza: 0, bN: [6, 8], bF: [-4, 10], pN: [2, 2], pF: [-3, 3], manoN: 'abierta', manoF: 'abierta', salto: 0, ...o });
+
+export const POSES = {
+  de_pie: P({}),
+  de_perfil: P({ giro: 0.8, bN: [4, 10], bF: [-4, 12] }),
+  brazos_cruzados: P({ bN: { ik: [-4, 30] }, bF: { ik: [6, 27] }, manoN: 'puño', manoF: 'puño', cabeza: -2 }),
+  abrazarse: P({ torso: 4, cabeza: 6, bN: { ik: [-9, 22] }, bF: { ik: [9, 20] }, manoN: 'agarra', manoF: 'agarra', pN: [3, 4], pF: [-1, 4] }),
+  manos_bolsillos: P({ bN: { ik: [9, 52] }, bF: { ik: [-7, 52] }, manoN: 'puño', manoF: 'puño' }),
+  señalar: P({ giro: 0.55, torso: 3, bN: [92, 4], manoN: 'señala', bF: [-6, 14], pN: [10, 4], pF: [-8, 2] }),
+  señalar_arriba: P({ giro: 0.45, cabeza: -14, bN: [150, 6], manoN: 'señala', bF: [-4, 12] }),
+  manos_cara: P({ giro: 0.15, torso: 6, cabeza: 8, bN: { ik: [7, -13] }, bF: { ik: [-4, -13] }, pN: [4, 6], pF: [-2, 6] }),
+  boca_tapada: P({ giro: 0.3, torso: -3, cabeza: -3, bN: { ik: [8, -9] }, bF: [-8, 18], manoN: 'abierta' }),
+  asustado: P({ giro: 0.35, torso: -10, cabeza: -6, bN: { ik: [30, -6] }, bF: { ik: [22, 4] }, pN: [18, 8], pF: [-14, 4], salto: 0 }),
+  retroceder: P({ giro: 0.45, torso: -14, cabeza: -8, bN: { ik: [34, 2] }, bF: { ik: [18, 12] }, pN: [24, 4], pF: [-20, 16] }),
+  encogido: P({ giro: 0.3, torso: 14, cabeza: 14, bN: { ik: [4, -10] }, bF: { ik: [-2, -10] }, pN: [34, 70], pF: [26, 72], manoN: 'puño', manoF: 'puño' }),
+  pensar: P({ giro: 0.3, cabeza: 5, bN: { ik: [2, 28] }, bF: { ik: [5, -4] }, manoN: 'agarra', manoF: 'puño' }),
+  telefono: P({ giro: 0.55, cabeza: 4, bN: { ik: [-4, -15] }, manoN: 'agarra', objeto: 'telefono', bF: [-4, 20] }),
+  mirar_telefono: P({ giro: 0.3, cabeza: 18, bN: { ik: [22, 22] }, bF: { ik: [16, 26] }, manoN: 'agarra', objeto: 'telefono' }),
+  leer: P({ giro: 0.3, cabeza: 16, bN: { ik: [24, 18] }, bF: { ik: [18, 22] }, manoN: 'agarra', manoF: 'agarra', objeto: 'carta' }),
+  linterna: P({ giro: 0.7, torso: 4, bN: [84, 6], manoN: 'agarra', objeto: 'linterna', bF: [-10, 30], pN: [6, 4], pF: [-6, 4] }),
+  linterna_arriba: P({ giro: 0.6, cabeza: -10, bN: [118, 4], manoN: 'agarra', objeto: 'linterna', bF: [-8, 24] }),
+  tocar_puerta: P({ giro: 0.85, torso: 2, bN: [70, 70], manoN: 'puño', bF: [-4, 14] }),
+  abrir_puerta: P({ giro: 0.8, torso: 6, bN: [72, 10], manoN: 'agarra', bF: [-8, 16], pN: [12, 6], pF: [-8, 2] }),
+  mirar_ventana: P({ giro: 0.9, cabeza: -4, bN: [96, 40], manoN: 'abierta', bF: [-6, 16] }),
+  escuchar: P({ giro: 0.7, torso: 8, cabeza: 10, bN: { ik: [-4, -20] }, bF: [-8, 14], pN: [8, 8], pF: [-6, 4] }),
+  alcanzar: P({ giro: 0.65, torso: 2, cabeza: -10, bN: [140, 8], manoN: 'abierta', bF: [-6, 10] }),
+  agacharse: P({ giro: 0.6, torso: 28, cabeza: 0, bN: [40, 30], bF: [20, 40], pN: [80, 120], pF: [50, 110] }),
+  de_rodillas: P({ giro: 0.4, torso: 6, cabeza: 12, bN: { ik: [6, -12] }, bF: { ik: [-2, -12] }, pN: [8, 96], pF: [0, 92] }),
+  sentado: P({ giro: 0.55, bN: [30, 40], bF: [24, 44], pN: [86, 86], pF: [82, 82] }),
+  sentado_brazos: P({ giro: 0.5, torso: -4, bN: { ik: [14, 40] }, bF: { ik: [10, 40] }, pN: [86, 86], pF: [82, 82] }),
+  sentado_miedo: P({ giro: 0.4, torso: -8, cabeza: -6, bN: { ik: [24, -4] }, bF: { ik: [18, 6] }, pN: [70, 80], pF: [86, 90] }),
+  acostado_despierta: P({ giro: 0.5, torso: -2, cabeza: -4, bN: { ik: [10, 12] }, bF: { ik: [4, 16] }, pN: [86, 86], pF: [82, 82] }),
+  esconderse: P({ giro: 0.75, torso: 22, cabeza: 8, bN: { ik: [16, 4] }, bF: { ik: [10, 8] }, pN: [70, 110], pF: [50, 100] }),
+  grito: P({ giro: 0.2, torso: -8, cabeza: -12, bN: { ik: [11, -20] }, bF: { ik: [-8, -20] }, manoN: 'abierta', manoF: 'abierta' }),
+  caer: P({ giro: 0.5, torso: -30, cabeza: -18, bN: [150, 10], bF: [120, 20], pN: [40, 10], pF: [10, 30] }),
+  sostener: P({ giro: 0.35, bN: { ik: [26, 20] }, bF: { ik: [22, 24] }, manoN: 'agarra', manoF: 'agarra' }),
+  saludar: P({ giro: 0.3, bN: [150, 30], manoN: 'abierta' })
+};
+
+// Ciclos (fase 0–1 = dos pasos). Los pies tocan el suelo solos: la cadera se calcula para que el pie más bajo toque.
+const sin = (f) => Math.sin(f * Math.PI * 2), cos = (f) => Math.cos(f * Math.PI * 2);
+export const CICLOS = {
+  caminar: { ritmo: 0.95, pose: (f) => P({ giro: 0.8, torso: 3, cabeza: 1 + 1.5 * sin(f * 2), bN: [-18 * sin(f), 12 + 6 * Math.max(0, -sin(f))], bF: [18 * sin(f), 14 + 6 * Math.max(0, sin(f))],
+    pN: [24 * sin(f), 6 + 34 * Math.max(0, cos(f + 0.1))], pF: [-24 * sin(f), 6 + 34 * Math.max(0, -cos(f + 0.1))] }) },
+  caminar_lento: { ritmo: 0.6, pose: (f) => P({ giro: 0.8, torso: 6, cabeza: 6, bN: [-8 * sin(f) + 4, 24], bF: [8 * sin(f), 26],
+    pN: [18 * sin(f), 6 + 26 * Math.max(0, cos(f + 0.1))], pF: [-18 * sin(f), 6 + 26 * Math.max(0, -cos(f + 0.1))] }) },
+  caminar_linterna: { ritmo: 0.6, pose: (f) => P({ giro: 0.8, torso: 6, cabeza: 2, bN: [82 + 3 * sin(f * 2), 6], manoN: 'agarra', objeto: 'linterna', bF: [8 * sin(f), 30],
+    pN: [18 * sin(f), 6 + 26 * Math.max(0, cos(f + 0.1))], pF: [-18 * sin(f), 6 + 26 * Math.max(0, -cos(f + 0.1))] }) },
+  correr: { ritmo: 1.5, pose: (f) => P({ giro: 0.85, torso: 14, cabeza: -4, bN: [-48 * sin(f), 80], bF: [48 * sin(f), 80], manoN: 'puño', manoF: 'puño',
+    pN: [44 * sin(f), 20 + 70 * Math.max(0, cos(f + 0.12))], pF: [-44 * sin(f), 20 + 70 * Math.max(0, -cos(f + 0.12))], salto: 6 * Math.abs(sin(f * 2)) }) },
+  escribir: { ritmo: 2.2, pose: (f) => P({ giro: 0.5, torso: 12, cabeza: 14, bN: { ik: [34 + 2 * sin(f), 40 - 3 * Math.max(0, sin(f))] }, bF: { ik: [28 - 2 * sin(f), 42 - 3 * Math.max(0, -sin(f))] },
+    pN: [86, 86], pF: [82, 82] }) },
+  tocar_puerta: { ritmo: 1.6, pose: (f) => P({ giro: 0.85, torso: 2, bN: [70 + 12 * Math.max(0, sin(f)), 70 - 20 * Math.max(0, sin(f))], manoN: 'puño', bF: [-4, 14] }) },
+  temblar: { ritmo: 9, pose: (f) => P({ giro: 0.3, torso: 4 + sin(f) * 1.2, cabeza: 6 + cos(f) * 1.5, bN: { ik: [-9 + sin(f) * 0.8, 22] }, bF: { ik: [9, 20 + cos(f)] }, manoN: 'agarra', manoF: 'agarra' }) },
+  respirar_agitado: { ritmo: 1.6, pose: (f) => P({ giro: 0.4, torso: 10 + 4 * sin(f), cabeza: 4 + 3 * sin(f), bN: { ik: [16, 44] }, bF: { ik: [10, 46] }, pN: [10, 6], pF: [-8, 6] }) },
+  buscar: { ritmo: 0.25, pose: (f) => P({ giro: 0.45 + 0.4 * sin(f), cabeza: -4 + 6 * cos(f), bN: [10, 20], bF: [-4, 20] }) }
+};
+
+export const POSES_TODAS = [...Object.keys(POSES), ...Object.keys(CICLOS)];
+
+// Expresiones: cejas (interior/exterior: + sube), párpado superior (0 normal, 1 cerrado, < 0 muy abierto),
+// párpado inferior (+ entrecierra), pupila (tamaño), boca (curva: + sonrisa), abre (boca abierta en reposo), palidez, asim (una ceja arriba)
+const E = (o) => ({ cejaIn: 0, cejaOut: 0, parpado: 0.14, inferior: 0, pupila: 1, boca: 0, abre: 0, palidez: 0, asim: 0, sudor: false, lagrima: false, ...o });
+export const EXPRESIONES = {
+  neutral: E({}),
+  serio: E({ cejaIn: -0.3, parpado: 0.25, boca: -0.15 }),
+  miedo: E({ cejaIn: 0.95, cejaOut: 0.1, parpado: -0.2, inferior: 0.05, pupila: 0.72, boca: -0.45, abre: 0.22, palidez: 0.22 }),
+  terror: E({ cejaIn: 1, cejaOut: 0.55, parpado: -0.35, pupila: 0.55, boca: -0.55, abre: 0.75, palidez: 0.38, sudor: true }),
+  sorpresa: E({ cejaIn: 0.85, cejaOut: 0.8, parpado: -0.28, pupila: 0.85, abre: 0.5 }),
+  triste: E({ cejaIn: 0.75, cejaOut: -0.45, parpado: 0.38, boca: -0.7, palidez: 0.08 }),
+  llanto: E({ cejaIn: 0.9, cejaOut: -0.5, parpado: 0.5, inferior: 0.3, boca: -0.85, abre: 0.25, lagrima: true }),
+  enojo: E({ cejaIn: -0.95, cejaOut: 0.35, parpado: 0.3, inferior: 0.25, boca: -0.55 }),
+  sospecha: E({ cejaIn: -0.45, cejaOut: 0, parpado: 0.48, inferior: 0.32, boca: -0.25, asim: 0.6 }),
+  alivio: E({ cejaIn: 0.35, cejaOut: -0.25, parpado: 0.42, boca: 0.4 }),
+  sonrisa: E({ cejaIn: 0.15, parpado: 0.2, inferior: 0.28, boca: 0.9 }),
+  sonrisa_rara: E({ cejaIn: -0.2, cejaOut: 0.2, parpado: 0.35, inferior: 0.2, boca: 0.7, asim: 0.4, pupila: 0.6 }),
+  pensativo: E({ cejaIn: 0.3, cejaOut: -0.1, parpado: 0.32, boca: -0.12, asim: 0.35 }),
+  decidido: E({ cejaIn: -0.55, cejaOut: -0.1, parpado: 0.24, boca: -0.18 }),
+  cansado: E({ cejaIn: 0.2, cejaOut: -0.3, parpado: 0.55, boca: -0.2 }),
+  dormido: E({ parpado: 1, boca: 0 })
+};
+
+export const HABLA_VISEMAS = ['A', 'E', 'I', 'O', 'U', 'M', 'F', 'reposo'];
