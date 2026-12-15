@@ -7,7 +7,8 @@ import crypto from 'node:crypto';
 import { POSES_TODAS, EXPRESIONES, CICLOS } from './poses.mjs';
 import { normalizar, PELOS, ROPAS, ACCESORIOS, EDADES, PIELES } from './personaje.mjs';
 import { FONDOS, NOMBRES_OBJETOS } from './fondos.mjs';
-import { NOMBRES_SONIDOS, AMBIENTES, cambiarTono, recortar } from './sonido.mjs';
+import { NOMBRES_SONIDOS, AMBIENTES, cambiarTono, recortar, filtrarVoz, FILTROS_VOZ } from './sonido.mjs';
+import { PANTALLAS } from './pantallas.mjs';
 import { SR, hash, azar } from './util.mjs';
 import { narrar, hayVozLocal, VOZ_DEFECTO } from '../voz.mjs';
 
@@ -57,7 +58,8 @@ export function validar(g) {
     let palabras = 0, pausas = 0;
     ep.escenas.forEach((es, k) => {
       const S = `${P}, escena ${k + 1}`;
-      if (!FONDOS[es.fondo]) E.push(`${S}: fondo «${es.fondo}» no existe (${Object.keys(FONDOS).join(', ')}).`);
+      if (es.inserto) { if (es.inserto.tipo !== 'celular') E.push(`${S}: inserto «${es.inserto.tipo}» no existe (celular).`); if (es.inserto.pantalla && !PANTALLAS.includes(es.inserto.pantalla)) E.push(`${S}: pantalla «${es.inserto.pantalla}» no existe (${PANTALLAS.join(', ')}).`); if (es.inserto.mano && !ids.has(es.inserto.mano)) E.push(`${S}: la mano del inserto es de «${es.inserto.mano}», que no está en «personajes».`); }
+      else if (!FONDOS[es.fondo]) E.push(`${S}: fondo «${es.fondo}» no existe (${Object.keys(FONDOS).join(', ')}).`);
       if (es.transicion && !TRANSICIONES.includes(es.transicion)) E.push(`${S}: transición «${es.transicion}» no existe (${TRANSICIONES.join(', ')}).`);
       if (es.ambiente && !AMBIENTES[es.ambiente]) E.push(`${S}: ambiente «${es.ambiente}» no existe (${Object.keys(AMBIENTES).join(', ')}).`);
       for (const o of es.objetos || []) if (!NOMBRES_OBJETOS.includes(o.id)) E.push(`${S}: objeto «${o.id}» no existe (${NOMBRES_OBJETOS.join(', ')}).`);
@@ -72,7 +74,8 @@ export function validar(g) {
         const L = `${S}, línea ${j + 1}`;
         if (!l.texto || !String(l.texto).trim()) E.push(`${L}: sin texto.`);
         if (l.quien && l.quien !== 'narrador' && !ids.has(l.quien)) E.push(`${L}: «${l.quien}» no es narrador ni un personaje.`);
-        if (l.quien && l.quien !== 'narrador' && !enEscena.has(l.quien)) A.push(`${L}: habla «${l.quien}» pero no está en «actores» de la escena (no se le moverá la boca).`);
+        if (l.quien && l.quien !== 'narrador' && !l.fuera && !enEscena.has(l.quien)) A.push(`${L}: habla «${l.quien}» pero no está en «actores» de la escena (no se le moverá la boca).`);
+        if (l.filtro && !FILTROS_VOZ.includes(l.filtro)) E.push(`${L}: filtro «${l.filtro}» no existe (${FILTROS_VOZ.join(', ')}).`);
         if (/[←-⇿≈\p{Extended_Pictographic}]/u.test(l.texto || '')) E.push(`${L}: el texto tiene flechas, ≈ o emojis (salen como cuadros en los subtítulos).`);
         palabras += palabrasDe(l.texto || '').length; pausas += (l.pausa ?? 0.3) + (l.antes ?? 0.25);
         for (const ac of l.acciones || []) {
@@ -82,9 +85,12 @@ export function validar(g) {
           if (ac.efecto && !EFECTOS.includes(ac.efecto)) E.push(`${T}: efecto «${ac.efecto}» no existe (${EFECTOS.join(', ')}).`);
           if (ac.sonido && !NOMBRES_SONIDOS.includes(ac.sonido)) E.push(`${T}: sonido «${ac.sonido}» no existe (${NOMBRES_SONIDOS.join(', ')}).`);
           if (ac.camara) camara(ac.camara, T, enEscena, E);
+          if (ac.pantalla && (!es.inserto || !PANTALLAS.includes(ac.pantalla))) E.push(`${T}: «pantalla» solo vale en una escena con inserto (${PANTALLAS.join(', ')}).`);
+          if (ac.cambia) { const hay = new Set([...(FONDOS[es.fondo]?.fijos || []), ...(es.objetos || [])].map((o) => o.id)); for (const id of Object.keys(ac.cambia)) if (!hay.has(id)) E.push(`${T}: «cambia» apunta a «${id}», que no es un objeto de la escena.`); }
         }
       }
       pausas += es.cola ?? 0.6;
+      if (es.rotulo && /[←-⇿≈\p{Extended_Pictographic}]/u.test(es.rotulo)) E.push(`${S}: el rótulo tiene flechas, ≈ o emojis.`);
     });
     const est = palabras * SEG_POR_PALABRA + pausas + (g.tipo === 'serie' ? 3.2 : 2.4);
     ep._estimado = est;
@@ -110,7 +116,7 @@ function camara(c, donde, actores, E) {
 function vozDe(g, quien) {
   const v = quien === 'narrador' || !quien ? g.narrador : g.personajes?.[quien]?.voz;
   const o = typeof v === 'string' ? { voz: v } : { ...(v || {}) };
-  return { voz: o.voz || process.env.VOZ || VOZ_DEFECTO, tono: o.tono || 0, velocidad: o.velocidad || 1 };
+  return { voz: o.voz || process.env.VOZ || VOZ_DEFECTO, tono: o.tono || 0, velocidad: o.velocidad || 1, filtro: o.filtro || null };
 }
 // Si Kokoro no está en esta máquina y es Windows, se usa SAPI (solo para probar). Devuelve el motor real usado.
 export function motorDeVoz(spec, { respaldo = process.env.MOTOR2D_RESPALDO ?? 'sapi:Microsoft Sabina Desktop' } = {}) {
@@ -122,23 +128,26 @@ export function motorDeVoz(spec, { respaldo = process.env.MOTOR2D_RESPALDO ?? 's
   }
   return null;
 }
+// «pronunciar»: { "3:17": "tres diecisiete" } → lo que dice la voz; el subtítulo conserva el texto escrito
+export function pronunciado(g, texto) { let x = String(texto); for (const [a, b] of Object.entries(g.pronunciar || {})) x = x.split(a).join(b); return x; }
 function sintetizar(lineas, g, cacheDir, log) {
   const grupos = new Map();
   for (const l of lineas) { const sp = motorDeVoz(vozDe(g, l.quien)); l.vozUsada = sp; if (!sp) continue; const k = JSON.stringify([sp.voz, sp.velocidad]); if (!grupos.has(k)) grupos.set(k, { sp, ls: [] }); grupos.get(k).ls.push(l); }
   fs.mkdirSync(cacheDir, { recursive: true });
   for (const { sp, ls } of grupos.values()) {
     const falta = [];
-    for (const l of ls) { const f = path.join(cacheDir, crypto.createHash('sha1').update(JSON.stringify([sp, l.texto])).digest('hex').slice(0, 16) + '.f32'); l._cache = f; if (fs.existsSync(f)) { const b = fs.readFileSync(f); l.audio = new Float32Array(b.buffer, b.byteOffset, b.length / 4); } else falta.push(l); }
+    for (const l of ls) { const f = path.join(cacheDir, crypto.createHash('sha1').update(JSON.stringify([sp, pronunciado(g, l.texto)])).digest('hex').slice(0, 16) + '.f32'); l._cache = f; if (fs.existsSync(f)) { const b = fs.readFileSync(f); l.audio = new Float32Array(b.buffer, b.byteOffset, b.length / 4); } else falta.push(l); }
     if (!falta.length) continue;
     log(`Voz ${sp.voz}${sp.respaldo ? ' (respaldo local)' : ''}: ${falta.length} línea(s)…\n`);
-    const r = narrar(falta.map((l) => l.texto), { SR, voz: sp.voz, velocidad: sp.velocidad, log });
+    const r = narrar(falta.map((l) => pronunciado(g, l.texto)), { SR, voz: sp.voz, velocidad: sp.velocidad, log });
     if (!r) continue;
     falta.forEach((l, i) => { let a = recortar(r[i]); a = cambiarTono(a, sp.tono); l.audio = new Float32Array(a); fs.writeFileSync(l._cache, Buffer.from(l.audio.buffer)); });
   }
 }
 
 /* ---------- palabras con tiempo (sin Whisper): sílabas + pausas detectadas en la envolvente ---------- */
-function silabas(w) { const m = limpia(w).match(/[aeiouáéíóúü]+/g); return Math.max(1, m ? m.length : 1); }
+let PRON = {};
+function silabas(w) { for (const [a, b] of Object.entries(PRON)) if (w.includes(a)) w = w.split(a).join(b); const m = limpia(w).match(/[aeiouáéíóúü]+/g); return Math.max(1, m ? m.length : 1); }
 function segmentosVoz(a) {
   const paso = Math.floor(SR / 100), n = Math.floor(a.length / paso), e = new Float32Array(n);
   for (let i = 0; i < n; i++) { let s = 0; for (let j = i * paso; j < (i + 1) * paso; j++) s += a[j] * a[j]; e[i] = Math.sqrt(s / paso); }
@@ -164,12 +173,16 @@ function tiempos(texto, dur, audio) {
 
 /* ---------- compilar un episodio ---------- */
 // → { dur, escenas, lineas, efectos, ambientes, intensidad, personajes, ep }
-export function compilar(g, n, { voz = true, cacheDir, log = (m) => process.stderr.write(m) } = {}) {
-  const ep = g.episodios[n - 1]; if (!ep) throw new Error(`No existe la parte ${n}.`);
+export function compilar(g, n, { voz = true, cacheDir, log = (m) => process.stderr.write(m), soloEscenas = null } = {}) {
+  let ep = g.episodios[n - 1]; if (!ep) throw new Error(`No existe la parte ${n}.`);
+  const fragmento = !!soloEscenas;
+  if (fragmento) ep = { ...ep, portada: null, escenas: soloEscenas.map((i) => { const es = ep.escenas[i - 1]; if (!es) throw new Error(`La parte ${n} no tiene escena ${i}.`); return es; }) };
   const personajes = Object.fromEntries(Object.entries(g.personajes || {}).map(([id, d]) => [id, normalizar(id, d)]));
   const lineas = [];
   ep.escenas.forEach((es, k) => (es.lineas || []).forEach((l, j) => lineas.push({ ...l, quien: l.quien || 'narrador', escena: k, j })));
+  PRON = g.pronunciar || {};
   if (voz) sintetizar(lineas, g, cacheDir, log);
+  for (const l of lineas) { const fl = l.filtro || (l.quien !== 'narrador' && vozDe(g, l.quien).filtro); if (l.audio && fl) l.audio = filtrarVoz(l.audio, fl); }
   const usoRespaldo = lineas.some((l) => l.vozUsada?.respaldo), sinVoz = lineas.some((l) => !l.audio);
   const escenas = []; let t = 0;
   for (const [k, es] of ep.escenas.entries()) {
@@ -185,7 +198,7 @@ export function compilar(g, n, { voz = true, cacheDir, log = (m) => process.stde
     t += es.cola ?? 0.6;
     escenas.push({ k, spec: es, ini, fin: t, transicion: tr, fondo: FONDOS[es.fondo] });
   }
-  const finHistoria = t, tarjeta = g.tipo === 'serie' ? 3.2 : 2.4, dur = finHistoria + tarjeta;
+  const finHistoria = t, tarjeta = fragmento ? 0.4 : g.tipo === 'serie' ? 3.2 : 2.4, dur = finHistoria + tarjeta;
   // Acciones → eventos con tiempo absoluto
   const efectos = [], relampagos = [], eventos = [];
   const tiempoDe = (l, en) => {
@@ -200,19 +213,19 @@ export function compilar(g, n, { voz = true, cacheDir, log = (m) => process.stde
   for (const l of lineas) for (const ac of l.acciones || []) {
     const ta = tiempoDe(l, ac.en);
     eventos.push({ ...ac, t: ta, escena: l.escena });
-    if (ac.sonido) efectos.push({ t: ta, nombre: ac.sonido, v: ac.volumen ?? 1 });
+    if (ac.sonido) efectos.push({ ...ac, t: ta, nombre: ac.sonido, v: ac.volumen ?? 1 });
     if (ac.efecto === 'relampago') { relampagos.push(ta); efectos.push({ t: ta + 0.5 + r() * 0.9, nombre: 'trueno', v: 0.9 }); }
     if (ac.efecto === 'golpe') efectos.push({ t: ta, nombre: 'golpe', v: 1 });
     if (ac.efecto === 'subida') efectos.push({ t: ta + 2, nombre: 'subida', v: 1 });
     if (ac.efecto === 'puerta' && ac.abrir !== 0) efectos.push({ t: ta, nombre: 'puerta', v: 0.8 });
   }
   if (ep.portada?.relampago) { relampagos.push(0.02); efectos.push({ t: 0.6, nombre: 'trueno', v: 0.8 }); }
-  efectos.push({ t: finHistoria + 0.05, nombre: 'cierre', v: 0.9 });
+  if (!fragmento) efectos.push({ t: finHistoria + 0.05, nombre: 'cierre', v: 0.9 });
   // Ambiente por escena (+ lluvia) y música (intensidad por escena, con rampa)
   const ambientes = [];
   for (const e of escenas) {
     const sp = e.spec, a = e.ini, b = e.fin + (e === escenas.at(-1) ? tarjeta : 0.3);
-    ambientes.push({ a, b, tipo: sp.ambiente || ({ dormitorio: 'cuarto', estudio: 'cuarto', pasillo: 'cuarto', cocina: 'zumbido', escalera: 'cuarto', ventana_lluvia: 'cuarto', oficina: 'zumbido', hospital: 'monitor', atico: 'viento', casa_noche: 'grillos', bosque: 'viento', carretera: 'viento', sotano: 'zumbido' })[sp.fondo] || 'cuarto', v: 0.9 });
+    ambientes.push({ a, b, tipo: sp.ambiente || ({ cuarto_noche: 'cuarto', sala: 'cuarto',  dormitorio: 'cuarto', estudio: 'cuarto', pasillo: 'cuarto', cocina: 'zumbido', escalera: 'cuarto', ventana_lluvia: 'cuarto', oficina: 'zumbido', hospital: 'monitor', atico: 'viento', casa_noche: 'grillos', bosque: 'viento', carretera: 'viento', sotano: 'zumbido' })[sp.fondo] || 'cuarto', v: 0.9 });
     if (sp.lluvia) ambientes.push({ a, b, tipo: 'lluvia', v: typeof sp.lluvia === 'number' ? sp.lluvia : 1 });
   }
   const niveles = escenas.map((e) => ({ a: e.ini, b: e.fin, v: e.spec.musica === 'silencio' ? -1 : e.spec.musica ?? 0.35 }));
@@ -223,7 +236,7 @@ export function compilar(g, n, { voz = true, cacheDir, log = (m) => process.stde
     for (const c of cambiosMusica) if (tt >= c.t && c.t >= (niveles.find((x) => tt >= x.a && tt < x.b)?.a ?? 0)) v = c.v;
     return v;
   };
-  return { g, ep, n, dur, finHistoria, tarjeta, escenas, lineas, eventos, efectos, relampagos, ambientes, intensidad, personajes, usoRespaldo, sinVoz };
+  return { fragmento, g, ep, n, dur, finHistoria, tarjeta, escenas, lineas, eventos, efectos, relampagos, ambientes, intensidad, personajes, usoRespaldo, sinVoz };
 }
 
 export const CICLO = (p) => !!CICLOS[p];

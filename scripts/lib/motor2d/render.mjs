@@ -5,12 +5,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createCanvas, GlobalFonts } from '@napi-rs/canvas';
 import { W, H, FPS, SEGURA, clamp, lerp, ease, easeInOut, azar, hash, ruido1, PI2 } from './util.mjs';
-import { preparar, poseBase, mezclar, mezclarExpr, dibujarPersonaje } from './personaje.mjs';
+import { preparar, poseBase, mezclar, mezclarExpr, dibujarPersonaje, esqueleto } from './personaje.mjs';
 import { CICLOS, POSES } from './poses.mjs';
 import { FONDOS, OBJETOS, pisoY, escalaZ } from './fondos.mjs';
 import { iluminar, relampago, lluviaAfuera, lluviaVentana, niebla, polvo, acabado } from './luz.mjs';
 import { PLANOS } from './guion.mjs';
 import { envolvente } from './sonido.mjs';
+import { dibujarInserto } from './pantallas.mjs';
+import { relojDigital } from './fondos-depto.mjs';
 
 const PX = 6.2; // píxeles por unidad del personaje con z = 0
 const CACHE_ESC = 1.5;
@@ -29,7 +31,7 @@ function aZ(v, z, fondo) { if (typeof v === 'string' && fondo.puntos?.[v]) retur
 function pistaActor(a, escena, eventos, S) {
   const F = escena.fondo, z0 = aZ(a.x, a.z, F);
   let st = { x: aPx(a.x, F), z: z0, pose: a.pose || 'de_pie', posePrev: a.pose || 'de_pie', poseT: -9, expr: a.expresion || 'neutral', exprPrev: a.expresion || 'neutral', exprT: -9,
-    mira: a.mira === 'izq' ? -1 : 1, mirada: a.mirada || 'frente', objeto: a.objeto ?? null, visible: a.visible !== false, mov: null, saltoT: -9 };
+    mira: a.mira === 'izq' ? -1 : 1, mirada: a.mirada || 'frente', objeto: a.objeto ?? null, visible: a.visible !== false, mov: null, saltoT: -9, sentado: !!a.sentado, ondas: !!a.ondas };
   const marcas = [];
   // «entra»: arranca fuera de cuadro y camina a su x
   if (a.entra) { const x1 = st.x, x0 = a.entra === 'izq' ? -160 : W + 160; st.x = x0; eventos = [{ t: escena.ini + (a.en ?? 0.3), a: x1 / W, z: a.z, pose: a.andar || 'caminar', luego: a.pose || 'de_pie', _abs: true }, ...eventos]; }
@@ -44,6 +46,8 @@ function pistaActor(a, escena, eventos, S) {
     if (ev.objeto !== undefined) n.objeto = ev.objeto;
     if (ev.visible !== undefined) n.visible = ev.visible;
     if (ev.salto) n.saltoT = ev.t;
+    if (ev.sentado !== undefined) n.sentado = !!ev.sentado;
+    if (ev.ondas !== undefined) n.ondas = !!ev.ondas;
     const destino = ev.sale ? (ev.sale === 'izq' ? -200 / W : (W + 200) / W) : ev.a;
     if (destino != null) {
       const x1 = ev._abs ? destino * W : aPx(destino, F), z1 = ev.z ?? (typeof destino === 'string' ? aZ(destino, z, F) : z);
@@ -56,12 +60,12 @@ function pistaActor(a, escena, eventos, S) {
     } else if (ev.pose) { n.posePrev = st.pose; n.pose = ev.pose; n.poseT = ev.t; }
     st = n; marcas.push({ t: ev.t, st: { ...st } });
   }
-  const parpados = (() => { const r = azar(hash(S.id + escena.k)), l = []; for (let t = escena.ini + 0.8 + r() * 2; t < escena.fin + 5; t += 2.2 + r() * 3.4) l.push(t); return l; })();
+  const parpados = !S.parpadea ? [] : (() => { const r = azar(hash(S.id + escena.k)), l = []; for (let t = escena.ini + 0.8 + r() * 2; t < escena.fin + 5; t += 2.2 + r() * 3.4) l.push(t); return l; })();
   return function estado(t) {
     let i = marcas.length - 1; while (i > 0 && marcas[i].t > t) i--;
     const s = marcas[i].st;
     let x = s.x, z = s.z, poseQ;
-    const P = (nombre, tt) => preparar(poseBase(nombre, tt), S);
+    const P = (nombre, tt) => preparar(poseBase(nombre, tt, s.sentado && !CICLOS[nombre]), S);
     if (s.mov && t < s.mov.t1) {
       const m = s.mov, k = (t - m.t0) / (m.t1 - m.t0); x = lerp(m.x0, m.x1, k); z = lerp(m.z0, m.z1, k);
       const ciclo = P(m.andar, t - m.t0); poseQ = t - m.t0 < 0.25 ? mezclar(P(s.posePrev, t), ciclo, ease((t - m.t0) / 0.25)) : ciclo;
@@ -74,7 +78,7 @@ function pistaActor(a, escena, eventos, S) {
     const sa = t - s.saltoT; if (sa >= 0 && sa < 0.9) { poseQ = { ...poseQ, salto: poseQ.salto + (sa < 0.35 ? 12 * Math.sin(Math.PI * sa / 0.35) : 0), torso: poseQ.torso - 6 * Math.exp(-sa * 4) }; x += sa < 0.9 ? Math.sin(sa * 60) * 2 * (1 - sa) : 0; }
     const expr = mezclarExpr(s.exprPrev, s.expr, easeInOut((t - s.exprT) / 0.3));
     let parp = 0; for (const b of parpados) { const d = t - b; if (d >= 0 && d < 0.16) parp = 1 - Math.abs(d - 0.08) / 0.08; }
-    return { x, z, pose: poseQ, expr, mira: s.mira, mirada: s.mirada, objeto: s.objeto, visible: s.visible, parpadeo: clamp(parp) };
+    return { x, z, pose: poseQ, expr, mira: s.mira, mirada: s.mirada, objeto: s.objeto, visible: s.visible, parpadeo: clamp(parp), ondas: s.ondas };
   };
 }
 
@@ -126,11 +130,17 @@ export function crearRender(C, { root }) {
     for (const a of e.spec.actores || []) e.pistas[a.id] = pistaActor(a, e, evs.filter((v) => v.quien === a.id), personajes[a.id]);
     e.camaras = [{ t: e.ini, ...(e.spec.camara || { plano: 'general' }), dur: 0 }, ...evs.filter((v) => v.camara).map((v) => ({ dur: 1.4, ...v.camara, t: v.t }))];
     e.efs = evs.filter((v) => v.efecto);
+    e.cambios = evs.filter((v) => v.cambia).sort((p, q) => p.t - q.t);
+    e.pantallas = evs.filter((v) => v.pantalla).sort((p, q) => p.t - q.t);
+    // Objetos: los fijos del fondo + los de la escena (mismo id = se ajusta el fijo)
+    const fijos = (e.fondo?.fijos || []).map((o) => ({ ...o })), propios = e.spec.objetos || [];
+    for (const o of propios) { const i = fijos.findIndex((x) => x.id === o.id && !o.nuevo); if (i >= 0) fijos[i] = { ...fijos[i], ...o }; else fijos.push({ ...o }); }
+    e.objetos = fijos;
   }
   // Boca: envolvente de cada línea
   for (const l of lineas) l.env = l.audio ? envolvente(l.audio, FPS) : null;
   const hablaDe = (id, t) => {
-    const l = lineas.find((x) => x.quien === id && t >= x.ini - 0.02 && t <= x.fin + 0.04); if (!l) return null;
+    const l = lineas.find((x) => x.quien === id && !x.fuera && t >= x.ini - 0.02 && t <= x.fin + 0.04); if (!l) return null;
     const v = l.env ? l.env[Math.min(l.env.length - 1, Math.max(0, Math.floor((t - l.ini) * FPS)))] || 0 : 0.5 + 0.5 * Math.sin(t * 18);
     const w = l.palabras.find((p) => t >= p.start && t < p.end);
     let vis = 'reposo';
@@ -139,6 +149,15 @@ export function crearRender(C, { root }) {
       vis = /[mbp]/.test(c) ? 'M' : /[fv]/.test(c) ? 'F' : ({ a: 'A', á: 'A', e: 'E', é: 'E', i: 'I', í: 'I', o: 'O', ó: 'O', u: 'U', ú: 'U' })[vocal] || 'A'; }
     return { abre: clamp(v * 1.15), visema: v < 0.08 ? 'M' : vis };
   };
+
+  // Arcos que salen del celular (se oye algo por la llamada)
+  function ondasDe(c, x, y, px, mira, t) {
+    c.save(); c.globalCompositeOperation = 'lighter'; c.lineCap = 'round';
+    const a0 = mira > 0 ? Math.PI : 0; // salen hacia atrás de la cabeza
+    for (let k = 0; k < 3; k++) { const f = (t * 0.8 + k / 3) % 1, r = (10 + f * 40) * px; c.strokeStyle = `rgba(150,205,255,${0.6 * (1 - f)})`; c.lineWidth = 2 * px * (1 - f * 0.5);
+      c.beginPath(); c.arc(x, y, r, a0 - 0.55, a0 + 0.55); c.stroke(); }
+    c.restore();
+  }
 
   function camara(e, t, estados) {
     const desde = (c) => {
@@ -165,10 +184,17 @@ export function crearRender(C, { root }) {
 
   function dibujarEscena(c, e, t) {
     const F = e.fondo, sp = e.spec, I = relampago(C.relampagos, t);
+    if (sp.inserto) {
+      let est = { pantalla: sp.inserto.pantalla, desde: 0, piel: sp.inserto.mano ? personajes[sp.inserto.mano]?.piel : null };
+      for (const p of e.pantallas) if (p.t <= t) est = { ...est, pantalla: p.pantalla, desde: p.t - e.ini };
+      c.save(); dibujarInserto(c, sp.inserto, t - e.ini, t, est); c.restore();
+      for (const f of e.efs) if (f.efecto === 'flash' && t >= f.t && t < f.t + 0.3) { c.fillStyle = `rgba(255,255,255,${0.8 * (1 - (t - f.t) / 0.3)})`; c.fillRect(0, 0, W, H); }
+      return { cam: { cx: W / 2, cy: H / 2, z: 1 }, estados: {} };
+    }
     // Estado de cada actor (antes de la cámara, que los sigue)
     const estados = {};
     for (const a of sp.actores || []) { const s = e.pistas[a.id](t), S = personajes[a.id]; const y = a.y != null ? a.y * H : pisoY(s.z), px = PX * (a.escala ?? escalaZ(s.z));
-      const altoU = S.m.muslo + S.m.pierna + S.m.torso + S.m.cuello + S.m.cabezaH * 0.5; estados[a.id] = { ...s, S, y, px, cabeza: [s.x, y - altoU * px], pies: y }; }
+      const K = esqueleto(s.pose, S); estados[a.id] = { ...s, S, y, px, cabeza: [s.x + K.cab[0] * px * (s.mira < 0 ? -1 : 1), y + K.cab[1] * px], pies: y }; }
     const cam = camara(e, t, estados), z = cam.z;
     const M = [z * Math.cos(cam.rot), z * Math.sin(cam.rot), -z * Math.sin(cam.rot), z * Math.cos(cam.rot), W / 2 - cam.cx * z + cam.ox, H / 2 - cam.cy * z + cam.oy];
     const aplicar = (x) => x.setTransform(...M);
@@ -177,10 +203,11 @@ export function crearRender(C, { root }) {
     if (sp.lluvia && F.ventanas?.length) lluviaVentana(c, F.ventanas, t, typeof sp.lluvia === 'number' ? sp.lluvia : 1);
     if (I > 0) for (const [x, y, w, h] of F.ventanas || []) { c.fillStyle = `rgba(225,235,255,${0.85 * I})`; c.fillRect(x, y, w, h); }
     const luces = [];
-    // Puerta: abrir/cerrar con efectos
-    let abierta = 0; for (const f of e.efs) if (f.efecto === 'puerta' && t >= f.t) abierta = lerp(abierta, f.abrir ?? 1, easeInOut((t - f.t) / (f.dur ?? 1.4)));
-    const objetos = (delante) => { for (const o of sp.objetos || []) { if (!!o.delante !== delante) continue; const oz = o.z ?? 0.3, y = o.y != null ? o.y * H : pisoY(oz), s = escalaZ(oz) * (o.escala ?? 1);
-      const l = OBJETOS[o.id](c, (o.x ?? 0.5) * W, y, s, t, { ...o, abierta: o.id === 'puerta' ? abierta : o.abierta }); if (l) luces.push(l); } };
+    const objetos = (delante) => { for (const o0 of e.objetos) { if (!!o0.delante !== delante) continue;
+      let o = o0; for (const cb of e.cambios) if (cb.t <= t && cb.cambia[o0.id]) o = { ...o, ...cb.cambia[o0.id] };
+      const oz = o.z ?? 0.3, y = o.y != null ? o.y * H : pisoY(oz), s = escalaZ(oz) * (o.escala ?? 1);
+      let ab = o.abierta ?? 0; if (o.id === 'puerta') for (const f of e.efs) if (f.efecto === 'puerta' && t >= f.t) ab = lerp(ab, f.abrir ?? 1, easeInOut((t - f.t) / (f.dur ?? 1.4)));
+      const l = OBJETOS[o.id](c, (o.x ?? 0.5) * W, y, s, t, { ...o, abierta: ab, ts: t - e.ini }); if (l) luces.push(l); } };
     objetos(false);
     for (const id of Object.keys(estados).sort((p, q) => estados[q].z - estados[p].z)) {
       const s = estados[id]; if (!s.visible) continue;
@@ -189,6 +216,7 @@ export function crearRender(C, { root }) {
       mir[0] += (ruido1(t * 1.3, hash(id) % 97) - 0.5) * 0.25;
       const r = dibujarPersonaje(c, s.S, { pose: s.pose, expr: s.expr, mira: s.mira, mirada: mir, parpadeo: s.parpadeo, habla: hablaDe(id, t), objeto: s.objeto, t, luzLado: -1 }, s.x, s.y, s.px);
       if (r.emisor) luces.push(r.emisor.tipo === 'cono' ? r.emisor : { ...r.emisor, tipo: 'punto', radio: r.emisor.alcance * 1.5 });
+      if (s.ondas && r.emisor) ondasDe(c, r.emisor.x, r.emisor.y, s.px, s.mira, t);
     }
     objetos(true);
     const exterior = !!F.exterior;
@@ -211,11 +239,12 @@ export function crearRender(C, { root }) {
   for (const s of subs) { s.L = maquetar(ctx, s.textos); const b = { y0: 1300 - (s.L.filas.length) * s.L.size * 0.6, y1: 1300 + s.L.filas.length * s.L.size * 0.6 }; if (b.y0 < SEGURA.y0 || b.y1 > SEGURA.y1) fueraZona.push(s.textos.join(' ')); }
   const colorDe = (q) => (q === 'narrador' ? '#FFFFFF' : g.personajes?.[q]?.subtitulo || '#BFE3FF');
   const titulo = String(ep.titulo || g.titulo).toLocaleUpperCase('es');
-  const gancho = maquetar(ctx, ep.gancho.toLocaleUpperCase('es').split(/\s+/), { size: 64, min: 44 });
+  const gancho = ep.gancho ? maquetar(ctx, ep.gancho.toLocaleUpperCase('es').split(/\s+/), { size: 64, min: 44 }) : null;
   const ultima = g.tipo !== 'serie' || n(ep) >= g.episodios.length;
   function n(e) { return e.parte; }
 
   function portada(t) {
+    if (C.fragmento) return;
     const k = t < 1.4 ? 1 : 1 - ease((t - 1.4) / 0.4); if (k <= 0) return;
     ctx.save(); ctx.globalAlpha = k;
     const gr = ctx.createLinearGradient(0, 0, 0, 900); gr.addColorStop(0, 'rgba(0,0,0,0.78)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, 900);
@@ -223,17 +252,20 @@ export function crearRender(C, { root }) {
     const pal = titulo.split(/\s+/); let size = 132, filas;
     for (; size >= 70; size -= 4) { ctx.font = `900 ${size}px "Playfair Display"`; filas = []; let cur = ''; for (const w of pal) { const p = cur ? cur + ' ' + w : w; if (ctx.measureText(p).width > SEGURA.x1 - SEGURA.x0 - 20 && cur) { filas.push(cur); cur = w; } else cur = p; } filas.push(cur); if (filas.length <= 3 && filas.every((f) => ctx.measureText(f).width <= SEGURA.x1 - SEGURA.x0 - 20)) break; }
     const cx = (SEGURA.x0 + SEGURA.x1) / 2; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    if (ep.portada?.reloj) { // reloj rojo enorme
+      ctx.fillStyle = 'rgba(0,0,0,0.82)'; ctx.beginPath(); ctx.roundRect(cx - 400, 830, 800, 330, 40); ctx.fill(); ctx.strokeStyle = 'rgba(255,40,40,0.35)'; ctx.lineWidth = 4; ctx.stroke();
+      relojDigital(ctx, ep.portada.reloj, cx, 995, 230); }
     filas.forEach((f, i) => { const y = 400 + i * size * 1.02; ctx.shadowColor = 'rgba(200,20,30,0.9)'; ctx.shadowBlur = 40; ctx.lineWidth = 12; ctx.strokeStyle = '#000'; ctx.strokeText(f, cx, y); ctx.fillStyle = '#F4EFE6'; ctx.fillText(f, cx, y); ctx.shadowBlur = 0; });
     ctx.restore();
   }
   function pastillaParte(t) {
-    if (g.tipo !== 'serie' || t > 3.3) return;
+    if (g.tipo !== 'serie' || t > 3.3 || C.fragmento) return;
     const a = t < 3 ? 1 : 1 - (t - 3) / 0.3, txt = `PARTE ${ep.parte}`;
     ctx.save(); ctx.globalAlpha = a; ctx.font = '900 46px Montserrat'; const w = ctx.measureText(txt).width + 60, cx = (SEGURA.x0 + SEGURA.x1) / 2;
     ctx.fillStyle = 'rgba(190,18,40,0.95)'; ctx.beginPath(); ctx.roundRect(cx - w / 2, 205, w, 76, 38); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, cx, 245); ctx.restore();
   }
   function tarjeta(t) {
-    const a = t - C.finHistoria; if (a < 0) return;
+    const a = t - C.finHistoria; if (a < 0 || C.fragmento) return;
     ctx.fillStyle = `rgba(0,0,0,${0.75 * clamp(a / 0.4)})`; ctx.fillRect(0, 0, W, H);
     const k = ease(a / 0.35), cx = (SEGURA.x0 + SEGURA.x1) / 2;
     ctx.save(); ctx.globalAlpha = clamp(a / 0.25); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -250,6 +282,7 @@ export function crearRender(C, { root }) {
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
     const i = sceneAt(t), e = escenas[i], ts = t - e.ini;
     const { cam, estados } = dibujarEscena(ctx, e, t);
+    if (e.spec.desdeNegro && ts < e.spec.desdeNegro + 0.8) { ctx.fillStyle = `rgba(0,0,0,${1 - easeInOut(clamp((ts - e.spec.desdeNegro) / 0.8))})`; ctx.fillRect(0, 0, W, H); }
     // Transiciones de entrada
     const tr = e.transicion;
     if (i > 0 && tr === 'fundido' && ts < 0.8) { actx.setTransform(1, 0, 0, 1, 0, 0); actx.fillStyle = '#000'; actx.fillRect(0, 0, W, H); dibujarEscena(actx, escenas[i - 1], t); ctx.save(); ctx.globalAlpha = 1 - easeInOut(ts / 0.8); ctx.drawImage(aux, 0, 0); ctx.restore(); }
@@ -264,7 +297,10 @@ export function crearRender(C, { root }) {
     acabado(ctx, { vineta: estilo.vineta ?? 0.6, grano: estilo.grano ?? 0.07, frame, tonoFrio: estilo.tonoFrio ?? 0.22 });
     // Textos
     portada(t); pastillaParte(t);
-    if (t < 3.35) { const a = t < 3 ? 1 : 1 - (t - 3) / 0.35; textoFilas(ctx, gancho, t < 1.6 ? 720 : lerp(720, 470, ease((t - 1.6) / 0.4)), { color: '#FFD23C', trazo: 12, alfa: a, escala: 0.94 + 0.06 * ease(t / 0.2) }); }
+    if (t < 3.35 && !C.fragmento && gancho) { const a = t < 3 ? 1 : 1 - (t - 3) / 0.35; textoFilas(ctx, gancho, t < 1.6 ? 720 : lerp(720, 470, ease((t - 1.6) / 0.4)), { color: '#FFD23C', trazo: 12, alfa: a, escala: 0.94 + 0.06 * ease(t / 0.2) }); }
+    if (e.spec.rotulo && ts < 2.6) { const a = ts < 0.3 ? ts / 0.3 : ts > 2.2 ? 1 - (ts - 2.2) / 0.4 : 1; ctx.save(); ctx.globalAlpha = clamp(a); ctx.font = '900 112px "Playfair Display"'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      const txt = String(e.spec.rotulo).toLocaleUpperCase('es'), y = 330, cx = (SEGURA.x0 + SEGURA.x1) / 2; ctx.shadowColor = 'rgba(0,0,0,0.9)'; ctx.shadowBlur = 30; ctx.fillStyle = '#F4EFE6'; ctx.fillText(txt, cx, y); ctx.shadowBlur = 0;
+      const w = ctx.measureText(txt).width * Math.min(1, ts / 0.8); ctx.fillStyle = 'rgba(200,30,40,0.9)'; ctx.fillRect(cx - w / 2, y + 70, w, 6); ctx.restore(); }
     const s = subs.find((x) => t >= x.ini && t < x.fin);
     if (s && t < C.finHistoria) { let act = -1; s.ws.forEach((w, k) => { if (t >= w.start - 0.02) act = k; }); textoFilas(ctx, s.L, 1300, { activo: act, color: colorDe(s.quien), escala: 0.92 + 0.08 * ease((t - s.ini) / 0.1) }); }
     tarjeta(t);

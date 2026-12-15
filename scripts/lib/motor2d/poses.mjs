@@ -27,11 +27,16 @@ export const POSES = {
   retroceder: P({ giro: 0.45, torso: -14, cabeza: -8, bN: { ik: [34, 2] }, bF: { ik: [18, 12] }, pN: [24, 4], pF: [-20, 16] }),
   encogido: P({ giro: 0.3, torso: 14, cabeza: 14, bN: { ik: [4, -10] }, bF: { ik: [-2, -10] }, pN: [34, 70], pF: [26, 72], manoN: 'puño', manoF: 'puño' }),
   pensar: P({ giro: 0.3, cabeza: 5, bN: { ik: [2, 28] }, bF: { ik: [5, -4] }, manoN: 'agarra', manoF: 'puño' }),
-  telefono: P({ giro: 0.55, cabeza: 4, bN: { ik: [-4, -15] }, manoN: 'agarra', objeto: 'telefono', bF: [-4, 20] }),
-  mirar_telefono: P({ giro: 0.3, cabeza: 18, bN: { ik: [22, 22] }, bF: { ik: [16, 26] }, manoN: 'agarra', objeto: 'telefono' }),
+  telefono: P({ giro: 0.55, cabeza: 4, bN: { ik: [-7, -16] }, manoN: 'agarra', objeto: 'telefono', bF: [-4, 20] }),
+  telefono_miedo: P({ giro: 0.45, torso: -4, cabeza: -2, bN: { ik: [-7, -16] }, manoN: 'agarra', objeto: 'telefono', bF: { ik: [10, 26] }, manoF: 'puño' }),
+  bajar_telefono: P({ giro: 0.4, torso: -6, cabeza: -4, bN: { ik: [20, 14] }, manoN: 'agarra', objeto: 'telefono', bF: { ik: [12, 30] } }),
+  laptop: P({ giro: 0.4, torso: 10, cabeza: 10, bN: { ik: [30, 34] }, bF: { ik: [26, 36] }, manoN: 'abierta', manoF: 'abierta' }),
+  instalar: P({ giro: 0.75, cabeza: -10, bN: { ik: [26, -18] }, bF: { ik: [20, -14] }, manoN: 'agarra', manoF: 'agarra' }),
+  abrir_cajon: P({ giro: 0.75, torso: 22, cabeza: 14, bN: { ik: [30, 44] }, manoN: 'agarra', bF: [-6, 16], pN: [6, 6], pF: [-6, 4] }),
+  mirar_telefono: P({ giro: 0.35, cabeza: 16, bN: { ik: [20, 10] }, bF: { ik: [12, 24] }, manoN: 'agarra', objeto: 'telefono' }),
   leer: P({ giro: 0.3, cabeza: 16, bN: { ik: [24, 18] }, bF: { ik: [18, 22] }, manoN: 'agarra', manoF: 'agarra', objeto: 'carta' }),
-  linterna: P({ giro: 0.7, torso: 4, bN: [84, 6], manoN: 'agarra', objeto: 'linterna', bF: [-10, 30], pN: [6, 4], pF: [-6, 4] }),
-  linterna_arriba: P({ giro: 0.6, cabeza: -10, bN: [118, 4], manoN: 'agarra', objeto: 'linterna', bF: [-8, 24] }),
+  linterna: P({ giro: 0.7, torso: 4, bN: { ik: [25, 15] }, manoN: 'agarra', objeto: 'linterna', bF: [-10, 30], pN: [6, 4], pF: [-6, 4] }),
+  linterna_arriba: P({ giro: 0.6, cabeza: -10, bN: { ik: [24, -2] }, manoN: 'agarra', objeto: 'linterna', bF: [-8, 24] }),
   tocar_puerta: P({ giro: 0.85, torso: 2, bN: [70, 70], manoN: 'puño', bF: [-4, 14] }),
   abrir_puerta: P({ giro: 0.8, torso: 6, bN: [72, 10], manoN: 'agarra', bF: [-8, 16], pN: [12, 6], pF: [-8, 2] }),
   mirar_ventana: P({ giro: 0.9, cabeza: -4, bN: [96, 40], manoN: 'abierta', bF: [-6, 16] }),
@@ -50,6 +55,8 @@ export const POSES = {
   saludar: P({ giro: 0.3, bN: [150, 30], manoN: 'abierta' })
 };
 
+// Cualquier pose se puede hacer sentado (el actor o la acción llevan «sentado»: true): se cambian solo las piernas.
+
 // Ciclos (fase 0–1 = dos pasos). Los pies tocan el suelo solos: la cadera se calcula para que el pie más bajo toque.
 const sin = (f) => Math.sin(f * Math.PI * 2), cos = (f) => Math.cos(f * Math.PI * 2);
 export const CICLOS = {
@@ -57,7 +64,7 @@ export const CICLOS = {
     pN: [24 * sin(f), 6 + 34 * Math.max(0, cos(f + 0.1))], pF: [-24 * sin(f), 6 + 34 * Math.max(0, -cos(f + 0.1))] }) },
   caminar_lento: { ritmo: 0.6, pose: (f) => P({ giro: 0.8, torso: 6, cabeza: 6, bN: [-8 * sin(f) + 4, 24], bF: [8 * sin(f), 26],
     pN: [18 * sin(f), 6 + 26 * Math.max(0, cos(f + 0.1))], pF: [-18 * sin(f), 6 + 26 * Math.max(0, -cos(f + 0.1))] }) },
-  caminar_linterna: { ritmo: 0.6, pose: (f) => P({ giro: 0.8, torso: 6, cabeza: 2, bN: [82 + 3 * sin(f * 2), 6], manoN: 'agarra', objeto: 'linterna', bF: [8 * sin(f), 30],
+  caminar_linterna: { ritmo: 0.6, pose: (f) => P({ giro: 0.8, torso: 6, cabeza: 2, bN: { ik: [25 + sin(f * 2), 15 + sin(f * 2) * 1.5] }, manoN: 'agarra', objeto: 'linterna', bF: [8 * sin(f), 30],
     pN: [18 * sin(f), 6 + 26 * Math.max(0, cos(f + 0.1))], pF: [-18 * sin(f), 6 + 26 * Math.max(0, -cos(f + 0.1))] }) },
   correr: { ritmo: 1.5, pose: (f) => P({ giro: 0.85, torso: 14, cabeza: -4, bN: [-48 * sin(f), 80], bF: [48 * sin(f), 80], manoN: 'puño', manoF: 'puño',
     pN: [44 * sin(f), 20 + 70 * Math.max(0, cos(f + 0.12))], pF: [-44 * sin(f), 20 + 70 * Math.max(0, -cos(f + 0.12))], salto: 6 * Math.abs(sin(f * 2)) }) },

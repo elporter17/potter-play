@@ -249,3 +249,9 @@ export const NOMBRES_OBJETOS = Object.keys(OBJETOS);
 // Puerta suelta que se puede abrir con la acción { "efecto": "puerta", "abrir": 1 } (o.abierta 0–1)
 OBJETOS.puerta = (ctx, x, y, s, t, o = {}) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); puertaDibujo(ctx, -95, 0, 190, 470, { abierta: o.abierta || 0, interior: o.luz ? '#c9a870' : '#04060a' }); ctx.restore(); return o.luz && o.abierta > 0.05 ? { tipo: 'rect', x: x - 95 * s, y: y - 470 * s, w: 190 * s, h: 470 * s, color: '#ffcf8a', fuerza: 0.8 * o.abierta, haz: 0.5 * o.abierta, inclina: 0.25 } : null; };
 NOMBRES_OBJETOS.push('puerta');
+// Fondos y objetos del departamento (fondos-depto.mjs). «pasillo» del departamento reemplaza al genérico.
+import { FONDOS_DEPTO, OBJETOS_DEPTO } from './fondos-depto.mjs';
+Object.assign(FONDOS, FONDOS_DEPTO);
+Object.assign(OBJETOS, OBJETOS_DEPTO);
+NOMBRES_FONDOS.splice(0, NOMBRES_FONDOS.length, ...Object.keys(FONDOS));
+NOMBRES_OBJETOS.splice(0, NOMBRES_OBJETOS.length, ...Object.keys(OBJETOS));

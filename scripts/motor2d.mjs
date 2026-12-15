@@ -5,6 +5,8 @@
 //   node scripts/motor2d.mjs historias2d/<slug>.json --validar            (solo revisa el guion)
 //   node scripts/motor2d.mjs historias2d/<slug>.json --parte 1 --cuadros 0,4.5,20   (PNG de esos segundos)
 //   node scripts/motor2d.mjs historias2d/<slug>.json --parte 1|all        (MP4 en out/motor2d/<slug>/)
+//   node scripts/motor2d.mjs historias2d/<slug>.json --hoja                 (PNG de personajes en poses/expresiones y de fondos, para aprobar)
+//   node scripts/motor2d.mjs historias2d/<slug>.json --parte 1 --escenas 3,5-8   (muestra: solo esas escenas, sin portada ni tarjeta)
 // Opciones: --sin-voz (subtítulos con tiempos estimados, sin audio de voz) · --sin-musica · --crf 20 · --forzar (deja pasar < 60 s)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -14,20 +16,24 @@ import './lib/env-file.mjs';
 import { parseCli } from './lib/cli.mjs';
 import { fileURLToPath } from 'node:url';
 import { cargar, validar, compilar, DURACION_MIN } from './lib/motor2d/guion.mjs';
-import { crearRender } from './lib/motor2d/render.mjs';
+import { crearRender, fuentes } from './lib/motor2d/render.mjs';
+import { hojaPersonajes, hojaFondos } from './lib/motor2d/hojas.mjs';
 import { mezclar, wav16 } from './lib/motor2d/sonido.mjs';
 import { W, H, FPS, hash } from './lib/motor2d/util.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const log = (m) => process.stderr.write(m);
 
-export async function renderParte(g, n, { salida, cuadros, voz = true, musica = true, crf = '20', forzar = false } = {}) {
+const rango = (s) => String(s).split(',').flatMap((p) => { const [a, b] = p.split('-').map(Number); return b ? Array.from({ length: b - a + 1 }, (_, i) => a + i) : [a]; });
+
+export async function renderParte(g, n, { salida, cuadros, voz = true, musica = true, crf = '20', forzar = false, escenas = null } = {}) {
   const dir = salida || path.join(ROOT, 'out', 'motor2d', g.slug); fs.mkdirSync(dir, { recursive: true });
-  const base = g.tipo === 'serie' ? `${g.slug}-parte-${n}` : g.slug;
+  const soloEscenas = escenas ? rango(escenas) : null;
+  const base = (g.tipo === 'serie' ? `${g.slug}-parte-${n}` : g.slug) + (soloEscenas ? `-escenas-${String(escenas).replace(/,/g, '_')}` : '');
   const t0 = Date.now();
-  const C = compilar(g, n, { voz, cacheDir: path.join(dir, 'voz-cache'), log });
+  const C = compilar(g, n, { voz, cacheDir: path.join(dir, 'voz-cache'), log, soloEscenas });
   log(`Parte ${n}: ${C.dur.toFixed(1)} s · ${C.escenas.length} escenas · ${C.lineas.length} líneas${C.usoRespaldo ? ' · VOZ DE RESPALDO (SAPI): instala Kokoro para la versión final' : ''}${C.sinVoz ? ' · sin voz' : ''}\n`);
-  if (C.dur < DURACION_MIN && !forzar && !cuadros) throw new Error(`La parte ${n} dura ${C.dur.toFixed(1)} s: el mínimo es ${DURACION_MIN} s. Alarga el guion (o --forzar para una prueba).`);
+  if (C.dur < DURACION_MIN && !forzar && !cuadros && !soloEscenas) throw new Error(`La parte ${n} dura ${C.dur.toFixed(1)} s: el mínimo es ${DURACION_MIN} s. Alarga el guion (o --forzar para una prueba).`);
   const R = crearRender(C, { root: ROOT });
   if (R.fueraZona.length) log(`AVISO: subtítulos fuera de la zona segura: ${R.fueraZona.join(' | ')}\n`);
   if (cuadros) {
@@ -50,7 +56,7 @@ export async function renderParte(g, n, { salida, cuadros, voz = true, musica = 
   const tr = Date.now(); let ult = -1;
   for (let i = 0; i < frames; i++) {
     const cv = R.render(i / FPS, i);
-    if (i === 0) fs.writeFileSync(path.join(dir, `${base}-portada.png`), cv.toBuffer('image/png'));
+    if (i === 0 && !C.fragmento) fs.writeFileSync(path.join(dir, `${base}-portada.png`), cv.toBuffer('image/png'));
     if (!ff.stdin.write(Buffer.from(cv.data()))) await new Promise((r) => ff.stdin.once('drain', r));
     const p = Math.floor((100 * (i + 1)) / frames); if (p !== ult && p % 10 === 0) { ult = p; log(`  ${p}% (${i + 1}/${frames}, ${((Date.now() - tr) / (i + 1)).toFixed(0)} ms/cuadro)\n`); }
   }
@@ -68,7 +74,7 @@ export async function renderParte(g, n, { salida, cuadros, voz = true, musica = 
 
 async function main() {
   const o = parseCli({ parte: { type: 'string', default: '1' }, validar: { type: 'boolean', default: false }, cuadros: { type: 'string' }, 'sin-voz': { type: 'boolean', default: false },
-    'sin-musica': { type: 'boolean', default: false }, crf: { type: 'string', default: '20' }, forzar: { type: 'boolean', default: false }, guion: { type: 'string' }, salida: { type: 'string' } });
+    'sin-musica': { type: 'boolean', default: false }, crf: { type: 'string', default: '20' }, forzar: { type: 'boolean', default: false }, guion: { type: 'string' }, salida: { type: 'string' }, escenas: { type: 'string' }, hoja: { type: 'boolean', default: false } });
   const archivo = o.guion || process.argv.slice(2).find((a) => a.endsWith('.json'));
   if (!archivo) throw new Error('Uso: node scripts/motor2d.mjs --guion historias2d/<slug>.json [--validar] [--parte 1|all] [--cuadros 0,5,12]');
   const g = cargar(path.resolve(archivo)), { errores, avisos } = validar(g);
@@ -77,8 +83,13 @@ async function main() {
   if (errores.length) { for (const e of errores) log(`ERROR: ${e}\n`); if (!o.forzar) process.exit(1); }
   else log('Guion válido.\n');
   if (o.validar) return;
+  if (o.hoja) {
+    fuentes(ROOT); const dir = o.salida || path.join(ROOT, 'out', 'motor2d', g.slug); fs.mkdirSync(dir, { recursive: true });
+    for (const [n, cv] of [['personajes', hojaPersonajes(g)], ['fondos', hojaFondos(g)]]) { const p = path.join(dir, `${g.slug}-hoja-${n}.png`); fs.writeFileSync(p, cv.toBuffer('image/png')); log(`PNG ${p}\n`); }
+    return;
+  }
   const partes = o.parte === 'all' ? g.episodios.map((e) => e.parte) : o.parte.split(',').map(Number);
-  for (const n of partes) await renderParte(g, n, { salida: o.salida, cuadros: o.cuadros, voz: !o['sin-voz'], musica: !o['sin-musica'], crf: o.crf, forzar: o.forzar });
+  for (const n of partes) await renderParte(g, n, { salida: o.salida, cuadros: o.cuadros, voz: !o['sin-voz'], musica: !o['sin-musica'], crf: o.crf, forzar: o.forzar, escenas: o.escenas });
 }
 
 // Permite «node scripts/motor2d.mjs guion.json --parte 1» (el .json suelto) además de --guion

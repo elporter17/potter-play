@@ -1,0 +1,223 @@
+{
+  "tipo": "serie",
+  "slug": "llamada-317",
+  "titulo": "Llamada de las 3:17",
+  "muestra": { "fondos": ["cuarto_noche", "pasillo", "sala", "cocina"] },
+  "estilo": { "grano": 0.08, "vineta": 0.62, "tonoFrio": 0.24, "musica": true },
+  "pronunciar": { "3:17": "tres diecisiete", "3:16": "tres dieciséis" },
+  "narrador": { "voz": "kokoro:em_alex", "velocidad": 0.9, "tono": -1.5 },
+  "personajes": {
+    "daniel": {
+      "nombre": "Daniel Ríos", "genero": "m", "edad": "adulto", "piel": "media", "ojos": "#3a2a1e",
+      "pelo": { "estilo": "despeinado", "color": "#1c1410" },
+      "ropa": { "tipo": "sudadera", "color": "#5d6372", "pantalon": "#23262d", "zapatos": "#16171b" },
+      "accesorios": ["barba_corta", "ojeras"],
+      "voz": { "voz": "kokoro:em_alex" }, "subtitulo": "#BFE3FF"
+    },
+    "lucia": {
+      "nombre": "Lucía Ríos", "genero": "f", "edad": "joven", "piel": "media", "ojos": "#2e2018",
+      "pelo": { "estilo": "cola", "color": "#0f0b09" },
+      "ropa": { "tipo": "uniforme", "color": "#8db6d6", "pantalon": "#8db6d6", "zapatos": "#e6e8ec" },
+      "voz": { "voz": "kokoro:ef_dora" }, "subtitulo": "#FFC9E0"
+    },
+    "arturo": {
+      "nombre": "Don Arturo", "genero": "m", "edad": "mayor", "piel": "trigueña", "complexion": "medio",
+      "pelo": { "estilo": "calvo", "color": "#cfccc6" },
+      "ropa": { "tipo": "cardigan", "color": "#6b4a33", "interior": "#c9c0ae", "pantalon": "#3a332c" },
+      "accesorios": ["lentes"],
+      "voz": { "voz": "kokoro:em_santa", "velocidad": 0.85 }, "subtitulo": "#FFD9A8"
+    },
+    "otro": {
+      "nombre": "El otro Daniel", "genero": "m", "edad": "adulto", "piel": "media", "ojos": "#3a2a1e", "parpadeo": false, "brilloOjos": true,
+      "pelo": { "estilo": "despeinado", "color": "#1c1410" },
+      "ropa": { "tipo": "sudadera", "color": "#5d6372", "pantalon": "#23262d", "zapatos": "#16171b" },
+      "accesorios": ["barba_corta", "ojeras"],
+      "voz": { "voz": "kokoro:em_alex", "filtro": "eco" }, "subtitulo": "#FF6B6B"
+    }
+  },
+  "episodios": [
+    {
+      "parte": 1,
+      "titulo": "Llamada de las 3:17",
+      "gancho": "Su número lo llama cada noche",
+      "portada": { "reloj": "3:17" },
+      "descripcion": "Todas las noches, a las 3:17, su celular vibra una sola vez. Y quien llama es él mismo.",
+      "hashtags": ["suspenso", "historiasdeterror", "misterio", "parte1"],
+      "escenas": [
+        {
+          "fondo": "cuarto_noche", "lluvia": 0.8, "musica": 0.3, "desdeNegro": 2.4,
+          "objetos": [{ "id": "celular", "x": 0.685, "y": 0.7031, "escala": 1 }],
+          "camara": { "plano": "medio", "a": [0.76, 0.68], "acercar": 0.08, "temblor": 0.2 },
+          "lineas": [
+            { "texto": "Daniel vive solo desde hace tres meses, en un apartamento barato del cuarto piso. Trabaja de noche, duerme poco, y nunca le había tenido miedo a la oscuridad.", "antes": 2.6,
+              "acciones": [
+                { "en": -2.5, "sonido": "tono_llamada", "volumen": 0.9 },
+                { "en": -2.5, "cambia": { "celular": { "vibra": true } } },
+                { "en": "@apartamento", "cambia": { "celular": { "vibra": false } } },
+                { "en": "@apartamento", "camara": { "plano": "general", "a": [0.5, 0.5], "dur": 3.5, "temblor": 0.15 } },
+                { "en": "@oscuridad.", "camara": { "plano": "completo", "a": [0.62, 0.62], "dur": 2.5 } }
+              ] },
+            { "texto": "Hasta que empezaron las llamadas. Todas las noches, a la misma hora, su celular vibra una sola vez.",
+              "acciones": [
+                { "en": 0, "camara": { "plano": "primer", "a": [0.74, 0.69], "dur": 3, "acercar": 0.1 } },
+                { "en": "@vibra", "cambia": { "celular": { "vibra": true } } },
+                { "en": "@vibra", "sonido": "vibra" },
+                { "en": "fin", "cambia": { "celular": { "vibra": false, "encendido": true } } }
+              ] }
+          ]
+        },
+        {
+          "inserto": { "tipo": "celular", "pantalla": "bloqueo", "nombre": "Yo", "hora": "3:17", "aviso": "Llamada perdida", "sobre": "mesa" },
+          "transicion": "corte", "musica": 0.45,
+          "lineas": [
+            { "texto": "Llamada perdida. Y el número que lo llama... es el suyo.", "antes": 0.6, "pausa": 0.4,
+              "acciones": [{ "en": "@suyo.", "efecto": "golpe" }] }
+          ]
+        },
+        {
+          "fondo": "cuarto_noche", "lluvia": 0.8, "musica": 0.3,
+          "actores": [{ "id": "daniel", "x": "cama", "sentado": true, "pose": "mirar_telefono", "expresion": "cansado", "mira": "der", "mirada": "abajo" }],
+          "camara": { "plano": "medio", "a": "daniel", "temblor": 0.25 },
+          "lineas": [
+            { "quien": "daniel", "texto": "Un error de la compañía. Seguro. Mañana reclamo.", "antes": 0.5, "pausa": 0.5,
+              "acciones": [
+                { "en": 0, "quien": "daniel", "expresion": "sospecha" },
+                { "en": "@Seguro.", "quien": "daniel", "mirada": "camara", "expresion": "pensativo" },
+                { "en": "@Mañana", "quien": "daniel", "mirada": "abajo" }
+              ] }
+          ]
+        },
+        {
+          "fondo": "cuarto_noche", "lluvia": 0.8, "transicion": "flash", "rotulo": "Noche 2", "musica": 0.4,
+          "objetos": [{ "id": "celular", "x": 0.685, "y": 0.7031, "escala": 1 }],
+          "camara": { "plano": "completo", "a": [0.6, 0.6], "temblor": 0.2 },
+          "lineas": [
+            { "texto": "La segunda noche pasó lo mismo. 3:17. Su número. Una sola vez.", "antes": 1.0,
+              "acciones": [
+                { "en": "@3:17.", "sonido": "vibra" }, { "en": "@3:17.", "cambia": { "celular": { "vibra": true } } },
+                { "en": "@número.", "cambia": { "celular": { "vibra": false } } },
+                { "en": "@número.", "camara": { "plano": "medio", "a": [0.76, 0.68], "dur": 2.2 } }
+              ] },
+            { "texto": "Daniel apagó el celular antes de dormir... y a las 3:17 la pantalla se encendió sola.",
+              "acciones": [
+                { "en": "@apagó", "cambia": { "celular": { "encendido": false } } },
+                { "en": "@pantalla", "camara": { "plano": "detalle", "a": [0.7, 0.7], "dur": 1.6 } },
+                { "en": "@sola.", "cambia": { "celular": { "encendido": true } } },
+                { "en": "@sola.", "efecto": "golpe" }
+              ] }
+          ]
+        },
+        {
+          "fondo": "cuarto_noche", "lluvia": 0.8, "transicion": "negro", "rotulo": "Noche 3", "musica": 0.5,
+          "objetos": [{ "id": "reloj_digital", "hora": "3:16" }],
+          "actores": [{ "id": "daniel", "x": "cama", "sentado": true, "pose": "mirar_telefono", "objeto": "telefono", "expresion": "cansado", "mira": "der", "mirada": "abajo" }],
+          "camara": { "plano": "completo", "a": "daniel", "acercar": 0.05, "temblor": 0.25 },
+          "lineas": [
+            { "texto": "La tercera noche, Daniel no se durmió. Se quedó sentado en la cama, con el celular en la mano, mirando el reloj.", "antes": 1.2,
+              "acciones": [
+                { "en": "@sentado", "camara": { "plano": "medio", "a": "daniel", "dur": 2.5 } },
+                { "en": "@reloj.", "quien": "daniel", "mirada": "der", "expresion": "serio" },
+                { "en": "@reloj.", "camara": { "plano": "detalle", "a": [0.82, 0.69], "dur": 1.4 } }
+              ] },
+            { "texto": "Esperó. Y a las 3:17...", "antes": 0.5, "pausa": 0.2,
+              "acciones": [
+                { "en": 0, "sonido": "reloj", "volumen": 0.5, "dur": 3 },
+                { "en": "@3:17...", "cambia": { "reloj_digital": { "hora": "3:17" } } },
+                { "en": "@3:17...", "sonido": "tono_llamada" },
+                { "en": "@3:17...", "efecto": "sacudida", "fuerza": 0.4, "dur": 0.4 }
+              ] }
+          ]
+        },
+        {
+          "inserto": { "tipo": "celular", "pantalla": "llamando", "nombre": "Yo", "mano": "daniel", "vibra": true },
+          "transicion": "corte", "musica": 0.6,
+          "lineas": [
+            { "texto": "...contestó.", "antes": 2.2, "pausa": 0.9,
+              "acciones": [
+                { "en": -2.2, "sonido": "tono_llamada", "veces": 1 },
+                { "en": "fin", "pantalla": "en_llamada" },
+                { "en": "fin", "sonido": "contestar" },
+                { "en": "fin", "musica": "silencio" }
+              ] }
+          ]
+        },
+        {
+          "fondo": "cuarto_noche", "lluvia": 0.5, "musica": "silencio",
+          "objetos": [{ "id": "reloj_digital", "hora": "3:17" }],
+          "actores": [{ "id": "daniel", "x": "cama", "sentado": true, "pose": "telefono", "expresion": "serio", "mira": "der", "mirada": "frente", "ondas": true }],
+          "camara": { "plano": "primer", "a": "daniel", "acercar": 0.08, "temblor": 0.3 },
+          "lineas": [
+            { "texto": "Al principio, silencio. Luego, una respiración. La suya.", "antes": 0.8,
+              "acciones": [
+                { "en": "@respiración.", "sonido": "respiracion", "volumen": 0.8 },
+                { "en": "@suya.", "quien": "daniel", "expresion": "miedo" },
+                { "en": "@suya.", "camara": { "plano": "detalle", "a": "daniel", "dur": 1.5, "temblor": 0.4 } }
+              ] },
+            { "texto": "Después escuchó el reloj de su cuarto. El zumbido de su refrigerador.", "antes": 0.5,
+              "acciones": [
+                { "en": "@reloj", "sonido": "reloj", "volumen": 0.55, "dur": 3 },
+                { "en": "@reloj", "quien": "daniel", "mirada": "der" },
+                { "en": "@zumbido", "sonido": "zumbido", "dur": 2.5 },
+                { "en": "@zumbido", "quien": "daniel", "mirada": "izq", "expresion": "terror" }
+              ] }
+          ]
+        },
+        {
+          "fondo": "cuarto_noche", "lluvia": 0.5, "transicion": "corte", "musica": 0.45,
+          "objetos": [{ "id": "reloj_digital", "hora": "3:17" }],
+          "actores": [{ "id": "daniel", "x": "cama", "sentado": true, "pose": "telefono", "expresion": "terror", "mira": "der", "mirada": "der", "ondas": true }],
+          "camara": { "plano": "medio", "a": "daniel", "temblor": 0.3 },
+          "lineas": [
+            { "texto": "Estaba escuchando su propia casa. En vivo.", "antes": 0.3, "pausa": 0.6,
+              "acciones": [
+                { "en": 0, "camara": { "plano": "medio", "a": [0.885, 0.52], "dur": 4.2, "temblor": 0.2 } },
+                { "en": "@vivo.", "efecto": "subida" }
+              ] }
+          ]
+        },
+        {
+          "fondo": "pasillo", "transicion": "negro", "musica": 0.6, "oscuridad": 0.86,
+          "actores": [{ "id": "otro", "x": 0.39, "y": 0.6, "escala": 0.34, "pose": "de_pie", "expresion": "neutral", "mira": "der", "visible": false }],
+          "camara": { "plano": "completo", "a": [0.52, 0.55], "acercar": 0.12, "temblor": 0.35 },
+          "lineas": [
+            { "texto": "Y en la llamada, alguien caminaba por el pasillo.", "antes": 0.5, "pausa": 1.4,
+              "acciones": [
+                { "en": "@alguien", "quien": "otro", "visible": true },
+                { "en": "@alguien", "quien": "otro", "a": 0.66, "pose": "caminar_lento", "velocidad": 0.45 },
+                { "en": "@alguien", "sonido": "pasos", "volumen": 0.9 },
+                { "en": "fin", "sonido": "pasos", "volumen": 1 }
+              ] }
+          ]
+        },
+        {
+          "fondo": "cuarto_noche", "lluvia": 0.5, "transicion": "corte", "musica": 0.7,
+          "objetos": [{ "id": "reloj_digital", "hora": "3:17" }, { "id": "puerta", "abierta": 0 }],
+          "actores": [{ "id": "daniel", "x": "cama", "sentado": true, "pose": "telefono", "objeto": "telefono", "expresion": "terror", "mira": "der", "mirada": "der" }],
+          "camara": { "plano": "medio", "a": "daniel", "temblor": 0.4 },
+          "lineas": [
+            { "texto": "Daniel colgó. Pero los pasos no se detuvieron.", "antes": 0.3, "pausa": 0.3,
+              "acciones": [
+                { "en": "@colgó.", "quien": "daniel", "pose": "bajar_telefono" },
+                { "en": "@Pero", "sonido": "pasos", "volumen": 1.3 },
+                { "en": "@detuvieron.", "quien": "daniel", "pose": "sentado_miedo", "expresion": "terror" },
+                { "en": "@detuvieron.", "camara": { "plano": "completo", "a": [0.66, 0.6], "dur": 1.8 } }
+              ] }
+          ]
+        },
+        {
+          "fondo": "cuarto_noche", "lluvia": 0.4, "transicion": "corte", "musica": 0.85,
+          "objetos": [{ "id": "reloj_digital", "hora": "3:17" }, { "id": "puerta", "abierta": 0 }],
+          "camara": { "plano": "primer", "a": [0.885, 0.5], "acercar": 0.1, "temblor": 0.35 },
+          "lineas": [
+            { "quien": "otro", "fuera": true, "filtro": "pared", "texto": "Daniel... abre. Soy yo.", "antes": 2.4, "pausa": 0.8,
+              "acciones": [
+                { "en": -2.2, "sonido": "toques", "volumen": 1.2 },
+                { "en": -2.2, "efecto": "sacudida", "fuerza": 0.5, "dur": 1.0 },
+                { "en": "fin", "efecto": "golpe" }
+              ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

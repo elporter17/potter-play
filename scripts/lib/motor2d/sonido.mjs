@@ -50,7 +50,7 @@ export const SONIDOS = {
       for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR; buf[s + i] += v * 0.22 * Math.sign(Math.sin(2 * Math.PI * 160 * x)) * (0.6 + 0.4 * Math.sin(2 * Math.PI * 23 * x)) * Math.min(1, x / 0.02) * Math.min(1, (0.45 - x) / 0.02); } }
   },
   // Tic-tac de reloj durante «dur» segundos
-  reloj(buf, t, v = 0.4, r = azar(19), dur = 4) { for (let k = 0; k < dur; k++) { const s = Math.floor((t + k) * SR), n = Math.floor(0.03 * SR); for (let i = 0; i < n && s + i < buf.length; i++) buf[s + i] += v * ruidoBlanco(r) * Math.exp(-i / SR / 0.004) * (k % 2 ? 0.7 : 1); } },
+  reloj(buf, t, v = 0.4, r = azar(19), o = {}) { const dur = o?.dur ?? 4; for (let k = 0; k < dur; k++) { const s = Math.floor((t + k) * SR), n = Math.floor(0.03 * SR); for (let i = 0; i < n && s + i < buf.length; i++) buf[s + i] += v * ruidoBlanco(r) * Math.exp(-i / SR / 0.004) * (k % 2 ? 0.7 : 1); } },
   // Latido aislado (pum-pum)
   latido(buf, t, v = 1) { for (const [d, k] of [[0, 1], [0.2, 0.6]]) { const s = Math.floor((t + d) * SR), n = Math.floor(0.35 * SR); let fase = 0; for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR; fase += 2 * Math.PI * (40 + 50 * Math.exp(-x / 0.04)) / SR; buf[s + i] += v * k * 0.9 * Math.sin(fase) * env(x, 0.004, 0.12); } } },
   // Susurro: ruido filtrado con forma de sílabas
@@ -65,6 +65,34 @@ export const SONIDOS = {
     const s = Math.floor(t * SR), n = Math.floor(1.2 * SR); let hp = 0, prev = 0;
     for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR, w = ruidoBlanco(r); hp = 0.95 * (hp + w - prev); prev = w; let tin = 0; for (const f of [2310, 3170, 4420]) tin += Math.sin(2 * Math.PI * f * x) * (r() < 0.002 ? 1 : 0.3); buf[s + i] += v * (0.4 * hp * Math.exp(-x / 0.12) + 0.05 * tin * Math.exp(-x / 0.4)); }
   },
+  // Tono de llamada (el mismo en toda la serie): frase de marimba que se repite. o.grave = semitonos hacia abajo,
+  // o.veces = repeticiones, o.distorsion 0–1 (la parte 4 lo pide distorsionado)
+  tono_llamada(buf, t, v = 1, r, o = {}) {
+    const notas = [76, 79, 83, 81, 79, 76, 74, 76], paso = 0.19, k = 2 ** (-(o?.grave || 0) / 12), dist = o?.distorsion || 0;
+    for (let rep = 0; rep < (o?.veces ?? 2); rep++) notas.forEach((m, j) => {
+      const s0 = Math.floor((t + rep * 1.95 + j * paso) * SR), n = Math.floor(0.5 * SR), f0 = 440 * 2 ** ((m - 69) / 12) * k;
+      for (let i = 0; i < n && s0 + i < buf.length; i++) { if (s0 + i < 0) continue; const x = i / SR; let y = (Math.sin(2 * Math.PI * f0 * x) + 0.35 * Math.sin(2 * Math.PI * f0 * 4.01 * x) * Math.exp(-x / 0.03)) * Math.exp(-x / 0.16) * Math.min(1, x / 0.003);
+        if (dist) y = Math.tanh(y * (1 + 6 * dist)) * (0.7 + 0.3 * Math.sin(2 * Math.PI * 7 * x));
+        buf[s0 + i] += v * 0.2 * y; }
+    });
+  },
+  // Un zumbido de celular sobre madera
+  vibra(buf, t, v = 1) { const s = Math.floor(t * SR), n = Math.floor(0.55 * SR);
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR; buf[s + i] += v * 0.26 * (Math.sign(Math.sin(2 * Math.PI * 150 * x)) * 0.5 + Math.sin(2 * Math.PI * 300 * x) * 0.5) * (0.6 + 0.4 * Math.sin(2 * Math.PI * 21 * x)) * Math.min(1, x / 0.02) * Math.min(1, (0.55 - x) / 0.03); } },
+  // Contestar: clic + la línea que se abre (siseo grave)
+  contestar(buf, t, v = 1, r = azar(61)) { SONIDOS.toc(buf, t, v * 0.25, r); const s = Math.floor(t * SR), n = Math.floor(1.4 * SR); let lp = 0;
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR; lp += 0.06 * (ruidoBlanco(r) - lp); buf[s + i] += v * 0.35 * lp * Math.min(1, x / 0.05) * Math.exp(-x / 0.9); } },
+  // Cuatro pasos lentos y apagados (como oídos por el teléfono o desde otro cuarto)
+  pasos(buf, t, v = 1, r = azar(67)) { for (let k = 0; k < 4; k++) { const s = Math.floor((t + k * 0.62) * SR), n = Math.floor(0.25 * SR); let lp = 0, lp2 = 0;
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR, w = ruidoBlanco(r); lp += 0.05 * (w - lp); lp2 += 0.2 * (lp - lp2); buf[s + i] += v * (k % 2 ? 0.8 : 1) * (0.7 * Math.sin(2 * Math.PI * 62 * x) * Math.exp(-x / 0.03) + 2.2 * lp2 * Math.exp(-x / 0.05)); } } },
+  // Respiración (entra y sale) por el teléfono
+  respiracion(buf, t, v = 1, r = azar(71)) { const s = Math.floor(t * SR), n = Math.floor(2.6 * SR); let bp = 0, bp2 = 0;
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR, w = ruidoBlanco(r); bp += 0.18 * (w - bp); bp2 += 0.18 * (bp - bp2); const ciclo = Math.max(0, Math.sin(Math.PI * x / 1.3)) ** 2; buf[s + i] += v * 0.3 * (bp - bp2 * 0.8) * ciclo; } },
+  // Estática (radio / video / el otro que se desvanece)
+  estatica(buf, t, v = 1, r = azar(73), o = {}) { const d = o?.dur ?? 1.2, s = Math.floor(t * SR), n = Math.floor(d * SR); let hp = 0, prev = 0;
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR, w = ruidoBlanco(r); hp = 0.7 * (hp + w - prev); prev = w; buf[s + i] += v * 0.22 * hp * (0.6 + 0.4 * (r() < 0.02 ? 1 : 0.5)) * Math.min(1, x / 0.03) * Math.min(1, (d - x) / 0.15); } },
+  // Zumbido de refrigerador durante o.dur segundos (puntual, a diferencia del ambiente)
+  zumbido(buf, t, v = 1, r, o = {}) { const d = o?.dur ?? 3, s0 = Math.floor(t * SR), n = Math.floor(d * SR); for (let i = 0; i < n && s0 + i < buf.length; i++) { const x = i / SR; buf[s0 + i] += v * 0.03 * (Math.sin(2 * Math.PI * 118 * x) + 0.6 * Math.sin(2 * Math.PI * 236 * x) + 0.3 * Math.sin(2 * Math.PI * 354 * x)) * Math.min(1, x / 0.4, (d - x) / 0.4); } },
   // Golpe final de la tarjeta «Parte N+1»
   cierre(buf, t, v = 1) { SONIDOS.subida(buf, t, v * 0.8); SONIDOS.golpe(buf, t, v); }
 };
@@ -115,13 +143,27 @@ export function envolvente(x, fps = 30) {
   return e.map((v) => clamp(v / tope));
 }
 
+/* ---------- filtros de voz ---------- */
+// telefono: banda de 300–3400 Hz con algo de saturación · pared: apagada (desde otro cuarto) · eco: ecos que se apagan
+export function filtrarVoz(x, tipo) {
+  if (!tipo || !x) return x;
+  const y = new Float32Array(x.length + (tipo === 'eco' || tipo === 'pared' ? Math.floor(0.9 * SR) : 0));
+  const lp = (c) => { let a = 0; return (v) => (a += c * (v - a)); }, hp = (c) => { let a = 0, p = 0; return (v) => { a = c * (a + v - p); p = v; return a; }; };
+  if (tipo === 'telefono') { const f1 = hp(0.96), f2 = lp(0.38), f3 = lp(0.38); for (let i = 0; i < x.length; i++) y[i] = Math.tanh(f3(f2(f1(x[i]))) * 2.6) * 0.55; }
+  else if (tipo === 'pared') { const f1 = lp(0.07), f2 = lp(0.07); for (let i = 0; i < x.length; i++) y[i] = f2(f1(x[i])) * 1.9; for (const [d, g] of [[0.045, 0.35], [0.11, 0.2], [0.19, 0.12]]) { const D = Math.floor(d * SR); for (let i = 0; i + D < y.length && i < x.length; i++) y[i + D] += y[i] * g; } }
+  else if (tipo === 'eco') { y.set(x); for (const [d, g] of [[0.16, 0.42], [0.33, 0.26], [0.5, 0.14]]) { const D = Math.floor(d * SR); for (let i = 0; i < x.length && i + D < y.length; i++) y[i + D] += x[i] * g; } }
+  else return x;
+  return y;
+}
+export const FILTROS_VOZ = ['telefono', 'pared', 'eco'];
+
 /* ---------- mezcla ---------- */
 // voces: [{ t, audio }] · efectos: [{ t, nombre, v }] · ambientes: [{ a, b, tipo, v }] · intensidad(t) para la música
 export function mezclar({ dur, voces, efectos, ambientes, intensidad, semilla = 7, musica = true }) {
   const n = Math.ceil(dur * SR), voz = new Float32Array(n), fondo = new Float32Array(n), mus = new Float32Array(n);
   for (const v of voces) { const s = Math.floor(v.t * SR); for (let i = 0; i < v.audio.length && s + i < n; i++) if (s + i >= 0) voz[s + i] += v.audio[i] * (v.v ?? 1); }
   for (const a of ambientes) (AMBIENTES[a.tipo] || AMBIENTES.silencio)(fondo, a.a, a.b, (a.v ?? 1) * 0.8);
-  for (const e of efectos) if (SONIDOS[e.nombre]) SONIDOS[e.nombre](fondo, e.t, e.v ?? 1);
+  for (const e of efectos) if (SONIDOS[e.nombre]) SONIDOS[e.nombre](fondo, e.t, e.v ?? 1, undefined, e);
   if (musica) pistaSuspenso(mus, dur, { semilla, SR, intensidad, volumen: 0.8 });
   // Agachar música y ambiente bajo la voz (seguidor de envolvente con ataque rápido y salida lenta)
   const out = new Float32Array(n); let seg = 0;
