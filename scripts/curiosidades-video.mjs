@@ -54,6 +54,10 @@ const ESTILO = { debate: ['lofi', 'pop'], comosehace: ['lofi', 'electro', 'pop']
 // Lo que rota en los turnos «variado» (de los retos nuevos, los que existan en scripts/lib/retos)
 const VARIADO = ['mixto', 'intruso', 'memoria', 'vasos', 'acertijos', 'retos', 'secuencia', 'logos', 'cuenta', 'colores', // 'honduras' en pausa (2026-12-05)
   'mentalista', 'carta', 'cuerdas', 'simon', 'cronometro', 'escondido', 'sombra', 'ilusion', 'cuentamov']; // retos nuevos para Instagram (2026-12-14); los que no existan se saltan
+// 2026-12-15 (dueño): los retos nuevos tienen prioridad en Instagram, donde rinden más y tienen más interacción. En un turno
+// «variado» que va SOLO a Instagram (sin Facebook) sale el reto nuevo que hace más tiempo que no sale; en los demás
+// turnos (Facebook) rota todo VARIADO como antes, así que reciben más de los viejos.
+const RETOS_NUEVOS = ['mentalista', 'carta', 'cuerdas', 'simon', 'cronometro', 'escondido', 'sombra', 'ilusion', 'cuentamov'];
 const ROTACION = ['banderas', 'retos', 'quiz', 'prefieres', 'emojis', 'banderas', 'top10', 'retos', 'prefieres', 'memoria'];
 const TEMAS_DATOS = ['animales', 'cuerpo', 'ciencia', 'geografia', 'historia', 'comida', 'deportes', 'tecnologia', 'inventos'];
 
@@ -692,7 +696,12 @@ async function main() {
   // «variado» (2026-11-29): en cada turno sale el reto que hace más tiempo que no sale; «dilemas»: ¿qué prefieres? o
   // «elige uno, elimina uno», el que toque
   const masViejo = (lista) => lista.map((f, i) => [hist.formatos.lastIndexOf(f), i, f]).sort((a, b) => a[0] - b[0] || a[1] - b[1])[0][2];
-  if (formato === 'variado') formato = masViejo(VARIADO.filter((f) => ['mixto', 'retos', 'memoria'].includes(f) || RETOS[f]));
+  if (formato === 'variado') {
+    const hay = (f) => ['mixto', 'retos', 'memoria'].includes(f) || RETOS[f];
+    const soloIG = o.instagram !== 'no' && o.facebook === 'no';
+    const nuevos = RETOS_NUEVOS.filter(hay);
+    formato = masViejo(soloIG && nuevos.length ? nuevos : VARIADO.filter(hay));
+  }
   if (formato === 'dilemas') formato = masViejo(['prefieres', ...(RETOS.eligeuno ? ['eligeuno'] : [])]);
   const base = cargarDatos();
   const hacer = { debate: debateVideo, comosehace: () => comoSeHace(hist), top10: () => top10(base, hist, o.tema), datos5: () => datos5(base, hist, o.tema), geo: () => geoVideo(hist, emojiFont, o.tema), gtaquiz: () => gtaQuiz(hist), quiz: () => quiz(base, hist), banderas: () => banderas(hist), retos: retosVideo, memoria: memoriaVideo, prefieres: () => prefieresVideo(hist), emojis: () => emojisVideo(hist), noticias: () => noticiasVideo(hist), noticiashn: () => noticiasVideo(hist, 'honduras') };
