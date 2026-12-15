@@ -6,7 +6,7 @@
 import { W, H, PI2, clamp, ease, azar, tono } from './util.mjs';
 
 export const PANTALLAS = ['bloqueo', 'llamando', 'en_llamada'];
-export const INSERTOS = ['celular', 'laptop', 'celular_tapa', 'casete', 'grabadora', 'mirilla'];
+export const INSERTOS = ['celular', 'laptop', 'celular_tapa', 'casete', 'grabadora', 'mirilla', 'foto', 'identificacion', 'cuaderno'];
 const CX = 540, CY = 700, PW = 470, PH = 960;
 
 function fondo(ctx, sobre, t) {

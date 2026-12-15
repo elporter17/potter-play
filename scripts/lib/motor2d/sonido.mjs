@@ -94,7 +94,47 @@ export const SONIDOS = {
   // Zumbido de refrigerador durante o.dur segundos (puntual, a diferencia del ambiente)
   zumbido(buf, t, v = 1, r, o = {}) { const d = o?.dur ?? 3, s0 = Math.floor(t * SR), n = Math.floor(d * SR); for (let i = 0; i < n && s0 + i < buf.length; i++) { const x = i / SR; buf[s0 + i] += v * 0.03 * (Math.sin(2 * Math.PI * 118 * x) + 0.6 * Math.sin(2 * Math.PI * 236 * x) + 0.3 * Math.sin(2 * Math.PI * 354 * x)) * Math.min(1, x / 0.4, (d - x) / 0.4); } },
   // Golpe final de la tarjeta «Parte N+1»
-  cierre(buf, t, v = 1) { SONIDOS.subida(buf, t, v * 0.8); SONIDOS.golpe(buf, t, v); }
+  cierre(buf, t, v = 1) { SONIDOS.subida(buf, t, v * 0.8); SONIDOS.golpe(buf, t, v); },
+  // Chirrido de un dedo sobre vidrio mojado (o.dur segundos): fricción a tirones con tono agudo que sube y baja
+  chirrido(buf, t, v = 1, r = azar(71), o = {}) {
+    const dur = o?.dur ?? 1, s = Math.floor(t * SR), n = Math.floor(dur * SR); let fase = 0;
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR, f = 1250 + 380 * Math.sin(x * 5.3) + 160 * Math.sin(x * 17) + 60 * ruidoBlanco(r); fase += 2 * Math.PI * f / SR;
+      const tiron = Math.max(0, Math.sin(fase / 23)) ** 0.5; buf[s + i] += v * 0.07 * (Math.sin(fase) + 0.4 * Math.sin(fase * 2.01)) * tiron * Math.min(1, x / 0.05) * Math.min(1, (dur - x) / 0.08); }
+  },
+  // Cortinilla de noticiero: tres notas de campana (o.grave: una octava abajo, más siniestra)
+  cortinilla(buf, t, v = 1, r, o = {}) {
+    const notas = [[0, 784], [0.22, 659], [0.44, 988]], k = o?.grave ? 0.5 : 1;
+    for (const [d, f0] of notas) { const s = Math.floor((t + d) * SR), n = Math.floor(1.3 * SR), f = f0 * k;
+      for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR; buf[s + i] += v * 0.16 * (Math.sin(2 * Math.PI * f * x) + 0.35 * Math.sin(2 * Math.PI * f * 2.76 * x) * Math.exp(-x / 0.2)) * Math.min(1, x / 0.004) * Math.exp(-x / 0.45); } }
+  },
+  // Clic seco (perilla, interruptor, dial)
+  clic(buf, t, v = 1, r = azar(73)) { const s = Math.floor(t * SR), n = Math.floor(0.05 * SR); let hp = 0, p = 0; for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR, w = ruidoBlanco(r); hp = 0.7 * (hp + w - p); p = w; buf[s + i] += v * (0.7 * hp * Math.exp(-x / 0.004) + 0.3 * Math.sin(2 * Math.PI * 2400 * x) * Math.exp(-x / 0.01)); } },
+  // Crujido de madera (trampilla, escalera plegable): tirones graves e irregulares
+  crujido(buf, t, v = 1, r = azar(79), o = {}) {
+    const dur = o?.dur ?? 1.4, s = Math.floor(t * SR), n = Math.floor(dur * SR); let fase = 0, lp = 0;
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR, f = 140 + 70 * Math.sin(x * 2.1) + 30 * Math.sin(x * 13); fase += 2 * Math.PI * f / SR; lp += 0.1 * (ruidoBlanco(r) - lp);
+      const pulso = (Math.sin(fase * 0.25) > 0.6 ? 1 : 0.15); buf[s + i] += v * 0.3 * (Math.sin(fase) * 0.6 + lp) * pulso * Math.min(1, x / 0.1) * Math.min(1, (dur - x) / 0.25); }
+  },
+  // Campanadas de reloj de pared (o.veces, cada 1,1 s)
+  campanadas(buf, t, v = 1, r, o = {}) { const veces = o?.veces ?? 3; for (let k = 0; k < veces; k++) { const s = Math.floor((t + k * 1.1) * SR), n = Math.floor(2.2 * SR);
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR; buf[s + i] += v * 0.18 * (Math.sin(2 * Math.PI * 392 * x) + 0.6 * Math.sin(2 * Math.PI * 784.6 * x) * Math.exp(-x / 0.5) + 0.3 * Math.sin(2 * Math.PI * 1083 * x) * Math.exp(-x / 0.3)) * Math.min(1, x / 0.003) * Math.exp(-x / 0.9); } } },
+  // Sirena que sube y baja durante o.dur segundos, lejos
+  sirena(buf, t, v = 1, r, o = {}) { const dur = o?.dur ?? 4, s = Math.floor(t * SR), n = Math.floor(dur * SR); let fase = 0;
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR; fase += 2 * Math.PI * (700 + 350 * Math.sin(2 * Math.PI * 0.45 * x)) / SR; buf[s + i] += v * 0.06 * (Math.sin(fase) + 0.3 * Math.sin(fase * 2)) * Math.min(1, x / 0.6) * Math.min(1, (dur - x) / 0.6); } },
+  // Fuego: chasquidos y soplido grave durante o.dur segundos
+  fuego(buf, t, v = 1, r = azar(83), o = {}) { const dur = o?.dur ?? 5, s = Math.floor(t * SR), n = Math.floor(dur * SR); let lp = 0;
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR, w = ruidoBlanco(r); lp += 0.02 * (w - lp); buf[s + i] += v * (0.35 * lp + (r() < 0.0009 ? (r() - 0.5) * 1.4 : 0)) * Math.min(1, x / 0.5) * Math.min(1, (dur - x) / 0.8); } },
+  // Estallido sordo (gas que se enciende): golpe de aire grave, sin metal
+  estallido(buf, t, v = 1, r = azar(89)) { const s = Math.floor(t * SR), n = Math.floor(3 * SR); let lp = 0, lp2 = 0, fase = 0;
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR, w = ruidoBlanco(r); lp += 0.05 * (w - lp); lp2 += 0.01 * (lp - lp2); fase += 2 * Math.PI * (30 + 60 * Math.exp(-x / 0.2)) / SR;
+      buf[s + i] += v * (1.1 * Math.sin(fase) * Math.exp(-x / 0.7) + 7 * lp2 * Math.exp(-x / 1.1) + 0.3 * lp * Math.exp(-x / 0.15)); } },
+  // Corte de luz: chispazo y zumbido eléctrico que se apaga
+  corte(buf, t, v = 1, r = azar(97)) { const s = Math.floor(t * SR), n = Math.floor(0.7 * SR); let hp = 0, p = 0;
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR, w = ruidoBlanco(r); hp = 0.8 * (hp + w - p); p = w; buf[s + i] += v * (0.35 * hp * Math.exp(-x / 0.03) + 0.12 * Math.sign(Math.sin(2 * Math.PI * 120 * x)) * Math.exp(-x / 0.25) * (x < 0.5 ? 1 : 0)); } },
+  // Frenazo y paso rápido de un vehículo (o.dur)
+  vehiculo(buf, t, v = 1, r = azar(101), o = {}) { const dur = o?.dur ?? 1.6, s = Math.floor(t * SR), n = Math.floor(dur * SR); let lp = 0, fase = 0;
+    for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR, k = x / dur, w = ruidoBlanco(r); lp += 0.06 * (w - lp); fase += 2 * Math.PI * (90 - 40 * k) / SR; const cerca = Math.exp(-((k - 0.5) ** 2) / 0.03);
+      buf[s + i] += v * cerca * (0.5 * lp + 0.25 * Math.sin(fase)) + v * 0.05 * Math.sin(2 * Math.PI * (1900 - 300 * k) * x) * (k < 0.3 ? 1 - k / 0.3 : 0); } }
 };
 export const NOMBRES_SONIDOS = Object.keys(SONIDOS);
 
@@ -106,10 +146,13 @@ export const AMBIENTES = {
   zumbido(buf, a, b, v = 1) { for (let i = Math.floor(a * SR); i < Math.min(buf.length, b * SR); i++) { const t = i / SR; buf[i] += v * 0.012 * (Math.sin(2 * Math.PI * 120 * t) + 0.5 * Math.sin(2 * Math.PI * 240 * t)); } },
   monitor(buf, a, b, v = 1) { for (let t = a + 0.3; t < b; t += 1.1) { const s = Math.floor(t * SR), n = Math.floor(0.12 * SR); for (let i = 0; i < n && s + i < buf.length; i++) buf[s + i] += v * 0.08 * Math.sin(2 * Math.PI * 980 * i / SR) * Math.min(1, (n - i) / 300); } AMBIENTES.zumbido(buf, a, b, v * 0.6); },
   grillos(buf, a, b, v = 1, r = azar(53)) { for (let t = a; t < b; t += 0.5 + r() * 0.7) { const s = Math.floor(t * SR), n = Math.floor(0.12 * SR), f = 4200 + r() * 400; for (let i = 0; i < n && s + i < buf.length; i++) buf[s + i] += v * 0.025 * Math.sin(2 * Math.PI * f * i / SR) * (Math.sin(2 * Math.PI * 30 * i / SR) > 0 ? 1 : 0); } },
+  // Calle de barrio de día: rumor de tráfico lejano, algún pájaro
+  calle(buf, a, b, v = 1, r = azar(59)) { let lp = 0; for (let i = Math.floor(a * SR); i < Math.min(buf.length, b * SR); i++) { lp += 0.006 * (ruidoBlanco(r) - lp); buf[i] += v * lp * 0.6; }
+    for (let t = a + 0.7; t < b; t += 1.6 + r() * 2.5) { const s = Math.floor(t * SR), n = Math.floor(0.09 * SR), f = 3200 + r() * 1200; for (let i = 0; i < n && s + i < buf.length; i++) buf[s + i] += v * 0.02 * Math.sin(2 * Math.PI * (f + 900 * i / n) * i / SR) * Math.sin(Math.PI * i / n); } },
   silencio() {}
 };
 // Ambiente por defecto de cada fondo (más «lluvia» si la escena tiene lluvia)
-export const AMBIENTE_FONDO = { dormitorio: 'cuarto', estudio: 'cuarto', pasillo: 'cuarto', cocina: 'zumbido', escalera: 'cuarto', ventana_lluvia: 'cuarto', oficina: 'zumbido', hospital: 'monitor', atico: 'viento', casa_noche: 'grillos', bosque: 'viento', carretera: 'viento', sotano: 'zumbido' };
+export const AMBIENTE_FONDO = { sala_ventanal: 'cuarto', edificio_noche: 'viento', ventana_cerca: 'viento', porteria: 'cuarto', depto_vacio: 'viento', entretecho: 'viento', calle_noche: 'viento', sala_vieja: 'cuarto', cocina_vieja: 'zumbido', panaderia: 'calle', calle_barrio: 'calle', cruce_escuela: 'calle', depto_moderno: 'calle', casa_quemada: 'viento', comedor: 'cuarto', dormitorio: 'cuarto', estudio: 'cuarto', pasillo: 'cuarto', cocina: 'zumbido', escalera: 'cuarto', ventana_lluvia: 'cuarto', oficina: 'zumbido', hospital: 'monitor', atico: 'viento', casa_noche: 'grillos', bosque: 'viento', carretera: 'viento', sotano: 'zumbido' };
 
 /* ---------- voz: cambio de tono sin cambiar la duración (WSOLA sencillo) ---------- */
 function remuestrear(x, r) { const out = new Float32Array(Math.floor(x.length / r)); for (let i = 0; i < out.length; i++) { const p = i * r, k = Math.floor(p), f = p - k; out[i] = x[k] * (1 - f) + (x[k + 1] ?? 0) * f; } return out; }
@@ -161,11 +204,15 @@ export function filtrarVoz(x, tipo) {
       y[i] = Math.tanh(f3(f2(f1(v))) * 3.2) * 0.5 * g + (rnd() - 0.5) * 0.035;
     }
   }
+  else if (tipo === 'radio') { // AM: banda de 300–3000 Hz, algo saturada, con estática suave y un zumbido de válvulas
+    const f1 = hp(0.955), f2 = lp(0.34), f3 = lp(0.34); let sem = 777, nz = 0; const rnd = () => ((sem = (sem * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff);
+    for (let i = 0; i < x.length; i++) { nz += 0.5 * ((rnd() - 0.5) - nz); const crac = rnd() < 3 / SR ? (rnd() - 0.5) * 0.5 : 0;
+      y[i] = Math.tanh(f3(f2(f1(x[i]))) * 2.2) * 0.6 + nz * 0.05 * (0.7 + 0.3 * Math.sin(2 * Math.PI * 0.3 * i / SR)) + crac + 0.006 * Math.sin(2 * Math.PI * 100 * i / SR); } }
   else if (tipo === 'eco') { y.set(x); for (const [d, g] of [[0.16, 0.42], [0.33, 0.26], [0.5, 0.14]]) { const D = Math.floor(d * SR); for (let i = 0; i < x.length && i + D < y.length; i++) y[i + D] += x[i] * g; } }
   else return x;
   return y;
 }
-export const FILTROS_VOZ = ['telefono', 'pared', 'eco', 'casete'];
+export const FILTROS_VOZ = ['telefono', 'pared', 'eco', 'casete', 'radio'];
 
 /* ---------- mezcla ---------- */
 // voces: [{ t, audio }] · efectos: [{ t, nombre, v }] · ambientes: [{ a, b, tipo, v }] · intensidad(t) para la música

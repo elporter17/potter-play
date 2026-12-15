@@ -15,7 +15,7 @@ import { narrar, hayVozLocal, VOZ_DEFECTO } from '../voz.mjs';
 export const DURACION_MIN = 60;
 export const TRANSICIONES = ['corte', 'flash', 'negro', 'fundido', 'iris'];
 export const PLANOS = { general: 1, completo: 1.12, medio: 1.75, primer: 2.6, detalle: 3.4 };
-export const EFECTOS = ['relampago', 'sacudida', 'apagon', 'encender', 'flash', 'golpe', 'puerta', 'subida'];
+export const EFECTOS = ['relampago', 'sacudida', 'apagon', 'encender', 'flash', 'golpe', 'puerta', 'subida', 'corte', 'incendio'];
 export const MIRADAS = ['frente', 'camara', 'izq', 'der', 'arriba', 'abajo'];
 const SEG_POR_PALABRA = 0.4;
 
@@ -70,7 +70,7 @@ export function validar(g) {
       };
       const subs = es.repaso || es.dividida;
       if (subs) { if (!Array.isArray(subs) || !subs.length) E.push(`${S}: «${es.repaso ? 'repaso' : 'dividida'}» debe ser una lista de vistas.`); else { if (es.dividida && subs.length !== 2) E.push(`${S}: «dividida» lleva exactamente 2 vistas (izquierda y derecha).`); subs.forEach((v, i) => vista(v, `${S}, ${es.repaso ? 'repaso' : 'mitad'} ${i + 1}`)); } }
-      else vista(es, S);
+      else { vista(es, S); if (es.reflejo) vista(es.reflejo, `${S}, reflejo`); if (es.inserto?.vista) vista(es.inserto.vista, `${S}, foto`); if (es.inserto?.tipo === 'foto' && !es.inserto.vista) E.push(`${S}: el inserto «foto» necesita «vista» (lo que se ve en la foto).`); }
       if (es.transicion && !TRANSICIONES.includes(es.transicion)) E.push(`${S}: transición «${es.transicion}» no existe (${TRANSICIONES.join(', ')}).`);
       if (es.ambiente && !AMBIENTES[es.ambiente]) E.push(`${S}: ambiente «${es.ambiente}» no existe (${Object.keys(AMBIENTES).join(', ')}).`);
       if (!Array.isArray(es.lineas) || !es.lineas.length) A.push(`${S}: no tiene líneas (solo dura su «cola»).`);
@@ -91,7 +91,7 @@ export function validar(g) {
           if (ac.camara) camara(ac.camara, T, enEscena, E);
           if (ac.mitad != null && !(es.dividida && [0, 1].includes(ac.mitad))) E.push(`${T}: «mitad» (0 o 1) solo vale en una escena «dividida».`);
           if (ac.pantalla && (!es.inserto || !PANTALLAS.includes(ac.pantalla))) E.push(`${T}: «pantalla» solo vale en una escena con inserto (${PANTALLAS.join(', ')}).`);
-          if (ac.cambia) { const hay = new Set([...(FONDOS[es.fondo]?.fijos || []), ...(es.objetos || [])].map((o) => o.id)); for (const id of Object.keys(ac.cambia)) if (!hay.has(id)) E.push(`${T}: «cambia» apunta a «${id}», que no es un objeto de la escena.`); }
+          if (ac.cambia) { const vs = [es, es.reflejo, ...(es.dividida || [])].filter(Boolean), hay = new Set(vs.flatMap((v) => [...(FONDOS[v.fondo]?.fijos || []), ...(v.objetos || [])]).map((o) => o.id)); for (const id of Object.keys(ac.cambia)) if (!hay.has(id)) E.push(`${T}: «cambia» apunta a «${id}», que no es un objeto de la escena.`); }
         }
       }
       pausas += es.cola ?? 0.6;
@@ -222,6 +222,8 @@ export function compilar(g, n, { voz = true, cacheDir, log = (m) => process.stde
     if (ac.sonido) efectos.push({ ...ac, t: ta, nombre: ac.sonido, v: ac.volumen ?? 1 });
     if (ac.efecto === 'relampago') { relampagos.push(ta); efectos.push({ t: ta + 0.5 + r() * 0.9, nombre: 'trueno', v: 0.9 }); }
     if (ac.efecto === 'golpe') efectos.push({ t: ta, nombre: 'golpe', v: 1 });
+    if (ac.efecto === 'corte' && ac.silencioso !== true) efectos.push({ t: ta, nombre: 'corte', v: 0.7 });
+    if (ac.efecto === 'incendio') { efectos.push({ t: ta, nombre: 'estallido', v: 1 }); efectos.push({ t: ta + 0.3, nombre: 'fuego', v: 0.8, dur: 4 }); }
     if (ac.efecto === 'subida') efectos.push({ t: ta + 2, nombre: 'subida', v: 1 });
     if (ac.efecto === 'puerta' && ac.abrir !== 0) efectos.push({ t: ta, nombre: 'puerta', v: 0.8 });
   }

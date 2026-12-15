@@ -57,7 +57,7 @@ export function hojaFondos(g) {
     for (const a of M.actores || []) { const S = bib[a.id], z = a.z ?? 0.3, P = (F.puntos || {})[a.en]; const x = (a.x ?? P?.[0] ?? 0.5) * W, zz = a.z ?? P?.[1] ?? z;
       const Q = preparar(poseBase(a.pose || 'de_pie', 0.3, !!a.sentado), S); const ex = a.expresion || (S.parpadea ? 'neutral' : 'sonrisa_rara');
       const hueco = a.detras && F.hueco; if (hueco) { ctx.save(); ctx.beginPath(); ctx.rect(...hueco); ctx.clip(); }
-      const r = dibujarPersonaje(ctx, S, { pose: Q, expr: mezclarExpr(ex, ex, 1), mira: a.mira === 'izq' ? -1 : 1, t: 0.3, mirada: [0.4, 0], objeto: a.objeto ?? Q.objeto, alfa: a.alfa, silueta: a.silueta }, x, a.y != null ? a.y * H : pisoY(zz), 3.0 * (a.escala ?? escalaZ(zz))); if (hueco) ctx.restore();
+      const r = dibujarPersonaje(ctx, S, { pose: Q, expr: mezclarExpr(ex, ex, 1), mira: a.mira === 'izq' ? -1 : 1, t: 0.3, mirada: [0.4, 0], objeto: a.objeto ?? Q.objeto, alfa: a.alfa, silueta: a.silueta }, x, a.y != null ? a.y * H : pisoY(zz), 6.2 * (a.escala ?? escalaZ(zz))); if (hueco) ctx.restore();
       if (r.emisor) luces.push(r.emisor.tipo === 'cono' ? r.emisor : { ...r.emisor, tipo: 'punto', radio: r.emisor.alcance * 1.5 }); }
     dibObs(true);
     if (M.humo) humo(ctx, 3.3, M.humo);

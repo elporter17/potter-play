@@ -8,7 +8,8 @@ import { W, H, FPS, SEGURA, clamp, lerp, ease, easeInOut, azar, hash, ruido1, PI
 import { preparar, poseBase, mezclar, mezclarExpr, dibujarPersonaje, esqueleto } from './personaje.mjs';
 import { CICLOS, POSES } from './poses.mjs';
 import { FONDOS, OBJETOS, pisoY, escalaZ } from './fondos.mjs';
-import { iluminar, relampago, lluviaAfuera, lluviaVentana, niebla, polvo, acabado } from './luz.mjs';
+import { iluminar, relampago, lluviaAfuera, lluviaVentana, niebla, polvo, acabado, humo } from './luz.mjs';
+import { retrato } from './fondos-barrio.mjs';
 import { PLANOS } from './guion.mjs';
 import { envolvente } from './sonido.mjs';
 import { dibujarInserto } from './pantallas.mjs';
@@ -19,7 +20,7 @@ const CACHE_ESC = 1.5;
 
 export function fuentes(root) {
   const reg = (pkg, re, fam) => { const d = path.join(root, 'node_modules', '@fontsource', pkg, 'files'); for (const f of fs.readdirSync(d).filter((x) => re.test(x))) GlobalFonts.registerFromPath(path.join(d, f), fam); };
-  reg('montserrat', /-latin(-ext)?-(800|900)-normal\.woff2$/, 'Montserrat');
+  reg('montserrat', /-latin(-ext)?-(300|800|900)-normal\.woff2$/, 'Montserrat');
   reg('playfair-display', /-latin(-ext)?-900-normal\.woff2$/, 'Playfair Display');
 }
 
@@ -124,7 +125,7 @@ export function crearRender(C, { root }) {
   const cv = createCanvas(W, H), ctx = cv.getContext('2d'), aux = createCanvas(W, H), actx = aux.getContext('2d');
   const caches = new Map();
   const fondoCache = (nombre, dia) => { const k = nombre + (dia ? ':dia' : ''); if (!caches.has(k)) { const c = createCanvas(W * CACHE_ESC, H * CACHE_ESC), x = c.getContext('2d'); x.scale(CACHE_ESC, CACHE_ESC); FONDOS[nombre].pintar(x, { dia: !!dia }); caches.set(k, c); } return caches.get(k); };
-  const subCv = createCanvas(W, H), sctx = subCv.getContext('2d'), tmpCv = createCanvas(W, H), tctx = tmpCv.getContext('2d');
+  const subCv = createCanvas(W, H), sctx = subCv.getContext('2d'), tmpCv = createCanvas(W, H), tctx = tmpCv.getContext('2d'), pixCv = createCanvas(100, 180);
   // Ruido (grano de video y estática): 4 baldosas que se alternan por cuadro
   const ruidos = [0, 1, 2, 3].map((k) => { const c = createCanvas(256, 256), x = c.getContext('2d'), img = x.createImageData(256, 256), r = azar(77 + k); for (let i = 0; i < img.data.length; i += 4) { const v = r() * 255; img.data[i] = img.data[i + 1] = img.data[i + 2] = v; img.data[i + 3] = 255; } x.putImageData(img, 0, 0); return c; });
   function grano(c, t, fuerza, modo = 'overlay') { const r = azar(hash('g' + Math.floor(t * FPS))); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = modo; c.globalAlpha = fuerza; c.fillStyle = c.createPattern(ruidos[Math.floor(r() * 4)], 'repeat'); c.translate(-r() * 256, -r() * 256); c.fillRect(0, 0, W + 256, H + 256); c.restore(); }
@@ -143,6 +144,8 @@ export function crearRender(C, { root }) {
     e.objetos = fijos;
     const sub = (spec, i, ini, fin, filtro) => { const s = { k: e.k + '.' + i, spec, ini, fin, fondo: FONDOS[spec.fondo] }; prepararEscena(s, evs.filter(filtro)); return s; };
     if (e.spec.repaso) { const d = (e.fin - e.ini) / e.spec.repaso.length; e.subs = e.spec.repaso.map((x, i) => sub(x, i, e.ini + i * d, e.ini + (i + 1) * d, () => false)); }
+    if (e.spec.reflejo) e.subs = [sub(e.spec.reflejo, 0, e.ini, e.fin, (v) => v.reflejo === true || (!!v.quien && (e.spec.reflejo.actores || []).some((a) => a.id === v.quien)))];
+    if (e.spec.inserto?.vista) e.subs = [sub(e.spec.inserto.vista, 0, e.ini, e.fin, () => false)];
     if (e.spec.dividida) e.subs = e.spec.dividida.map((x, i) => sub(x, i, e.ini, e.fin, (v) => v.mitad === i || (v.mitad == null && !v.camara && (!v.quien || (x.actores || []).some((a) => a.id === v.quien)))));
   }
   for (const e of escenas) prepararEscena(e, C.eventos.filter((v) => v.escena === e.k));
@@ -190,6 +193,7 @@ export function crearRender(C, { root }) {
     for (const f of e.efs) if (f.efecto === 'golpe' && t >= f.t && t < f.t + 1.2) res.z *= 1 + 0.08 * Math.exp(-(t - f.t) / 0.25);
     const z = res.z; res.cx = clamp(res.cx, W / 2 / z, W - W / 2 / z); res.cy = clamp(res.cy, H / 2 / z, H - H / 2 / z);
     let ox = (ruido1(t * 0.6, 3) - 0.5) * 18 * res.temblor, oy = (ruido1(t * 0.5, 7) - 0.5) * 14 * res.temblor, rot = (ruido1(t * 0.4, 11) - 0.5) * 0.008 * res.temblor;
+    for (const f of e.efs) if (f.efecto === 'incendio' && t >= f.t && t < f.t + 1.2) { const a = 22 * (1 - (t - f.t) / 1.2); ox += Math.sin(t * 61) * a; oy += Math.cos(t * 53) * a; }
     for (const f of e.efs) if (f.efecto === 'sacudida' && t >= f.t && t < f.t + (f.dur ?? 0.6)) { const a = (f.fuerza ?? 1) * 16 * (1 - (t - f.t) / (f.dur ?? 0.6)); ox += Math.sin(t * 61) * a; oy += Math.cos(t * 53) * a; }
     return { ...res, ox, oy, rot };
   }
@@ -210,6 +214,8 @@ export function crearRender(C, { root }) {
       c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = '#000'; c.fillRect(533, 0, 14, H); c.fillStyle = 'rgba(255,255,255,0.35)'; c.fillRect(539, 0, 2, H); c.restore();
       return nada;
     }
+    if (sp.inserto?.tipo === 'foto') { fotoCelular(c, e, t); return nada; }
+    if (sp.inserto?.tipo === 'identificacion' || sp.inserto?.tipo === 'cuaderno') { documento(c, sp.inserto, t - e.ini, t); efectosPantalla(c, e, t); return nada; }
     if (sp.inserto) {
       let est = { pantalla: sp.inserto.pantalla, desde: 0, piel: sp.inserto.mano ? personajes[sp.inserto.mano]?.piel : null };
       for (const p of e.pantallas) if (p.t <= t) est = { ...est, pantalla: p.pantalla, desde: p.t - e.ini };
@@ -271,8 +277,70 @@ export function crearRender(C, { root }) {
     iluminar(c, { cam: aplicar, luces: [...base, ...(sp.luces || []), ...luces], oscuridad: (sp.oscuridad ?? F.oscuridad) + (1 - on) * 0.12 - 0.07 * relleno, t, flash: I });
     if (exterior && sp.lluvia) lluviaAfuera(c, t, typeof sp.lluvia === 'number' ? sp.lluvia : 1);
     for (const f of e.efs) if (f.efecto === 'flash' && t >= f.t && t < f.t + 0.3) { c.fillStyle = `rgba(255,255,255,${0.8 * (1 - (t - f.t) / 0.3)})`; c.fillRect(0, 0, W, H); }
+    if (sp.humo) { c.save(); aplicar(c); humo(c, t, sp.humo); c.restore(); }
+    if (sp.reflejo && e.subs?.[0]) reflejo(c, e, t);
     if (sp.video) videoCamara(c, sp.video, t - e.ini, t, e.recorte);
+    efectosPantalla(c, e, t);
     return { cam, estados };
+  }
+
+  // Reflejo en un vidrio: otra vista (normalmente lo que está detrás del personaje) en espejo, aclarando lo que ya hay
+  // (modo «screen»), dentro de sp.reflejo.rect = [x0, y0, x1, y1] en fracciones de pantalla
+  function reflejo(c, e, t) {
+    const R = e.spec.reflejo, s = e.subs[0]; sctx.setTransform(1, 0, 0, 1, 0, 0); sctx.globalAlpha = 1; sctx.globalCompositeOperation = 'source-over'; sctx.fillStyle = '#000'; sctx.fillRect(0, 0, W, H); dibujarEscena(sctx, s, t);
+    const [x0, y0, x1, y1] = R.rect || [0, 0, 1, 1];
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.beginPath(); c.rect(x0 * W, y0 * H, (x1 - x0) * W, (y1 - y0) * H); c.clip();
+    c.globalCompositeOperation = 'screen'; c.globalAlpha = R.alfa ?? 0.45; if (R.espejo !== false) { c.translate(W, 0); c.scale(-1, 1); } c.drawImage(subCv, 0, 0); c.restore();
+  }
+  // Corte de luz (negro que parpadea: tapa un aparecer/desaparecer) e incendio (destello naranja que llena la pantalla)
+  function efectosPantalla(c, e, t) {
+    for (const f of e.efs) { const d = t - f.t; if (d < 0) continue;
+      if (f.efecto === 'corte' && d < (f.dur ?? 0.9)) { const D = f.dur ?? 0.9, k = d / D;
+        const neg = k < 0.06 ? 0 : k < 0.62 ? (Math.abs(k - 0.34) < 0.03 ? 0.55 : 0.97) : k < 0.7 ? 0.4 : k < 0.76 ? 0.9 : Math.max(0, 1 - (k - 0.76) / 0.24) * 0.6;
+        c.save(); c.setTransform(1, 0, 0, 1, 0, 0); if (k < 0.06) { c.fillStyle = 'rgba(255,250,235,0.3)'; c.fillRect(0, 0, W, H); } c.fillStyle = `rgba(0,0,0,${neg})`; c.fillRect(0, 0, W, H); c.restore(); }
+      if (f.efecto === 'incendio' && d < 4) { const k = d < 0.15 ? d / 0.15 : Math.exp(-(d - 0.15) / 1.1);
+        c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = 'screen'; const g = c.createRadialGradient(W * (f.x ?? 0.5), H * (f.y ?? 0.55), 50, W * (f.x ?? 0.5), H * (f.y ?? 0.55), 1500);
+        g.addColorStop(0, `rgba(255,236,190,${0.98 * k})`); g.addColorStop(0.4, `rgba(255,140,40,${0.9 * k})`); g.addColorStop(1, `rgba(160,40,10,${0.7 * k})`); c.fillStyle = g; c.fillRect(0, 0, W, H); c.restore(); }
+    }
+  }
+  // Foto ampliada en el celular: la vista se recorta alrededor de «zoom» [x, y] y se acerca hasta «zoom[2]» veces, cada vez
+  // más pixelada y con grano, dentro de una pantalla de celular sobre una mesa a oscuras
+  function fotoCelular(c, e, t) {
+    const I = e.spec.inserto, s = e.subs[0], ts = t - e.ini, D = e.fin - e.ini;
+    sctx.setTransform(1, 0, 0, 1, 0, 0); sctx.globalAlpha = 1; sctx.globalCompositeOperation = 'source-over'; sctx.fillStyle = '#000'; sctx.fillRect(0, 0, W, H); dibujarEscena(sctx, s, s.ini + 0.5);
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); const fondo = c.createRadialGradient(W / 2, H * 0.45, 100, W / 2, H * 0.45, 1100); fondo.addColorStop(0, '#22252c'); fondo.addColorStop(1, '#050608'); c.fillStyle = fondo; c.fillRect(0, 0, W, H);
+    const cw = 600, ch = 1120, px = W / 2 - cw / 2 + Math.sin(ts * 1.3) * 4, py = 230 + Math.cos(ts * 1.1) * 4;
+    c.fillStyle = '#0b0c10'; c.beginPath(); c.roundRect(px - 22, py - 22, cw + 44, ch + 44, 56); c.fill(); c.strokeStyle = '#2c2f36'; c.lineWidth = 4; c.stroke();
+    const [zx, zy, zk] = I.zoom || [0.5, 0.5, 4], k = lerp(1.15, zk, easeInOut(clamp((ts - (I.desde ?? 0.6)) / Math.max(0.5, (I.dur ?? D * 0.6))))), vw = cw / k * 1.6, vh = ch / k * 1.6;
+    const sx = clamp(zx * W - vw / 2, 0, W - vw), sy = clamp(zy * H - vh / 2, 0, H - vh), pix = Math.max(1, Math.round(k * 1.4));
+    const pw = Math.max(8, Math.round(cw / pix)), ph = Math.max(8, Math.round(ch / pix)); if (pixCv.width !== pw || pixCv.height !== ph) { pixCv.width = pw; pixCv.height = ph; }
+    const p = pixCv.getContext('2d'); p.imageSmoothingEnabled = true; p.drawImage(subCv, sx, sy, vw, vh, 0, 0, pw, ph);
+    c.save(); c.beginPath(); c.roundRect(px, py, cw, ch, 36); c.clip(); c.imageSmoothingEnabled = false; c.drawImage(pixCv, 0, 0, pw, ph, px, py, cw, ch); c.imageSmoothingEnabled = true;
+    grano(c, t, 0.18 + 0.05 * k); c.fillStyle = 'rgba(0,0,0,0.55)'; c.fillRect(px, py, cw, 70); c.font = '700 30px Montserrat'; c.fillStyle = '#fff'; c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillText(I.titulo || 'Fotos', px + 28, py + 36);
+    c.textAlign = 'right'; c.fillText(`${k.toFixed(1)}x`, px + cw - 28, py + 36); c.restore();
+    c.restore(); efectosPantalla(c, e, t);
+  }
+  // Documento sobre una superficie, bajo una linterna: identificación (nombre, foto de un personaje) o cuaderno de registros
+  function documento(c, I, ts, t) {
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = I.superficie || '#2a2219'; c.fillRect(0, 0, W, H); const r0 = azar(5); c.strokeStyle = 'rgba(0,0,0,0.25)'; c.lineWidth = 3; for (let i = 0; i < 30; i++) { const y = r0() * H; c.beginPath(); c.moveTo(0, y); c.bezierCurveTo(W * 0.3, y + 20, W * 0.6, y - 20, W, y + 10); c.stroke(); }
+    const z = 1 + 0.06 * ease(ts / 6); c.translate(W / 2, 760); c.scale(z, z); c.rotate(I.giro ?? -0.04);
+    if (I.tipo === 'identificacion') {
+      const w = 820, h = 520; c.fillStyle = '#e9e3d3'; c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 30); c.fill(); c.fillStyle = '#2f5a7a'; c.beginPath(); c.roundRect(-w / 2, -h / 2, w, 96, [30, 30, 0, 0]); c.fill();
+      c.fillStyle = '#fff'; c.font = '800 40px Montserrat'; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText(I.titulo || 'DOCUMENTO DE IDENTIDAD', -w / 2 + 36, -h / 2 + 50);
+      c.save(); c.beginPath(); c.rect(-w / 2 + 36, -h / 2 + 130, 220, 290); c.clip(); c.fillStyle = '#8fa3b5'; c.fillRect(-w / 2 + 36, -h / 2 + 130, 220, 290); if (I.foto && personajes[I.foto]) retrato(c, personajes[I.foto], -w / 2 + 146, -h / 2 + 235, 4.2); c.restore();
+      c.fillStyle = '#6b6457'; c.font = '700 26px Montserrat'; const xl = -w / 2 + 290; c.fillText('NOMBRE', xl, -h / 2 + 150); c.fillText('NÚMERO', xl, -h / 2 + 290); c.fillText('NACIMIENTO', xl, -h / 2 + 370);
+      c.fillStyle = '#1b1b1b'; c.font = '900 50px Montserrat'; const [n1, ...n2] = String(I.nombre || '').toLocaleUpperCase('es').split(' '); c.fillText(n1 || '', xl, -h / 2 + 198); c.fillText(n2.join(' '), xl, -h / 2 + 246);
+      c.font = '800 34px Montserrat'; c.fillText(I.numero || '0801-1995-04417', xl, -h / 2 + 328); c.fillText(I.fecha || '14 / 03 / 1995', xl, -h / 2 + 408);
+      c.fillStyle = 'rgba(80,60,30,0.18)'; for (let i = 0; i < 5; i++) { c.beginPath(); c.ellipse(-w * 0.2 + i * 90, h * 0.32 - (i % 2) * 30, 60, 22, 0.4, 0, PI2); c.fill(); } // manchas de polvo
+    } else {
+      const w = 840, h = 1060, L = I.lineas || []; c.fillStyle = '#efe7d2'; c.fillRect(-w / 2, -h / 2, w, h); c.strokeStyle = 'rgba(70,110,170,0.35)'; c.lineWidth = 2; for (let y = -h / 2 + 150; y < h / 2 - 20; y += 74) { c.beginPath(); c.moveTo(-w / 2 + 20, y); c.lineTo(w / 2 - 20, y); c.stroke(); }
+      c.strokeStyle = 'rgba(200,60,60,0.45)'; c.beginPath(); c.moveTo(-w / 2 + 110, -h / 2); c.lineTo(-w / 2 + 110, h / 2); c.stroke();
+      c.fillStyle = '#2b2b33'; c.font = '900 46px "Playfair Display"'; c.textAlign = 'left'; c.textBaseline = 'alphabetic'; c.fillText(I.titulo || 'CONTRATOS', -w / 2 + 130, -h / 2 + 100);
+      c.font = 'italic 700 40px "Playfair Display"'; L.forEach((l, i) => { const y = -h / 2 + 214 + i * 74; c.fillStyle = i === I.marca ? '#1d2a6b' : '#3a3a48'; c.fillText(l, -w / 2 + 130, y);
+        if (i === I.marca) { const a = clamp((ts - (I.marcaEn ?? 1)) / 0.8); if (a > 0) { const ww = c.measureText(l).width + 40; c.strokeStyle = 'rgba(200,30,40,0.9)'; c.lineWidth = 6; c.beginPath(); c.ellipse(-w / 2 + 130 + ww / 2 - 20, y - 14, ww / 2 + 6, 40, -0.02, -Math.PI * 0.6, -Math.PI * 0.6 + PI2 * a); c.stroke(); } } });
+    }
+    c.restore();
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); const lx = W / 2 + Math.sin(ts * 0.7) * 50, ly = 760 + Math.cos(ts * 0.5) * 40, g = c.createRadialGradient(lx, ly, 200, lx, ly, 900); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.88)'); c.fillStyle = g; c.fillRect(0, 0, W, H); c.restore();
   }
 
   // Video de cámara de seguridad: sin color, verdoso, grano fuerte, rayas, hora que avanza y «REC»
@@ -308,20 +376,37 @@ export function crearRender(C, { root }) {
     ctx.save(); ctx.globalAlpha = k;
     const gr = ctx.createLinearGradient(0, 0, 0, 900); gr.addColorStop(0, 'rgba(0,0,0,0.78)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, 900);
     // Título grande (serif) con brillo rojo
-    const pal = titulo.split(/\s+/); let size = ep.portada?.reloj ? 118 : 132, filas;
+    const P = ep.portada || {}, caja = P.reloj || P.numero || P.icono; const pal = titulo.split(/\s+/); let size = caja ? 118 : 132, filas;
     for (; size >= 70; size -= 4) { ctx.font = `900 ${size}px "Playfair Display"`; filas = []; let cur = ''; for (const w of pal) { const p = cur ? cur + ' ' + w : w; if (ctx.measureText(p).width > SEGURA.x1 - SEGURA.x0 - 20 && cur) { filas.push(cur); cur = w; } else cur = p; } filas.push(cur); if (filas.length <= 3 && filas.every((f) => ctx.measureText(f).width <= SEGURA.x1 - SEGURA.x0 - 20)) break; }
     const cx = (SEGURA.x0 + SEGURA.x1) / 2; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    if (ep.portada?.reloj) { // reloj rojo enorme
+    if (P.numero) { // ventana encendida con un número escrito en el vaho
+      ctx.save(); ctx.fillStyle = 'rgba(0,0,0,0.85)'; ctx.beginPath(); ctx.roundRect(cx - 250, 700, 500, 560, 30); ctx.fill(); const gv = ctx.createLinearGradient(0, 730, 0, 1230); gv.addColorStop(0, '#fff1cf'); gv.addColorStop(1, '#e7b56b'); ctx.fillStyle = gv; ctx.fillRect(cx - 220, 730, 440, 500);
+      ctx.fillStyle = 'rgba(235,240,245,0.55)'; ctx.fillRect(cx - 220, 730, 440, 500); ctx.font = '800 380px Montserrat'; ctx.lineJoin = 'round'; ctx.lineWidth = 46; ctx.strokeStyle = 'rgba(255,255,255,0.8)'; ctx.strokeText(String(P.numero), cx, 990); ctx.lineWidth = 36; ctx.strokeStyle = '#d39a4e'; ctx.strokeText(String(P.numero), cx, 990); ctx.fillStyle = '#d39a4e'; ctx.fillText(String(P.numero), cx, 990);
+      ctx.strokeStyle = '#121418'; ctx.lineWidth = 18; ctx.strokeRect(cx - 220, 730, 440, 500); ctx.beginPath(); ctx.moveTo(cx - 220, 900); ctx.lineTo(cx + 220, 900); ctx.lineWidth = 10; ctx.stroke(); ctx.restore(); }
+    if (P.icono === 'radio') { // radio encendida en la oscuridad + reloj de pared
+      ctx.save(); ctx.fillStyle = 'rgba(0,0,0,0.82)'; ctx.beginPath(); ctx.roundRect(cx - 400, 760, 800, 470, 40); ctx.fill(); const gl = ctx.createRadialGradient(cx - 90, 1080, 20, cx - 90, 1080, 380); gl.addColorStop(0, 'rgba(90,255,140,0.45)'); gl.addColorStop(1, 'rgba(90,255,140,0)'); ctx.fillStyle = gl; ctx.fillRect(cx - 400, 760, 800, 470);
+      OBJETOS.radio(ctx, cx - 90, 1190, 1.65, 0, { encendida: true, nivel: 0.6 }); OBJETOS.reloj_pared(ctx, cx + 250, 930, 1.25, 0, { hora: P.hora || '12:00' }); ctx.restore(); }
+    if (P.reloj) { // reloj rojo enorme
       ctx.fillStyle = 'rgba(0,0,0,0.82)'; ctx.beginPath(); ctx.roundRect(cx - 400, 830, 800, 330, 40); ctx.fill(); ctx.strokeStyle = 'rgba(255,40,40,0.35)'; ctx.lineWidth = 4; ctx.stroke();
       relojDigital(ctx, ep.portada.reloj, cx, 995, 230); }
-    filas.forEach((f, i) => { const y = (ep.portada?.reloj ? 318 : 400) + i * size * 1.02; ctx.shadowColor = 'rgba(200,20,30,0.9)'; ctx.shadowBlur = 40; ctx.lineWidth = 12; ctx.strokeStyle = '#000'; ctx.strokeText(f, cx, y); ctx.fillStyle = '#F4EFE6'; ctx.fillText(f, cx, y); ctx.shadowBlur = 0; });
+    filas.forEach((f, i) => { const y = (caja ? 318 : 400) + i * size * 1.02; ctx.shadowColor = 'rgba(200,20,30,0.9)'; ctx.shadowBlur = 40; ctx.lineWidth = 12; ctx.strokeStyle = '#000'; ctx.strokeText(f, cx, y); ctx.fillStyle = '#F4EFE6'; ctx.fillText(f, cx, y); ctx.shadowBlur = 0; });
     ctx.restore();
   }
   function pastillaParte(t) {
     if (g.tipo !== 'serie' || t > 3.3 || C.fragmento) return;
     const a = t < 3 ? 1 : 1 - (t - 3) / 0.3, txt = ep.sello || `PARTE ${ep.parte}`;
     ctx.save(); ctx.globalAlpha = a; ctx.font = '900 46px Montserrat'; const w = ctx.measureText(txt).width + 60, cx = (SEGURA.x0 + SEGURA.x1) / 2;
-    const py = ep.portada?.reloj ? 176 : 205; ctx.fillStyle = 'rgba(190,18,40,0.95)'; ctx.beginPath(); ctx.roundRect(cx - w / 2, py, w, 70, 35); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, cx, py + 37); ctx.restore();
+    const P = ep.portada || {}, py = P.reloj || P.numero || P.icono ? 176 : 205; ctx.fillStyle = 'rgba(190,18,40,0.95)'; ctx.beginPath(); ctx.roundRect(cx - w / 2, py, w, 70, 35); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, cx, py + 37); ctx.restore();
+  }
+  // Cintillo de noticiero (hora + lugar) que entra desde la izquierda, en la franja segura sobre los subtítulos
+  function cintillo(K, ts, resta) {
+    const en = K.en ?? 0.4, a = ease((ts - en) / 0.45) * clamp(resta / 0.4); if (a <= 0) return;
+    const x0 = SEGURA.x0 - (1 - a) * 900, y = K.y ?? 1010, hora = String(K.hora || ''), txt = String(K.texto || '').toLocaleUpperCase('es');
+    ctx.save(); ctx.globalAlpha = clamp(a * 1.5); ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+    ctx.font = '800 30px Montserrat'; const et = (K.etiqueta || 'NOTICIAS DE MAÑANA').toLocaleUpperCase('es'), we = ctx.measureText(et).width + 40; ctx.fillStyle = K.color || '#1fae5b'; ctx.fillRect(x0, y - 92, we, 50); ctx.fillStyle = '#fff'; ctx.fillText(et, x0 + 20, y - 66);
+    ctx.font = '900 64px Montserrat'; const wh = hora ? ctx.measureText(hora).width + 50 : 0; let size = 60; ctx.font = `900 ${size}px Montserrat`; while (ctx.measureText(txt).width > SEGURA.x1 - SEGURA.x0 - wh - 50 && size > 34) ctx.font = `900 ${(size -= 2)}px Montserrat`;
+    const wt = ctx.measureText(txt).width + 50; if (hora) { ctx.fillStyle = '#c8102e'; ctx.fillRect(x0, y - 40, wh, 104); ctx.font = '900 64px Montserrat'; ctx.fillStyle = '#fff'; ctx.fillText(hora, x0 + 25, y + 13); }
+    ctx.fillStyle = '#f4efe6'; ctx.fillRect(x0 + wh, y - 40, wt, 104); ctx.font = `900 ${size}px Montserrat`; ctx.fillStyle = '#121418'; ctx.fillText(txt, x0 + wh + 25, y + 13); ctx.restore();
   }
   function tarjeta(t) {
     const a = t - C.finHistoria; if (a < 0 || C.fragmento) return;
@@ -363,6 +448,7 @@ export function crearRender(C, { root }) {
     if (e.spec.rotulo && ts < 2.6) { const a = ts < 0.3 ? ts / 0.3 : ts > 2.2 ? 1 - (ts - 2.2) / 0.4 : 1; ctx.save(); ctx.globalAlpha = clamp(a); ctx.font = '900 112px "Playfair Display"'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       const txt = String(e.spec.rotulo).toLocaleUpperCase('es'), y = 330, cx = (SEGURA.x0 + SEGURA.x1) / 2; ctx.shadowColor = 'rgba(0,0,0,0.9)'; ctx.shadowBlur = 30; ctx.fillStyle = '#F4EFE6'; ctx.fillText(txt, cx, y); ctx.shadowBlur = 0;
       const w = ctx.measureText(txt).width * Math.min(1, ts / 0.8); ctx.fillStyle = 'rgba(200,30,40,0.9)'; ctx.fillRect(cx - w / 2, y + 70, w, 6); ctx.restore(); }
+    if (e.spec.cintillo) cintillo(e.spec.cintillo, ts, e.fin - t);
     const s = subs.find((x) => t >= x.ini && t < x.fin);
     if (s && t < C.finHistoria) { let act = -1; s.ws.forEach((w, k) => { if (t >= w.start - 0.02) act = k; }); textoFilas(ctx, s.L, 1300, { activo: act, color: colorDe(s.quien), escala: 0.92 + 0.08 * ease((t - s.ini) / 0.1) }); }
     tarjeta(t);

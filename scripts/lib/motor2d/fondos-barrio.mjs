@@ -48,7 +48,7 @@ export const FONDOS_BARRIO = {
     puntos: { escritorio: [0.4, 0.12], ventana: [0.4, 0.5], pasillo: [0.86, 0.62], trampilla: [0.86, 0.66], centro: [0.5, 0.3], frente: [0.5, 0.02], puerta: [0.95, 0.4] },
     ventanas: [[90, 250, 640, 760]], oscuridad: 0.66,
     fijos: [{ id: 'trampilla', x: 0.865, y: 380 / 1920, escala: 1, abierta: 0 }, { id: 'ventana_luz', x: 0.29, y: 0.33, escala: 0.55, encendida: false }],
-    luces: (o = {}) => [{ tipo: 'punto', x: 915, y: 520, radio: 330, color: '#8ea7d6', fuerza: 0.3 }, { tipo: 'rect', x: 90, y: 250, w: 640, h: 760, color: o.dia ? '#dfe8f5' : '#8ea7d6', fuerza: o.dia ? 0.8 : 0.32, haz: 0.3 }, { tipo: 'punto', x: 610, y: 980, radio: 520, color: '#ffc27a', fuerza: 0.8 }],
+    luces: (o = {}) => [{ tipo: 'punto', x: 915, y: 480, radio: 420, color: '#8ea7d6', fuerza: 0.5 }, { tipo: 'rect', x: 90, y: 250, w: 640, h: 760, color: o.dia ? '#dfe8f5' : '#8ea7d6', fuerza: o.dia ? 0.8 : 0.32, haz: 0.3 }, { tipo: 'punto', x: 610, y: 980, radio: 520, color: '#ffc27a', fuerza: 0.8 }],
     pintar(ctx, o = {}) {
       pared(ctx, { color: '#3b4458', piso: '#3a2d25' });
       cielo(ctx, 250, 1010, o.dia); ctx.save(); ctx.beginPath(); ctx.rect(90, 250, 640, 760); ctx.clip(); fachada(ctx, 60, 300, 720, 900, { color: '#2a2f3b', cols: 3, filas: 4, dia: o.dia, semilla: 9 }); ctx.restore();
@@ -281,12 +281,12 @@ function vahoTexto(ctx, x, y, w, h, o) {
   if (txt && prog > 0) {
     const size = o.tam || Math.min(h * 0.62 / lineas.length, w * 1.15 / Math.max(...lineas.map((l) => l.length)));
     c.save(); c.translate(w / 2, h / 2); if (o.espejo) c.scale(-1, 1);
-    c.font = `800 ${size}px Montserrat`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.lineCap = 'round';
+    c.font = `300 ${size * 0.85}px Montserrat`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.lineCap = 'round';
     const anchos = lineas.map((l) => c.measureText(l).width), total = anchos.reduce((p, q) => p + q, 0); let hecho = prog * total;
     lineas.forEach((l, i) => { const ly = (i - (lineas.length - 1) / 2) * size * 1.05, aw = anchos[i], vis = clamp(hecho / aw); hecho -= aw; if (vis <= 0) return;
       c.save(); c.beginPath(); c.rect(-aw / 2 - 30, ly - size, (aw + 60) * vis, size * 2); c.clip();
-      c.globalCompositeOperation = 'source-over'; c.lineWidth = size * 0.1 + 9; c.strokeStyle = 'rgba(250,252,255,0.75)'; c.strokeText(l, 0, ly); // borde de agua más claro
-      c.globalCompositeOperation = 'destination-out'; c.lineWidth = size * 0.1; c.strokeStyle = 'rgba(0,0,0,0.95)'; c.strokeText(l, 0, ly); c.fillStyle = 'rgba(0,0,0,0.6)'; c.fillText(l, 0, ly);
+      c.globalCompositeOperation = 'source-over'; c.lineWidth = size * 0.02 + 8; c.strokeStyle = 'rgba(250,252,255,0.6)'; c.strokeText(l, 0, ly); // borde de agua más claro
+      c.globalCompositeOperation = 'destination-out'; c.lineWidth = size * 0.012; c.strokeStyle = 'rgba(0,0,0,0.95)'; c.strokeText(l, 0, ly); c.fillStyle = 'rgba(0,0,0,0.6)'; c.fillText(l, 0, ly);
       const rr = azar(i + 3); c.lineWidth = Math.max(3, size * 0.025); for (let k = 0; k < 5; k++) { const dx = (rr() - 0.5) * aw * 0.8, dy = ly + size * 0.3; c.beginPath(); c.moveTo(dx, dy); c.lineTo(dx + (rr() - 0.5) * 4, dy + size * (0.2 + rr() * 0.35) * vis); c.stroke(); } // gotas que escurren
       c.restore(); trazos.push([l, ly, size]); });
     c.restore();
@@ -321,7 +321,7 @@ export const OBJETOS_BARRIO = {
   // Trampilla en el techo (vista desde abajo). o.abierta 0–1 baja la escalera plegable; o.pie 0–1: un pie descalzo que baja; o.luz: luz arriba
   trampilla(ctx, x, y, s, t, o = {}) {
     const ab = clamp(o.abierta || 0); ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
-    ctx.fillStyle = '#2d2a26'; ctx.fillRect(-90, -10, 180, 30); ctx.fillStyle = ab > 0.02 ? '#050506' : '#3a352e'; ctx.fillRect(-80, -6, 160, 22); ctx.strokeStyle = LINEA; ctx.lineWidth = 4; ctx.strokeRect(-90, -10, 180, 30);
+    ctx.fillStyle = '#2d2a26'; ctx.fillRect(-90, -10, 180, 30); ctx.fillStyle = ab > 0.02 ? '#050506' : '#4e473d'; ctx.fillRect(-80, -6, 160, 22); ctx.strokeStyle = ab > 0.02 ? LINEA : '#8a7d68'; ctx.lineWidth = 5; ctx.strokeRect(-90, -10, 180, 30);
     if (ab > 0.02) {
       ctx.fillStyle = '#4a4036'; ctx.save(); ctx.translate(-80, 14); ctx.rotate(ab * 1.3); ctx.fillRect(0, -6, 160, 12); ctx.restore(); // tapa
       const L = 520 * ab; ctx.strokeStyle = '#6b5a46'; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(-40, 14); ctx.lineTo(-60, 14 + L); ctx.moveTo(40, 14); ctx.lineTo(60, 14 + L); ctx.stroke();
