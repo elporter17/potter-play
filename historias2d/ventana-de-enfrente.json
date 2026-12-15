@@ -87,8 +87,8 @@
      {
       "id": "clara",
       "x": 0.5,
-      "y": 0.9,
-      "escala": 2,
+      "y": 0.885,
+      "escala": 1,
       "pose": "escribir_vidrio",
       "mira": "izq",
       "detras": true
@@ -306,5 +306,2791 @@
    ]
   }
  },
- "episodios": []
+ "episodios": [
+  {
+   "parte": 1,
+   "titulo": "La ventana de enfrente",
+   "gancho": "Cada noche escribe un número en su ventana",
+   "portada": {
+    "numero": "7"
+   },
+   "descripcion": "Todas las noches, a las once, una mujer escribe un número en la ventana de enfrente. Ese apartamento está vacío.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "parte1"
+   ],
+   "escenas": [
+    {
+     "fondo": "ventana_cerca",
+     "musica": 0.45,
+     "objetos": [
+      {
+       "id": "vaho",
+       "texto": "7",
+       "dur": 2.4,
+       "vaho": 0.9
+      }
+     ],
+     "actores": [
+      {
+       "id": "clara",
+       "x": 0.5,
+       "y": 0.885,
+       "escala": 1,
+       "pose": "escribir_vidrio",
+       "mira": "izq",
+       "expresion": "inexpresivo",
+       "detras": true,
+       "mirada": "camara"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.45
+      ],
+      "acercar": 0.06,
+      "temblor": 0.1
+     },
+     "lineas": [
+      {
+       "texto": "Andrea se mudó a un apartamento barato en un tercer piso.",
+       "antes": 3,
+       "acciones": [
+        {
+         "en": -2.9,
+         "sonido": "chirrido",
+         "dur": 2.4,
+         "volumen": 0.9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "transicion": "negro",
+     "musica": 0.3,
+     "actores": [
+      {
+       "id": "andrea",
+       "x": "escritorio",
+       "sentado": true,
+       "pose": "escribir",
+       "mira": "izq",
+       "expresion": "neutral"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.42,
+       0.5
+      ],
+      "acercar": 0.08
+     },
+     "lineas": [
+      {
+       "texto": "Lo eligió por la ventana enorme frente a su escritorio. Desde ahí se veía el edificio de enfrente, casi siempre a oscuras.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": "@edificio",
+         "camara": {
+          "plano": "completo",
+          "a": [
+           0.38,
+           0.33
+          ],
+          "dur": 2.5
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "edificio_noche",
+     "transicion": "negro",
+     "musica": 0.4,
+     "rotulo": "11:00 PM",
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.45
+      ],
+      "acercar": 0.1
+     },
+     "lineas": [
+      {
+       "texto": "La primera semana notó algo raro. Todas las noches, a las once en punto, se encendía la luz de un apartamento justo frente al suyo.",
+       "antes": 0.6,
+       "acciones": [
+        {
+         "en": "@once",
+         "sonido": "campanadas",
+         "veces": 3,
+         "volumen": 0.5
+        },
+        {
+         "en": "@encendía",
+         "cambia": {
+          "ventana_luz": {
+           "encendida": true
+          }
+         }
+        },
+        {
+         "en": "@encendía",
+         "sonido": "clic"
+        },
+        {
+         "en": "@apartamento",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.5,
+           0.47
+          ],
+          "dur": 2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "ventana_cerca",
+     "musica": 0.45,
+     "objetos": [
+      {
+       "id": "vaho",
+       "texto": "",
+       "vaho": 0.9
+      }
+     ],
+     "actores": [
+      {
+       "id": "clara",
+       "x": 0.5,
+       "y": 0.885,
+       "escala": 1,
+       "pose": "escribir_vidrio",
+       "mira": "izq",
+       "expresion": "inexpresivo",
+       "detras": true,
+       "mirada": "camara"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.45
+      ],
+      "acercar": 0.06,
+      "temblor": 0.1
+     },
+     "lineas": [
+      {
+       "texto": "Aparecía una mujer. Nunca miraba la calle. Miraba directo hacia Andrea. Empañaba el vidrio con el aliento y escribía un número. Esa noche, un siete.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@escribía",
+         "cambia": {
+          "vaho": {
+           "texto": "7",
+           "dur": 2.2
+          }
+         }
+        },
+        {
+         "en": "@escribía",
+         "sonido": "chirrido",
+         "dur": 2.2
+        },
+        {
+         "en": "@siete.",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.5,
+           0.42
+          ],
+          "dur": 1.2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "musica": 0.35,
+     "objetos": [
+      {
+       "id": "ventana_luz",
+       "encendida": true,
+       "figura": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.62,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "confundido",
+       "mirada": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "primer",
+      "a": "andrea"
+     },
+     "lineas": [
+      {
+       "quien": "andrea",
+       "texto": "¿Me está mirando a mí?",
+       "antes": 0.4,
+       "pausa": 0.6
+      }
+     ]
+    },
+    {
+     "fondo": "ventana_cerca",
+     "musica": 0.45,
+     "objetos": [
+      {
+       "id": "vaho",
+       "texto": "6",
+       "dur": 1.6,
+       "vaho": 0.9
+      }
+     ],
+     "actores": [
+      {
+       "id": "clara",
+       "x": 0.5,
+       "y": 0.885,
+       "escala": 1,
+       "pose": "escribir_vidrio",
+       "mira": "izq",
+       "expresion": "inexpresivo",
+       "detras": true,
+       "mirada": "camara"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.45
+      ],
+      "acercar": 0.06,
+      "temblor": 0.1
+     },
+     "rotulo": "Noche 2",
+     "lineas": [
+      {
+       "texto": "La noche siguiente escribió un seis.",
+       "antes": 1.4,
+       "acciones": [
+        {
+         "en": -1.3,
+         "sonido": "chirrido",
+         "dur": 1.6,
+         "volumen": 0.9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "ventana_cerca",
+     "musica": 0.45,
+     "objetos": [
+      {
+       "id": "vaho",
+       "texto": "5",
+       "dur": 1.6,
+       "vaho": 0.9
+      }
+     ],
+     "actores": [
+      {
+       "id": "clara",
+       "x": 0.5,
+       "y": 0.885,
+       "escala": 1,
+       "pose": "escribir_vidrio",
+       "mira": "izq",
+       "expresion": "inexpresivo",
+       "detras": true,
+       "mirada": "camara"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.45
+      ],
+      "acercar": 0.06,
+      "temblor": 0.1
+     },
+     "rotulo": "Noche 3",
+     "transicion": "negro",
+     "lineas": [
+      {
+       "texto": "Después, un cinco. Siempre a las once. Siempre mirándola a ella.",
+       "antes": 1.2,
+       "acciones": [
+        {
+         "en": -1.1,
+         "sonido": "chirrido",
+         "dur": 1.6,
+         "volumen": 0.9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "musica": 0.35,
+     "objetos": [
+      {
+       "id": "ventana_luz",
+       "encendida": true,
+       "figura": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.6,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "neutral",
+       "mirada": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.45,
+       0.45
+      ]
+     },
+     "transicion": "negro",
+     "lineas": [
+      {
+       "texto": "Andrea levantó la mano para saludar.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@mano",
+         "quien": "andrea",
+         "pose": "saludar",
+         "expresion": "sonrisa"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "ventana_cerca",
+     "musica": 0.45,
+     "objetos": [
+      {
+       "id": "vaho",
+       "texto": "5",
+       "escribe": 1,
+       "vaho": 0.9
+      }
+     ],
+     "actores": [
+      {
+       "id": "clara",
+       "x": 0.5,
+       "y": 0.885,
+       "escala": 1,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "inexpresivo",
+       "detras": true,
+       "mirada": "camara"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.45
+      ],
+      "acercar": 0.06,
+      "temblor": 0.1
+     },
+     "lineas": [
+      {
+       "texto": "La mujer no se movió. Solo levantó un dedo… y señaló algo detrás de ella.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@dedo",
+         "quien": "clara",
+         "pose": "señalar"
+        },
+        {
+         "en": "@señaló",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.42,
+           0.4
+          ],
+          "dur": 1.4
+         }
+        },
+        {
+         "en": "@detrás",
+         "sonido": "subida",
+         "volumen": 0.6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "musica": 0.35,
+     "objetos": [
+      {
+       "id": "ventana_luz",
+       "encendida": true,
+       "figura": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.6,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "miedo"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": "andrea"
+     },
+     "lineas": [
+      {
+       "texto": "Andrea se dio vuelta. No había nada. Solo el pasillo oscuro y la trampilla del techo, cerrada como siempre.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": "@vuelta.",
+         "quien": "andrea",
+         "mira": "der",
+         "mirada": "der",
+         "expresion": "terror"
+        },
+        {
+         "en": "@vuelta.",
+         "sonido": "golpe",
+         "volumen": 0.5
+        },
+        {
+         "en": "@pasillo",
+         "camara": {
+          "plano": "completo",
+          "a": [
+           0.86,
+           0.38
+          ],
+          "dur": 2.2
+         }
+        },
+        {
+         "en": "@trampilla",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.865,
+           0.22
+          ],
+          "dur": 1.8
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "musica": 0.4,
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.6,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "serio",
+       "mirada": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "primer",
+      "a": "andrea",
+      "acercar": 0.08
+     },
+     "lineas": [
+      {
+       "quien": "andrea",
+       "texto": "Mañana voy a ir a ese edificio.",
+       "antes": 0.8,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": 0,
+         "quien": "andrea",
+         "expresion": "decidido"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "dia": true,
+     "transicion": "negro",
+     "musica": 0.25,
+     "actores": [
+      {
+       "id": "ramon",
+       "x": "mostrador",
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "neutral",
+       "mirada": "andrea"
+      },
+      {
+       "id": "andrea",
+       "x": 0.66,
+       "z": 0.22,
+       "entra": "der",
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "ramon"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.45,
+       0.6
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Al día siguiente cruzó la calle y le preguntó al portero por la mujer del cuarto piso. Don Ramón frunció el ceño.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": "@frunció",
+         "quien": "ramon",
+         "expresion": "sospecha"
+        },
+        {
+         "en": "@Ramón",
+         "camara": {
+          "plano": "medio",
+          "a": "ramon",
+          "dur": 1.5
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "dia": true,
+     "musica": 0.5,
+     "actores": [
+      {
+       "id": "ramon",
+       "x": "mostrador",
+       "pose": "brazos_cruzados",
+       "mira": "der",
+       "expresion": "serio",
+       "mirada": "andrea"
+      },
+      {
+       "id": "andrea",
+       "x": 0.66,
+       "z": 0.22,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "ramon",
+       "expresion": "neutral"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": "ramon"
+     },
+     "cola": 1.2,
+     "lineas": [
+      {
+       "quien": "ramon",
+       "texto": "¿El cuatro C? Señorita, ese apartamento está vacío desde hace un año. Ni siquiera tiene focos.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@vacío",
+         "camara": {
+          "plano": "medio",
+          "a": "andrea",
+          "dur": 1.2
+         }
+        },
+        {
+         "en": "@vacío",
+         "quien": "andrea",
+         "expresion": "miedo"
+        },
+        {
+         "en": "@focos.",
+         "sonido": "golpe",
+         "volumen": 0.8
+        },
+        {
+         "en": "@focos.",
+         "camara": {
+          "plano": "primer",
+          "a": "andrea",
+          "dur": 0.8
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parte": 2,
+   "titulo": "La ventana de enfrente",
+   "gancho": "Ese apartamento lleva un año vacío",
+   "portada": {
+    "numero": "3"
+   },
+   "descripcion": "Fue a ver el apartamento vacío de enfrente. Desde ahí tomó una foto de su propia casa.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "parte2"
+   ],
+   "escenas": [
+    {
+     "repaso": [
+      {
+       "fondo": "ventana_cerca",
+       "musica": 0.45,
+       "objetos": [
+        {
+         "id": "vaho",
+         "texto": "7",
+         "dur": 1.8,
+         "vaho": 0.9
+        }
+       ],
+       "actores": [
+        {
+         "id": "clara",
+         "x": 0.5,
+         "y": 0.885,
+         "escala": 1,
+         "pose": "escribir_vidrio",
+         "mira": "izq",
+         "expresion": "inexpresivo",
+         "detras": true,
+         "mirada": "camara"
+        }
+       ],
+       "camara": {
+        "plano": "completo",
+        "a": [
+         0.5,
+         0.45
+        ],
+        "acercar": 0.06,
+        "temblor": 0.1
+       }
+      },
+      {
+       "fondo": "ventana_cerca",
+       "musica": 0.45,
+       "objetos": [
+        {
+         "id": "vaho",
+         "texto": "7",
+         "escribe": 1
+        }
+       ],
+       "actores": [
+        {
+         "id": "clara",
+         "x": 0.5,
+         "y": 0.885,
+         "escala": 1,
+         "pose": "señalar",
+         "mira": "izq",
+         "expresion": "inexpresivo",
+         "detras": true,
+         "mirada": "camara"
+        }
+       ],
+       "camara": {
+        "plano": "completo",
+        "a": [
+         0.5,
+         0.45
+        ],
+        "acercar": 0.06,
+        "temblor": 0.1
+       }
+      },
+      {
+       "fondo": "porteria",
+       "dia": true,
+       "actores": [
+        {
+         "id": "ramon",
+         "x": "mostrador",
+         "pose": "brazos_cruzados",
+         "mira": "der",
+         "expresion": "serio"
+        }
+       ],
+       "camara": {
+        "plano": "medio",
+        "a": "ramon"
+       }
+      }
+     ],
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "Cada noche, una mujer escribe un número en la ventana de enfrente. Pero ese apartamento lleva un año vacío.",
+       "antes": 2.6,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": -2.5,
+         "sonido": "chirrido",
+         "dur": 1.8,
+         "volumen": 0.9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "escalera",
+     "transicion": "negro",
+     "musica": 0.3,
+     "actores": [
+      {
+       "id": "ramon",
+       "x": "puerta_2b",
+       "pose": "abrir_puerta",
+       "mira": "der"
+      },
+      {
+       "id": "andrea",
+       "x": 0.45,
+       "z": 0.25,
+       "pose": "abrazarse",
+       "mira": "der",
+       "mirada": "ramon",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.65,
+       0.55
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Don Ramón aceptó enseñarle el apartamento, solo para que se quedara tranquila. Olía a encierro. No había muebles, ni cortinas, ni un solo foco.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@apartamento,",
+         "efecto": "puerta",
+         "abrir": 1
+        },
+        {
+         "en": "@apartamento,",
+         "sonido": "clic"
+        },
+        {
+         "en": "@encierro.",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.79,
+           0.5
+          ],
+          "dur": 1.6
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "depto_vacio",
+     "transicion": "negro",
+     "musica": 0.4,
+     "objetos": [
+      {
+       "id": "vaho",
+       "nuevo": true,
+       "x": 0.5,
+       "y": 0.33,
+       "escala": 0.6,
+       "texto": "7 6 5 4",
+       "marcas": true,
+       "espejo": true,
+       "w": 460,
+       "h": 300
+      }
+     ],
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.25,
+       "z": 0.2,
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "serio"
+      },
+      {
+       "id": "ramon",
+       "x": 0.15,
+       "z": 0.35,
+       "pose": "manos_bolsillos",
+       "mira": "der"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Pero en el vidrio, por dentro, seguían las marcas. Siete. Seis. Cinco. Cuatro. Escritas con el dedo.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": 0,
+         "quien": "andrea",
+         "a": 0.42,
+         "z": 0.45
+        },
+        {
+         "en": "@marcas.",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.5,
+           0.33
+          ],
+          "dur": 2
+         }
+        },
+        {
+         "en": "@marcas.",
+         "sonido": "subida",
+         "volumen": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "depto_vacio",
+     "musica": 0.35,
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.5,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "ramon",
+       "expresion": "miedo"
+      },
+      {
+       "id": "ramon",
+       "x": 0.22,
+       "z": 0.3,
+       "pose": "manos_bolsillos",
+       "mira": "der",
+       "mirada": "andrea"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": "andrea"
+     },
+     "lineas": [
+      {
+       "quien": "andrea",
+       "texto": "Alguien está entrando aquí, don Ramón.",
+       "antes": 0.3
+      },
+      {
+       "quien": "ramon",
+       "texto": "Imposible. Yo tengo la única llave. La última inquilina se fue de un día para otro. Dejó todo pagado y nunca volvió.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "ramon",
+          "dur": 0.9
+         }
+        },
+        {
+         "en": 0,
+         "quien": "ramon",
+         "expresion": "serio",
+         "pose": "brazos_cruzados"
+        },
+        {
+         "en": "@llave.",
+         "quien": "ramon",
+         "pose": "manos_bolsillos"
+        },
+        {
+         "en": "@volvió.",
+         "quien": "ramon",
+         "expresion": "triste"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "depto_vacio",
+     "musica": 0.35,
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.66,
+       "z": 0.25,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "izq",
+       "expresion": "pensativo"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.48
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Desde ahí se veía perfecto el apartamento de Andrea. Su escritorio. Su lámpara encendida. Sacó el celular y tomó una foto con zoom, solo para comprobar la vista.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@escritorio.",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.42,
+           0.45
+          ],
+          "dur": 2
+         }
+        },
+        {
+         "en": "@celular",
+         "camara": {
+          "plano": "medio",
+          "a": "andrea",
+          "dur": 1.2
+         }
+        },
+        {
+         "en": "@celular",
+         "quien": "andrea",
+         "pose": "mirar_telefono"
+        },
+        {
+         "en": "@foto",
+         "sonido": "clic"
+        },
+        {
+         "en": "@foto",
+         "efecto": "flash"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "foto",
+      "zoom": [
+       0.86,
+       0.42,
+       3.4
+      ],
+      "desde": 0.4,
+      "vista": {
+       "fondo": "sala_ventanal",
+       "objetos": [
+        {
+         "id": "trampilla",
+         "abierta": 1
+        },
+        {
+         "id": "ventana_luz",
+         "oculto": true
+        }
+       ],
+       "actores": [
+        {
+         "id": "hombre",
+         "x": 0.86,
+         "z": 0.55,
+         "pose": "de_pie",
+         "mira": "izq"
+        }
+       ],
+       "camara": {
+        "plano": "general"
+       }
+      }
+     },
+     "musica": 0.7,
+     "lineas": [
+      {
+       "texto": "Al ampliarla, se le heló la sangre. La trampilla del techo estaba abierta. Y debajo, de pie, dentro de su casa, había un hombre.",
+       "antes": 0.3,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": "@hombre.",
+         "sonido": "golpe"
+        },
+        {
+         "en": "@hombre.",
+         "sonido": "latido",
+         "volumen": 0.8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "calle_noche",
+     "transicion": "flash",
+     "musica": 0.8,
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.08,
+       "z": 0.2,
+       "pose": "correr",
+       "mira": "der"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.55
+      ],
+      "temblor": 0.5
+     },
+     "lineas": [
+      {
+       "texto": "Cruzó la calle corriendo. Subió los tres pisos.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": 0,
+         "quien": "andrea",
+         "a": 1.2,
+         "pose": "correr"
+        },
+        {
+         "en": 0,
+         "sonido": "pasos",
+         "volumen": 0.6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "escalera",
+     "musica": 0.8,
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.15,
+       "z": 0.15,
+       "pose": "correr",
+       "mira": "der"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "temblor": 0.5
+     },
+     "lineas": [
+      {
+       "texto": "Abrió la puerta.",
+       "antes": 0.6,
+       "pausa": 0.3,
+       "acciones": [
+        {
+         "en": -0.5,
+         "quien": "andrea",
+         "a": "puerta_2b",
+         "pose": "correr"
+        },
+        {
+         "en": 0.2,
+         "efecto": "puerta",
+         "abrir": 1,
+         "dur": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "musica": 0.5,
+     "objetos": [
+      {
+       "id": "taza",
+       "nuevo": true,
+       "x": 0.52,
+       "y": 0.5666666666666667,
+       "escala": 0.9,
+       "humo": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.88,
+       "z": 0.25,
+       "pose": "respirar_agitado",
+       "mira": "izq",
+       "expresion": "miedo"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Todo estaba en orden. La trampilla, cerrada. Pero en el escritorio estaba su taza de café… todavía caliente. Y Andrea había salido de casa hacía una hora.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@trampilla,",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.865,
+           0.22
+          ],
+          "dur": 1.4
+         }
+        },
+        {
+         "en": "@escritorio",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.52,
+           0.53
+          ],
+          "dur": 1.6
+         }
+        },
+        {
+         "en": "@caliente.",
+         "sonido": "golpe",
+         "volumen": 0.6
+        },
+        {
+         "en": "@Andrea",
+         "camara": {
+          "plano": "primer",
+          "a": "andrea",
+          "dur": 1.2
+         }
+        },
+        {
+         "en": "@Andrea",
+         "quien": "andrea",
+         "expresion": "terror"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "ventana_cerca",
+     "musica": 0.45,
+     "objetos": [
+      {
+       "id": "vaho",
+       "texto": "",
+       "vaho": 0.9
+      }
+     ],
+     "actores": [
+      {
+       "id": "clara",
+       "x": 0.5,
+       "y": 0.885,
+       "escala": 1,
+       "pose": "escribir_vidrio",
+       "mira": "izq",
+       "expresion": "inexpresivo",
+       "detras": true,
+       "mirada": "camara"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.45
+      ],
+      "acercar": 0.06,
+      "temblor": 0.1
+     },
+     "transicion": "negro",
+     "rotulo": "11:00 PM",
+     "cola": 1.2,
+     "lineas": [
+      {
+       "texto": "A las once, la luz de enfrente se encendió. La mujer escribió un tres.",
+       "antes": 0.6,
+       "acciones": [
+        {
+         "en": "@escribió",
+         "cambia": {
+          "vaho": {
+           "texto": "3",
+           "dur": 1.8
+          }
+         }
+        },
+        {
+         "en": "@escribió",
+         "sonido": "chirrido",
+         "dur": 1.8
+        },
+        {
+         "en": "@tres.",
+         "sonido": "golpe",
+         "volumen": 0.7
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parte": 3,
+   "titulo": "La ventana de enfrente",
+   "gancho": "Las huellas bajaban del techo",
+   "portada": {
+    "numero": "2"
+   },
+   "descripcion": "Echó harina en el piso, debajo de la trampilla. En la mañana había huellas.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "parte3"
+   ],
+   "escenas": [
+    {
+     "repaso": [
+      {
+       "fondo": "ventana_cerca",
+       "musica": 0.45,
+       "objetos": [
+        {
+         "id": "vaho",
+         "texto": "3",
+         "dur": 1.6,
+         "vaho": 0.9
+        }
+       ],
+       "actores": [
+        {
+         "id": "clara",
+         "x": 0.5,
+         "y": 0.885,
+         "escala": 1,
+         "pose": "escribir_vidrio",
+         "mira": "izq",
+         "expresion": "inexpresivo",
+         "detras": true,
+         "mirada": "camara"
+        }
+       ],
+       "camara": {
+        "plano": "completo",
+        "a": [
+         0.5,
+         0.45
+        ],
+        "acercar": 0.06,
+        "temblor": 0.1
+       }
+      },
+      {
+       "inserto": {
+        "tipo": "foto",
+        "zoom": [
+         0.86,
+         0.42,
+         3.4
+        ],
+        "desde": 0,
+        "dur": 0.1,
+        "vista": {
+         "fondo": "sala_ventanal",
+         "objetos": [
+          {
+           "id": "trampilla",
+           "abierta": 1
+          }
+         ],
+         "actores": [
+          {
+           "id": "hombre",
+           "x": 0.86,
+           "z": 0.55,
+           "pose": "de_pie",
+           "mira": "izq"
+          }
+         ],
+         "camara": {
+          "plano": "general"
+         }
+        }
+       }
+      },
+      {
+       "fondo": "sala_ventanal",
+       "objetos": [
+        {
+         "id": "taza",
+         "nuevo": true,
+         "x": 0.52,
+         "y": 0.5666666666666667,
+         "escala": 0.9,
+         "humo": true
+        }
+       ],
+       "camara": {
+        "plano": "detalle",
+        "a": [
+         0.52,
+         0.53
+        ]
+       }
+      }
+     ],
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "Desde el apartamento de enfrente, Andrea vio a un hombre dentro de su casa.",
+       "antes": 2.4,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": -2.3,
+         "sonido": "chirrido",
+         "dur": 1.6,
+         "volumen": 0.9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "transicion": "negro",
+     "musica": 0.4,
+     "objetos": [
+      {
+       "id": "trampilla",
+       "abierta": 1,
+       "luz": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "agente",
+       "x": 0.82,
+       "z": 0.62,
+       "pose": "linterna_arriba",
+       "mira": "der"
+      },
+      {
+       "id": "andrea",
+       "x": 0.55,
+       "z": 0.3,
+       "pose": "abrazarse",
+       "mira": "der",
+       "expresion": "miedo",
+       "mirada": "agente"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.7,
+       0.45
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Llamó a la policía. Un agente subió por la trampilla con una linterna, revisó el entretecho y bajó sacudiéndose el polvo.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@subió",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.86,
+           0.3
+          ],
+          "dur": 1.6
+         }
+        },
+        {
+         "en": "@subió",
+         "sonido": "crujido"
+        },
+        {
+         "en": "@revisó",
+         "quien": "agente",
+         "visible": false
+        },
+        {
+         "en": "@bajó",
+         "quien": "agente",
+         "visible": true,
+         "pose": "de_pie",
+         "mira": "izq"
+        },
+        {
+         "en": "@bajó",
+         "camara": {
+          "plano": "completo",
+          "a": [
+           0.7,
+           0.45
+          ],
+          "dur": 1.2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "musica": 0.3,
+     "objetos": [
+      {
+       "id": "trampilla",
+       "abierta": 1
+      }
+     ],
+     "actores": [
+      {
+       "id": "agente",
+       "x": 0.78,
+       "z": 0.45,
+       "pose": "encoger_hombros",
+       "mira": "izq",
+       "mirada": "andrea",
+       "expresion": "neutral"
+      },
+      {
+       "id": "andrea",
+       "x": 0.52,
+       "z": 0.3,
+       "pose": "abrazarse",
+       "mira": "der",
+       "mirada": "agente",
+       "expresion": "miedo"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": "agente"
+     },
+     "lineas": [
+      {
+       "quien": "agente",
+       "texto": "Solo hay polvo y cajas viejas, señorita. Nadie podría vivir ahí arriba.",
+       "antes": 0.3,
+       "pausa": 0.4
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "transicion": "negro",
+     "musica": 0.4,
+     "objetos": [
+      {
+       "id": "harina",
+       "nuevo": true,
+       "x": 0.82,
+       "z": 0.52,
+       "huellas": 0,
+       "escala": 0.8,
+       "oculto": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.74,
+       "z": 0.5,
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "decidido"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.6,
+       0.5
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Cuando se fue, Andrea hizo algo que había visto en una película. Echó una capa fina de harina en el piso, justo debajo de la trampilla. Y se encerró en su cuarto.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@Echó",
+         "quien": "andrea",
+         "pose": "echar"
+        },
+        {
+         "en": "@harina",
+         "cambia": {
+          "harina": {
+           "oculto": false
+          }
+         }
+        },
+        {
+         "en": "@harina",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.82,
+           0.78
+          ],
+          "dur": 1.6
+         }
+        },
+        {
+         "en": "@encerró",
+         "camara": {
+          "plano": "completo",
+          "a": [
+           0.75,
+           0.5
+          ],
+          "dur": 1
+         }
+        },
+        {
+         "en": "@encerró",
+         "quien": "andrea",
+         "sale": "izq",
+         "pose": "caminar"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "dia": true,
+     "transicion": "negro",
+     "musica": 0.55,
+     "rotulo": "En la mañana",
+     "objetos": [
+      {
+       "id": "harina",
+       "nuevo": true,
+       "x": 0.82,
+       "z": 0.52,
+       "huellas": 0,
+       "hacia": -1,
+       "escala": 0.8
+      }
+     ],
+     "camara": {
+      "plano": "detalle",
+      "a": [
+       0.82,
+       0.78
+      ],
+      "acercar": 0.1
+     },
+     "lineas": [
+      {
+       "texto": "En la mañana, había huellas. Pies descalzos. Bajaban de la trampilla, caminaban hasta la puerta de su cuarto… y se quedaban ahí un largo rato. Luego volvían.",
+       "antes": 1.6,
+       "acciones": [
+        {
+         "en": "@huellas.",
+         "cambia": {
+          "harina": {
+           "huellas": 0.25
+          }
+         }
+        },
+        {
+         "en": "@descalzos.",
+         "cambia": {
+          "harina": {
+           "huellas": 0.5
+          }
+         }
+        },
+        {
+         "en": "@caminaban",
+         "cambia": {
+          "harina": {
+           "huellas": 0.75
+          }
+         }
+        },
+        {
+         "en": "@cuarto…",
+         "cambia": {
+          "harina": {
+           "huellas": 1
+          }
+         }
+        },
+        {
+         "en": "@rato.",
+         "sonido": "subida",
+         "volumen": 0.6
+        },
+        {
+         "en": "@trampilla,",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.86,
+           0.3
+          ],
+          "dur": 1.6
+         }
+        },
+        {
+         "en": "@cuarto…",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.82,
+           0.78
+          ],
+          "dur": 1.6
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "dia": true,
+     "musica": 0.6,
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.6,
+       "z": 0.4,
+       "pose": "manos_cara",
+       "mira": "der",
+       "expresion": "terror",
+       "mirada": "abajo"
+      }
+     ],
+     "camara": {
+      "plano": "primer",
+      "a": "andrea"
+     },
+     "lineas": [
+      {
+       "quien": "andrea",
+       "texto": "Me estuvo mirando dormir.",
+       "antes": 0.5,
+       "pausa": 0.6,
+       "acciones": [
+        {
+         "en": "fin",
+         "sonido": "golpe",
+         "volumen": 0.8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "cuaderno",
+      "titulo": "CONTRATOS · EDIFICIO OLIVO",
+      "lineas": [
+       "1A   Familia Ortiz",
+       "2B   Sr. Mejía",
+       "3D   Lucas Ferrer",
+       "4C   Clara Ibáñez",
+       "5A   Sra. Durán"
+      ],
+      "marca": 3,
+      "marcaEn": 3.6
+     },
+     "transicion": "negro",
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "Don Ramón buscó el contrato viejo del cuatro C. La última inquilina se llamaba Clara Ibáñez. Antes de vivir ahí… había alquilado otro apartamento.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": "@Clara",
+         "sonido": "toc",
+         "volumen": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "dia": true,
+     "musica": 0.6,
+     "actores": [
+      {
+       "id": "ramon",
+       "x": "mostrador",
+       "pose": "señalar",
+       "mira": "der",
+       "expresion": "serio",
+       "mirada": "camara"
+      },
+      {
+       "id": "andrea",
+       "x": 0.68,
+       "z": 0.22,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "ramon",
+       "expresion": "miedo"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": "ramon"
+     },
+     "lineas": [
+      {
+       "quien": "ramon",
+       "texto": "El suyo, señorita. El tercer piso. Se vino para acá porque decía que alguien vivía en su techo.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@techo.",
+         "camara": {
+          "plano": "primer",
+          "a": "andrea",
+          "dur": 0.8
+         }
+        },
+        {
+         "en": "@techo.",
+         "quien": "andrea",
+         "expresion": "terror"
+        },
+        {
+         "en": "@techo.",
+         "sonido": "golpe",
+         "volumen": 0.7
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "ventana_cerca",
+     "musica": 0.45,
+     "objetos": [
+      {
+       "id": "vaho",
+       "texto": "",
+       "vaho": 0.9
+      }
+     ],
+     "actores": [
+      {
+       "id": "clara",
+       "x": 0.5,
+       "y": 0.885,
+       "escala": 1,
+       "pose": "escribir_vidrio",
+       "mira": "izq",
+       "expresion": "inexpresivo",
+       "detras": true,
+       "mirada": "camara"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.45
+      ],
+      "acercar": 0.06,
+      "temblor": 0.1
+     },
+     "transicion": "negro",
+     "rotulo": "11:00 PM",
+     "lineas": [
+      {
+       "texto": "Esa noche, Clara apareció en la ventana. Escribió un dos. Y debajo, por primera vez, una palabra.",
+       "antes": 0.6,
+       "pausa": 2.4,
+       "acciones": [
+        {
+         "en": "@Escribió",
+         "cambia": {
+          "vaho": {
+           "texto": "2\nMAÑANA",
+           "dur": 4.4
+          }
+         }
+        },
+        {
+         "en": "@Escribió",
+         "sonido": "chirrido",
+         "dur": 4.4
+        },
+        {
+         "en": "fin",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.5,
+           0.47
+          ],
+          "dur": 2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "edificio_noche",
+     "musica": 0.6,
+     "objetos": [
+      {
+       "id": "ventana_luz",
+       "encendida": true,
+       "figura": true
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": [
+       0.5,
+       0.47
+      ],
+      "acercar": 0.08
+     },
+     "reflejo": {
+      "fondo": "sala_ventanal",
+      "alfa": 0.5,
+      "actores": [
+       {
+        "id": "andrea",
+        "x": 0.4,
+        "z": 0.3,
+        "pose": "de_pie",
+        "mira": "izq",
+        "expresion": "terror",
+        "mirada": "izq"
+       }
+      ],
+      "camara": {
+       "plano": "primer",
+       "a": "andrea"
+      }
+     },
+     "cola": 1.2,
+     "lineas": [
+      {
+       "texto": "Andrea entendió que la cuenta no era para ella. Era para él.",
+       "antes": 0.6,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": "@él.",
+         "sonido": "cierre"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parte": 4,
+   "titulo": "La ventana de enfrente",
+   "gancho": "La cuenta llegó a uno",
+   "portada": {
+    "numero": "1"
+   },
+   "sello": "PARTE 4 · FINAL",
+   "cierre": "¿Cuándo fue la última vez que miraste tu techo?",
+   "descripcion": "La mujer de enfrente contó hacia atrás durante días. Esta noche escribió un uno.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "parte4"
+   ],
+   "escenas": [
+    {
+     "repaso": [
+      {
+       "fondo": "ventana_cerca",
+       "musica": 0.45,
+       "objetos": [
+        {
+         "id": "vaho",
+         "texto": "2\nMAÑANA",
+         "dur": 2,
+         "vaho": 0.9
+        }
+       ],
+       "actores": [
+        {
+         "id": "clara",
+         "x": 0.5,
+         "y": 0.885,
+         "escala": 1,
+         "pose": "escribir_vidrio",
+         "mira": "izq",
+         "expresion": "inexpresivo",
+         "detras": true,
+         "mirada": "camara"
+        }
+       ],
+       "camara": {
+        "plano": "completo",
+        "a": [
+         0.5,
+         0.45
+        ],
+        "acercar": 0.06,
+        "temblor": 0.1
+       }
+      },
+      {
+       "fondo": "sala_ventanal",
+       "dia": true,
+       "objetos": [
+        {
+         "id": "harina",
+         "nuevo": true,
+         "x": 0.82,
+         "z": 0.52,
+         "huellas": 1,
+         "hacia": -1,
+         "escala": 0.8
+        }
+       ],
+       "camara": {
+        "plano": "detalle",
+        "a": [
+         0.82,
+         0.78
+        ]
+       }
+      }
+     ],
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "Hay alguien viviendo en el techo de Andrea. Y la mujer de enfrente lleva días contando hacia atrás.",
+       "antes": 2.4,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": -2.3,
+         "sonido": "chirrido",
+         "dur": 2,
+         "volumen": 0.9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dividida": [
+      {
+       "fondo": "calle_noche",
+       "centro": 0.62,
+       "objetos": [
+        {
+         "id": "patrulla",
+         "x": 0.62,
+         "z": 0.3,
+         "escala": 0.8
+        }
+       ],
+       "camara": {
+        "plano": "general"
+       }
+      },
+      {
+       "fondo": "sala_ventanal",
+       "centro": 0.42,
+       "objetos": [
+        {
+         "id": "ventana_luz",
+         "encendida": false
+        }
+       ],
+       "actores": [
+        {
+         "id": "andrea",
+         "x": "escritorio",
+         "sentado": true,
+         "pose": "escribir",
+         "mira": "izq",
+         "expresion": "serio"
+        }
+       ],
+       "camara": {
+        "plano": "general"
+       }
+      }
+     ],
+     "transicion": "negro",
+     "musica": 0.5,
+     "lineas": [
+      {
+       "texto": "Esta vez Andrea no huyó. Le contó al agente lo de la harina, y él aceptó esperar abajo, en una patrulla sin luces. Ella solo tenía que fingir que todo era normal.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "fondo": "ventana_cerca",
+     "musica": 0.45,
+     "objetos": [
+      {
+       "id": "vaho",
+       "texto": "",
+       "vaho": 0.9
+      }
+     ],
+     "actores": [
+      {
+       "id": "clara",
+       "x": 0.5,
+       "y": 0.885,
+       "escala": 1,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "inexpresivo",
+       "detras": true,
+       "mirada": "camara"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.45
+      ],
+      "acercar": 0.06,
+      "temblor": 0.1
+     },
+     "transicion": "negro",
+     "rotulo": "11:00 PM",
+     "lineas": [
+      {
+       "texto": "A las once, la luz de enfrente se encendió. Clara escribió un uno. Y luego, despacio, señaló el techo.",
+       "antes": 0.6,
+       "pausa": 0.6,
+       "acciones": [
+        {
+         "en": "@escribió",
+         "cambia": {
+          "vaho": {
+           "texto": "1",
+           "dur": 1.4
+          }
+         }
+        },
+        {
+         "en": "@escribió",
+         "quien": "clara",
+         "pose": "escribir_vidrio"
+        },
+        {
+         "en": "@escribió",
+         "sonido": "chirrido",
+         "dur": 1.4
+        },
+        {
+         "en": "@señaló",
+         "quien": "clara",
+         "pose": "señalar_arriba"
+        },
+        {
+         "en": "@techo.",
+         "sonido": "subida",
+         "volumen": 0.6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "edificio_noche",
+     "musica": 0.6,
+     "objetos": [
+      {
+       "id": "ventana_luz",
+       "encendida": true,
+       "figura": true
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": [
+       0.5,
+       0.47
+      ]
+     },
+     "reflejo": {
+      "fondo": "sala_ventanal",
+      "alfa": 0.6,
+      "objetos": [
+       {
+        "id": "trampilla",
+        "abierta": 0
+       }
+      ],
+      "actores": [
+       {
+        "id": "andrea",
+        "x": 0.3,
+        "z": 0.1,
+        "pose": "de_pie",
+        "mira": "izq",
+        "expresion": "miedo",
+        "mirada": "izq"
+       }
+      ],
+      "camara": {
+       "plano": "completo",
+       "a": [
+        0.6,
+        0.4
+       ]
+      }
+     },
+     "lineas": [
+      {
+       "texto": "Andrea no se dio vuelta. Miró el reflejo en el vidrio. Detrás de ella, la trampilla se estaba abriendo.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@trampilla",
+         "reflejo": true,
+         "cambia": {
+          "trampilla": {
+           "abierta": 0.25
+          }
+         }
+        },
+        {
+         "en": "@trampilla",
+         "sonido": "crujido",
+         "dur": 2.2
+        },
+        {
+         "en": "@estaba",
+         "reflejo": true,
+         "cambia": {
+          "trampilla": {
+           "abierta": 0.55
+          }
+         }
+        },
+        {
+         "en": "@abriendo.",
+         "reflejo": true,
+         "cambia": {
+          "trampilla": {
+           "abierta": 1
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "edificio_noche",
+     "musica": 0.75,
+     "objetos": [
+      {
+       "id": "ventana_luz",
+       "encendida": true,
+       "figura": true
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": [
+       0.5,
+       0.47
+      ]
+     },
+     "reflejo": {
+      "fondo": "sala_ventanal",
+      "alfa": 0.6,
+      "objetos": [
+       {
+        "id": "trampilla",
+        "abierta": 1,
+        "pie": 0
+       }
+      ],
+      "actores": [
+       {
+        "id": "andrea",
+        "x": 0.3,
+        "z": 0.1,
+        "pose": "telefono_miedo",
+        "mira": "izq",
+        "expresion": "terror",
+        "mirada": "izq"
+       }
+      ],
+      "camara": {
+       "plano": "completo",
+       "a": [
+        0.75,
+        0.32
+       ]
+      }
+     },
+     "lineas": [
+      {
+       "texto": "Un pie descalzo bajó por la escalera.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": 0,
+         "reflejo": true,
+         "cambia": {
+          "trampilla": {
+           "pie": 0.3
+          }
+         }
+        },
+        {
+         "en": "@bajó",
+         "reflejo": true,
+         "cambia": {
+          "trampilla": {
+           "pie": 0.6
+          }
+         }
+        },
+        {
+         "en": "@escalera.",
+         "reflejo": true,
+         "cambia": {
+          "trampilla": {
+           "pie": 0.9
+          }
+         }
+        },
+        {
+         "en": 0,
+         "sonido": "crujido"
+        }
+       ]
+      },
+      {
+       "quien": "andrea",
+       "texto": "Ahora.",
+       "antes": 0.4,
+       "pausa": 0.5,
+       "velocidad": 0.8,
+       "acciones": [
+        {
+         "en": 0,
+         "sonido": "latido"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "transicion": "flash",
+     "musica": 0.95,
+     "objetos": [
+      {
+       "id": "trampilla",
+       "abierta": 1,
+       "pie": 0
+      }
+     ],
+     "actores": [
+      {
+       "id": "hombre",
+       "x": 0.86,
+       "z": 0.62,
+       "pose": "asustado",
+       "mira": "izq"
+      },
+      {
+       "id": "agente",
+       "x": 0.55,
+       "z": 0.25,
+       "entra": "izq",
+       "andar": "correr",
+       "pose": "linterna",
+       "mira": "der",
+       "expresion": "enojo"
+      },
+      {
+       "id": "andrea",
+       "x": 0.25,
+       "z": 0.15,
+       "pose": "retroceder",
+       "mira": "der",
+       "expresion": "terror"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.6,
+       0.45
+      ],
+      "temblor": 0.6
+     },
+     "lineas": [
+      {
+       "quien": "agente",
+       "texto": "¡Policía! ¡Al suelo!",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": -0.3,
+         "efecto": "sacudida",
+         "fuerza": 1.2
+        },
+        {
+         "en": -0.3,
+         "sonido": "golpe"
+        },
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "agente",
+          "dur": 0.4
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "musica": 0.9,
+     "objetos": [
+      {
+       "id": "trampilla",
+       "abierta": 1
+      }
+     ],
+     "actores": [
+      {
+       "id": "hombre",
+       "x": 0.86,
+       "z": 0.62,
+       "pose": "subir",
+       "mira": "der"
+      },
+      {
+       "id": "agente",
+       "x": 0.72,
+       "z": 0.55,
+       "pose": "linterna",
+       "mira": "der"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.8,
+       0.4
+      ],
+      "temblor": 0.5
+     },
+     "lineas": [
+      {
+       "texto": "El hombre intentó volver a subir, pero el agente lo alcanzó. Llevaba más de un año viviendo en ese techo. Bajaba cuando el edificio dormía.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": "@alcanzó.",
+         "quien": "agente",
+         "pose": "forcejear",
+         "a": 0.8
+        },
+        {
+         "en": "@alcanzó.",
+         "quien": "hombre",
+         "pose": "asustado",
+         "mira": "izq"
+        },
+        {
+         "en": "@alcanzó.",
+         "efecto": "sacudida"
+        },
+        {
+         "en": "@Llevaba",
+         "camara": {
+          "plano": "general",
+          "a": [
+           0.6,
+           0.45
+          ],
+          "dur": 2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "entretecho",
+     "transicion": "negro",
+     "musica": 0.5,
+     "objetos": [
+      {
+       "id": "cartera",
+       "x": 0.6,
+       "z": 0.42
+      }
+     ],
+     "actores": [
+      {
+       "id": "agente",
+       "x": "trampilla",
+       "pose": "linterna",
+       "mira": "der"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.55,
+       0.55
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Arriba encontraron una manta, latas vacías… y una cartera.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@manta,",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.8,
+           0.75
+          ],
+          "dur": 1.2
+         }
+        },
+        {
+         "en": "@cartera.",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.6,
+           0.79
+          ],
+          "dur": 1.2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "identificacion",
+      "nombre": "Clara Ibáñez",
+      "foto": "clara",
+      "numero": "0801-1996-03154",
+      "fecha": "02 / 09 / 1996"
+     },
+     "musica": 0.6,
+     "lineas": [
+      {
+       "texto": "Adentro había una identificación. Clara Ibáñez.",
+       "antes": 0.5,
+       "pausa": 0.8,
+       "acciones": [
+        {
+         "en": "@Clara",
+         "sonido": "golpe",
+         "volumen": 0.7
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "entretecho",
+     "musica": 0.5,
+     "actores": [
+      {
+       "id": "agente",
+       "x": 0.45,
+       "z": 0.3,
+       "pose": "leer",
+       "mira": "der",
+       "expresion": "serio",
+       "mirada": "camara"
+      }
+     ],
+     "camara": {
+      "plano": "primer",
+      "a": "agente"
+     },
+     "lineas": [
+      {
+       "quien": "agente",
+       "texto": "Esta cartera lleva un año aquí arriba. Ella nunca escapó de él.",
+       "antes": 0.3,
+       "pausa": 0.6,
+       "acciones": [
+        {
+         "en": "@escapó",
+         "quien": "agente",
+         "expresion": "triste"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "edificio_noche",
+     "transicion": "negro",
+     "musica": 0.35,
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.45
+      ],
+      "acercar": 0.12
+     },
+     "lineas": [
+      {
+       "texto": "Andrea miró hacia enfrente. La ventana del cuatro C estaba a oscuras. Ya no tenía números.",
+       "antes": 0.5,
+       "acciones": [
+        {
+         "en": "@cuatro",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.5,
+           0.47
+          ],
+          "dur": 2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_ventanal",
+     "musica": 0.6,
+     "objetos": [
+      {
+       "id": "vaho",
+       "nuevo": true,
+       "x": 0.38,
+       "y": 0.33,
+       "escala": 1,
+       "w": 640,
+       "h": 760,
+       "texto": "",
+       "vaho": 0.85
+      }
+     ],
+     "actores": [
+      {
+       "id": "andrea",
+       "x": 0.7,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "miedo",
+       "mirada": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.45,
+       0.42
+      ]
+     },
+     "cola": 1.5,
+     "lineas": [
+      {
+       "texto": "Pero su propia ventana estaba empañada. Por fuera. En un tercer piso. Y alguien había escrito una sola palabra.",
+       "antes": 0.3,
+       "pausa": 1.6,
+       "acciones": [
+        {
+         "en": "@empañada.",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.38,
+           0.33
+          ],
+          "dur": 2
+         }
+        },
+        {
+         "en": "@piso.",
+         "sonido": "subida",
+         "volumen": 0.6
+        },
+        {
+         "en": "@palabra.",
+         "cambia": {
+          "vaho": {
+           "texto": "GRACIAS",
+           "espejo": true,
+           "dur": 2.2
+          }
+         }
+        },
+        {
+         "en": "@palabra.",
+         "sonido": "chirrido",
+         "dur": 2.2
+        },
+        {
+         "en": "@palabra.",
+         "camara": {
+          "plano": "primer",
+          "a": [
+           0.38,
+           0.33
+          ],
+          "dur": 2.4
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

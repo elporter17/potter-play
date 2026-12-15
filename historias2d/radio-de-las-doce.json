@@ -342,6 +342,51 @@
    },
    "subtitulo": "#FFC9E0"
   },
+  "nina": {
+   "nombre": "Niña de la escuela",
+   "genero": "f",
+   "edad": "niño",
+   "piel": "clara",
+   "pelo": {
+    "estilo": "cola",
+    "color": "#6a4426"
+   },
+   "ropa": {
+    "tipo": "vestido",
+    "color": "#c9496b",
+    "zapatos": "#2a2a30"
+   },
+   "accesorios": [
+    "mochila"
+   ],
+   "colores": {
+    "mochila": "#3b6fb3"
+   },
+   "nota": "extra"
+  },
+  "nino": {
+   "nombre": "Niño de la escuela",
+   "genero": "m",
+   "edad": "niño",
+   "piel": "oscura",
+   "pelo": {
+    "estilo": "rizado",
+    "color": "#120c08"
+   },
+   "ropa": {
+    "tipo": "sudadera",
+    "color": "#e0b12e",
+    "pantalon": "#3a3f4a",
+    "zapatos": "#f0f0f0"
+   },
+   "accesorios": [
+    "mochila"
+   ],
+   "colores": {
+    "mochila": "#2f8a57"
+   },
+   "nota": "extra"
+  },
   "bombero": {
    "nombre": "Bombero",
    "genero": "m",
@@ -365,5 +410,2448 @@
    ]
   }
  },
- "episodios": []
+ "episodios": [
+  {
+   "parte": 1,
+   "titulo": "La radio de las doce",
+   "gancho": "La radio del abuelo anuncia el mañana",
+   "portada": {
+    "icono": "radio",
+    "hora": "12:00"
+   },
+   "descripcion": "Heredó la radio de su abuelo. A las doce en punto se encendió sola y dio las noticias del día de mañana.",
+   "hashtags": [
+    "misterio",
+    "suspenso",
+    "historiasdeterror",
+    "parte1"
+   ],
+   "escenas": [
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.3,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "detalle",
+      "a": [
+       0.6,
+       0.43
+      ],
+      "acercar": 0.08,
+      "temblor": 0.1
+     },
+     "lineas": [
+      {
+       "quien": "locutor",
+       "fuera": true,
+       "texto": "Estas son las noticias del día de mañana.",
+       "antes": 1.3,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": -1.25,
+         "sonido": "estatica",
+         "dur": 1.3,
+         "volumen": 0.8
+        },
+        {
+         "en": -1.25,
+         "sonido": "clic"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.25,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": false,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "11:59"
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.55,
+       0.45
+      ],
+      "acercar": 0.15
+     },
+     "transicion": "negro",
+     "lineas": [
+      {
+       "texto": "Cuando murió su abuelo, Inés heredó su casa en la calle Olmo… y una radio de madera que él nunca dejaba tocar a nadie. No tenía cable. No tenía baterías. Nunca la había escuchado sonar.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": "@abuelo,",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.82,
+           0.42
+          ],
+          "dur": 2.2
+         }
+        },
+        {
+         "en": "@radio",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.6,
+           0.43
+          ],
+          "dur": 2.2
+         }
+        },
+        {
+         "en": "@cable.",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.6,
+           0.43
+          ],
+          "dur": 3
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.35,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": false,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "11:59"
+      }
+     ],
+     "actores": [
+      {
+       "id": "ines",
+       "x": "sillon",
+       "sentado": true,
+       "pose": "sentado",
+       "expresion": "dormido",
+       "mira": "der"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ]
+     },
+     "transicion": "negro",
+     "lineas": [
+      {
+       "texto": "La primera noche que durmió ahí, a las doce en punto, la radio se encendió sola.",
+       "antes": 0.4,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": "@doce",
+         "cambia": {
+          "reloj_pared": {
+           "hora": "12:00"
+          }
+         }
+        },
+        {
+         "en": "@doce",
+         "sonido": "campanadas",
+         "veces": 2,
+         "volumen": 0.5
+        },
+        {
+         "en": "@doce",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.5,
+           0.28
+          ],
+          "dur": 1
+         }
+        },
+        {
+         "en": "@encendió",
+         "cambia": {
+          "radio": {
+           "encendida": true
+          }
+         }
+        },
+        {
+         "en": "@encendió",
+         "sonido": "clic"
+        },
+        {
+         "en": "@encendió",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.6,
+           0.43
+          ],
+          "dur": 0.8
+         }
+        },
+        {
+         "en": "@sola.",
+         "quien": "ines",
+         "expresion": "sorpresa"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.4,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "detalle",
+      "a": [
+       0.6,
+       0.43
+      ],
+      "acercar": 0.08,
+      "temblor": 0.1
+     },
+     "lineas": [
+      {
+       "quien": "locutor",
+       "fuera": true,
+       "texto": "Buenas noches. Estas son las noticias del día de mañana.",
+       "antes": 1.5,
+       "pausa": 0.3,
+       "acciones": [
+        {
+         "en": -1.4,
+         "sonido": "cortinilla"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.45,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "detalle",
+      "a": [
+       0.6,
+       0.43
+      ],
+      "acercar": 0.08,
+      "temblor": 0.1
+     },
+     "cintillo": {
+      "hora": "7:15",
+      "texto": "Panadería de la calle Olmo"
+     },
+     "lineas": [
+      {
+       "quien": "locutor",
+       "fuera": true,
+       "texto": "A las siete y cuarto, un incendio en la panadería de la calle Olmo. Nadie resultará herido.",
+       "antes": 0.3,
+       "pausa": 0.5
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.4,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [
+      {
+       "id": "ines",
+       "x": 0.5,
+       "z": 0.45,
+       "pose": "girar_perilla",
+       "mira": "der",
+       "expresion": "confundido"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": "ines"
+     },
+     "lineas": [
+      {
+       "texto": "Inés movió la perilla. La voz no se cortó. Seguía hablando en todas las estaciones al mismo tiempo.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@perilla.",
+         "sonido": "clic"
+        },
+        {
+         "en": "@perilla.",
+         "sonido": "estatica",
+         "dur": 0.5,
+         "volumen": 0.6
+        },
+        {
+         "en": "@cortó.",
+         "sonido": "clic"
+        },
+        {
+         "en": "@estaciones",
+         "camara": {
+          "plano": "primer",
+          "a": "ines",
+          "dur": 1.2
+         }
+        },
+        {
+         "en": "@estaciones",
+         "quien": "ines",
+         "expresion": "miedo"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "panaderia",
+     "transicion": "negro",
+     "musica": 0.5,
+     "rotulo": "7:15 AM",
+     "humo": {
+      "fuerza": 1,
+      "x": 0.4,
+      "y": 0.33,
+      "ancho": 300
+     },
+     "ambiente": "calle",
+     "objetos": [
+      {
+       "id": "fuego",
+       "x": 0.34,
+       "y": 0.56,
+       "w": 420,
+       "alto": 240
+      },
+      {
+       "id": "camion_bomberos",
+       "x": 0.28,
+       "z": 0,
+       "escala": 0.55
+      }
+     ],
+     "actores": [
+      {
+       "id": "ines",
+       "x": 0.8,
+       "z": 0.12,
+       "pose": "manos_cara",
+       "mira": "izq",
+       "expresion": "sorpresa"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "A las siete y cuarto, Inés salió a comprar pan. La panadería de la esquina estaba en llamas. Nadie salió herido.",
+       "antes": 0.6,
+       "acciones": [
+        {
+         "en": 0,
+         "sonido": "sirena",
+         "dur": 6,
+         "volumen": 0.6
+        },
+        {
+         "en": 0,
+         "sonido": "fuego",
+         "dur": 7
+        },
+        {
+         "en": "@llamas.",
+         "camara": {
+          "plano": "medio",
+          "a": "ines",
+          "dur": 1.5
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.35,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": false,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "11:58"
+      }
+     ],
+     "actores": [
+      {
+       "id": "ines",
+       "x": 0.38,
+       "z": 0.3,
+       "sentado": true,
+       "pose": "sentado_brazos",
+       "mira": "der",
+       "expresion": "serio",
+       "mirada": "der"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.55,
+       0.45
+      ]
+     },
+     "transicion": "negro",
+     "lineas": [
+      {
+       "texto": "Esa noche esperó frente a la radio. Y mientras esperaba, se dio cuenta de algo que le erizó la piel. Esa voz… la había escuchado toda su vida.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": 0,
+         "sonido": "reloj",
+         "dur": 5,
+         "volumen": 0.3
+        },
+        {
+         "en": "@erizó",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.82,
+           0.42
+          ],
+          "dur": 2.5
+         }
+        },
+        {
+         "en": "@voz…",
+         "sonido": "subida",
+         "volumen": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.55,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "detalle",
+      "a": [
+       0.6,
+       0.43
+      ],
+      "acercar": 0.08,
+      "temblor": 0.1
+     },
+     "cintillo": {
+      "hora": "5:00 PM",
+      "texto": "Cruce de la escuela"
+     },
+     "lineas": [
+      {
+       "quien": "locutor",
+       "fuera": true,
+       "texto": "A las cinco de la tarde, en el cruce de la escuela, un niño de ocho años será atropellado por una camioneta blanca.",
+       "antes": 0.9,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": -0.8,
+         "sonido": "clic"
+        },
+        {
+         "en": -0.8,
+         "sonido": "cortinilla",
+         "grave": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.5,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [
+      {
+       "id": "ines",
+       "x": 0.42,
+       "z": 0.35,
+       "pose": "abrazarse",
+       "mira": "der",
+       "expresion": "miedo",
+       "mirada": "der"
+      }
+     ],
+     "camara": {
+      "plano": "primer",
+      "a": "ines"
+     },
+     "lineas": [
+      {
+       "quien": "ines",
+       "texto": "Abuelo… ¿eres tú?",
+       "antes": 0.4,
+       "pausa": 0.5
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.4,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "detalle",
+      "a": [
+       0.6,
+       0.43
+      ],
+      "acercar": 0.08,
+      "temblor": 0.1
+     },
+     "cola": 1.2,
+     "lineas": [
+      {
+       "quien": "locutor",
+       "fuera": true,
+       "texto": "Buenas noches, Inés.",
+       "antes": 0.6,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": "fin",
+         "cambia": {
+          "radio": {
+           "encendida": false
+          }
+         }
+        },
+        {
+         "en": "fin",
+         "sonido": "clic"
+        },
+        {
+         "en": "fin",
+         "efecto": "golpe"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parte": 2,
+   "titulo": "La radio de las doce",
+   "gancho": "La radio anunció un accidente",
+   "portada": {
+    "icono": "radio",
+    "hora": "5:00"
+   },
+   "descripcion": "La radio anunció que un niño sería atropellado a las cinco. Inés llegó antes.",
+   "hashtags": [
+    "misterio",
+    "suspenso",
+    "historiasdeterror",
+    "parte2"
+   ],
+   "escenas": [
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.3,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "detalle",
+      "a": [
+       0.6,
+       0.43
+      ],
+      "acercar": 0.08,
+      "temblor": 0.1
+     },
+     "lineas": [
+      {
+       "quien": "locutor",
+       "fuera": true,
+       "texto": "Estas son las noticias del día de mañana.",
+       "antes": 1.3,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": -1.25,
+         "sonido": "estatica",
+         "dur": 1.3,
+         "volumen": 0.8
+        },
+        {
+         "en": -1.25,
+         "sonido": "clic"
+        }
+       ]
+      }
+     ],
+     "cola": 0.2
+    },
+    {
+     "repaso": [
+      {
+       "fondo": "sala_vieja",
+       "musica": 0.4,
+       "objetos": [
+        {
+         "id": "foto_marco",
+         "retrato": "abuelo"
+        },
+        {
+         "id": "radio",
+         "encendida": true,
+         "voz": "locutor",
+         "debil": false
+        },
+        {
+         "id": "reloj_pared",
+         "hora": "12:00"
+        }
+       ],
+       "actores": [],
+       "camara": {
+        "plano": "detalle",
+        "a": [
+         0.6,
+         0.43
+        ],
+        "acercar": 0.08,
+        "temblor": 0.1
+       }
+      },
+      {
+       "fondo": "panaderia",
+       "humo": {
+        "fuerza": 1,
+        "x": 0.4,
+        "y": 0.33,
+        "ancho": 300
+       },
+       "objetos": [
+        {
+         "id": "fuego",
+         "x": 0.34,
+         "y": 0.56,
+         "w": 420,
+         "alto": 240
+        }
+       ],
+       "camara": {
+        "plano": "general"
+       }
+      },
+      {
+       "fondo": "cruce_escuela",
+       "camara": {
+        "plano": "completo",
+        "a": [
+         0.5,
+         0.6
+        ]
+       }
+      }
+     ],
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "La radio del abuelo de Inés anuncia lo que va a pasar mañana. Y ahora anunció un accidente.",
+       "antes": 0.4,
+       "pausa": 0.4
+      }
+     ]
+    },
+    {
+     "fondo": "cruce_escuela",
+     "transicion": "negro",
+     "musica": 0.4,
+     "rotulo": "4:55 PM",
+     "actores": [
+      {
+       "id": "ines",
+       "x": 0.18,
+       "z": 0.12,
+       "pose": "buscar",
+       "mira": "der",
+       "expresion": "serio"
+      },
+      {
+       "id": "nina",
+       "x": 0.45,
+       "z": 0.35,
+       "pose": "caminar",
+       "mira": "der"
+      },
+      {
+       "id": "nino",
+       "x": 0.7,
+       "z": 0.32,
+       "pose": "caminar",
+       "mira": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "A las cinco menos cinco, Inés ya estaba en el cruce de la escuela. Salían niños por todos lados. Cualquiera podía ser.",
+       "antes": 0.5,
+       "acciones": [
+        {
+         "en": 0,
+         "quien": "nina",
+         "a": 1.2,
+         "pose": "caminar"
+        },
+        {
+         "en": 0.5,
+         "quien": "nino",
+         "a": -0.2,
+         "pose": "caminar"
+        },
+        {
+         "en": "@Cualquiera",
+         "camara": {
+          "plano": "medio",
+          "a": "ines",
+          "dur": 1.2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "cruce_escuela",
+     "musica": 0.6,
+     "objetos": [
+      {
+       "id": "pelota",
+       "x": 0.35,
+       "z": 0.28,
+       "rueda": 3.2,
+       "hasta": 0.62
+      }
+     ],
+     "actores": [
+      {
+       "id": "leo",
+       "x": 0.22,
+       "z": 0.3,
+       "pose": "correr",
+       "mira": "der"
+      },
+      {
+       "id": "ines",
+       "x": 0.85,
+       "z": 0.12,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.45,
+       0.55
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Entonces lo vio. Un niño de mochila roja, corriendo detrás de una pelota. Directo a la calle.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": 0,
+         "quien": "leo",
+         "a": 0.55,
+         "z": 0.1,
+         "pose": "correr",
+         "velocidad": 0.35
+        },
+        {
+         "en": "@vio.",
+         "quien": "ines",
+         "expresion": "miedo"
+        },
+        {
+         "en": "@calle.",
+         "camara": {
+          "plano": "medio",
+          "a": "leo",
+          "dur": 0.8
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "cruce_escuela",
+     "musica": 0.9,
+     "objetos": [
+      {
+       "id": "pelota",
+       "x": 0.62,
+       "z": 0.1
+      },
+      {
+       "id": "camioneta",
+       "x": 0.5,
+       "z": 0.02,
+       "escala": 0.75,
+       "cruza": 0,
+       "mira": "izq",
+       "oculto": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "leo",
+       "x": 0.55,
+       "z": 0.1,
+       "pose": "correr",
+       "mira": "der"
+      },
+      {
+       "id": "ines",
+       "x": 0.8,
+       "z": 0.12,
+       "pose": "correr",
+       "mira": "izq",
+       "expresion": "terror"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.6
+      ],
+      "temblor": 0.4
+     },
+     "lineas": [
+      {
+       "texto": "Inés corrió. Lo jaló del brazo un segundo antes de que pasara la camioneta blanca. La pelota quedó aplastada en el asfalto.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": 0,
+         "quien": "ines",
+         "a": 0.6,
+         "pose": "correr"
+        },
+        {
+         "en": "@jaló",
+         "quien": "ines",
+         "pose": "sujetar",
+         "mira": "izq"
+        },
+        {
+         "en": "@jaló",
+         "quien": "leo",
+         "a": 0.75,
+         "z": 0.22,
+         "pose": "asustado",
+         "velocidad": 1.6
+        },
+        {
+         "en": "@jaló",
+         "quien": "ines",
+         "a": 0.82,
+         "z": 0.24,
+         "velocidad": 1.6
+        },
+        {
+         "en": "@pasara",
+         "cambia": {
+          "camioneta": {
+           "oculto": false,
+           "cruza": 0.9
+          }
+         }
+        },
+        {
+         "en": "@pasara",
+         "sonido": "vehiculo",
+         "dur": 1.4
+        },
+        {
+         "en": "@pasara",
+         "efecto": "sacudida"
+        },
+        {
+         "en": "@aplastada",
+         "cambia": {
+          "pelota": {
+           "aplastada": true
+          },
+          "camioneta": {
+           "oculto": true
+          }
+         }
+        },
+        {
+         "en": "@aplastada",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.62,
+           0.86
+          ],
+          "dur": 1
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "cruce_escuela",
+     "musica": 0.4,
+     "objetos": [
+      {
+       "id": "pelota",
+       "x": 0.62,
+       "z": 0.1,
+       "aplastada": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "leo",
+       "x": 0.62,
+       "z": 0.3,
+       "pose": "asustado",
+       "mira": "der",
+       "expresion": "miedo",
+       "mirada": "ines"
+      },
+      {
+       "id": "ines",
+       "x": 0.8,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "alivio",
+       "mirada": "leo"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": "leo"
+     },
+     "lineas": [
+      {
+       "quien": "leo",
+       "texto": "Gracias, señorita. Me llamo Leo.",
+       "antes": 0.5,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": 0,
+         "quien": "leo",
+         "expresion": "sonrisa",
+         "pose": "de_pie"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "cruce_escuela",
+     "musica": 0.35,
+     "actores": [
+      {
+       "id": "leo",
+       "x": 0.6,
+       "z": 0.3,
+       "pose": "abrazar",
+       "mira": "der",
+       "expresion": "sonrisa"
+      },
+      {
+       "id": "ines",
+       "x": 0.75,
+       "z": 0.3,
+       "pose": "abrazar",
+       "mira": "izq",
+       "expresion": "alivio"
+      },
+      {
+       "id": "mama_leo",
+       "x": 0.42,
+       "z": 0.3,
+       "entra": "izq",
+       "andar": "correr",
+       "pose": "abrazar",
+       "expresion": "llanto",
+       "mira": "der"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.6,
+       0.55
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "La mamá de Leo lloraba y no la soltaba. Inés temblaba, pero sonreía. Lo había logrado. Había cambiado el futuro.",
+       "antes": 0.6,
+       "acciones": [
+        {
+         "en": "@sonreía.",
+         "quien": "ines",
+         "expresion": "sonrisa"
+        },
+        {
+         "en": "@futuro.",
+         "camara": {
+          "plano": "medio",
+          "a": "ines",
+          "dur": 1.5
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.5,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": true
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [
+      {
+       "id": "ines",
+       "x": 0.4,
+       "z": 0.35,
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": [
+       0.55,
+       0.45
+      ]
+     },
+     "transicion": "negro",
+     "lineas": [
+      {
+       "quien": "locutor",
+       "fuera": true,
+       "texto": "Noticias del día de mañana. Un cambio… siempre se paga.",
+       "antes": 1.4,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": -1.3,
+         "sonido": "estatica",
+         "dur": 1.2
+        },
+        {
+         "en": -1.3,
+         "sonido": "cortinilla",
+         "grave": true,
+         "volumen": 0.8
+        },
+        {
+         "en": "@paga.",
+         "quien": "ines",
+         "expresion": "miedo"
+        },
+        {
+         "en": "@cambio…",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.6,
+           0.43
+          ],
+          "dur": 2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.65,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": true
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "detalle",
+      "a": [
+       0.6,
+       0.43
+      ],
+      "acercar": 0.08,
+      "temblor": 0.1
+     },
+     "cintillo": {
+      "hora": "3:00 PM",
+      "texto": "Calle Olmo N.º 12"
+     },
+     "lineas": [
+      {
+       "quien": "locutor",
+       "fuera": true,
+       "texto": "A las tres de la tarde, en la calle Olmo número doce, una joven llamada Inés…",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@Inés…",
+         "sonido": "estatica",
+         "dur": 2.6,
+         "volumen": 1.2
+        },
+        {
+         "en": "@Inés…",
+         "efecto": "sacudida",
+         "fuerza": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.7,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": true
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [
+      {
+       "id": "ines",
+       "x": 0.42,
+       "z": 0.35,
+       "pose": "retroceder",
+       "mira": "der",
+       "expresion": "terror"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": "ines",
+      "temblor": 0.4
+     },
+     "lineas": [
+      {
+       "texto": "La estática se comió el resto. Pero Inés no necesitaba escucharlo. Calle Olmo número doce era su casa.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": 0,
+         "sonido": "estatica",
+         "dur": 1.5,
+         "volumen": 0.6
+        },
+        {
+         "en": "@casa.",
+         "sonido": "golpe"
+        },
+        {
+         "en": "@casa.",
+         "camara": {
+          "plano": "primer",
+          "a": "ines",
+          "dur": 0.6
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "calle_barrio",
+     "transicion": "negro",
+     "musica": 0.5,
+     "oscuridad": 0.74,
+     "objetos": [
+      {
+       "id": "radio",
+       "x": 0.2,
+       "z": 0.1,
+       "escala": 0.6,
+       "encendida": false
+      }
+     ],
+     "actores": [
+      {
+       "id": "ines",
+       "x": 0.32,
+       "z": 0.12,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "decidido"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.35,
+       0.6
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Sacó la radio a la calle, la dejó junto a la basura y cerró la puerta con llave.",
+       "antes": 0.4,
+       "pausa": 0.3,
+       "acciones": [
+        {
+         "en": "@basura",
+         "quien": "ines",
+         "a": 0.15,
+         "pose": "caminar",
+         "mira": "izq"
+        },
+        {
+         "en": "@basura",
+         "quien": "ines",
+         "sale": "izq"
+        },
+        {
+         "en": "@cerró",
+         "sonido": "puerta"
+        },
+        {
+         "en": "@llave.",
+         "sonido": "clic"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.6,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:01"
+      }
+     ],
+     "actores": [
+      {
+       "id": "ines",
+       "x": 0.25,
+       "z": 0.3,
+       "entra": "izq",
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "terror",
+       "mirada": "der"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Cuando volvió a la sala, la radio estaba otra vez en su repisa. Encendida.",
+       "antes": 0.6,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": "@repisa.",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.6,
+           0.43
+          ],
+          "dur": 1.6
+         }
+        },
+        {
+         "en": "@Encendida.",
+         "sonido": "golpe"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.5,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:01"
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "detalle",
+      "a": [
+       0.6,
+       0.43
+      ],
+      "acercar": 0.08,
+      "temblor": 0.1
+     },
+     "cola": 1.2,
+     "lineas": [
+      {
+       "quien": "locutor",
+       "fuera": true,
+       "texto": "No te vayas sin escuchar el final.",
+       "antes": 0.6,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": "fin",
+         "sonido": "cierre"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parte": 3,
+   "titulo": "La radio de las doce",
+   "gancho": "A las tres algo le pasará a ella",
+   "portada": {
+    "icono": "radio",
+    "hora": "3:00"
+   },
+   "sello": "PARTE 3 · FINAL",
+   "cierre": "¿Y si mañana la radio dice tu nombre?",
+   "descripcion": "La radio anunció que a las tres la casa no volvería a abrir sus puertas. Inés se fue. Leo no.",
+   "hashtags": [
+    "misterio",
+    "suspenso",
+    "historiasdeterror",
+    "parte3"
+   ],
+   "escenas": [
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.3,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "detalle",
+      "a": [
+       0.6,
+       0.43
+      ],
+      "acercar": 0.08,
+      "temblor": 0.1
+     },
+     "lineas": [
+      {
+       "quien": "locutor",
+       "fuera": true,
+       "texto": "Estas son las noticias del día de mañana.",
+       "antes": 1.3,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": -1.25,
+         "sonido": "estatica",
+         "dur": 1.3,
+         "volumen": 0.8
+        },
+        {
+         "en": -1.25,
+         "sonido": "clic"
+        }
+       ]
+      }
+     ],
+     "cola": 0.2
+    },
+    {
+     "repaso": [
+      {
+       "fondo": "cruce_escuela",
+       "actores": [
+        {
+         "id": "leo",
+         "x": 0.6,
+         "z": 0.3,
+         "pose": "abrazar",
+         "mira": "der",
+         "expresion": "sonrisa"
+        },
+        {
+         "id": "ines",
+         "x": 0.75,
+         "z": 0.3,
+         "pose": "abrazar",
+         "mira": "izq",
+         "expresion": "sonrisa"
+        }
+       ],
+       "camara": {
+        "plano": "medio",
+        "a": [
+         0.68,
+         0.55
+        ]
+       }
+      },
+      {
+       "fondo": "sala_vieja",
+       "musica": 0.4,
+       "objetos": [
+        {
+         "id": "foto_marco",
+         "retrato": "abuelo"
+        },
+        {
+         "id": "radio",
+         "encendida": true,
+         "voz": "locutor",
+         "debil": true
+        },
+        {
+         "id": "reloj_pared",
+         "hora": "12:00"
+        }
+       ],
+       "actores": [],
+       "camara": {
+        "plano": "detalle",
+        "a": [
+         0.6,
+         0.43
+        ],
+        "acercar": 0.08,
+        "temblor": 0.1
+       }
+      }
+     ],
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "Inés salvó a un niño. Y la radio anunció que mañana, a las tres, algo le pasará a ella.",
+       "antes": 0.4,
+       "pausa": 0.4
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.6,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "detalle",
+      "a": [
+       0.6,
+       0.43
+      ],
+      "acercar": 0.08,
+      "temblor": 0.1
+     },
+     "transicion": "negro",
+     "lineas": [
+      {
+       "quien": "locutor",
+       "fuera": true,
+       "texto": "A las tres de la tarde, la vieja tubería de gas de la cocina va a ceder. Y la casa de la calle Olmo no volverá a abrir sus puertas.",
+       "antes": 0.6,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": -0.5,
+         "sonido": "clic"
+        },
+        {
+         "en": "@ceder.",
+         "sonido": "golpe",
+         "volumen": 0.6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.5,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "actores": [
+      {
+       "id": "ines",
+       "x": 0.42,
+       "z": 0.35,
+       "pose": "brazos_cruzados",
+       "mira": "der",
+       "expresion": "decidido",
+       "mirada": "der"
+      }
+     ],
+     "camara": {
+      "plano": "primer",
+      "a": "ines"
+     },
+     "lineas": [
+      {
+       "quien": "ines",
+       "texto": "Entonces mañana no voy a estar aquí.",
+       "antes": 0.4,
+       "pausa": 0.5
+      }
+     ]
+    },
+    {
+     "fondo": "cocina_vieja",
+     "dia": true,
+     "transicion": "negro",
+     "musica": 0.35,
+     "actores": [
+      {
+       "id": "ines",
+       "x": 0.4,
+       "z": 0.35,
+       "pose": "girar_perilla",
+       "mira": "der",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": [
+       0.5,
+       0.5
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Cerró la llave del gas y se fue a casa de una amiga, a seis cuadras.",
+       "antes": 0.4,
+       "pausa": 0.3,
+       "acciones": [
+        {
+         "en": "@llave",
+         "cambia": {
+          "estufa": {
+           "cerrada": true
+          }
+         }
+        },
+        {
+         "en": "@llave",
+         "sonido": "clic"
+        },
+        {
+         "en": "@llave",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.55,
+           0.56
+          ],
+          "dur": 0.8
+         }
+        },
+        {
+         "en": "@fue",
+         "quien": "ines",
+         "sale": "izq"
+        },
+        {
+         "en": "@fue",
+         "camara": {
+          "plano": "general",
+          "a": [
+           0.5,
+           0.5
+          ],
+          "dur": 1
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "depto_moderno",
+     "transicion": "negro",
+     "musica": 0.35,
+     "actores": [
+      {
+       "id": "ines",
+       "x": "sofa",
+       "sentado": true,
+       "pose": "sentado",
+       "mira": "der",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.55,
+       0.5
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "A las tres menos cinco sonó su celular.",
+       "antes": 0.5,
+       "pausa": 0.2,
+       "acciones": [
+        {
+         "en": "@sonó",
+         "sonido": "telefono"
+        },
+        {
+         "en": "@sonó",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.86,
+           0.17
+          ],
+          "dur": 0.8
+         }
+        },
+        {
+         "en": "@celular.",
+         "quien": "ines",
+         "pose": "mirar_telefono"
+        },
+        {
+         "en": "@celular.",
+         "camara": {
+          "plano": "medio",
+          "a": "ines",
+          "dur": 0.8
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "celular",
+      "pantalla": "llamando",
+      "nombre": "Doña Marta",
+      "mano": "ines",
+      "vibra": true
+     },
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "Era la mamá de Leo.",
+       "antes": 0.6,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": -0.5,
+         "sonido": "telefono"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dividida": [
+      {
+       "fondo": "calle_barrio",
+       "centro": 0.4,
+       "actores": [
+        {
+         "id": "mama_leo",
+         "x": 0.4,
+         "z": 0.25,
+         "pose": "telefono_miedo",
+         "mira": "der",
+         "expresion": "angustiado"
+        }
+       ],
+       "camara": {
+        "plano": "medio",
+        "a": "mama_leo"
+       }
+      },
+      {
+       "fondo": "depto_moderno",
+       "centro": 0.5,
+       "actores": [
+        {
+         "id": "ines",
+         "x": 0.5,
+         "z": 0.4,
+         "pose": "telefono",
+         "mira": "izq",
+         "expresion": "miedo"
+        }
+       ],
+       "camara": {
+        "plano": "medio",
+        "a": "ines"
+       }
+      }
+     ],
+     "musica": 0.6,
+     "lineas": [
+      {
+       "quien": "mama_leo",
+       "texto": "Inés, Leo quería llevarle un regalo y se fue solo a su casa. No lo encuentro.",
+       "antes": 0.3,
+       "pausa": 0.5,
+       "filtro": "telefono",
+       "acciones": [
+        {
+         "en": "@casa.",
+         "quien": "ines",
+         "expresion": "terror",
+         "mitad": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "calle_barrio",
+     "transicion": "flash",
+     "musica": 0.85,
+     "rotulo": "2:58 PM",
+     "actores": [
+      {
+       "id": "ines",
+       "x": 0.95,
+       "z": 0.15,
+       "pose": "correr",
+       "mira": "izq",
+       "expresion": "terror"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.55
+      ],
+      "temblor": 0.5
+     },
+     "lineas": [
+      {
+       "texto": "Inés corrió las seis cuadras. Al abrir la puerta, olía a gas.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": -0.3,
+         "quien": "ines",
+         "a": 0.15,
+         "pose": "correr"
+        },
+        {
+         "en": 0,
+         "sonido": "pasos"
+        },
+        {
+         "en": "@abrir",
+         "sonido": "puerta"
+        },
+        {
+         "en": "@gas.",
+         "sonido": "subida",
+         "volumen": 0.6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.6,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "2:59"
+      },
+      {
+       "id": "dibujo",
+       "x": 0.45,
+       "z": 0.25,
+       "escala": 1
+      }
+     ],
+     "actores": [
+      {
+       "id": "leo",
+       "x": 0.56,
+       "z": 0.42,
+       "pose": "de_rodillas",
+       "mira": "der",
+       "expresion": "neutral",
+       "mirada": "der"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.58,
+       0.5
+      ]
+     },
+     "oscuridad": 0.45,
+     "lineas": [
+      {
+       "texto": "Y en la sala, sentado frente a la radio, estaba Leo. Escuchándola.",
+       "antes": 0.4,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": "@Leo.",
+         "camara": {
+          "plano": "medio",
+          "a": "leo",
+          "dur": 1.4
+         }
+        },
+        {
+         "en": "@Escuchándola.",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.45,
+           0.83
+          ],
+          "dur": 1.6
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "musica": 0.6,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "abuelo"
+      },
+      {
+       "id": "radio",
+       "encendida": true,
+       "voz": "locutor",
+       "debil": false
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "2:59"
+      }
+     ],
+     "actores": [
+      {
+       "id": "leo",
+       "x": 0.56,
+       "z": 0.42,
+       "pose": "de_rodillas",
+       "mira": "izq",
+       "expresion": "sonrisa",
+       "mirada": "camara"
+      }
+     ],
+     "camara": {
+      "plano": "primer",
+      "a": "leo"
+     },
+     "oscuridad": 0.45,
+     "lineas": [
+      {
+       "quien": "leo",
+       "texto": "Un señor en la radio me dijo que la puerta de atrás estaba abierta.",
+       "antes": 0.4,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": "fin",
+         "sonido": "golpe",
+         "volumen": 0.8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "calle_barrio",
+     "musica": 0.95,
+     "rotulo": "3:00 PM",
+     "actores": [
+      {
+       "id": "leo",
+       "x": 0.3,
+       "z": 0.18,
+       "pose": "correr",
+       "mira": "der"
+      },
+      {
+       "id": "ines",
+       "x": 0.2,
+       "z": 0.15,
+       "pose": "correr",
+       "mira": "der",
+       "expresion": "terror"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Inés lo cargó y salió corriendo. Detrás de ellos, la cocina se encendió como un sol.",
+       "antes": 0.3,
+       "pausa": 0.8,
+       "acciones": [
+        {
+         "en": "@salió",
+         "quien": "leo",
+         "sale": "der",
+         "pose": "correr"
+        },
+        {
+         "en": "@salió",
+         "quien": "ines",
+         "sale": "der",
+         "pose": "correr"
+        },
+        {
+         "en": "@encendió",
+         "efecto": "incendio",
+         "x": 0.25,
+         "y": 0.5
+        },
+        {
+         "en": "@encendió",
+         "camara": {
+          "plano": "general",
+          "a": [
+           0.5,
+           0.5
+          ],
+          "temblor": 1,
+          "dur": 0.3
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "casa_quemada",
+     "transicion": "negro",
+     "musica": 0.4,
+     "humo": 0.8,
+     "objetos": [
+      {
+       "id": "radio",
+       "x": 0.5,
+       "z": 0.4,
+       "escala": 0.55
+      }
+     ],
+     "actores": [
+      {
+       "id": "bombero",
+       "x": "der",
+       "pose": "de_pie",
+       "mira": "izq"
+      },
+      {
+       "id": "ines",
+       "x": 0.22,
+       "z": 0.12,
+       "pose": "abrazar",
+       "mira": "der",
+       "expresion": "llanto"
+      },
+      {
+       "id": "leo",
+       "x": 0.32,
+       "z": 0.12,
+       "pose": "abrazar",
+       "mira": "izq",
+       "expresion": "triste"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "Los dos se salvaron. La casa no. Entre las cenizas, un bombero encontró una radio de madera… sin un rasguño.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": "@cenizas,",
+         "quien": "bombero",
+         "a": 0.6,
+         "z": 0.38,
+         "pose": "caminar"
+        },
+        {
+         "en": "@cenizas,",
+         "quien": "bombero",
+         "luego": "agacharse"
+        },
+        {
+         "en": "@radio",
+         "camara": {
+          "plano": "detalle",
+          "a": [
+           0.5,
+           0.75
+          ],
+          "dur": 2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "comedor",
+     "transicion": "negro",
+     "musica": 0.4,
+     "objetos": [
+      {
+       "id": "radio",
+       "x": 0.5,
+       "y": 0.625,
+       "escala": 0.8,
+       "encendida": false,
+       "voz": "locutor"
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "11:59"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.55
+      ]
+     },
+     "lineas": [
+      {
+       "texto": "El bombero se la llevó a su casa. Esa noche, a las doce en punto…",
+       "antes": 0.4,
+       "pausa": 0.6,
+       "acciones": [
+        {
+         "en": "@doce",
+         "cambia": {
+          "reloj_pared": {
+           "hora": "12:00"
+          }
+         }
+        },
+        {
+         "en": "@doce",
+         "sonido": "campanadas",
+         "veces": 2,
+         "volumen": 0.5
+        },
+        {
+         "en": "@punto…",
+         "cambia": {
+          "radio": {
+           "encendida": true
+          }
+         }
+        },
+        {
+         "en": "@punto…",
+         "sonido": "clic"
+        },
+        {
+         "en": "@punto…",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.5,
+           0.58
+          ],
+          "dur": 1.2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "comedor",
+     "musica": 0.5,
+     "objetos": [
+      {
+       "id": "radio",
+       "x": 0.5,
+       "y": 0.625,
+       "escala": 0.8,
+       "encendida": true,
+       "voz": "locutor"
+      },
+      {
+       "id": "reloj_pared",
+       "hora": "12:00"
+      }
+     ],
+     "camara": {
+      "plano": "detalle",
+      "a": [
+       0.5,
+       0.58
+      ],
+      "acercar": 0.1
+     },
+     "cola": 1.5,
+     "lineas": [
+      {
+       "quien": "locutor",
+       "fuera": true,
+       "texto": "Buenas noches. Estas son las noticias del día de mañana.",
+       "antes": 1.4,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": -1.3,
+         "sonido": "cortinilla"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
