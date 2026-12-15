@@ -29,9 +29,13 @@ on:
         type: boolean
         default: true
       prueba:
-        description: Solo generar el video (sin publicar, sin avisos y sin gastar el historial); se baja de los artefactos de la corrida. En «formato» puedes poner «banderas:capital» para una variante
+        description: Solo generar el video (sin publicar, sin avisos y sin gastar el historial); se baja de los artefactos de la corrida.
         type: boolean
         default: false
+      variante:
+        description: Solo para pruebas con formato banderas (clasica, zoom, pixel, gris, real, relampago, gemelas, capital, tapada, mitad, sinreloj); vacío = la que toque
+        type: string
+        default: ''
 
 permissions:
   contents: read
@@ -43,7 +47,7 @@ jobs:
     with:
       cats: curiosidades-video
       # El formato viaja en «figura»; los horarios de noticias lo fijan, los demás siguen la rotación
-      figura: ${{ inputs.formato != 'auto' && inputs.formato || '' }}
+      figura: ${{ inputs.formato != 'auto' && format('{0}{1}', inputs.formato, inputs.variante && format(':{0}', inputs.variante) || '') || '' }}
       prueba: ${{ inputs.prueba == true }}
       publish: ${{ (inputs.tiktok == 'si' || contains(inputs.redes, 'tt')) && 'draft' || 'none' }}
       facebook: si
