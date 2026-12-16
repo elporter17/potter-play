@@ -60,7 +60,7 @@
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🕐",
-    "pregunta": "En un día (24 horas), ¿cuántas veces se superponen exactamente la aguja de las horas y la de los minutos?",
+    "pregunta": "Desde la medianoche hasta antes de la siguiente medianoche (24 horas), ¿cuántas veces se superponen exactamente el horario y el minutero?",
     "opciones": [
       "24",
       "22",
@@ -87,15 +87,15 @@
     "id": "retos-logica-007",
     "tema": "matematicas",
     "tipo": "reto",
-    "icono": "🧩",
-    "pregunta": "Ana es más alta que Bea, y Bea es más alta que Carla. ¿Quién es la más baja de las tres?",
+    "icono": "📦",
+    "pregunta": "Tres cajas dicen «Manzanas», «Naranjas» y «Mezcla», y TODAS las etiquetas están mal. ¿De qué caja sacas una sola fruta para corregirlas todas?",
     "opciones": [
-      "Carla",
-      "Bea",
-      "Ana"
+      "Mezcla",
+      "Manzanas",
+      "Naranjas"
     ],
     "respuesta": 0,
-    "explicacion": "De mayor a menor estatura: Ana, Bea, Carla. Carla es más baja que Bea, que a su vez es más baja que Ana."
+    "explicacion": "La de «Mezcla» tiene una sola fruta. Si sale manzana, es la de manzanas; la de «Naranjas» no puede tener naranjas, así que es la mezcla."
   },
   {
     "id": "retos-logica-008",
@@ -129,15 +129,15 @@
     "id": "retos-logica-010",
     "tema": "matematicas",
     "tipo": "reto",
-    "icono": "🧊",
-    "pregunta": "¿Cuántas aristas (bordes) tiene un cubo?",
+    "icono": "🟦",
+    "pregunta": "En un tablero de 3 × 3 casillas, ¿cuántos cuadrados hay en total, contando todos los tamaños?",
     "opciones": [
-      "12",
-      "8",
-      "6"
+      "9",
+      "13",
+      "14"
     ],
-    "respuesta": 0,
-    "explicacion": "Un cubo tiene 4 aristas arriba, 4 abajo y 4 verticales: 12. Los 8 son sus vértices y los 6, sus caras."
+    "respuesta": 2,
+    "explicacion": "Hay 9 de 1 × 1, 4 de 2 × 2 y 1 de 3 × 3: 9 + 4 + 1 = 14 cuadrados."
   },
   {
     "id": "retos-logica-011",
@@ -171,15 +171,15 @@
     "id": "retos-logica-013",
     "tema": "matematicas",
     "tipo": "reto",
-    "icono": "📐",
-    "pregunta": "Un rectángulo mide 6 cm de largo y 4 cm de ancho. ¿Cuál es su perímetro?",
+    "icono": "🏢",
+    "pregunta": "Subir del piso 1 al piso 3 te toma 30 segundos. Al mismo ritmo, ¿cuánto tardas del piso 1 al piso 6?",
     "opciones": [
-      "20 cm",
-      "24 cm",
-      "10 cm"
+      "60 segundos",
+      "75 segundos",
+      "90 segundos"
     ],
-    "respuesta": 0,
-    "explicacion": "El perímetro es la suma de los 4 lados: 6 + 4 + 6 + 4 = 20 cm. El 24 sería su área, en cm²."
+    "respuesta": 1,
+    "explicacion": "Del 1 al 3 subes 2 tramos: 15 s cada uno. Del 1 al 6 son 5 tramos: 5 × 15 = 75 s. El 60 es el error de contar pisos y no tramos."
   },
   {
     "id": "retos-logica-014",
@@ -270,7 +270,7 @@
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "👨‍👩‍👧‍👦",
-    "pregunta": "Cada niño tiene tantos hermanos como hermanas; cada niña, el doble de hermanos que hermanas. ¿Cuántos son?",
+    "pregunta": "En una familia, cada niño tiene tantos hermanos varones como hermanas; cada niña, el doble de hermanos varones que de hermanas. ¿Cuántos hijos son?",
     "opciones": [
       "7",
       "5",
@@ -409,15 +409,15 @@
     "id": "retos-logica-030",
     "tema": "matematicas",
     "tipo": "reto",
-    "icono": "🔺",
-    "pregunta": "¿Cuántas caras tiene una pirámide de base cuadrada, contando la base?",
+    "icono": "🎂",
+    "pregunta": "Juan nació el 29 de febrero de 2000. ¿Cuántas veces ha cumplido años en su fecha exacta hasta 2024, incluido?",
     "opciones": [
-      "4",
-      "5",
-      "6"
+      "6",
+      "24",
+      "7"
     ],
-    "respuesta": 1,
-    "explicacion": "Tiene 4 caras triangulares que suben hasta la punta, más la base cuadrada: 5 caras en total."
+    "respuesta": 0,
+    "explicacion": "Solo hay 29 de febrero en años bisiestos: 2004, 2008, 2012, 2016, 2020 y 2024. Son 6 cumpleaños exactos."
   },
   {
     "id": "retos-logica-031",
@@ -535,14 +535,14 @@
     "id": "retos-logica-039",
     "tema": "matematicas",
     "tipo": "reto",
-    "icono": "🥚",
-    "pregunta": "¿Cuántas unidades hay en una docena de docenas?",
+    "icono": "🔢",
+    "pregunta": "Las cifras de un número de dos cifras suman 10. Si las inviertes, el número aumenta 36. ¿Qué número es?",
     "opciones": [
-      "24",
-      "144",
-      "120"
+      "37",
+      "46",
+      "28"
     ],
-    "respuesta": 1,
-    "explicacion": "Una docena son 12. Una docena de docenas son 12 grupos de 12: 12 × 12 = 144 unidades, lo que se llama una gruesa."
+    "respuesta": 0,
+    "explicacion": "Al invertirlo crece 9 × (diferencia de cifras) = 36, así que difieren en 4. Cifras que suman 10 y difieren en 4: 3 y 7. 37 → 73 (+36)."
   }
 ]

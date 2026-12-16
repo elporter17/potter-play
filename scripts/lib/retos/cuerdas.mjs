@@ -25,6 +25,11 @@ const LETRAS = 'ABCDE';
 const Y_ARRIBA = 540, Y_ABAJO = 1140, TRAZA = 0.9, RECORRE = 1.3, FIN = 2.3;
 const xs = (n) => (i) => 540 + (i - (n - 1) / 2) * Math.min(230, 860 / (n - 1));
 
+// Lo que menos se cruza una cuerda (cuántas veces cambia de carril)
+function cruces(filas, n) {
+  return Math.min(...[...Array(n).keys()].map((c) => filas.reduce((s, f, i) => s + (f[c] !== (i ? filas[i - 1][c] : c) ? 1 : 0), 0)));
+}
+
 export function crear(nivel, usados, h) {
   const L = NIVELES[Math.min(4, nivel)], n = L.n, X = xs(n);
   // Carriles por fila: en cada fila algunas cuerdas vecinas se cruzan (cambian de carril con la de al lado), así cada
@@ -38,7 +43,8 @@ export function crear(nivel, usados, h) {
       filas.push(sig); carril = sig;
     }
     destino = carril;
-  } while (destino.filter((d, i) => d === i).length > (n > 3 ? 1 : 0) && ++k < 50);
+    // 2026-12-16: cada cuerda se cruza al menos dos veces (antes podía salir una recta, sin tocar a nadie: regalada)
+  } while ((destino.filter((d, i) => d === i).length > (n > 3 ? 1 : 0) || cruces(filas, n) < 2) && ++k < 200);
   const paso = (Y_ABAJO - Y_ARRIBA) / (L.filas + 1), lateral = Math.min(230, 860 / (n - 1)) * 0.16;
   const puntos = [...Array(n).keys()].map((c) => [
     [X(c), Y_ARRIBA],

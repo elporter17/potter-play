@@ -1,6 +1,7 @@
-// Simón dice (2026-12-14): cuatro botones de colores (cada uno con su figura y su nota) se encienden en una secuencia;
-// después sale la pregunta «¿cuál fue la secuencia?» con tres opciones casi iguales (dos colores cambiados de lugar o
-// uno distinto). Cada nivel con una secuencia más larga y más rápida. El reloj arranca cuando termina (relojDesde).
+// Simón dice (2026-12-14): cuatro botones de colores (cada uno con su figura y su nota) se encienden en una secuencia.
+// Pregunta (2026-12-16, dueño: «no hay diferencias claras»): antes eran tres secuencias de bolitas casi iguales, imposibles
+// de comparar en 3 s. Ahora es una prueba de memoria de verdad con una respuesta clara: «¿de qué color fue la quinta
+// luz?» o «¿cuántas veces se encendió el azul?», con tres opciones bien distintas. Cada nivel, más luces y más rápidas.
 export const id = 'simon';
 export const mezclable = true;
 export const conRespuesta = true;
@@ -11,41 +12,45 @@ export const formato = {
   n: 5,
   lineas: [{ texto: 'SIMÓN', size: 160, color: 'acento' }, { texto: 'DICE', size: 150 }, { texto: 'Memoriza las luces 🔴🟢🔵🟡', size: 54, color: 'rgba(255,255,255,0.85)' }],
   iconos: ['🔴', '🟢', '🔵', '🟡', '🧠'],
-  descripcion: '🔴🟢🔵🟡 Simón dice: mira el orden en que se encienden las luces y elige la secuencia correcta. Cada nivel más larga y más rápida.',
+  descripcion: '🔴🟢🔵🟡 Simón dice: memoriza el orden de las luces. Después te pregunto de qué color fue una de ellas o cuántas veces se encendió un color. Cada nivel más larga y más rápida.',
   tags: ['retos', 'memoria', 'simondice', 'juegosmentales', 'agilidadmental']
 };
 
 // Botones: color apagado y encendido, figura, emoji de la opción y nota MIDI
 const PADS = [
-  { base: '#8f1d24', luz: '#ff4d57', forma: 'circulo', emo: '🔴', nota: 64 },
-  { base: '#17703c', luz: '#3cf08a', forma: 'triangulo', emo: '🟢', nota: 67 },
-  { base: '#1d3f8f', luz: '#4d9bff', forma: 'estrella', emo: '🔵', nota: 72 },
-  { base: '#8a6d0b', luz: '#ffe14d', forma: 'corazon', emo: '🟡', nota: 76 }
+  { base: '#8f1d24', luz: '#ff4d57', forma: 'circulo', emo: '🔴', nombre: 'Rojo', nota: 64 },
+  { base: '#17703c', luz: '#3cf08a', forma: 'triangulo', emo: '🟢', nombre: 'Verde', nota: 67 },
+  { base: '#1d3f8f', luz: '#4d9bff', forma: 'estrella', emo: '🔵', nombre: 'Azul', nota: 72 },
+  { base: '#8a6d0b', luz: '#ffe14d', forma: 'corazon', emo: '🟡', nombre: 'Amarillo', nota: 76 }
 ];
 // Dificultad (2026-12-15): de 6 a 10 luces y más rápidas (con 4 era fácil para un adulto)
 const NIVELES = [{ largo: 6, on: 0.36, gap: 0.1 }, { largo: 7, on: 0.32, gap: 0.09 }, { largo: 8, on: 0.28, gap: 0.08 }, { largo: 9, on: 0.25, gap: 0.07 }, { largo: 10, on: 0.22, gap: 0.06 }];
-const INICIO = 0.7, PIENSA = 3.5;
+const INICIO = 0.7, PIENSA = 4;
+const ORDINAL = ['primera', 'segunda', 'tercera', 'cuarta', 'quinta', 'sexta', 'séptima', 'octava', 'novena', 'décima'];
 
 export function crear(nivel, usados, h) {
   const L = NIVELES[Math.min(4, nivel)], seq = [];
   // Sin el mismo color tres veces seguidas
   while (seq.length < L.largo) { const c = h.entre(0, 3); if (seq.length >= 2 && seq.at(-1) === c && seq.at(-2) === c) continue; seq.push(c); }
-  const clave = (s) => s.join('');
-  // Opciones falsas: dos vecinos distintos cambiados de lugar, o uno cambiado de color
-  const falsas = new Set();
-  while (falsas.size < 2) {
-    const s = [...seq];
-    if (Math.random() < 0.55) { const i = h.entre(0, s.length - 2); if (s[i] === s[i + 1]) continue; [s[i], s[i + 1]] = [s[i + 1], s[i]]; }
-    else { const i = h.entre(1, s.length - 1); s[i] = h.azar([0, 1, 2, 3].filter((c) => c !== s[i])); }
-    if (clave(s) !== clave(seq)) falsas.add(clave(s));
+  const texto = (s) => s.map((c) => PADS[c].emo).join(' ');
+  // Dos preguntas con una sola respuesta clara: el color de una luz (nunca la primera ni la última, que se recuerdan
+  // solas) o cuántas veces se encendió un color que salió al menos dos veces
+  const veces = [0, 1, 2, 3].map((c) => seq.filter((x) => x === c).length), repetidos = [0, 1, 2, 3].filter((c) => veces[c] >= 2);
+  let pregunta, opciones, respuesta, dato;
+  if (repetidos.length && Math.random() < 0.4) {
+    const c = h.azar(repetidos), n = veces[c], otras = h.mezclar([-1, 1, 2].filter((d) => n + d > 0)).slice(0, 2);
+    const ops = h.mezclar([n, ...otras.map((d) => n + d)]);
+    pregunta = `¿Cuántas veces se encendió el ${PADS[c].emo}?`; opciones = ops.map(String); respuesta = ops.indexOf(n); dato = `${PADS[c].nombre}: ${n} veces`;
+  } else {
+    const i = h.entre(2, seq.length - 2), c = seq[i], ops = h.mezclar([c, ...h.mezclar([0, 1, 2, 3].filter((x) => x !== c)).slice(0, 2)]);
+    pregunta = `¿De qué color fue la ${ORDINAL[i]} luz?`; opciones = ops.map((k) => `${PADS[k].emo} ${PADS[k].nombre}`); respuesta = ops.indexOf(c); dato = `${ORDINAL[i]}: ${PADS[c].nombre}`;
   }
-  const ops = h.mezclar([clave(seq), ...falsas]), texto = (k) => [...k].map((c) => PADS[+c].emo).join(' ');
   const luces = seq.map((c, i) => ({ c, t: +(INICIO + i * (L.on + L.gap)).toFixed(3), d: L.on }));
   const fin = luces.at(-1).t + L.on, relojDesde = +(fin + 0.25).toFixed(2), piensa = +(relojDesde + PIENSA).toFixed(2);
   const sonidos = [[0, 'whoosh'], ...luces.map((l) => [l.t, 'nota', PADS[l.c].nota, l.d * 0.95]), [relojDesde, 'pop'], [piensa - 3, 'tock'], [piensa - 2, 'tick'], [piensa - 1, 'tick'], [piensa, 'pop']];
   return {
-    piensa, relojDesde, pregunta: '¿Cuál fue la secuencia?', opciones: ops.map(texto), respuesta: ops.indexOf(clave(seq)),
-    resp: `${texto(clave(seq))} (${seq.length} luces)`, datos: { luces, fin }, sonidos
+    piensa, relojDesde, pregunta, opciones, respuesta,
+    resp: `${dato} · ${texto(seq)}`, datos: { luces, fin }, sonidos
   };
 }
 
@@ -56,7 +61,7 @@ export function dibujar(ctx, e, lt, A) {
   const { W, font, BLACK, caja, back, ease, clamp } = A, d = e.datos, termino = lt >= d.fin;
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   if (!termino) A.entrar(ctx, lt / 0.3, () => { ctx.font = font(400, 60, BLACK); ctx.fillStyle = '#fff'; ctx.fillText('👀 Mira el orden', W / 2, 410); }, { dy: -30 });
-  else { const s = back((lt - d.fin) / 0.35); if (s > 0.01) A.escala(ctx, s, W / 2, 410, () => { ctx.font = font(400, 62, BLACK); ctx.fillStyle = e.tema.acento; ctx.fillText(e.pregunta, W / 2, 410); }); }
+  else { const s = back((lt - d.fin) / 0.35); if (s > 0.01) A.escala(ctx, s, W / 2, 410, () => { let t = 62; do { ctx.font = font(400, t, BLACK); } while (ctx.measureText(e.pregunta).width > 960 && (t -= 2) > 36); ctx.fillStyle = e.tema.acento; ctx.fillText(e.pregunta, W / 2, 410); }); }
   // Qué botón está encendido ahora (y cuánto: sube rápido y baja suave)
   const on = d.luces.find((l) => lt >= l.t && lt < l.t + l.d + 0.12);
   const brillo = on ? (lt < on.t + 0.05 ? (lt - on.t) / 0.05 : 1 - clamp((lt - on.t - on.d) / 0.12)) : 0;
@@ -74,12 +79,12 @@ export function dibujar(ctx, e, lt, A) {
       A.forma(ctx, p.forma, prendido ? '#ffffff' : 'rgba(255,255,255,0.35)', cx, cy, 58);
     });
   });
-  // Puntitos: cuántas luces van (se llenan al encenderse)
+  // Puntitos: cuántas luces van (se llenan de blanco: con el color se podía pausar y leer la respuesta)
   if (!termino) {
     const n = d.luces.length, sep = 46;
     d.luces.forEach((l, i) => {
       const x = W / 2 + (i - (n - 1) / 2) * sep, hecho = lt >= l.t;
-      ctx.beginPath(); ctx.arc(x, 1175, 14, 0, Math.PI * 2); ctx.fillStyle = hecho ? PADS[l.c].luz : 'rgba(255,255,255,0.22)'; ctx.fill();
+      ctx.beginPath(); ctx.arc(x, 1175, 14, 0, Math.PI * 2); ctx.fillStyle = hecho ? '#ffffff' : 'rgba(255,255,255,0.22)'; ctx.fill();
     });
     alfaTexto(ctx, A, lt);
   } else {

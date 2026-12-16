@@ -17,13 +17,14 @@ export const formato = {
 };
 
 // [base, intruso] por nivel: del más fácil de ver al más escondido. Ojo: solo pares que se distinguen en la fuente
-// (nada de «l» contra «I», que en sans salen iguales).
+// (nada de «l» contra «I», que en sans salen iguales). 2026-12-16: fuera también la «O» contra el cero: en esta fuente
+// y a este tamaño salen idénticos (no había diferencia real que encontrar).
 const PARES = [
   [['64', '46'], ['b', 'd'], ['p', 'q'], ['M', 'N'], ['E', 'F'], ['25', '52'], ['SOL', 'SAL'], ['W', 'V']],
   [['8', 'B'], ['HEAD', 'HE4D'], ['S', '5'], ['Z', '2'], ['mn', 'nm'], ['21', '12'], ['O', 'Q'], ['GO', 'CO']],
-  [['m', 'rn'], ['W', 'VV'], ['d', 'cl'], ['808', '8O8'], ['HOLA', 'H0LA'], ['123', '132'], ['OK', '0K'], ['Ñ', 'N']],
-  [['525', '552'], ['pqp', 'pqq'], ['dbd', 'dbb'], ['MNM', 'MMN'], ['E3E', 'E3F'], ['SOS', 'S0S'], ['B8B', 'B88']],
-  [['8B8', '8BB'], ['0O0', '0OO'], ['5S5', '5SS'], ['OQO', 'OOO'], ['rnr', 'rmr'], ['O0O', 'OOO'], ['nmn', 'nnn']]
+  [['m', 'rn'], ['W', 'VV'], ['d', 'cl'], ['808', '868'], ['HOLA', 'HCLA'], ['123', '132'], ['EF', 'FE'], ['Ñ', 'N']],
+  [['525', '552'], ['pqp', 'pqq'], ['dbd', 'dbb'], ['MNM', 'MMN'], ['E3E', 'E3F'], ['696', '669'], ['B8B', 'B88']],
+  [['8B8', '8BB'], ['bdb', 'bdd'], ['5S5', '5SS'], ['OQO', 'OOO'], ['rnr', 'rmr'], ['696', '699'], ['nmn', 'nnn']]
 ];
 // columnas × filas por nivel
 const TAM = [[7, 9], [8, 10], [8, 11], [9, 11], [10, 12]];

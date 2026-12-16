@@ -73,15 +73,15 @@
     "id": "retos-numeros-006",
     "tema": "matematicas",
     "tipo": "reto",
-    "icono": "🎂",
-    "pregunta": "Hace 5 años, Sara tenía 20 años. ¿Cuántos años tendrá dentro de 5 años?",
+    "icono": "👨‍👦",
+    "pregunta": "Un papá tiene el triple de la edad de su hijo. Dentro de 15 años tendrá el doble. ¿Cuántos años tiene hoy el hijo?",
     "opciones": [
-      "30",
-      "25",
-      "35"
+      "15",
+      "10",
+      "20"
     ],
     "respuesta": 0,
-    "explicacion": "Hoy tiene 20 + 5 = 25 años. Dentro de 5 años tendrá 25 + 5 = 30."
+    "explicacion": "Hijo x, papá 3x. Dentro de 15 años: 3x + 15 = 2(x + 15), así que x = 15. Hoy 15 y 45; luego 30 y 60."
   },
   {
     "id": "retos-numeros-007",
@@ -395,22 +395,22 @@
     "id": "retos-numeros-029",
     "tema": "matematicas",
     "tipo": "reto",
-    "icono": "🍰",
-    "pregunta": "¿Cuánto es 1/2 + 1/3?",
+    "icono": "🔢",
+    "pregunta": "¿Cuántos números del 1 al 100 son múltiplos de 3 o de 5?",
     "opciones": [
-      "2/5",
-      "5/6",
-      "1/6"
+      "47",
+      "53",
+      "41"
     ],
-    "respuesta": 1,
-    "explicacion": "Con denominador común 6: 1/2 = 3/6 y 1/3 = 2/6, que suman 5/6. Sumar arriba y abajo (2/5) es el error típico."
+    "respuesta": 0,
+    "explicacion": "Múltiplos de 3: 33. De 5: 20. Los de 15 (6) se contaron dos veces: 33 + 20 − 6 = 47. El 53 es el error de no restarlos."
   },
   {
     "id": "retos-numeros-030",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🪰",
-    "pregunta": "Dos bicis a 30 km se acercan a 15 km/h cada una. Una mosca vuela entre ellas a 40 km/h hasta que se juntan. ¿Cuántos km vuela?",
+    "pregunta": "Dos bicis están a 30 km una de otra y se acercan a 15 km/h cada una. Una mosca vuela entre ellas a 40 km/h hasta que se juntan. ¿Cuántos km vuela?",
     "opciones": [
       "40 km",
       "30 km",

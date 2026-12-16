@@ -17,10 +17,9 @@
   { "id": "cab-paraiso", "nivel": 3, "tipo": "capital", "icono": "🌽", "p": "¿Cuál es la cabecera de El Paraíso?", "ok": "Yuscarán", "malas": ["Danlí", "El Paraíso"] },
   { "id": "cab-gad", "nivel": 3, "tipo": "capital", "icono": "🦜", "p": "¿Cuál es la cabecera de Gracias a Dios?", "ok": "Puerto Lempira", "malas": ["Brus Laguna", "Gracias"] },
   { "id": "cab-ocotepeque", "nivel": 4, "tipo": "capital", "icono": "⛰️", "p": "¿Cuál es la cabecera de Ocotepeque?", "ok": "Nueva Ocotepeque", "malas": ["Santa Rosa de Copán", "Gracias"] },
-
   { "id": "dep-ruinas-copan", "nivel": 0, "tipo": "depto", "icono": "🗿", "p": "Las ruinas mayas de Copán están en…", "ok": "Copán", "malas": ["Lempira", "Ocotepeque"] },
   { "id": "dep-roatan", "nivel": 0, "tipo": "depto", "icono": "🏝️", "p": "La isla de Roatán es del departamento de…", "ok": "Islas de la Bahía", "malas": ["Atlántida", "Colón"] },
-  { "id": "dep-tapado", "nivel": 0, "tipo": "depto", "icono": "🍲", "p": "El tapado olanchano es típico de…", "ok": "Olancho", "malas": ["Colón", "Yoro"] },
+  { "id": "dep-talgua", "nivel": 2, "tipo": "depto", "icono": "💀", "p": "La Cueva de Talgua, la «cueva de las calaveras brillantes», está en…", "ok": "Olancho", "malas": ["Colón", "El Paraíso"] },
   { "id": "dep-suyapa", "nivel": 1, "tipo": "depto", "icono": "⛪", "p": "La Basílica de Suyapa está en…", "ok": "Francisco Morazán", "malas": ["Comayagua", "El Paraíso"] },
   { "id": "dep-valle-angeles", "nivel": 1, "tipo": "depto", "icono": "🏘️", "p": "Valle de Ángeles es un pueblo de…", "ok": "Francisco Morazán", "malas": ["El Paraíso", "Comayagua"] },
   { "id": "dep-lluvia-peces", "nivel": 1, "tipo": "depto", "icono": "🐟", "p": "La famosa «lluvia de peces» es en…", "ok": "Yoro", "malas": ["Olancho", "Colón"] },
@@ -45,7 +44,6 @@
   { "id": "dep-san-cristobal", "nivel": 3, "tipo": "depto", "icono": "🏰", "p": "El Fuerte San Cristóbal, en la ciudad de Gracias, está en…", "ok": "Lempira", "malas": ["Gracias a Dios", "Ocotepeque"] },
   { "id": "dep-taulabe", "nivel": 4, "tipo": "depto", "icono": "🦇", "p": "Las Cuevas de Taulabé están en…", "ok": "Comayagua", "malas": ["Santa Bárbara", "Intibucá"] },
   { "id": "dep-marcala", "nivel": 3, "tipo": "depto", "icono": "☕", "p": "Marcala, famosa por su café, está en…", "ok": "La Paz", "malas": ["Intibucá", "Lempira"] },
-
   { "id": "pal-cipote", "nivel": 0, "tipo": "palabra", "icono": "🧒", "p": "«Cipote» significa…", "ok": "Niño", "malas": ["Amigo", "Chisme"] },
   { "id": "pal-pisto", "nivel": 0, "tipo": "palabra", "icono": "💵", "p": "«Pisto» significa…", "ok": "Dinero", "malas": ["Comida", "Fiesta"] },
   { "id": "pal-catracho", "nivel": 0, "tipo": "palabra", "icono": "🇭🇳", "p": "«Catracho» significa…", "ok": "Hondureño", "malas": ["Guatemalteco", "Salvadoreño"] },
@@ -71,7 +69,6 @@
   { "id": "pal-chinear", "nivel": 3, "tipo": "palabra", "icono": "👶", "p": "«Chinear» a un bebé es…", "ok": "Cargarlo en brazos", "malas": ["Regañarlo", "Dormirlo"] },
   { "id": "pal-buzo", "nivel": 3, "tipo": "palabra", "icono": "👀", "p": "«Ponete buzo» significa…", "ok": "Ponte atento", "malas": ["Ponte un suéter", "Ponte a nadar"] },
   { "id": "pal-cachimbazo", "nivel": 4, "tipo": "palabra", "icono": "💥", "p": "Un «cachimbazo» es…", "ok": "Un golpe fuerte", "malas": ["Un trago de licor", "Un grito"] },
-
   { "id": "dat-moneda", "nivel": 0, "tipo": "dato", "icono": "💵", "p": "¿Cuál es la moneda de Honduras?", "ok": "El lempira", "malas": ["El colón", "El quetzal"] },
   { "id": "dat-capital", "nivel": 0, "tipo": "dato", "icono": "🏛️", "p": "¿Cuál es la capital de Honduras?", "ok": "Tegucigalpa", "malas": ["San Pedro Sula", "Comayagua"] },
   { "id": "dat-independencia", "nivel": 0, "tipo": "dato", "icono": "🎉", "p": "¿Qué día se celebra la independencia de Honduras?", "ok": "15 de septiembre", "malas": ["1 de septiembre", "12 de octubre"] },
@@ -86,7 +83,7 @@
   { "id": "dat-departamentos", "nivel": 1, "tipo": "dato", "icono": "🗺️", "p": "¿Cuántos departamentos tiene Honduras?", "ok": "18", "malas": ["16", "20"] },
   { "id": "dat-no-limita", "nivel": 1, "tipo": "dato", "icono": "🗺️", "p": "¿Con cuál de estos países NO limita Honduras?", "ok": "Costa Rica", "malas": ["Guatemala", "Nicaragua"] },
   { "id": "dat-lempira-lenca", "nivel": 1, "tipo": "dato", "icono": "🪶", "p": "El cacique Lempira era del pueblo…", "ok": "Lenca", "malas": ["Maya", "Garífuna"] },
-  { "id": "dat-yojoa", "nivel": 1, "tipo": "dato", "icono": "🏞️", "p": "¿Cuál es el lago natural más grande de Honduras?", "ok": "El Lago de Yojoa", "malas": ["El Lago de Atitlán", "El Lago de Nicaragua"] },
+  { "id": "dat-yojoa", "nivel": 1, "tipo": "dato", "icono": "🏞️", "p": "¿Cuál es el lago natural más grande de Honduras?", "ok": "El Lago de Yojoa", "malas": ["El embalse de El Cajón", "La laguna de Ticamaya"] },
   { "id": "dat-fonseca", "nivel": 1, "tipo": "dato", "icono": "⛵", "p": "¿Qué golfo tiene Honduras en el Pacífico?", "ok": "El golfo de Fonseca", "malas": ["El golfo de Honduras", "El golfo de Panamá"] },
   { "id": "dat-clasico", "nivel": 1, "tipo": "dato", "icono": "⚽", "p": "¿Qué equipos juegan el clásico capitalino?", "ok": "Olimpia y Motagua", "malas": ["Real España y Marathón", "Olimpia y Real España"] },
   { "id": "dat-olimpia-leon", "nivel": 1, "tipo": "dato", "icono": "🦁", "p": "¿A qué equipo le dicen «el León»?", "ok": "Olimpia", "malas": ["Motagua", "Real España"] },
@@ -116,7 +113,6 @@
   { "id": "dat-rio-largo", "nivel": 4, "tipo": "dato", "icono": "🏞️", "p": "¿Cuál es el río más largo de Honduras?", "ok": "El Patuca", "malas": ["El Ulúa", "El Aguán"] },
   { "id": "dat-montana", "nivel": 4, "tipo": "dato", "icono": "⛰️", "p": "¿Cuál es la montaña más alta de Honduras?", "ok": "Cerro Las Minas (Celaque)", "malas": ["Pico Bonito", "Cerro Uyuca"] },
   { "id": "dat-catracho-origen", "nivel": 4, "tipo": "dato", "icono": "🎖️", "p": "Se dice que «catracho» viene del apellido del general…", "ok": "Florencio Xatruch", "malas": ["Francisco Morazán", "José Trinidad Cabañas"] },
-
   { "id": "vf-dos-mares", "nivel": 0, "tipo": "vf", "icono": "🌊", "p": "Honduras tiene costa en el mar Caribe y en el océano Pacífico.", "ok": "Verdadero", "malas": ["Falso"] },
   { "id": "vf-mexico", "nivel": 0, "tipo": "vf", "icono": "🗺️", "p": "Honduras limita con México.", "ok": "Falso", "malas": ["Verdadero"], "explica": "limita con GT, SV y NI" },
   { "id": "vf-colon", "nivel": 0, "tipo": "vf", "icono": "💵", "p": "La moneda de Honduras es el colón.", "ok": "Falso", "malas": ["Verdadero"], "explica": "es el lempira" },
@@ -137,7 +133,7 @@
   { "id": "vf-islas-depto", "nivel": 2, "tipo": "vf", "icono": "🏝️", "p": "Islas de la Bahía es un departamento.", "ok": "Verdadero", "malas": ["Falso"] },
   { "id": "vf-ceiba-colon", "nivel": 2, "tipo": "vf", "icono": "🌴", "p": "La Ceiba es la cabecera de Colón.", "ok": "Falso", "malas": ["Verdadero"], "explica": "es de Atlántida" },
   { "id": "vf-rosa", "nivel": 3, "tipo": "vf", "icono": "🌹", "p": "La flor nacional de Honduras es la rosa.", "ok": "Falso", "malas": ["Verdadero"], "explica": "es la orquídea" },
-  { "id": "vf-misma-indep", "nivel": 3, "tipo": "vf", "icono": "📜", "p": "Honduras y Guatemala se independizaron de España el mismo día.", "ok": "Verdadero", "malas": ["Falso"], "explica": "15 sep. 1821" },
+  { "id": "vf-misma-indep", "nivel": 3, "tipo": "vf", "icono": "📜", "p": "Honduras y Guatemala celebran su independencia el mismo día.", "ok": "Verdadero", "malas": ["Falso"], "explica": "ambos el 15 de septiembre" },
   { "id": "vf-puerto-lempira", "nivel": 3, "tipo": "vf", "icono": "🦜", "p": "Puerto Lempira está en La Mosquitia.", "ok": "Verdadero", "malas": ["Falso"] },
   { "id": "vf-morazan-tegus", "nivel": 3, "tipo": "vf", "icono": "🎖️", "p": "Francisco Morazán nació en Tegucigalpa.", "ok": "Verdadero", "malas": ["Falso"], "explica": "en 1792" }
 ]

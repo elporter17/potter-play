@@ -17,28 +17,32 @@ export const formato = {
 };
 
 // Grupos de formas parecidas: [emoji, nombre]; de más fácil a más difícil
+// Revisado el 2026-12-16 con la hoja de siluetas (out/revision): solo grupos cuyas sombras SÍ se distinguen si miras
+// bien (cuernos, cuello, cola, trompa…). Fuera: tigre/leopardo/gato (sombras idénticas), manzana/tomate/durazno (tres
+// bolas) y «Dinosaurio» junto a «T-rex» (el T-rex también es dinosaurio: dos respuestas buenas)
 const GRUPOS = [
+  [['🦒', 'Jirafa'], ['🦙', 'Llama'], ['🐪', 'Camello']],
+  [['🦆', 'Pato'], ['🦢', 'Cisne'], ['🕊️', 'Paloma']],
+  [['🦌', 'Venado'], ['🐐', 'Cabra'], ['🐑', 'Oveja']],
+  [['🐘', 'Elefante'], ['🦣', 'Mamut'], ['🦏', 'Rinoceronte']],
+  [['🦉', 'Búho'], ['🦅', 'Águila'], ['🐧', 'Pingüino']],
+  [['🐓', 'Gallo'], ['🦃', 'Pavo'], ['🦚', 'Pavo real']],
+  [['🦏', 'Rinoceronte'], ['🦛', 'Hipopótamo'], ['🐃', 'Búfalo']],
   [['🐇', 'Conejo'], ['🐿️', 'Ardilla'], ['🐁', 'Ratón']],
   [['🦈', 'Tiburón'], ['🐬', 'Delfín'], ['🐋', 'Ballena']],
-  [['🐈', 'Gato'], ['🐕', 'Perro'], ['🦊', 'Zorro']],
-  [['🦖', 'T-rex'], ['🦕', 'Dinosaurio'], ['🐊', 'Cocodrilo']],
-  [['🐓', 'Gallo'], ['🦃', 'Pavo'], ['🦚', 'Pavo real']],
-  [['🦒', 'Jirafa'], ['🦙', 'Llama'], ['🐪', 'Camello']],
-  [['🦏', 'Rinoceronte'], ['🦛', 'Hipopótamo'], ['🐃', 'Búfalo']],
-  [['🍎', 'Manzana'], ['🍅', 'Tomate'], ['🍑', 'Durazno']],
-  [['🦆', 'Pato'], ['🦢', 'Cisne'], ['🕊️', 'Paloma']],
-  [['🐅', 'Tigre'], ['🐆', 'Leopardo'], ['🐈', 'Gato']],
-  [['🎻', 'Violín'], ['🎸', 'Guitarra'], ['🪕', 'Banjo']]
+  [['🎻', 'Violín'], ['🎸', 'Guitarra'], ['🪕', 'Banjo']],
+  [['🦖', 'T-rex'], ['🐊', 'Cocodrilo'], ['🦎', 'Lagartija']],
+  [['🐎', 'Caballo'], ['🦓', 'Cebra'], ['🫏', 'Burro']]
 ];
 // Qué grupos tocan por nivel y cómo se deforma la sombra
 // Dificultad (2026-12-15, con la vara del escondido nuevo): solo grupos de formas casi iguales, opciones solo con el
 // nombre (sin el emoji para comparar), y desde el primer nivel volteada; luego girada y de cerca
 const NIVELES = [
-  { grupos: [0, 6], espejo: true, giro: 0.3, cerca: 1, piensa: 5 },
-  { grupos: [2, 9], espejo: true, giro: 0.45, cerca: 1, piensa: 5 },
-  { grupos: [3, 10], espejo: true, giro: 0.6, cerca: 1.35, piensa: 5 },
-  { grupos: [4, 10], espejo: true, giro: 0.8, cerca: 1.55, piensa: 5 },
-  { grupos: [5, 10], espejo: true, giro: 1.0, cerca: 1.75, piensa: 5 }
+  { grupos: [0, 4], espejo: true, giro: 0.3, cerca: 1, piensa: 5 },
+  { grupos: [2, 6], espejo: true, giro: 0.45, cerca: 1, piensa: 5 },
+  { grupos: [4, 8], espejo: true, giro: 0.6, cerca: 1.35, piensa: 5 },
+  { grupos: [6, 10], espejo: true, giro: 0.8, cerca: 1.55, piensa: 5 },
+  { grupos: [7, 11], espejo: true, giro: 1.0, cerca: 1.75, piensa: 5 }
 ];
 const CX = 540, CY = 650, TAM = 330, BARRE = 0.8;
 
