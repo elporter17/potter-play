@@ -1,0 +1,90 @@
+{
+  "id": "explica-mundo-baarle-frontera-casas",
+  "motor": "explica",
+  "titulo": "La frontera que cruza la sala",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "belgica", "paisesbajos", "fronteras", "geografia", "curiosidades"],
+  "descripcion": "En Baarle la frontera entre Bélgica y Países Bajos corta casas, tiendas y hasta puertas. Tu país depende de dónde esté la entrada.",
+  "musica": "pop",
+  "paleta": { "a": "#ffe9a8", "b": "#e8b54a" },
+  "gancho": "Aquí cambias de país sin levantarte del sillón.",
+  "picardia": "Es de los pocos lugares donde sí importa por dónde entras.",
+  "dibujos": {
+    "casa_con_frontera": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 760 560\"><rect x='0' y='0' width='380' height='560' fill='#ffe9a8' rx='26'/><rect x='360' y='0' width='400' height='560' fill='#bcd6f5' rx='26'/><rect x='360' y='0' width='20' height='560' fill='#ffe9a8'/><ellipse cx='380' cy='532' rx='320' ry='12' fill='#000000' opacity='0.15'/><rect x='100' y='200' width='560' height='320' fill='#f7ecd8'/><rect x='480' y='200' width='180' height='320' fill='#e8d8ba'/><path d='M60 214 L380 56 L700 214 Z' fill='#c4543f'/><path d='M380 56 L700 214 H560 Z' fill='#a84432'/><rect x='130' y='250' width='230' height='230' fill='#fff8ea' rx='8'/><rect x='400' y='250' width='230' height='230' fill='#fff8ea' rx='8'/><rect x='150' y='370' width='190' height='60' fill='#3f9a78' rx='18'/><rect x='150' y='330' width='190' height='66' fill='#4fb48e' rx='18'/><rect x='136' y='360' width='34' height='80' fill='#2f7d60' rx='12'/><rect x='322' y='360' width='34' height='80' fill='#2f7d60' rx='12'/><rect x='430' y='300' width='120' height='80' fill='#2b3038' rx='8'/><rect x='440' y='310' width='100' height='60' fill='#6fc3f0' rx='4'/><rect x='420' y='390' width='140' height='16' fill='#8a5a33' rx='4'/><rect x='436' y='406' width='12' height='50' fill='#8a5a33'/><rect x='532' y='406' width='12' height='50' fill='#8a5a33'/><rect x='584' y='300' width='8' height='150' fill='#8a5a33'/><path d='M564 330 L574 288 H602 L612 330 Z' fill='#ffcf33'/><path d='M380 0 V560' fill='none' stroke='#e8483b' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='30 20'/><g transform='translate(210 96)'><rect x='0' y='0' width='6' height='86' fill='#6b5a4a' rx='3'/><rect x='6' y='2' width='22' height='40' fill='#1d1d1b'/><rect x='28' y='2' width='22' height='40' fill='#fdda24'/><rect x='50' y='2' width='22' height='40' fill='#ef3340'/></g><g transform='translate(500 96)'><rect x='0' y='0' width='6' height='86' fill='#6b5a4a' rx='3'/><rect x='6' y='2' width='66' height='14' fill='#ae1c28'/><rect x='6' y='16' width='66' height='13' fill='#ffffff'/><rect x='6' y='29' width='66' height='13' fill='#21468b'/></g></svg>",
+    "mapa_baarle": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 820 620\"><rect x='0' y='0' width='820' height='620' fill='#a9cdf3' rx='30'/><path d='M0 150 Q200 120 380 200 T820 170 M120 0 Q180 300 100 620 M620 0 Q560 260 660 620' fill='none' stroke='#c9dff7' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/><path d='M250 170 L420 130 L520 190 L600 170 L640 300 L560 420 L430 460 L330 420 L240 440 L200 300 Z' fill='#ffd860' stroke='#e0a800' stroke-width='6'/><path d='M680 90 L760 80 L780 150 L710 170 Z' fill='#ffd860' stroke='#e0a800' stroke-width='5'/><path d='M60 70 L140 60 L160 120 L90 150 Z' fill='#ffd860' stroke='#e0a800' stroke-width='5'/><path d='M60 330 L130 310 L150 380 L80 400 Z' fill='#ffd860' stroke='#e0a800' stroke-width='5'/><path d='M700 260 L770 250 L780 310 L715 320 Z' fill='#ffd860' stroke='#e0a800' stroke-width='5'/><path d='M690 420 L780 400 L790 500 L700 500 Z' fill='#ffd860' stroke='#e0a800' stroke-width='5'/><path d='M120 500 L220 490 L230 570 L140 580 Z' fill='#ffd860' stroke='#e0a800' stroke-width='5'/><path d='M400 520 L500 510 L510 580 L410 590 Z' fill='#ffd860' stroke='#e0a800' stroke-width='5'/><path d='M560 520 L620 510 L630 560 L570 570 Z' fill='#ffd860' stroke='#e0a800' stroke-width='5'/><path d='M280 50 L350 44 L354 90 L290 96 Z' fill='#ffd860' stroke='#e0a800' stroke-width='5'/><path d='M470 50 L540 40 L548 90 L480 96 Z' fill='#ffd860' stroke='#e0a800' stroke-width='5'/><path d='M300 226 L370 220 L376 270 L308 274 Z' fill='#5a93dd' stroke='#2f62a8' stroke-width='5'/><path d='M420 206 L480 200 L486 246 L428 250 Z' fill='#5a93dd' stroke='#2f62a8' stroke-width='5'/><path d='M520 246 L584 240 L590 290 L528 294 Z' fill='#5a93dd' stroke='#2f62a8' stroke-width='5'/><path d='M280 336 L336 330 L342 378 L288 382 Z' fill='#5a93dd' stroke='#2f62a8' stroke-width='5'/><path d='M380 316 L454 310 L460 370 L388 374 Z' fill='#5a93dd' stroke='#2f62a8' stroke-width='5'/><path d='M490 346 L544 340 L550 384 L498 388 Z' fill='#5a93dd' stroke='#2f62a8' stroke-width='5'/><path d='M724 438 L764 432 L770 466 L732 470 Z' fill='#5a93dd' stroke='#2f62a8' stroke-width='5'/></svg>",
+    "puerta_dos_paises": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 520 620\"><rect x='0' y='0' width='260' height='620' fill='#f1cf87' rx='20'/><rect x='240' y='0' width='280' height='620' fill='#b9cfe8' rx='20'/><rect x='240' y='0' width='20' height='620' fill='#f1cf87'/><rect x='120' y='70' width='280' height='510' fill='#ffffff' rx='8'/><rect x='140' y='90' width='240' height='490' fill='#a83b2e'/><rect x='260' y='90' width='120' height='490' fill='#8c2f24'/><rect x='166' y='120' width='80' height='150' fill='#c4543f' rx='8'/><rect x='274' y='120' width='80' height='150' fill='#a84432' rx='8'/><rect x='166' y='300' width='80' height='230' fill='#c4543f' rx='8'/><rect x='274' y='300' width='80' height='230' fill='#a84432' rx='8'/><circle cx='350' cy='340' r='14' fill='#f2c24f'/><rect x='110' y='572' width='300' height='26' fill='#8f98a4' rx='4'/><path d='M260 0 V620' fill='none' stroke='#ffffff' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='30 20'/><rect x='24' y='150' width='78' height='64' fill='#ffffff' rx='8'/><rect x='52.8' y='162' width='20.4' height='4.7' fill='#1d1d2b' rx='2.127272727272727'/><rect x='71.3' y='164.3' width='4.7' height='18.2' fill='#1d1d2b' rx='2.127272727272727'/><rect x='52.8' y='180.7' width='20.4' height='4.7' fill='#1d1d2b' rx='2.127272727272727'/><rect x='50' y='183.5' width='4.7' height='18.2' fill='#1d1d2b' rx='2.127272727272727'/><rect x='52.8' y='199.3' width='20.4' height='4.7' fill='#1d1d2b' rx='2.127272727272727'/><rect x='24' y='214' width='26' height='12' fill='#1d1d1b'/><rect x='50' y='214' width='26' height='12' fill='#fdda24'/><rect x='76' y='214' width='26' height='12' fill='#ef3340'/><rect x='418' y='150' width='84' height='64' fill='#ffffff' rx='8'/><rect x='451.3' y='164.3' width='4.7' height='18.2' fill='#2356a5' rx='2.127272727272727'/><rect x='451.3' y='183.5' width='4.7' height='18.2' fill='#2356a5' rx='2.127272727272727'/><rect x='466.8' y='162' width='20.4' height='4.7' fill='#2356a5' rx='2.127272727272727'/><rect x='485.3' y='164.3' width='4.7' height='18.2' fill='#2356a5' rx='2.127272727272727'/><rect x='485.3' y='183.5' width='4.7' height='18.2' fill='#2356a5' rx='2.127272727272727'/><rect x='466.8' y='199.3' width='20.4' height='4.7' fill='#2356a5' rx='2.127272727272727'/><rect x='464' y='164.3' width='4.7' height='18.2' fill='#2356a5' rx='2.127272727272727'/><rect x='466.8' y='180.7' width='20.4' height='4.7' fill='#2356a5' rx='2.127272727272727'/><rect x='418' y='214' width='84' height='5' fill='#ae1c28'/><rect x='418' y='219' width='84' height='5' fill='#ffffff'/><rect x='418' y='224' width='84' height='5' fill='#21468b'/></svg>",
+    "casa_puerta_movida": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 460\"><rect x='0' y='0' width='300' height='460' fill='#bcd6f5' rx='24'/><rect x='280' y='0' width='280' height='460' fill='#ffe9a8' rx='24'/><rect x='270' y='0' width='20' height='460' fill='#bcd6f5'/><ellipse cx='280' cy='432' rx='230' ry='12' fill='#000000' opacity='0.15'/><rect x='60' y='180' width='440' height='246' fill='#f3e2c3'/><rect x='400' y='180' width='100' height='246' fill='#e5cfa8'/><path d='M24 194 L280 44 L536 194 Z' fill='#d2533f'/><path d='M280 44 L536 194 H430 Z' fill='#b4412f'/><rect x='110' y='262' width='92' height='164' fill='#dcc7a0' rx='6'/><path d='M110 426 V262 H202 V426' fill='none' stroke='#a88f63' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='14 12'/><path d='M130 300 H182 M120 330 H170 M140 360 H192 M124 390 H180' fill='none' stroke='#c4ab7c' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><rect x='360' y='254' width='100' height='172' fill='#ffffff' rx='8'/><rect x='370' y='264' width='80' height='162' fill='#3f9a47' rx='6'/><circle cx='436' cy='350' r='7' fill='#f2c24f'/><path d='M280 0 V460' fill='none' stroke='#e8483b' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='28 18'/><path d='M214 236 Q280 196 340 230' fill='none' stroke='#ff4d3d' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/><path d='M334 206 L372 240 L324 252 Z' fill='#ff4d3d'/></svg>",
+    "bandera_belgica": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 320\"><rect x='0' y='20' width='14' height='300' fill='#6b5a4a' rx='7'/><rect x='14' y='20' width='140' height='230' fill='#1d1d1b'/><rect x='154' y='20' width='140' height='230' fill='#fdda24'/><rect x='294' y='20' width='140' height='230' fill='#ef3340'/></svg>",
+    "bandera_paises_bajos": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 320\"><rect x='0' y='20' width='14' height='300' fill='#6b5a4a' rx='7'/><rect x='14' y='20' width='420' height='77' fill='#ae1c28'/><rect x='14' y='97' width='420' height='76' fill='#ffffff'/><rect x='14' y='173' width='420' height='77' fill='#21468b'/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "En Baarle, la frontera entre Bélgica y Países Bajos pasa por en medio de las casas.",
+      "clave": "en medio de las casas",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "casa_con_frontera", "x": 0.5, "y": 0.5, "ancho": 900, "anim": "pop", "en": 0 },
+        { "etiqueta": "Bélgica", "x": 0.27, "y": 0.7, "color": "#b07d00", "en": "Bélgica" },
+        { "etiqueta": "Países Bajos", "x": 0.73, "y": 0.7, "color": "#2f6fd0", "en": "Países" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Hay 22 pedacitos de Bélgica metidos en Países Bajos. Y dentro de esos, otros 7 de Países Bajos.",
+      "voz": "Hay veintidós pedacitos de Bélgica metidos en Países Bajos. Y dentro de esos, otros siete de Países Bajos.",
+      "clave": "otros 7",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "mapa_baarle", "x": 0.5, "y": 0.49, "ancho": 900, "anim": "pop", "en": 0 },
+        { "etiqueta": "22 de Bélgica", "x": 0.27, "y": 0.7, "color": "#b07d00", "en": "22" },
+        { "etiqueta": "7 de Países Bajos", "x": 0.72, "y": 0.7, "color": "#2f62a8", "en": "7" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "¿Y de qué país es una casa? Del país donde quede la puerta principal.",
+      "clave": "la puerta principal",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "casa", "x": 0.5, "y": 0.51, "ancho": 640, "anim": "pop", "en": 0 },
+        { "svg": "bandera_belgica", "x": 0.2, "y": 0.36, "ancho": 240, "anim": "pop", "en": "país" },
+        { "svg": "bandera_paises_bajos", "x": 0.8, "y": 0.36, "ancho": 240, "anim": "pop", "en": "país" },
+        { "etiqueta": "esta manda", "x": 0.72, "y": 0.7, "color": "#d93427", "a": [0.515, 0.61], "en": "puerta" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Por eso hubo quien movió la puerta unos metros: del otro lado pagaba menos impuestos.",
+      "clave": "menos impuestos",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "casa_puerta_movida", "x": 0.5, "y": 0.48, "ancho": 760, "anim": "pop", "en": 0 },
+        { "svg": "monedas", "x": 0.25, "y": 0.68, "ancho": 300, "anim": "pop", "en": "impuestos" },
+        { "etiqueta": "puerta nueva", "x": 0.7, "y": 0.68, "color": "#2f9e5a", "en": "puerta" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y a una casa la línea le quedó justo en la puerta. Tiene dos números y dos direcciones.",
+      "clave": "dos números",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "puerta_dos_paises", "x": 0.5, "y": 0.5, "ancho": 520, "anim": "pop", "en": 0 },
+        { "etiqueta": "Bélgica, 2", "x": 0.24, "y": 0.705, "color": "#b07d00", "en": "dos" },
+        { "etiqueta": "Países Bajos, 19", "x": 0.73, "y": 0.705, "color": "#2f6fd0", "en": "números" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Allá, si te mandan a dormir al sofá, cuenta como viaje al extranjero.",
+      "clave": "al extranjero",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "La frontera atraviesa casas; hay 22 enclaves belgas dentro de Países Bajos y siete neerlandeses dentro de los belgas; una casa tiene la línea en medio de la puerta, con número 2 en Bélgica y 19 en Países Bajos", "fuente": "The Brussels Times (https://www.brusselstimes.com/1987760/hidden-belgium-the-house-with-a-border-running-through-the-front-door); Wikipedia, «Baarle-Hertog» (https://en.wikipedia.org/wiki/Baarle-Hertog)" },
+    { "dato": "La casa pertenece al país donde está la puerta principal, y hubo vecinos que movieron la entrada por los impuestos", "fuente": "DutchNews (https://www.dutchnews.nl/features/2021/08/dutch-destinations-untangle-the-history-of-baarle-nassau-baarle-hertog/); Focus on Belgium (https://focusonbelgium.be/en/facts/beer-bar-belgium-toilet-netherlands)" }
+  ],
+  "nota": "La mayoría de las casas está entera en un solo país: la línea corta algunas. El mapa es una caricatura, no la forma real de los enclaves."
+}

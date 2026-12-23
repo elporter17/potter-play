@@ -1,0 +1,101 @@
+{
+  "id": "explica-historia-30-de-febrero",
+  "motor": "explica",
+  "titulo": "El 30 de febrero sí existió",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "suecia", "historia", "calendario", "febrero", "curiosidades"],
+  "descripcion": "Suecia quiso cambiar de calendario poco a poco, se le olvidó a mitad del camino y en 1712 tuvo que inventarse un 30 de febrero.",
+  "musica": "pop",
+  "paleta": { "a": "#cfe0ff", "b": "#6d93dd" },
+  "gancho": "¿Te van a pagar el 30 de febrero? Pues ese día sí existió.",
+  "picardia": "Olvidar la fecha dos veces seguidas. Muy de novio, la verdad.",
+  "dibujos": {
+    "calendario_febrero_30": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 440\"><ellipse cx='200' cy='428' rx='160' ry='12' fill='#000000' opacity='0.15'/><rect x='30' y='40' width='340' height='370' fill='#ffffff' rx='26'/><rect x='230' y='40' width='140' height='370' fill='#edf1f5' rx='26'/><path d='M30 130 V66 Q30 40 56 40 H344 Q370 40 370 66 V130 Z' fill='#e8483b'/><rect x='30' y='118' width='340' height='14' fill='#b5342a'/><rect x='104' y='14' width='22' height='60' fill='#5b4b45' rx='10'/><rect x='274' y='14' width='22' height='60' fill='#5b4b45' rx='10'/><rect x='105.7' y='178' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='169.8' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='105.7' y='254.9' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='169.8' y='264.6' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='105.7' y='331.8' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='223.7' y='178' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='287.8' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='287.8' y='264.6' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='223.7' y='331.8' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='214' y='264.6' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='214' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/></svg>",
+    "bandera_suecia": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 320\"><rect x='0' y='20' width='14' height='300' fill='#6b5a4a' rx='7'/><rect x='14' y='20' width='420' height='230' fill='#006aa7'/><rect x='134' y='20' width='56' height='230' fill='#fecc02'/><rect x='14' y='107' width='420' height='56' fill='#fecc02'/></svg>",
+    "hoja_dia_29": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 440\"><ellipse cx='200' cy='428' rx='160' ry='12' fill='#000000' opacity='0.15'/><rect x='30' y='40' width='340' height='370' fill='#ffffff' rx='26'/><rect x='230' y='40' width='140' height='370' fill='#edf1f5' rx='26'/><path d='M30 130 V66 Q30 40 56 40 H344 Q370 40 370 66 V130 Z' fill='#6d7682'/><rect x='30' y='118' width='340' height='14' fill='#4a5563'/><rect x='104' y='14' width='22' height='60' fill='#5b4b45' rx='10'/><rect x='274' y='14' width='22' height='60' fill='#5b4b45' rx='10'/><rect x='105.7' y='178' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='169.8' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='105.7' y='254.9' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='96' y='264.6' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='105.7' y='331.8' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='223.7' y='178' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='287.8' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='287.8' y='264.6' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='223.7' y='331.8' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='214' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='223.7' y='254.9' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/></svg>",
+    "hoja_dia_10": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 440\"><ellipse cx='200' cy='428' rx='160' ry='12' fill='#000000' opacity='0.15'/><rect x='30' y='40' width='340' height='370' fill='#ffffff' rx='26'/><rect x='230' y='40' width='140' height='370' fill='#edf1f5' rx='26'/><path d='M30 130 V66 Q30 40 56 40 H344 Q370 40 370 66 V130 Z' fill='#8a6a4c'/><rect x='30' y='118' width='340' height='14' fill='#6f5238'/><rect x='104' y='14' width='22' height='60' fill='#5b4b45' rx='10'/><rect x='274' y='14' width='22' height='60' fill='#5b4b45' rx='10'/><rect x='169.8' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='169.8' y='264.6' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='223.7' y='178' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='287.8' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='287.8' y='264.6' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='223.7' y='331.8' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='214' y='264.6' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='214' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/></svg>",
+    "hoja_dia_11": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 440\"><ellipse cx='200' cy='428' rx='160' ry='12' fill='#000000' opacity='0.15'/><rect x='30' y='40' width='340' height='370' fill='#ffffff' rx='26'/><rect x='230' y='40' width='140' height='370' fill='#edf1f5' rx='26'/><path d='M30 130 V66 Q30 40 56 40 H344 Q370 40 370 66 V130 Z' fill='#2f6fd0'/><rect x='30' y='118' width='340' height='14' fill='#2356a5'/><rect x='104' y='14' width='22' height='60' fill='#5b4b45' rx='10'/><rect x='274' y='14' width='22' height='60' fill='#5b4b45' rx='10'/><rect x='169.8' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='169.8' y='264.6' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='287.8' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='287.8' y='264.6' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/></svg>",
+    "hoja_dia_21": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 440\"><ellipse cx='200' cy='428' rx='160' ry='12' fill='#000000' opacity='0.15'/><rect x='30' y='40' width='340' height='370' fill='#ffffff' rx='26'/><rect x='230' y='40' width='140' height='370' fill='#edf1f5' rx='26'/><path d='M30 130 V66 Q30 40 56 40 H344 Q370 40 370 66 V130 Z' fill='#2f9e5a'/><rect x='30' y='118' width='340' height='14' fill='#237a45'/><rect x='104' y='14' width='22' height='60' fill='#5b4b45' rx='10'/><rect x='274' y='14' width='22' height='60' fill='#5b4b45' rx='10'/><rect x='105.7' y='178' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='169.8' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='105.7' y='254.9' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='96' y='264.6' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='105.7' y='331.8' width='70.6' height='16.2' fill='#1d1d2b' rx='7.363636363636362'/><rect x='287.8' y='186.1' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/><rect x='287.8' y='264.6' width='16.2' height='75.3' fill='#1d1d2b' rx='7.363636363636362'/></svg>",
+    "rey_calendario": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 260 470\"><g transform='translate(20 26)'><path d='M50 150 Q24 300 34 420 H186 Q196 300 170 150 Z' fill='#b5221d'/><rect x='70' y='270' width='34' height='140' fill='#e6c25a' rx='12'/><rect x='116' y='270' width='34' height='140' fill='#cfa93f' rx='12'/><rect x='60' y='398' width='48' height='24' fill='#1d1d2b' rx='10'/><rect x='112' y='398' width='48' height='24' fill='#1d1d2b' rx='10'/><path d='M58 170 Q58 138 90 134 H130 Q162 138 162 170 V282 H58 Z' fill='#2f4f9a'/><path d='M130 134 Q162 138 162 170 V282 H132 Z' fill='#243d78'/><rect x='102' y='140' width='16' height='140' fill='#f2c24f'/><circle cx='110' cy='160' r='6' fill='#fff3c4'/><circle cx='110' cy='190' r='6' fill='#fff3c4'/><circle cx='110' cy='220' r='6' fill='#fff3c4'/><circle cx='110' cy='250' r='6' fill='#fff3c4'/><path d='M58 172 L34 226 L62 256' fill='none' stroke='#2f4f9a' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><path d='M162 172 L204 150 L212 96' fill='none' stroke='#243d78' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><circle cx='66' cy='258' r='15' fill='#f6d3b3'/><circle cx='213' cy='86' r='15' fill='#e6b48e'/><rect x='96' y='112' width='28' height='30' fill='#e6b48e' rx='8'/><circle cx='110' cy='84' r='44' fill='#f6d3b3'/><path d='M64 84 Q58 34 110 34 Q162 34 156 84 Q148 58 110 58 Q72 58 64 84 Z' fill='#c9a24a'/><circle cx='94' cy='90' r='5' fill='#2a1d18'/><circle cx='126' cy='90' r='5' fill='#2a1d18'/><path d='M94 112 Q110 102 126 112' fill='none' stroke='#2a1d18' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><path d='M66 54 L58 -4 L88 26 L110 -14 L132 26 L162 -4 L154 54 Z' fill='#f2c24f'/><circle cx='58' cy='-6' r='8' fill='#e8483b'/><circle cx='110' cy='-16' r='8' fill='#3f9a47'/><circle cx='162' cy='-6' r='8' fill='#e8483b'/><rect x='66' y='44' width='88' height='14' fill='#c9982b'/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En Suecia, en 1712, después del 29 de febrero vino el 30. Tal cual.",
+      "voz": "En Suecia, en mil setecientos doce, después del veintinueve de febrero vino el treinta. Tal cual.",
+      "clave": "vino el 30",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "calendario_febrero_30", "x": 0.5, "y": 0.52, "ancho": 520, "anim": "pop", "idle": "balanceo", "en": 0 },
+        { "svg": "bandera_suecia", "x": 0.83, "y": 0.33, "ancho": 240, "anim": "pop", "en": "Suecia" },
+        { "numero": "febrero, 1712", "x": 0.5, "y": 0.735, "color": "#d93427", "tam": 76, "en": "1712" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Suecia quería cambiar de calendario, pero de a poquito: quitando los 29 de febrero uno por uno.",
+      "voz": "Suecia quería cambiar de calendario, pero de a poquito: quitando los veintinueve de febrero uno por uno.",
+      "clave": "uno por uno",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "hoja_dia_29", "x": 0.24, "y": 0.5, "ancho": 280, "anim": "pop", "en": 0 },
+        { "svg": "hoja_dia_29", "x": 0.52, "y": 0.5, "ancho": 280, "anim": "pop", "en": "29" },
+        { "svg": "hoja_dia_29", "x": 0.8, "y": 0.5, "ancho": 280, "anim": "pop", "en": "uno" },
+        { "svg": "tache", "x": 0.24, "y": 0.52, "ancho": 170, "anim": "pop", "en": "quitando" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Quitó el de 1700. Luego empezó una guerra, y los dos siguientes se le pasaron.",
+      "voz": "Quitó el de mil setecientos. Luego empezó una guerra, y los dos siguientes se le pasaron.",
+      "clave": "se le pasaron",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "hoja_dia_29", "x": 0.22, "y": 0.48, "ancho": 270, "anim": "pop", "en": 0 },
+        { "svg": "tache", "x": 0.22, "y": 0.5, "ancho": 170, "anim": "pop", "en": "Quitó" },
+        { "svg": "hoja_dia_29", "x": 0.5, "y": 0.48, "ancho": 270, "anim": "pop", "en": "dos" },
+        { "svg": "hoja_dia_29", "x": 0.78, "y": 0.48, "ancho": 270, "anim": "pop", "en": "siguientes" },
+        { "etiqueta": "1700", "x": 0.22, "y": 0.62, "color": "#2f9e5a", "en": "1700" },
+        { "etiqueta": "1704 ¡ups!", "x": 0.5, "y": 0.62, "color": "#d93427", "en": "dos" },
+        { "etiqueta": "1708 ¡ups!", "x": 0.79, "y": 0.62, "color": "#d93427", "en": "siguientes" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Así quedó con una fecha que nadie más usaba: ni la antigua ni la nueva.",
+      "clave": "nadie más usaba",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "hoja_dia_10", "x": 0.21, "y": 0.49, "ancho": 270, "anim": "pop", "en": 0 },
+        { "svg": "hoja_dia_21", "x": 0.79, "y": 0.49, "ancho": 270, "anim": "pop", "en": 0 },
+        { "svg": "hoja_dia_11", "x": 0.5, "y": 0.49, "ancho": 290, "anim": "pop", "en": "nadie" },
+        { "etiqueta": "la antigua", "x": 0.21, "y": 0.63, "color": "#8a6a4c", "en": "antigua" },
+        { "etiqueta": "Suecia", "x": 0.5, "y": 0.645, "color": "#2f6fd0", "en": "nadie" },
+        { "etiqueta": "la nueva", "x": 0.79, "y": 0.63, "color": "#2f9e5a", "en": "nueva" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "El rey se rindió y ordenó regresar al calendario viejo. Para cuadrar, faltaba un día: el 30 de febrero.",
+      "voz": "El rey se rindió y ordenó regresar al calendario viejo. Para cuadrar, faltaba un día: el treinta de febrero.",
+      "clave": "faltaba un día",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "rey_calendario", "x": 0.29, "y": 0.5, "ancho": 340, "anim": "pop", "en": 0 },
+        { "svg": "calendario_febrero_30", "x": 0.7, "y": 0.51, "ancho": 400, "anim": "caer", "en": "faltaba" },
+        { "numero": "+1 día", "x": 0.7, "y": 0.7, "color": "#d93427", "tam": 88, "en": "día" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Si alguien quedó de pagarte ese día, ya va tres siglos tarde.",
+      "clave": "tres siglos",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "Suecia omitió el día bisiesto de 1700, la Gran Guerra del Norte frenó el plan, y Carlos XII ordenó volver al calendario juliano: en 1712 febrero tuvo 30 días; su calendario iba un día delante del juliano y diez detrás del gregoriano", "fuente": "Wikipedia, «Swedish calendar» (https://en.wikipedia.org/wiki/Swedish_calendar)" },
+    { "dato": "1704 y 1708 fueron bisiestos por error y el 30 de febrero de 1712 existió en Suecia al volver al calendario juliano", "fuente": "timeanddate.com (https://www.timeanddate.com/date/february-30.html)" }
+  ],
+  "nota": "Suecia adoptó el calendario gregoriano, el que usamos hoy, en 1753 y de un solo golpe. Los números 10, 11 y 21 de la escena 4 muestran el mismo día en los tres calendarios."
+}

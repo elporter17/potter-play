@@ -1,0 +1,90 @@
+{
+  "id": "explica-historia-huescar-dinamarca",
+  "motor": "explica",
+  "titulo": "172 años en guerra sin saberlo",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "espana", "dinamarca", "historia", "historiasreales", "curiosidades"],
+  "descripcion": "Huéscar, un pueblo de Granada, le declaró la guerra a Dinamarca en 1809 y se le olvidó. La paz se firmó en 1981, con vikingos y vino.",
+  "musica": "pop",
+  "paleta": { "a": "#ffe1b0", "b": "#e79a4c" },
+  "gancho": "Un pueblo le declaró la guerra a un país, y se le olvidó.",
+  "picardia": "Ni un mensaje, ni un reclamo. La relación más sana de Europa.",
+  "dibujos": {
+    "pueblo_blanco": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 800 460\"><path d='M0 250 Q200 120 420 190 Q620 110 800 230 V460 H0 Z' fill='#c9a566'/><path d='M0 330 Q240 250 480 300 Q660 330 800 290 V460 H0 Z' fill='#a8b45a'/><rect x='60' y='250' width='120' height='130' fill='#fbf7ee'/><rect x='138' y='250' width='42' height='130' fill='#e8e0cf'/><path d='M50 256 L120 206 L190 256 Z' fill='#c8643f'/><rect x='78' y='284' width='24' height='30' fill='#5a7fa6' rx='3'/><rect x='138' y='284' width='24' height='30' fill='#5a7fa6' rx='3'/><rect x='106' y='332' width='28' height='48' fill='#7a4b2f' rx='3'/><rect x='170' y='220' width='130' height='160' fill='#fbf7ee'/><rect x='254.5' y='220' width='45.5' height='160' fill='#e8e0cf'/><path d='M160 226 L235 176 L310 226 Z' fill='#c8643f'/><rect x='188' y='254' width='24' height='30' fill='#5a7fa6' rx='3'/><rect x='258' y='254' width='24' height='30' fill='#5a7fa6' rx='3'/><rect x='221' y='332' width='28' height='48' fill='#7a4b2f' rx='3'/><rect x='500' y='230' width='130' height='150' fill='#fbf7ee'/><rect x='584.5' y='230' width='45.5' height='150' fill='#e8e0cf'/><path d='M490 236 L565 186 L640 236 Z' fill='#c8643f'/><rect x='518' y='264' width='24' height='30' fill='#5a7fa6' rx='3'/><rect x='588' y='264' width='24' height='30' fill='#5a7fa6' rx='3'/><rect x='551' y='332' width='28' height='48' fill='#7a4b2f' rx='3'/><rect x='620' y='260' width='120' height='120' fill='#fbf7ee'/><rect x='698' y='260' width='42' height='120' fill='#e8e0cf'/><path d='M610 266 L680 216 L750 266 Z' fill='#c8643f'/><rect x='638' y='294' width='24' height='30' fill='#5a7fa6' rx='3'/><rect x='698' y='294' width='24' height='30' fill='#5a7fa6' rx='3'/><rect x='666' y='332' width='28' height='48' fill='#7a4b2f' rx='3'/><rect x='320' y='140' width='150' height='240' fill='#f3e6cc'/><rect x='420' y='140' width='50' height='240' fill='#ddcba6'/><path d='M306 146 L395 66 L484 146 Z' fill='#b5532f'/><circle cx='395' cy='190' r='30' fill='#ffffff'/><path d='M395 190 V170 M395 190 L408 198' fill='none' stroke='#1d1d2b' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><rect x='364' y='300' width='62' height='80' fill='#7a4b2f' rx='30'/><rect x='364' y='340' width='62' height='40' fill='#7a4b2f'/><rect x='340' y='240' width='26' height='34' fill='#5a7fa6' rx='3'/><rect x='424' y='240' width='26' height='34' fill='#5a7fa6' rx='3'/><path d='M0 380 H800 V460 H0 Z' fill='#c9b07a'/></svg>",
+    "cajon_olvidado": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 460\"><ellipse cx='280' cy='444' rx='240' ry='12' fill='#000000' opacity='0.15'/><rect x='40' y='40' width='480' height='390' fill='#a8703f' rx='16'/><rect x='380' y='40' width='140' height='390' fill='#8f5b30' rx='16'/><rect x='70' y='70' width='420' height='90' fill='#c48a52' rx='8'/><rect x='258' y='106' width='44' height='18' fill='#f2c24f' rx='8'/><rect x='70' y='320' width='420' height='90' fill='#c48a52' rx='8'/><rect x='258' y='356' width='44' height='18' fill='#f2c24f' rx='8'/><rect x='70' y='180' width='420' height='120' fill='#4a2f1d' rx='8'/><g transform='translate(200 176) rotate(-8)'><rect x='0' y='0' width='170' height='110' fill='#f3e3bf' rx='6'/><rect x='110' y='0' width='60' height='110' fill='#e8d3a6' rx='6'/><rect x='18' y='22' width='120' height='8' fill='#b89a60' rx='4'/><rect x='18' y='42' width='120' height='8' fill='#b89a60' rx='4'/><rect x='18' y='62' width='120' height='8' fill='#b89a60' rx='4'/><circle cx='134' cy='84' r='13' fill='#d93427'/></g><path d='M40 236 H520 L540 316 H20 Z' fill='#d99c60'/><path d='M380 236 H520 L540 316 H392 Z' fill='#bd8049'/><rect x='256' y='266' width='48' height='20' fill='#f2c24f' rx='9'/><path d='M400 192 L488 184 M424 192 L440 236 M452 188 L470 232' fill='none' stroke='#ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.8'/><path d='M410 204 Q440 210 480 200 M420 220 Q446 226 476 216' fill='none' stroke='#ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.8'/></svg>",
+    "vikingo_brindis": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 280 480\"><ellipse cx='140' cy='464' rx='90' ry='12' fill='#000000' opacity='0.15'/><g transform='translate(30 36)'><rect x='70' y='270' width='34' height='140' fill='#5b6b7a' rx='12'/><rect x='116' y='270' width='34' height='140' fill='#485664' rx='12'/><rect x='60' y='398' width='48' height='24' fill='#4a2f1d' rx='10'/><rect x='112' y='398' width='48' height='24' fill='#4a2f1d' rx='10'/><path d='M58 170 Q58 138 90 134 H130 Q162 138 162 170 V282 H58 Z' fill='#8a5a33'/><path d='M130 134 Q162 138 162 170 V282 H132 Z' fill='#6f4526'/><path d='M58 170 Q58 138 90 134 H130 Q162 138 162 170 L150 196 L134 180 L118 200 L102 180 L86 198 L66 182 Z' fill='#e3d7c0'/><rect x='58' y='246' width='104' height='18' fill='#3a2618'/><circle cx='110' cy='255' r='13' fill='#f2c24f'/><path d='M60 172 L14 206 L30 256' fill='none' stroke='#8a5a33' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><path d='M160 172 L206 150 L206 96' fill='none' stroke='#6f4526' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><circle cx='32' cy='262' r='15' fill='#f1c7a3'/><circle cx='206' cy='88' r='15' fill='#e6b48e'/><rect x='96' y='112' width='28' height='30' fill='#e6b48e' rx='8'/><circle cx='110' cy='84' r='44' fill='#f1c7a3'/><path d='M64 84 Q58 34 110 34 Q162 34 156 84 Q148 58 110 58 Q72 58 64 84 Z' fill='#e0953a'/><circle cx='94' cy='90' r='5' fill='#2a1d18'/><circle cx='126' cy='90' r='5' fill='#2a1d18'/><path d='M98 108 Q110 116 122 108' fill='none' stroke='#2a1d18' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><path d='M66 92 Q66 178 110 182 Q154 178 154 92 Q144 116 128 104 Q110 96 92 104 Q76 116 66 92 Z' fill='#e0953a'/><path d='M96 112 Q110 126 124 112 Z' fill='#7a2f22'/><path d='M62 74 Q62 24 110 24 Q158 24 158 74 Z' fill='#aab2bc'/><path d='M110 24 Q158 24 158 74 H130 Q136 40 110 24 Z' fill='#8f98a4'/><rect x='56' y='66' width='108' height='16' fill='#c9983a' rx='8'/><path d='M64 56 Q24 52 20 4 Q48 26 78 34 Z' fill='#fbf4e2'/><path d='M156 56 Q196 52 200 4 Q172 26 142 34 Z' fill='#e8dcc0'/><g transform='translate(206 70)'><path d='M-18 -34 H18 L14 6 Q0 16 -14 6 Z' fill='#b5822a'/><rect x='-20' y='-40' width='40' height='10' fill='#d9a94a' rx='4'/><path d='M-16 -36 Q0 -52 16 -36 Z' fill='#ffffff'/></g></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Huéscar, un pueblo de España, pasó 172 años en guerra con Dinamarca. Muertos: cero.",
+      "voz": "Huéscar, un pueblo de España, pasó ciento setenta y dos años en guerra con Dinamarca. Muertos: cero.",
+      "clave": "172 años",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "pueblo_blanco", "x": 0.5, "y": 0.54, "ancho": 900, "anim": "pop", "en": 0 },
+        { "svg": "bandera_espana", "x": 0.24, "y": 0.34, "ancho": 260, "anim": "pop", "en": "España" },
+        { "svg": "bandera_dinamarca", "x": 0.76, "y": 0.34, "ancho": 260, "anim": "pop", "en": "Dinamarca" },
+        { "numero": "172 años", "x": 0.5, "y": 0.72, "color": "#d93427", "tam": 92, "en": "172" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Fue en 1809. Dinamarca era aliada de Napoleón, y el pueblo se lo tomó personal.",
+      "voz": "Fue en mil ochocientos nueve. Dinamarca era aliada de Napoleón, y el pueblo se lo tomó personal.",
+      "clave": "aliada de Napoleón",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "pergamino", "x": 0.5, "y": 0.49, "ancho": 640, "anim": "pop", "en": 0 },
+        { "svg": "bandera_dinamarca", "x": 0.8, "y": 0.34, "ancho": 240, "anim": "pop", "en": "Dinamarca" },
+        { "numero": "1809", "x": 0.5, "y": 0.68, "color": "#6b4fe0", "tam": 100, "en": "1809" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Declararon la guerra, guardaron el papel y nadie se acordó de firmar la paz.",
+      "clave": "guardaron el papel",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "cajon_olvidado", "x": 0.5, "y": 0.51, "ancho": 660, "anim": "pop", "en": 0 },
+        { "etiqueta": "guerra (pendiente)", "x": 0.5, "y": 0.7, "color": "#d93427", "en": "papel" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "En 1981, el archivero del pueblo encontró el documento. Seguían en guerra.",
+      "voz": "En mil novecientos ochenta y uno, el archivero del pueblo encontró el documento. Seguían en guerra.",
+      "clave": "Seguían en guerra",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "pergamino", "x": 0.44, "y": 0.49, "ancho": 620, "anim": "pop", "en": 0 },
+        { "svg": "lupa", "x": 0.72, "y": 0.55, "ancho": 330, "anim": "pop", "en": "encontró" },
+        { "numero": "1981", "x": 0.5, "y": 0.7, "color": "#2f9e5a", "tam": 100, "en": "1981" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Firmaron la paz ese mismo año. Llegaron unos 300 daneses, algunos vestidos de vikingos, y hubo vino.",
+      "voz": "Firmaron la paz ese mismo año. Llegaron unos trescientos daneses, algunos vestidos de vikingos, y hubo vino.",
+      "clave": "Firmaron la paz",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "banderines", "x": 0.5, "y": 0.32, "ancho": 900, "anim": "pop", "sombra": false, "en": 0 },
+        { "svg": "vikingo_brindis", "x": 0.28, "y": 0.53, "ancho": 330, "anim": "slideIn", "desde": "izquierda", "en": "daneses" },
+        { "svg": "vikingo_brindis", "x": 0.72, "y": 0.53, "ancho": 330, "anim": "slideIn", "desde": "derecha", "colores": { "#e0953a": "#7a4b2f", "#8a5a33": "#2f6fa8", "#6f4526": "#245680" }, "en": "vikingos" },
+        { "numero": "paz firmada", "x": 0.5, "y": 0.73, "color": "#2f9e5a", "tam": 80, "en": "paz" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Y tú sufriendo porque llevas dos días sin que te hable.",
+      "clave": "dos días",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "El ayuntamiento de Huéscar declaró la guerra a Dinamarca, aliada de Napoleón, el 11 de noviembre de 1809; un historiador halló el documento y la paz se firmó el 11 de noviembre de 1981", "fuente": "Ministerio de Asuntos Exteriores de Dinamarca (https://um.dk/spanien/kultur/venskabsbyer/kolding-og-huescar/)" },
+    { "dato": "El archivero Vicente González Barberán halló el caso en 1981; no hubo muertos; a la firma llegaron seis autobuses con unos 300 daneses, algunos vestidos de vikingos, y hubo vino", "fuente": "El Debate (https://www.eldebate.com/historia/20251127/guerra-larga-historia-espana-enfrento-pueblo-granada-contra-dinamarca-durante-172-anos_359328.html)" }
+  ],
+  "nota": "Fue una guerra solo en el papel: España y Dinamarca hicieron las paces mucho antes. Los cuernos del casco son un guiño de disfraz; los vikingos reales no los usaban."
+}
