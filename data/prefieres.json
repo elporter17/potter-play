@@ -1498,5 +1498,585 @@
     "icono_b": "⏪",
     "foto_a": "pause button",
     "foto_b": "vintage cassette tape"
+  },
+  {
+    "id": "prefieres-151",
+    "tema": "superpoderes",
+    "a": "Atraer monedas perdidas",
+    "icono_a": "🧲",
+    "b": "Hallar parqueo siempre",
+    "icono_b": "🅿️",
+    "foto_a": "coins on ground",
+    "foto_b": "empty parking lot"
+  },
+  {
+    "id": "prefieres-152",
+    "tema": "superpoderes",
+    "a": "Clonarte para trabajar menos",
+    "icono_a": "🧍",
+    "b": "Cambiar de cuerpo por un día",
+    "icono_b": "🔄",
+    "foto_a": "twins portrait",
+    "foto_b": "mirror reflection person"
+  },
+  {
+    "id": "prefieres-153",
+    "tema": "superpoderes",
+    "a": "No necesitar dormir",
+    "icono_a": "🌙",
+    "b": "No necesitar comer",
+    "icono_b": "🍽️",
+    "foto_a": "city night lights window",
+    "foto_b": "empty plate table"
+  },
+  {
+    "id": "prefieres-154",
+    "tema": "superpoderes",
+    "a": "Silenciar a quien quieras",
+    "icono_a": "🤫",
+    "b": "Adelantar lo aburrido",
+    "icono_b": "⏩",
+    "foto_a": "finger on lips silence",
+    "foto_b": "fast motion traffic night"
+  },
+  {
+    "id": "prefieres-155",
+    "tema": "superpoderes",
+    "a": "Sudar perfume",
+    "icono_a": "🔥",
+    "b": "Enfriar bebidas con la mano",
+    "icono_b": "🧊",
+    "foto_a": "perfume bottle",
+    "foto_b": "ice cold drink glass"
+  },
+  {
+    "id": "prefieres-156",
+    "tema": "comida",
+    "a": "Todo con mucho picante",
+    "icono_a": "🌶️",
+    "b": "Todo sin una pizca de sal",
+    "icono_b": "🧂",
+    "foto_a": "red chili peppers",
+    "foto_b": "plain food plate"
+  },
+  {
+    "id": "prefieres-157",
+    "tema": "comida",
+    "a": "Morder una cebolla cruda",
+    "icono_a": "🧅",
+    "b": "Morder un limón entero",
+    "icono_b": "🍋",
+    "foto_a": "raw onion",
+    "foto_b": "sliced lemon closeup"
+  },
+  {
+    "id": "prefieres-158",
+    "tema": "comida",
+    "a": "Pizza fría de anoche",
+    "icono_a": "🍕",
+    "b": "Tacos calientes sin salsa",
+    "icono_b": "🌮",
+    "foto_a": "cold pizza box",
+    "foto_b": "street tacos night"
+  },
+  {
+    "id": "prefieres-159",
+    "tema": "comida",
+    "a": "Cereal con agua",
+    "icono_a": "🥣",
+    "b": "Café con sal",
+    "icono_b": "☕",
+    "foto_a": "cereal bowl",
+    "foto_b": "coffee cup spoon"
+  },
+  {
+    "id": "prefieres-160",
+    "tema": "comida",
+    "a": "Una comida enorme al día",
+    "icono_a": "🍔",
+    "b": "Bocaditos todo el día",
+    "icono_b": "🥨",
+    "foto_a": "big burger",
+    "foto_b": "snacks bowl"
+  },
+  {
+    "id": "prefieres-161",
+    "tema": "comida",
+    "a": "Cocinar siempre tú",
+    "icono_a": "🍳",
+    "b": "Lavar siempre los platos",
+    "icono_b": "🍽️",
+    "foto_a": "man cooking kitchen",
+    "foto_b": "washing dishes sink"
+  },
+  {
+    "id": "prefieres-162",
+    "tema": "viajes",
+    "a": "Ventana junto a un bebé llorando",
+    "icono_a": "🪟",
+    "b": "Pasillo junto al baño",
+    "icono_b": "🚻",
+    "foto_a": "airplane window seat",
+    "foto_b": "airplane aisle"
+  },
+  {
+    "id": "prefieres-163",
+    "tema": "viajes",
+    "a": "Un mes con una sola mochila",
+    "icono_a": "🎒",
+    "b": "Una semana con 5 maletas",
+    "icono_b": "🧳",
+    "foto_a": "backpack traveler",
+    "foto_b": "suitcases airport"
+  },
+  {
+    "id": "prefieres-164",
+    "tema": "viajes",
+    "a": "Ver la Tierra desde el espacio",
+    "icono_a": "🌌",
+    "b": "Bajar al fondo del océano",
+    "icono_b": "🌊",
+    "foto_a": "earth from space",
+    "foto_b": "submarine deep sea"
+  },
+  {
+    "id": "prefieres-165",
+    "tema": "viajes",
+    "a": "Viajar sin mapa",
+    "icono_a": "🗺️",
+    "b": "Viajar sin celular",
+    "icono_b": "📵",
+    "foto_a": "dirt road traveler",
+    "foto_b": "woman looking at landscape"
+  },
+  {
+    "id": "prefieres-166",
+    "tema": "viajes",
+    "a": "Dormir en un tren",
+    "icono_a": "🚂",
+    "b": "Dormir en un velero",
+    "icono_b": "⛵",
+    "foto_a": "train window night",
+    "foto_b": "sailboat sunset"
+  },
+  {
+    "id": "prefieres-167",
+    "tema": "dinero",
+    "a": "$1.000 en monedas",
+    "icono_a": "🪙",
+    "b": "$1.000 en una tarjeta de regalo",
+    "icono_b": "🎁",
+    "foto_a": "pile of coins",
+    "foto_b": "gift card"
+  },
+  {
+    "id": "prefieres-168",
+    "tema": "dinero",
+    "a": "Prestarle dinero a tu primo",
+    "icono_a": "🤝",
+    "b": "Pedirle dinero a tu suegra",
+    "icono_b": "🙏",
+    "foto_a": "handing cash money",
+    "foto_b": "awkward family dinner"
+  },
+  {
+    "id": "prefieres-169",
+    "tema": "dinero",
+    "a": "Olvidar la cartera en una cita",
+    "icono_a": "💸",
+    "b": "Que paguen con tu tarjeta",
+    "icono_b": "👛",
+    "foto_a": "empty wallet",
+    "foto_b": "paying with card restaurant"
+  },
+  {
+    "id": "prefieres-170",
+    "tema": "dinero",
+    "a": "$100.000 hoy sin contarlo",
+    "icono_a": "🏦",
+    "b": "$50.000 y que todos lo sepan",
+    "icono_b": "📢",
+    "foto_a": "money bills stack",
+    "foto_b": "man with megaphone"
+  },
+  {
+    "id": "prefieres-171",
+    "tema": "tecnologia",
+    "a": "Quedarte con 1 % de batería",
+    "icono_a": "🔋",
+    "b": "Quedarte con una rayita de señal",
+    "icono_b": "📶",
+    "foto_a": "phone low battery",
+    "foto_b": "person searching phone signal"
+  },
+  {
+    "id": "prefieres-172",
+    "tema": "tecnologia",
+    "a": "Que se publique tu galería",
+    "icono_a": "📸",
+    "b": "Que suenen tus audios en público",
+    "icono_b": "🎤",
+    "foto_a": "photo gallery phone",
+    "foto_b": "loudspeaker"
+  },
+  {
+    "id": "prefieres-173",
+    "tema": "tecnologia",
+    "a": "Un teclado sin la letra A",
+    "icono_a": "⌨️",
+    "b": "Un ratón que va al revés",
+    "icono_b": "🖱️",
+    "foto_a": "keyboard closeup",
+    "foto_b": "computer mouse"
+  },
+  {
+    "id": "prefieres-174",
+    "tema": "tecnologia",
+    "a": "Responder solo con emojis",
+    "icono_a": "😂",
+    "b": "Responder solo cantando",
+    "icono_b": "🎶",
+    "foto_a": "emoji phone chat",
+    "foto_b": "person singing microphone"
+  },
+  {
+    "id": "prefieres-175",
+    "tema": "tecnologia",
+    "a": "No oír nunca las notificaciones",
+    "icono_a": "🔕",
+    "b": "Que suenen todas a volumen máximo",
+    "icono_b": "🔔",
+    "foto_a": "phone on table",
+    "foto_b": "ringing phone"
+  },
+  {
+    "id": "prefieres-176",
+    "tema": "vida-diaria",
+    "a": "Calcetines mojados todo el día",
+    "icono_a": "🧦",
+    "b": "Camiseta con picazón todo el día",
+    "icono_b": "👕",
+    "foto_a": "wet socks",
+    "foto_b": "itchy sweater"
+  },
+  {
+    "id": "prefieres-177",
+    "tema": "vida-diaria",
+    "a": "Que se vaya el agua enjabonado",
+    "icono_a": "🚿",
+    "b": "Que se vaya la luz con calor",
+    "icono_b": "💡",
+    "foto_a": "shower water",
+    "foto_b": "candle dark room"
+  },
+  {
+    "id": "prefieres-178",
+    "tema": "vida-diaria",
+    "a": "Saludar a quien no te saludaba",
+    "icono_a": "😅",
+    "b": "Empujar donde decía «jale»",
+    "icono_b": "🚪",
+    "foto_a": "person waving hand street",
+    "foto_b": "glass door entrance"
+  },
+  {
+    "id": "prefieres-179",
+    "tema": "vida-diaria",
+    "a": "Estornudar en pleno silencio",
+    "icono_a": "🤧",
+    "b": "Reírte en pleno regaño",
+    "icono_b": "🫢",
+    "foto_a": "quiet library",
+    "foto_b": "people laughing covering mouth"
+  },
+  {
+    "id": "prefieres-180",
+    "tema": "vida-diaria",
+    "a": "Alarma cada 10 minutos",
+    "icono_a": "⏰",
+    "b": "Un gallo en la ventana",
+    "icono_b": "🐓",
+    "foto_a": "alarm clock morning",
+    "foto_b": "rooster crowing"
+  },
+  {
+    "id": "prefieres-181",
+    "tema": "vida-diaria",
+    "a": "Cama dura con buena compañía",
+    "icono_a": "🛏️",
+    "b": "Cama de lujo con quien ronca",
+    "icono_b": "☁️",
+    "foto_a": "simple bed room",
+    "foto_b": "luxury hotel bed"
+  },
+  {
+    "id": "prefieres-182",
+    "tema": "vida-diaria",
+    "a": "Dormir con quien tiene pies fríos",
+    "icono_a": "🧊",
+    "b": "Dormir con quien roba la cobija",
+    "icono_b": "🌯",
+    "foto_a": "feet under blanket",
+    "foto_b": "person wrapped blanket"
+  },
+  {
+    "id": "prefieres-183",
+    "tema": "vida-diaria",
+    "a": "Barrer rápido y sudando",
+    "icono_a": "🥵",
+    "b": "Barrer lento y bailando",
+    "icono_b": "🐢",
+    "foto_a": "person cleaning house",
+    "foto_b": "relaxed person coffee"
+  },
+  {
+    "id": "prefieres-184",
+    "tema": "escuela-trabajo",
+    "a": "Examen sorpresa",
+    "icono_a": "📝",
+    "b": "Exponer sin prepararte",
+    "icono_b": "🎤",
+    "foto_a": "student taking exam",
+    "foto_b": "public speaking nervous"
+  },
+  {
+    "id": "prefieres-185",
+    "tema": "escuela-trabajo",
+    "a": "Decirle «mamá» a la profe",
+    "icono_a": "🙈",
+    "b": "Mandarle un «te amo» al jefe",
+    "icono_b": "📧",
+    "foto_a": "classroom teacher",
+    "foto_b": "person shocked laptop"
+  },
+  {
+    "id": "prefieres-186",
+    "tema": "escuela-trabajo",
+    "a": "Trabajo sin café",
+    "icono_a": "☕",
+    "b": "Trabajo sin música",
+    "icono_b": "🎧",
+    "foto_a": "tired office worker",
+    "foto_b": "headphones desk"
+  },
+  {
+    "id": "prefieres-187",
+    "tema": "escuela-trabajo",
+    "a": "Salir temprano cada viernes",
+    "icono_a": "🕔",
+    "b": "Entrar tarde cada lunes",
+    "icono_b": "😴",
+    "foto_a": "people leaving office",
+    "foto_b": "person sleeping alarm"
+  },
+  {
+    "id": "prefieres-188",
+    "tema": "escuela-trabajo",
+    "a": "Micrófono abierto en la reunión",
+    "icono_a": "💻",
+    "b": "Cámara abierta en pijama",
+    "icono_b": "📹",
+    "foto_a": "video call laptop",
+    "foto_b": "pajamas laptop"
+  },
+  {
+    "id": "prefieres-189",
+    "tema": "animales",
+    "a": "Un hipopótamo en tu ducha",
+    "icono_a": "🦛",
+    "b": "Un mono en tu cocina",
+    "icono_b": "🐒",
+    "foto_a": "hippo water",
+    "foto_b": "monkey sitting"
+  },
+  {
+    "id": "prefieres-190",
+    "tema": "animales",
+    "a": "Loro que cuenta tus secretos",
+    "icono_a": "🦜",
+    "b": "Gato que te juzga en voz alta",
+    "icono_b": "🐱",
+    "foto_a": "parrot colorful",
+    "foto_b": "cat staring"
+  },
+  {
+    "id": "prefieres-191",
+    "tema": "animales",
+    "a": "Que te persiga una abeja",
+    "icono_a": "🐝",
+    "b": "Que te persiga un ganso",
+    "icono_b": "🪿",
+    "foto_a": "bee flower macro",
+    "foto_b": "angry goose"
+  },
+  {
+    "id": "prefieres-192",
+    "tema": "animales",
+    "a": "Tener 8 brazos",
+    "icono_a": "🐙",
+    "b": "Saltar como canguro",
+    "icono_b": "🦘",
+    "foto_a": "octopus underwater",
+    "foto_b": "kangaroo jumping"
+  },
+  {
+    "id": "prefieres-193",
+    "tema": "fantasia",
+    "a": "Un hechizo que limpie tu cuarto",
+    "icono_a": "🪄",
+    "b": "Una poción para no madrugar",
+    "icono_b": "🧪",
+    "foto_a": "messy bedroom",
+    "foto_b": "magic potion bottle"
+  },
+  {
+    "id": "prefieres-194",
+    "tema": "fantasia",
+    "a": "Ser rey de un país diminuto",
+    "icono_a": "👑",
+    "b": "Ser capitán de un barco pirata",
+    "icono_b": "🏴‍☠️",
+    "foto_a": "golden crown",
+    "foto_b": "old sailing ship"
+  },
+  {
+    "id": "prefieres-195",
+    "tema": "fantasia",
+    "a": "Un vecino zombi muy tranquilo",
+    "icono_a": "🧟",
+    "b": "Un vecino vampiro muy fiestero",
+    "icono_b": "🧛",
+    "foto_a": "foggy cemetery",
+    "foto_b": "dark castle night"
+  },
+  {
+    "id": "prefieres-196",
+    "tema": "fantasia",
+    "a": "Una puerta a cualquier lugar",
+    "icono_a": "🚪",
+    "b": "Un libro con todas las respuestas",
+    "icono_b": "📖",
+    "foto_a": "open door light",
+    "foto_b": "old book open"
+  },
+  {
+    "id": "prefieres-197",
+    "tema": "deportes",
+    "a": "Fallar el penal decisivo",
+    "icono_a": "🥅",
+    "b": "Meter un autogol en la final",
+    "icono_b": "🙈",
+    "foto_a": "soccer goal penalty",
+    "foto_b": "disappointed soccer player"
+  },
+  {
+    "id": "prefieres-198",
+    "tema": "deportes",
+    "a": "Correr 10 km sin parar",
+    "icono_a": "🏃",
+    "b": "Subir 100 pisos por las gradas",
+    "icono_b": "🧗",
+    "foto_a": "runner road",
+    "foto_b": "stairs building"
+  },
+  {
+    "id": "prefieres-199",
+    "tema": "deportes",
+    "a": "Jugar descalzo en la arena",
+    "icono_a": "⚽",
+    "b": "Jugar bajo la lluvia",
+    "icono_b": "🌧️",
+    "foto_a": "beach soccer",
+    "foto_b": "soccer rain"
+  },
+  {
+    "id": "prefieres-200",
+    "tema": "musica-cine",
+    "a": "Bailar pésimo con confianza",
+    "icono_a": "💃",
+    "b": "Cantar pésimo con sentimiento",
+    "icono_b": "🎤",
+    "foto_a": "people dancing party",
+    "foto_b": "karaoke singing"
+  },
+  {
+    "id": "prefieres-201",
+    "tema": "musica-cine",
+    "a": "Cine con alguien que habla",
+    "icono_a": "🍿",
+    "b": "Cine con alguien que chatea",
+    "icono_b": "📱",
+    "foto_a": "movie theater audience",
+    "foto_b": "phone screen dark"
+  },
+  {
+    "id": "prefieres-202",
+    "tema": "musica-cine",
+    "a": "Película de terror solo en casa",
+    "icono_a": "👻",
+    "b": "Película triste con tu ex",
+    "icono_b": "😭",
+    "foto_a": "scary dark room",
+    "foto_b": "couple watching movie"
+  },
+  {
+    "id": "prefieres-203",
+    "tema": "dificiles",
+    "a": "Que tu ex vea tus fotos viejas",
+    "icono_a": "👀",
+    "b": "Que tu pareja vea tus chats viejos",
+    "icono_b": "💬",
+    "foto_a": "old photos box",
+    "foto_b": "reading phone messages"
+  },
+  {
+    "id": "prefieres-204",
+    "tema": "dificiles",
+    "a": "Contar un chiste y que nadie ría",
+    "icono_a": "😂",
+    "b": "Contar un secreto por error",
+    "icono_b": "🤐",
+    "foto_a": "comedian stage",
+    "foto_b": "whispering secret"
+  },
+  {
+    "id": "prefieres-205",
+    "tema": "dificiles",
+    "a": "Saber cuándo te casarás",
+    "icono_a": "⏳",
+    "b": "Saber con quién te casarás",
+    "icono_b": "💞",
+    "foto_a": "wedding rings",
+    "foto_b": "couple holding hands"
+  },
+  {
+    "id": "prefieres-206",
+    "tema": "dificiles",
+    "a": "Que olviden tu cumpleaños",
+    "icono_a": "🎂",
+    "b": "Olvidar tu aniversario",
+    "icono_b": "🎉",
+    "foto_a": "birthday cake alone",
+    "foto_b": "anniversary dinner table"
+  },
+  {
+    "id": "prefieres-207",
+    "tema": "dificiles",
+    "a": "Decir todo lo que piensas",
+    "icono_a": "🗣️",
+    "b": "No poder mentir ni por cortesía",
+    "icono_b": "🤥",
+    "foto_a": "person talking expressive",
+    "foto_b": "awkward conversation"
+  },
+  {
+    "id": "prefieres-208",
+    "tema": "dificiles",
+    "a": "Suegra que cocina rico y opina",
+    "icono_a": "🧑‍🍳",
+    "b": "Suegra callada que cocina feo",
+    "icono_b": "🤫",
+    "foto_a": "family dinner cooking",
+    "foto_b": "quiet dinner table"
   }
 ]
