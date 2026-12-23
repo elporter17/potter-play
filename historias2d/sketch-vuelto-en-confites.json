@@ -1,0 +1,26 @@
+{
+  "tipo": "sketch",
+  "titulo": "El vuelto en confites",
+  "gancho": "Cuando el vuelto te lo dan en confites",
+  "descripcion": "Doscientos once confites después, llegó la venganza. Humor catracho con personajes inventados.",
+  "fondo": "pulperia",
+  "personajes": {
+    "beto": { "crear": { "genero": "m", "edad": "adulto", "oficio": "taxista", "nombre": "Beto" } },
+    "mirna": { "elenco": "mirna" }
+  },
+  "lineas": [
+    "beto (reclamo): Doña Mirna, ¿y mi vuelto? ¡Esto son cuatro *confites*!",
+    "mirna (descaro): Es que no hay sencillo, mijo. Agarre de *menta*.",
+    "beto (reclamo): ¡Llevo un mes así! Ya tengo caries y ni un *lempira*.",
+    "mirna (seco): Pero qué aliento más *fresco*.",
+    "beto (picaro, giro, con bolsa): Perfecto. Deme un pollo entero. Y le pago… con *esto*.",
+    "mirna (sospecha): ¿Y esa bolsa qué trae?",
+    "beto (orgullo, con bolsa): Doscientos once confites. Todos *suyos*, doña Mirna.",
+    "mirna (furia): ¡Eso no es *dinero*!",
+    "beto (descaro): ¿Ah, no? ¿Y entonces qué me ha dado usted todo el *mes*?",
+    "beto (pedir): Denle like y sígannos, que aquí sí damos el vuelto completo.",
+    "mirna (culpa): Está bien, llévese el pollo. Pero le quedo debiendo la *pechuga*.",
+    "beto (pregunta): ¿Y por qué la pechuga?",
+    "mirna (picaro, remate): Porque esa, mijo, no se la doy a cualquiera. ¡Ni por *confites*!"
+  ]
+}

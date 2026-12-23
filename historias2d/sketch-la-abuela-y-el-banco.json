@@ -1,0 +1,28 @@
+{
+  "tipo": "sketch",
+  "titulo": "Lo llamamos del banco",
+  "gancho": "Quiso estafar a la abuela equivocada",
+  "descripcion": "Pidió la clave y le salió la mamá. Humor catracho con personajes inventados.",
+  "fondo": "cuarto_dia",
+  "personajes": {
+    "kevin": { "crear": { "genero": "m", "edad": "joven", "nombre": "Kevin" } },
+    "abuela": { "elenco": "abuela" }
+  },
+  "lineas": [
+    "kevin (orden, por telefono): Señora, la llamamos del banco. Deme su *clave*.",
+    "abuela (alivio): ¡Ay, papito, qué bueno que llama! Nadie me *llama*.",
+    "kevin (orden, por telefono): La clave, señora. Es *urgente*.",
+    "abuela (explica): Es la fecha en que conocí a mi *marido*.",
+    "kevin (pregunta, por telefono): ¿Y qué fecha es esa?",
+    "abuela (picaro): Depende. ¿Cuál de los *cuatro*?",
+    "kevin (sorpresa, por telefono): ¿Cuatro maridos?",
+    "abuela (orgullo): Y el del gas, que no *cuenta*.",
+    "kevin (furia, por telefono): ¡Señora, llevo dos *horas* en esto!",
+    "abuela (seco, giro): Yo sé, Kevin. Por eso ya hablé con tu *mamá*.",
+    "kevin (susto, por telefono): ¿Y cómo sabe mi *nombre*?",
+    "abuela (seco): Me llamaste del teléfono de tu *casa*.",
+    "abuela (pedir): Denle like y sígannos, que Kevin hoy no cena.",
+    "kevin (suplica, por telefono): Perdón, abuelita. ¿Qué hago para que me *perdone*?",
+    "abuela (picaro, remate): Nada, papito. Solo pagame lo del *gas*."
+  ]
+}

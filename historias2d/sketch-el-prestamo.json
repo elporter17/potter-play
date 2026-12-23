@@ -1,0 +1,24 @@
+{
+  "tipo": "sketch",
+  "titulo": "El préstamo",
+  "gancho": "Pedir un préstamo sin tener ni para el bus",
+  "descripcion": "Para que te presten, primero demostrá que no te hace falta. Humor catracho con personajes inventados.",
+  "fondo": "banco",
+  "personajes": ["chepe", "cajera"],
+  "lineas": [
+    "chepe (suplica): Señorita, vengo por un préstamo. ¡Es *urgente*!",
+    "cajera (cuenta, con papel): Con gusto. Tráigame una constancia de que no lo *necesita*.",
+    "chepe (sorpresa): ¿Cómo que no? ¡Si por eso *vengo*!",
+    "cajera (seco): Ah, no. Si lo necesita, no *califica*.",
+    "chepe (mentira): Entonces no lo necesito. A mí me *sobra* el dinero.",
+    "cajera (idea, giro): ¡Qué bueno! Entonces deposítelo *aquí*.",
+    "chepe (culpa): Es que lo dejé en el otro *pantalón*.",
+    "cajera (sospecha): ¿Y qué deja de garantía?",
+    "chepe (orgullo): Mi refri. Está nueva: nunca ha tenido *nada* adentro.",
+    "cajera (pregunta): ¿Y quién lo recomienda?",
+    "chepe (descaro): Doña Mirna, la de la pulpería. Ella me *conoce*.",
+    "cajera (seco): Ya la llamé. Se rió diez minutos y *colgó*.",
+    "chepe (pedir): Denle like y sígannos, que eso todavía es gratis.",
+    "cajera (seco, remate): Lo único que le puedo prestar es el lapicero. Y está *amarrado*."
+  ]
+}

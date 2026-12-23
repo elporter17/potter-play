@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { expandir } from './corto.mjs';
 import { POSES_TODAS, EXPRESIONES, CICLOS } from './poses.mjs';
 import { normalizar, PELOS, ROPAS, ACCESORIOS, EDADES, PIELES } from './personaje.mjs';
 import { FONDOS, NOMBRES_OBJETOS } from './fondos.mjs';
@@ -33,6 +34,7 @@ export function cargar(archivo) {
   const g = JSON.parse(fs.readFileSync(archivo, 'utf8'));
   if (!g.slug) g.slug = path.basename(archivo).replace(/\.json$/, '');
   if (!g.tipo) g.tipo = g.episodios ? 'serie' : 'historia';
+  expandir(g); // elenco y formato corto de sketch → guion detallado
   if ((g.tipo === 'historia' || g.tipo === 'sketch') && !g.episodios) g.episodios = [{ parte: 1, titulo: g.titulo, gancho: g.gancho, portada: g.portada, descripcion: g.descripcion, hashtags: g.hashtags, escenas: g.escenas }];
   return g;
 }
@@ -40,7 +42,7 @@ export function cargar(archivo) {
 /* ---------- validación ---------- */
 // Devuelve { errores, avisos }. Revisa personajes, poses, expresiones, fondos, objetos, efectos, sonidos, cámara y duración estimada.
 export function validar(g) {
-  const E = [], A = [], ids = new Set(Object.keys(g.personajes || {}));
+  const E = [...(g._errores || [])], A = [...(g._avisos || [])], ids = new Set(Object.keys(g.personajes || {}));
   if (!g.titulo) E.push('Falta «titulo».');
   if (!TIPOS.includes(g.tipo)) E.push(`«tipo» debe ser serie, historia o sketch (es «${g.tipo}»).`);
   const R = ritmoDe(g), sketch = g.tipo === 'sketch', [min, max] = limites(g);

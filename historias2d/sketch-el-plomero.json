@@ -1,0 +1,27 @@
+{
+  "tipo": "sketch",
+  "titulo": "El plomero de las dos de la mañana",
+  "gancho": "«Luis Plomero» escribe a las 2 de la mañana",
+  "descripcion": "La llave llevaba tres meses goteando. Humor catracho con personajes inventados.",
+  "fondo": "cuarto_dia",
+  "personajes": {
+    "fito": { "crear": { "genero": "m", "edad": "adulto", "nombre": "Fito" } },
+    "dunia": { "crear": { "genero": "f", "edad": "adulto", "nombre": "Dunia", "oficio": "casa" } }
+  },
+  "lineas": [
+    "fito (reclamo, con telefono): Dunia, ¿por qué te escribe un *plomero* a las dos de la mañana?",
+    "dunia (excusa): Es que las tuberías no tienen horario, *amor*.",
+    "fito (sospecha, con telefono): Aquí dice: «¿Ya se te destapó, o voy *otra* vez?»",
+    "dunia (mentira): El lavamanos, Fito. ¡El *lavamanos*!",
+    "fito (reclamo): ¡Si aquí ni lavamanos hay! ¡Lavamos todo en la *pila*!",
+    "dunia (seco, giro): ¿Y vos cómo sabés, si nunca has lavado ni un *plato*?",
+    "fito (culpa): Bueno… me han *contado*.",
+    "dunia (reclamo): Tres meses goteando esa llave. ¿Y vos qué me *decías*?",
+    "fito (pena): Que el sábado.",
+    "dunia (pedir): Denle like y sígannos, las que siguen esperando el sábado.",
+    "fito (sospecha): ¿Y cuánto te cobró ese señor?",
+    "dunia (picaro): Nada. Con el *cafecito* queda pagado.",
+    "fito (duda): Pero si aquí nunca hay café.",
+    "dunia (descaro, remate): Por eso, amor. Él trae *todo*."
+  ]
+}

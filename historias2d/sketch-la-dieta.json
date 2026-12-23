@@ -1,0 +1,25 @@
+{
+  "tipo": "sketch",
+  "titulo": "La dieta empieza el lunes",
+  "gancho": "Cuando estás a dieta, pero hay baleadas",
+  "descripcion": "Una sencilla, por favor. Bueno, casi. Humor catracho con personajes inventados.",
+  "fondo": "calle_barrio",
+  "personajes": ["oscar", "lupe"],
+  "lineas": [
+    "oscar (orgullo): Lupe, estoy a dieta. Deme una baleada *sencilla*.",
+    "lupe (pregunta): ¿Sencilla? ¿Solo frijolitos?",
+    "oscar (excusa): Y quesito. Es que el queso es *calcio*.",
+    "lupe (cuenta): Frijoles, queso… ¿Y huevo?",
+    "oscar (descaro): Dos. El huevo es *proteína*.",
+    "lupe (seco): ¿Y aguacate también?",
+    "oscar (reclamo): ¡Obvio, Lupe! Eso es *fruta*.",
+    "lupe (seco, giro): Don Óscar, esa baleada ya pesa más que la *plancha*.",
+    "oscar (suplica): Pero dobladita se ve *flaca*.",
+    "lupe (pregunta): ¿Y de tomar?",
+    "oscar (orgullo): Agua. Uno tiene que ser *disciplinado*.",
+    "lupe (pedir): Denle like y sígannos, los que empiezan el lunes.",
+    "oscar (secreto): Lupe… ¿Y esa chuleta de quién es?",
+    "lupe (sospecha): De nadie, todavía.",
+    "oscar (descaro, remate): Póngamela encima. Así ni la *veo*."
+  ]
+}

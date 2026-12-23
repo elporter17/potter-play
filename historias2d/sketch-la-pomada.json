@@ -1,0 +1,28 @@
+{
+  "tipo": "sketch",
+  "titulo": "La pomada para todo",
+  "gancho": "El del bus que vende la pomada para todo",
+  "descripcion": "Sirve para todo, menos para lo que él la usó. Humor catracho con personajes inventados.",
+  "fondo": "bus",
+  "personajes": {
+    "elmer": { "crear": { "genero": "m", "edad": "joven", "oficio": "vendedor", "nombre": "Elmer" } },
+    "rosa": { "elenco": "rosa" },
+    "tono": { "elenco": "tono" }
+  },
+  "lineas": [
+    "elmer (saludo, con bolsa): ¡Buenas, familia! Les traigo la pomada que lo levanta *todo*.",
+    "tono (duda, a elmer): ¿Todo, todo?",
+    "elmer (orgullo): El ánimo, caballero. El *ánimo*.",
+    "rosa (pregunta, a elmer): ¿Y sirve para la rodilla?",
+    "elmer (explica): Rodilla, espalda, ¡y hasta para el vecino *bravo*!",
+    "tono (secreto, a elmer): Deme una. Es para un *amigo*.",
+    "rosa (burla, giro, a tono): ¿El mismo amigo de la semana *pasada*?",
+    "tono (culpa, a elmer): Es que el amigo no… no *mejora*.",
+    "elmer (sospecha, a tono): ¿Y dónde se la anda untando?",
+    "tono (excusa, a elmer): En el pan. Tres veces al *día*.",
+    "elmer (sorpresa, a tono): ¡Pero si eso es para los *golpes*!",
+    "rosa (pedir): Denle like y sígannos, y no se coman la pomada.",
+    "tono (susto, a elmer): ¿Y ahora qué me va a pasar?",
+    "elmer (picaro, remate, a tono): Nada grave, caballero. Pero hoy a usted… no hay quien lo *baje*."
+  ]
+}
