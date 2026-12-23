@@ -8,6 +8,9 @@
 //   node scripts/serie2d.mjs --cola                    cuántos días de cola quedan y qué salió en cada red
 // --tipo sketch: lo mismo con los sketches de comedia (sketch2d.yml): uno por día de historias2d/cola-sketches.json, con su
 // propio estado; lo marcado en «publicados» no se repite en esa red
+//   node scripts/serie2d.mjs --tipo sketch --telegram --cuantos 7   renderiza y manda por Telegram los próximos 7 que falten
+//                                                      en TikTok, con su texto y su fecha, para programarlos a mano. El render
+//                                                      del día también manda el suyo si no se había mandado
 // --dry-run: todo en local (estado en out/serie2d-estado.json, sin subir ni publicar nada) · --fecha AAAA-MM-DD ·
 // --parte slug#n (con --render --dry-run: renderiza esa parte) · --redes fb,ig,tt,yt
 import fs from 'node:fs';
@@ -26,17 +29,18 @@ import { publishInstagramSeguro, instagramReady } from './instagram.mjs';
 import { publishVideo } from './publish.mjs';
 import { logUpload } from './tiktok-status.mjs';
 import { subirYouTube, youtubeReady } from './lib/youtube.mjs';
+import { mandarVideoATelegram, mandarDescripcion } from './lib/tg-video.mjs';
 import { avisoExtra } from './lib/video3d-cola.mjs';
 import { cargarProgramacion } from './lib/programacion.mjs';
 import { delDia, ahoraHN, minutos } from './lib/horario.mjs';
 import {
   COLAS, DIR, REDES, MAX_SEG, AVISO_DIAS, leerCola, partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas,
   leerEstado, guardarEstado, cambiarEstado, hoyHN, textoPost, tituloYouTube, etiquetas, nombreDe,
-  leerPublicados, aMano, enBanco
+  leerPublicados, aMano, enBanco, COLA_TELEGRAM, faltaTelegram, fechasPrevistas, fechaLarga, horaTikTok
 } from './lib/serie2d-cola.mjs';
 
 const o = parseCli({
-  render: { type: 'boolean', default: false }, publicar: { type: 'boolean', default: false }, cola: { type: 'boolean', default: false },
+  render: { type: 'boolean', default: false }, publicar: { type: 'boolean', default: false }, cola: { type: 'boolean', default: false }, telegram: { type: 'boolean', default: false }, cuantos: { type: 'string', default: '7' },
   redes: { type: 'string', default: '' }, fecha: { type: 'string' }, parte: { type: 'string' }, tipo: { type: 'string', default: 'serie' }, 'dry-run': { type: 'boolean', default: false }
 });
 const C = COLAS[o.tipo]; if (!C) { console.error(`--tipo es ${Object.keys(COLAS).join(' o ')}`); process.exit(1); }
@@ -66,8 +70,54 @@ export function comprimir(entrada, salida, duracion, { mb = 24 } = {}) {
 const enlaceVivo = async (d) => { if (!d?.url) return false; if (d.url.startsWith('file://')) return !!d.archivo && fs.existsSync(d.archivo); try { const r = await fetch(d.download || d.url, { method: 'HEAD', signal: AbortSignal.timeout(15000) }); return r.ok; } catch { return false; } };
 const resumenCola = (estado) => { const n = diasRestantes(partes(), estado, fecha); return `${n} día${n === 1 ? '' : 's'}`; };
 
-// La parte de hoy con su video en el almacén: la decide (una vez), la renderiza si hace falta y la sube
+// ---------- sketches por Telegram (TikTok se sube a mano) ----------
+const localTg = { local: seco, cola: COLA_TELEGRAM };
+const enviados = async () => (await leerEstado(localTg)).enviados || {};
+// El video, y aparte el texto para copiar con la fecha y la hora sugeridas. Nada de esto rompe la corrida: si Telegram
+// falla no se anota y lo reintenta la siguiente
+async function mandarSketch(item, file, para) {
+  try {
+    const cuando = `${fechaLarga(para)}, ${horaTikTok()}`, texto = textoPost(item);
+    if (seco) log(`[dry-run] Telegram: ${item.slug} (${path.basename(file)}) · TikTok: ${cuando}\n${texto}\n\n`);
+    else if (!(await mandarVideoATelegram(file, `🎬 <b>${item.titulo.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</b>\n📱 Para TikTok: ${cuando}`, { duracion: item.duracion }))) return false;
+    else await mandarDescripcion(texto, `${item.titulo} · TikTok: ${cuando}`);
+    await cambiarEstado((e) => { e.enviados = { ...(e.enviados || {}), [item.slug]: { at: new Date().toISOString(), para } }; }, localTg);
+    log(`Telegram: ${item.titulo} enviado (${cuando})\n`); return true;
+  } catch (e) { log(`Aviso: Telegram: ${e.message}\n`); return false; }
+}
 async function asegurarVideo() {
+  const d = await prepararVideo();
+  if (d && esSketch) try {
+    if (faltaTelegram(d.slug, { publicados, estado: await leerEstado(local), enviados: await enviados() })) await mandarSketch(d, await archivoDe({ ...d, fecha }), fecha);
+  } catch (e) { log(`Aviso: Telegram: ${e.message}\n`); }
+  return d;
+}
+async function mandarTanda(n) {
+  const estado = await leerEstado(local), ya = await enviados(), ps = partes(), fechas = fechasPrevistas(ps, estado, fecha);
+  const faltan = ps.filter((p) => fechas[p.clave] && faltaTelegram(p.slug, { publicados, estado, enviados: ya })), lista = faltan.slice(0, n), hechos = [];
+  for (const p of lista) {
+    try {
+      const dia = Object.entries(estado.dias).find(([, x]) => x.clave === p.clave && x.url), vivo = dia && await enlaceVivo(dia[1]);
+      const { final, datos } = vivo ? { final: await archivoDe({ ...dia[1], fecha: dia[0] }), datos: { duracion: dia[1].duracion } } : await renderizar(p.slug, 1);
+      hechos.push({ slug: p.slug, para: fechas[p.clave], enviado: await mandarSketch({ ...p, duracion: datos.duracion }, final, fechas[p.clave]) });
+    } catch (e) { log(`Aviso: ${p.slug}: ${e.message}\n`); hechos.push({ slug: p.slug, enviado: false, error: e.message.slice(0, 200) }); }
+  }
+  if (!lista.length) { log('No hay sketches pendientes de mandar\n'); avisoExtra(`📭 Sketches: no queda ninguno por mandar para TikTok.${banco()}`); }
+  const mal = hechos.filter((h) => !h.enviado); if (mal.length) avisoExtra(`⚠️ Sketches: no llegaron por Telegram ${mal.map((h) => h.slug).join(', ')}. Vuelve a lanzar la tanda: solo manda los que faltan.`);
+  console.log(JSON.stringify({ hechos, quedan_por_mandar: faltan.length - hechos.filter((h) => h.enviado).length }, null, 2));
+}
+
+// Renderiza y comprime una parte: { final, datos }
+async function renderizar(slug, parte) {
+  const ti = Date.now(), { mp4, meta } = await renderParte(cargar(path.join(DIR, `${slug}.json`)), parte, { salida: SALIDA });
+  const final = path.join(SALIDA, `${slug}-parte-${parte}-redes.mp4`), c = comprimir(mp4, final, meta.duracion);
+  fs.rmSync(mp4, { force: true }); // el original (~100 MB) no va a los artefactos de la corrida
+  log(`Comprimido: ${c.mb} MB (${c.kbps} kbps) · ${meta.duracion} s · render ${Math.round((Date.now() - ti) / 60000)} min\n`);
+  return { final, datos: { duracion: meta.duracion, mb: c.mb, render_s: Math.round((Date.now() - ti) / 1000), voz_respaldo: !!meta.voz_respaldo } };
+}
+
+// La parte de hoy con su video en el almacén: la decide (una vez), la renderiza si hace falta y la sube
+async function prepararVideo() {
   let estado = await leerEstado(local);
   let { item, nueva } = parteDelDia(partes(), estado, fecha);
   if (o.parte && seco) { item = partes().find((p) => p.clave === o.parte || (esSketch && p.slug === o.parte)); if (!item) throw new Error(`No existe la parte ${o.parte} en la cola`); nueva = !estado.dias[fecha]; }
@@ -85,13 +135,8 @@ async function asegurarVideo() {
     estado = await cambiarEstado((e) => { Object.assign(e.dias[fecha], { url: otro.url, download: otro.download, duracion: otro.duracion, mb: otro.mb }); }, local);
     log(`Reuso el video de otro día de ${d.clave}\n`); return estado.dias[fecha];
   }
-  const ti = Date.now(), g = cargar(path.join(DIR, `${d.slug}.json`));
-  const { mp4, meta } = await renderParte(g, d.parte, { salida: SALIDA });
-  const final = path.join(SALIDA, `${d.slug}-parte-${d.parte}-redes.mp4`), c = comprimir(mp4, final, meta.duracion);
-  fs.rmSync(mp4, { force: true }); // el original (~100 MB) no va a los artefactos de la corrida
-  log(`Comprimido: ${c.mb} MB (${c.kbps} kbps) · ${meta.duracion} s · render ${Math.round((Date.now() - ti) / 60000)} min\n`);
-  const datos = { duracion: meta.duracion, mb: c.mb, render_s: Math.round((Date.now() - ti) / 1000), voz_respaldo: !!meta.voz_respaldo };
-  if (meta.voz_respaldo) avisoExtra(`⚠️ ${C.nombre}: «${d.titulo}»${esSketch ? '' : ` parte ${d.parte}`} salió con la voz de respaldo (Kokoro no respondió).`);
+  const { final, datos } = await renderizar(d.slug, d.parte);
+  if (datos.voz_respaldo) avisoExtra(`⚠️ ${C.nombre}: «${d.titulo}»${esSketch ? '' : ` parte ${d.parte}`} salió con la voz de respaldo (Kokoro no respondió).`);
   if (seco) {
     estado = await cambiarEstado((e) => { Object.assign(e.dias[fecha], datos, { url: `file://${final}`, archivo: final }); }, local);
     return estado.dias[fecha];
@@ -177,12 +222,14 @@ async function publicar() {
     log('No hay video de hoy en el almacén: lo hago ahora\n'); await asegurarVideo(); estado = await leerEstado(local);
   }
   if (vencidas.some((r) => !pedidas.includes(r))) log(`También publico en ${vencidas.filter((r) => !pedidas.includes(r)).map((r) => NOMBRE[r]).join(', ')}: su hora ya pasó y no la tenía\n`);
-  const hechos = [];
+  const hechos = [], porTelegram = esSketch ? await enviados() : {};
   for (const red of redes) for (const d of pendientesDeRed(estado, red, fecha)) {
-    // Ya salió a mano en esta red: se anota como omitido (no se repite, y no cuenta como publicado por el sistema)
-    if (aMano(publicados, d.slug, red)) {
-      estado = await cambiarEstado((e) => { e.dias[d.fecha].redes = { ...(e.dias[d.fecha].redes || {}), [red]: { ok: false, omitido: true, status: 'a-mano', at: new Date().toISOString() } }; }, local);
-      log(`${NOMBRE[red]}: ${nombreDe(d)} ya está publicado a mano; no se repite\n`); continue;
+    // Ya salió a mano en esta red (o, en TikTok, se mandó por Telegram para subirlo a mano): se anota como omitido (no se
+    // repite, y no cuenta como publicado por el sistema)
+    const manual = aMano(publicados, d.slug, red) ? 'a-mano' : red === 'tt' && porTelegram[d.slug] ? 'telegram' : null;
+    if (manual) {
+      estado = await cambiarEstado((e) => { e.dias[d.fecha].redes = { ...(e.dias[d.fecha].redes || {}), [red]: { ok: false, omitido: true, status: manual, at: new Date().toISOString() } }; }, local);
+      log(`${NOMBRE[red]}: ${nombreDe(d)} va a mano (${manual}); no se repite\n`); continue;
     }
     if (!seco && !(await enlaceVivo(d))) { log(`Aviso: el video de ${d.clave} (${d.fecha}) ya no está en el almacén\n`); continue; }
     anotarFormato({ formato: C.pieza, subformato: d.slug, guion_id: d.clave, titulo: esSketch ? d.titulo : `${d.titulo} · Parte ${d.parte}`, duracion: d.duracion, parte: d.parte, fecha_parte: d.fecha });
@@ -217,4 +264,5 @@ async function mostrarCola() {
 if (o.cola) await mostrarCola();
 else if (o.render) { const d = await asegurarVideo(); console.log(JSON.stringify(d ? { fecha, clave: d.clave, duracion: d.duracion, mb: d.mb, url: d.url, cola: resumenCola(await leerEstado(local)) } : { fecha, cola: 'vacía' }, null, 2)); }
 else if (o.publicar) await publicar();
-else { console.error('Uso: node scripts/serie2d.mjs --render | --publicar --redes fb,ig,tt,yt | --cola  [--tipo sketch] [--dry-run] [--fecha AAAA-MM-DD]'); process.exit(1); }
+else if (o.telegram && esSketch) await mandarTanda(Math.max(1, Math.min(10, Number(o.cuantos) || 7)));
+else { console.error('Uso: node scripts/serie2d.mjs --render | --publicar --redes fb,ig,tt,yt | --cola | --tipo sketch --telegram --cuantos 7  [--tipo sketch] [--dry-run] [--fecha AAAA-MM-DD]'); process.exit(1); }

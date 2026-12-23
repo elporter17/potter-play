@@ -134,10 +134,12 @@ export const EXTRAS = {
   // está lista, termina en 2-3 min)
   renderserie2d: { workflow: 'serie2d.yml', que: 'Serie 2D: render de la parte del día', inputs: { modo: 'render' } },
   rendersketch2d: { workflow: 'sketch2d.yml', que: 'Sketch de comedia: render del de hoy', inputs: { modo: 'render' } },
+  // Tanda para TikTok: los próximos 7 por Telegram, para programarlos de una sentada (un renglón por semana)
+  telegramsketch2d: { workflow: 'sketch2d.yml', que: 'Sketches: los próximos 7 por Telegram para TikTok', inputs: { modo: 'telegram', cuantos: '7' } },
   vistas: { workflow: 'vistas.yml', que: 'Vistas de lo publicado → Supabase (para reenviar lo que tuvo pocas)' }
 };
 // La clave (pieza o extra) de un slot del horario
-export const claveDe = (s) => s.pieza || (s.workflow === 'video3d.yml' && s.inputs?.modo === 'render' ? ({ tarde: 'render3d2', noche: 'render3d3', dos1: 'render2d1', dos2: 'render2d2', dos3: 'render2d3' }[s.inputs.turno] || 'render3d1') : Object.keys(EXTRAS).find((k) => EXTRAS[k].workflow === s.workflow));
+export const claveDe = (s) => s.pieza || (s.workflow === 'sketch2d.yml' && s.inputs?.modo === 'telegram' ? 'telegramsketch2d' : null) || (s.workflow === 'video3d.yml' && s.inputs?.modo === 'render' ? ({ tarde: 'render3d2', noche: 'render3d3', dos1: 'render2d1', dos2: 'render2d2', dos3: 'render2d3' }[s.inputs.turno] || 'render3d1') : Object.keys(EXTRAS).find((k) => EXTRAS[k].workflow === s.workflow));
 
 export const HORARIO = [
   // Los dos videos 3D del día se renderizan de madrugada (~40-55 min cada uno en GitHub)
@@ -173,7 +175,7 @@ const REDES_WF = {
   'gta6.yml': ['fb', 'ig', 'tt'], 'gta6-guias.yml': ['fb', 'ig', 'tt', 'yt'], 'comentarios.yml': ['fb', 'ig'], 'metas.yml': ['fb'], 'como-se-hace.yml': ['fb', 'ig', 'yt'], 'noticias.yml': [], 'estadisticas.yml': [], 'vistas.yml': [], 'serie2d.yml': ['fb', 'ig', 'tt', 'yt'], 'sketch2d.yml': ['fb', 'ig', 'tt', 'yt'], 'republicar.yml': ['fb', 'ig']
 };
 // Con «redes» (el plan de cada red) manda eso; si no, lo de siempre del workflow
-export const redesDe = (workflow, inputs = {}) => inputs.modo === 'render' ? [] : inputs.redes ? inputs.redes.split(',').filter(Boolean) : [...(REDES_WF[workflow] || []), ...(inputs.tiktok === 'si' ? ['tt'] : [])];
+export const redesDe = (workflow, inputs = {}) => ['render', 'telegram'].includes(inputs.modo) ? [] : inputs.redes ? inputs.redes.split(',').filter(Boolean) : [...(REDES_WF[workflow] || []), ...(inputs.tiktok === 'si' ? ['tt'] : [])];
 export { PLAN, PIEZAS };
 
 export const OFFSET_HN = -6;
@@ -198,7 +200,7 @@ export const delDia = (fecha, ops = []) => aplicarCambios(BASE.filter((s) => vaE
 // ---------- cambios por Telegram ----------
 // Lo que no se toca con «quitar/mover»: las respuestas a comentarios (cada hora) y lo que no publica nada
 const FIJO = new Set(['comentarios.yml', 'noticias.yml', 'estadisticas.yml', 'vistas.yml']);
-export const editable = (s) => !FIJO.has(s.workflow) && s.inputs?.modo !== 'render';
+export const editable = (s) => !FIJO.has(s.workflow) && !['render', 'telegram'].includes(s.inputs?.modo);
 // Las corridas de una hora (o de la pieza) que se pueden cambiar
 export const slotsEn = (slots, hora) => slots.filter((s) => s.hora === hora && editable(s));
 const conInputs = (s, inputs) => inputs ? { ...s, inputs: { ...(s.inputs || {}), ...inputs } } : s;

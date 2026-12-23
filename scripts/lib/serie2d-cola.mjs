@@ -41,6 +41,7 @@ export function leerCola(dir = DIR, C = COLAS.serie) {
 // Lo que ya salió por fuera del sistema (subido o programado a mano): { slug: ['tt', …] } en «publicados» del archivo de
 // la cola. En esas redes no se publica; si está en todas, se salta entero
 export const leerPublicados = (dir = DIR, C = COLAS.serie) => leerArchivo(dir, C).publicados || {};
+export const horaTikTok = (dir = DIR) => leerArchivo(dir, COLAS.sketch).horaTikTok || '20:45';
 export const aMano = (publicados, slug, red) => (publicados[slug] || []).includes(red);
 // Sketches escritos que aún no están en la cola (esperan aprobación)
 export const enBanco = (dir = DIR) => { const c = leerArchivo(dir, COLAS.sketch).sketches; return fs.readdirSync(dir).filter((f) => /^sketch-.*\.json$/.test(f)).map((f) => f.slice(0, -5)).filter((s) => !c.includes(s)); };
@@ -80,6 +81,22 @@ export function diasRestantes(partes, estado, fecha) {
   const hechas = salidas(estado), hoy = estado.dias?.[fecha];
   return partes.filter((p) => !hechas.has(p.clave) || (hoy && p.clave === hoy.clave && !hechas.has(hoy.clave))).length;
 }
+
+// ---------- sketches por Telegram, para subirlos a TikTok a mano ----------
+// Qué se mandó va aparte (kv «sketch2d:telegram»: { enviados: { slug: { at, para } } }): la tanda semanal puede correr a la
+// vez que una publicación y no debe pisar su estado
+export const COLA_TELEGRAM = { ...COLAS.sketch, pieza: 'sketch2d-telegram', kv: 'sketch2d:telegram' };
+// ¿Hace falta mandarlo? No, si ya consta en TikTok (a mano o por el sistema) o ya se mandó
+export const faltaTelegram = (slug, { publicados = {}, estado, enviados = {} }) => !aMano(publicados, slug, 'tt') && !enviados[slug] && !deRed(estado, 'tt').has(`${slug}#1`);
+// El día que le toca a cada uno si la cola sigue su orden: { clave: fecha }
+export function fechasPrevistas(partes, estado, fecha) {
+  const hechas = salidas(estado), hoy = estado.dias?.[fecha], out = {}; let f = hoy && hechas.has(hoy.clave) ? sumarDias(fecha, 1) : fecha;
+  if (hoy && !hechas.has(hoy.clave)) { out[hoy.clave] = fecha; f = sumarDias(fecha, 1); }
+  for (const p of partes) if (!hechas.has(p.clave) && !out[p.clave]) { out[p.clave] = f; f = sumarDias(f, 1); }
+  return out;
+}
+const DIAS_SEMANA = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'], MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+export const fechaLarga = (f) => { const d = new Date(`${f}T12:00:00Z`); return `${DIAS_SEMANA[d.getUTCDay()]} ${d.getUTCDate()} de ${MESES[d.getUTCMonth()]}`; };
 
 // Supabase (kv) en las corridas; un archivo local si no hay base (pruebas en la PC) o en --dry-run
 const archivoLocal = (C) => path.join(ROOT, 'out', `${C.pieza}-estado.json`);

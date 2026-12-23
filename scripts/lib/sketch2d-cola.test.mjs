@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { COLAS, DIR, REDES, partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas, leerCola, leerPublicados, aMano, enBanco, textoPost, tituloYouTube, nombreDe } from './serie2d-cola.mjs';
+import { COLAS, DIR, REDES, partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas, leerCola, leerPublicados, aMano, enBanco, textoPost, tituloYouTube, nombreDe, etiquetas, faltaTelegram, fechasPrevistas, fechaLarga, COLA_TELEGRAM } from './serie2d-cola.mjs';
 import { PIEZAS, EXTRAS, NOMBRES, NOMBRE_PIEZA, claveDe, redesDe } from './horario.mjs';
 
 const C = COLAS.sketch, sk = (slug) => ({ slug, tipo: 'sketch', titulo: slug.toUpperCase(), gancho: 'G', descripcion: 'D.', hashtags: ['honduras', 'comedia'] });
@@ -13,8 +13,9 @@ const manual = { ok: false, omitido: true, status: 'a-mano' };
 test('la cola real: solo existen sketches y los que ya están en TikTok quedan pendientes en fb, ig y yt', () => {
   const publicados = leerPublicados(DIR, C), partes = partesDeCola(leerCola(DIR, C), publicados);
   assert.ok(partes.every((p) => p.tipo === 'sketch' && p.partes === 1));
-  for (const slug of ['sketch-fiado', 'sketch-ya-voy-llegando']) {
-    assert.ok(partes.some((p) => p.clave === `${slug}#1`), slug);
+  const siete = ['fiado', 'ya-voy-llegando', 'va-vacio', 'la-suegra', 'viernes-459', 'el-velorio', 'fila-del-banco'].map((s) => `sketch-${s}`);
+  assert.deepEqual(partes.slice(0, 7).map((p) => p.slug), siete); assert.equal(new Set(partes.map((p) => p.slug)).size, partes.length);
+  for (const slug of siete) {
     assert.deepEqual(REDES.filter((r) => aMano(publicados, slug, r)), ['tt']);
   }
   for (const [slug, redes] of Object.entries(publicados)) assert.ok(redes.every((r) => REDES.includes(r)), slug);
@@ -57,8 +58,33 @@ test('textos: título, descripción y hashtags, sin «Parte» ni pedir comentari
   assert.ok(tituloYouTube({ ...p, titulo: 'x'.repeat(150) }).length <= 100);
 });
 
+test('Telegram: solo los que no constan en TikTok ni se mandaron antes', () => {
+  const estado = { dias: { '2026-12-01': dia('b#1', pub('tt')) } }, publicados = { a: ['tt'] };
+  assert.equal(faltaTelegram('a', { publicados, estado }), false); assert.equal(faltaTelegram('b', { publicados, estado }), false);
+  assert.equal(faltaTelegram('c', { publicados, estado }), true); assert.equal(faltaTelegram('c', { publicados, estado, enviados: { c: { at: 'x' } } }), false);
+  assert.notEqual(COLA_TELEGRAM.kv, C.kv);
+});
+
+test('Telegram: la fecha sugerida es el día que le toca en la cola', () => {
+  const ps = partesDeCola(TRES);
+  assert.deepEqual(fechasPrevistas(ps, { dias: {} }, '2026-12-30'), { 'a#1': '2026-12-30', 'b#1': '2026-12-31', 'c#1': '2027-01-01' });
+  assert.deepEqual(fechasPrevistas(ps, { dias: { '2026-12-30': dia('a#1', pub('fb')) } }, '2026-12-30'), { 'b#1': '2026-12-31', 'c#1': '2027-01-01' });
+  assert.deepEqual(fechasPrevistas(ps, { dias: { '2026-12-30': dia('a#1') } }, '2026-12-30'), { 'a#1': '2026-12-30', 'b#1': '2026-12-31', 'c#1': '2027-01-01' });
+  assert.equal(fechaLarga('2026-12-23'), 'miércoles 23 de diciembre');
+});
+
+test('el texto de cada sketch cabe en las 4 redes', () => {
+  for (const f of fs.readdirSync(DIR).filter((x) => /^sketch-.*\.json$/.test(x))) {
+    const g = JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')), [p] = partesDeCola([{ ...g, slug: f.slice(0, -5) }]);
+    assert.ok(textoPost(p).length <= 2200 && etiquetas(p).length <= 30, f); // Instagram
+    assert.ok(tituloYouTube(p).length <= 100 && !/[<>]/.test(tituloYouTube(p) + textoPost(p)), f); // YouTube
+    assert.doesNotMatch(textoPost(p), /coment|compart|etiquet/i, f);
+  }
+});
+
 test('las piezas del horario apuntan a sketch2d.yml', () => {
   assert.equal(PIEZAS.sketch2d.workflow, 'sketch2d.yml'); assert.equal(claveDe({ workflow: 'sketch2d.yml', inputs: { modo: 'render' } }), 'rendersketch2d');
+  assert.equal(claveDe({ workflow: 'sketch2d.yml', inputs: { modo: 'telegram', cuantos: '7' } }), 'telegramsketch2d'); assert.deepEqual(redesDe('sketch2d.yml', EXTRAS.telegramsketch2d.inputs), []);
   assert.deepEqual(redesDe('sketch2d.yml', { modo: 'publicar', redes: 'fb' }), ['fb']); assert.deepEqual(redesDe('sketch2d.yml', EXTRAS.rendersketch2d.inputs), []);
   assert.ok(NOMBRES['sketch2d.yml'] && NOMBRE_PIEZA.sketch2d);
 });
