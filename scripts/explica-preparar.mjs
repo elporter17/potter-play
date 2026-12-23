@@ -57,6 +57,8 @@ const escenas = g.escenas.map((e, i) => {
   // El dibujo principal (la primera capa con dibujo) está desde el inicio, para que ninguna escena empiece vacía; «esperar: true» lo evita
   const principal = capas.find((c) => c.svg);
   if (principal && !principal.esperar) principal.t = i ? -0.2 : 0; // ya está entrando cuando la escena empuja a la anterior
+  // Si ese dibujo es chico y la escena trae uno grande (el mar, la Tierra…), el grande también está desde el inicio: es el escenario
+  if (principal && ancho(principal) < 500) for (const c of capas) if (c.svg && ancho(c) >= 800 && c.t > 0.4 && !c.esperar) c.t = i ? -0.2 : 0;
   const r = { ...e, capas, audio: archivo, voz, vozEn, palabras, inicio: t, dur };
   if (i === 0 && heroe) { const j = (e.capas || []).indexOf(heroe); if (j >= 0) { r.heroe = j; Object.assign(capas[j], { t: 0, anim: 'ninguna' }); } }
   if (e.tipo === 'cierre') {

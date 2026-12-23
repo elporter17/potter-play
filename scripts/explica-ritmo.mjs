@@ -140,10 +140,12 @@ export function tomas({ capas, palabras, dur, vozEn, clave, dibujos, desde = 0, 
     if (!vis.length) { out.push({ t: +c.t.toFixed(3), z: 1, x: 0, y: 0 }); return; }
     const todas = vis.map((x) => x.b), nuevas = vis.filter((x) => x.t > c.t - 0.3);
     const grande = [...vis].filter((x) => x.svg).sort((a, b) => (b.b.x1 - b.b.x0) - (a.b.x1 - a.b.x0))[0] || vis[0];
-    const foco = c.foco || nuevas.find((x) => x.svg) || (c.clave && vis.find((x) => x.b.texto)) || grande;
+    // Solo se mira lo que ya está en pantalla (no el hueco donde algo va a salir), y un texto nunca va solo: con su dibujo
+    const ya = vis.filter((x) => x.t < c.t + 0.35), grandeYa = ya.filter((x) => x.svg).sort((a, b) => (b.b.x1 - b.b.x0) - (a.b.x1 - a.b.x0))[0];
+    const foco = c.foco || nuevas.find((x) => x.svg && ya.includes(x)) || grandeYa || grande, dentro = new Set([foco, ...nuevas, ...(ya.includes(foco) && foco.svg ? [] : [grandeYa || foco])]);
     detalle = !detalle;
     const general = encuadre(todas, todas, 1.45);
-    let v = detalle ? encuadre([...new Set([foco, ...nuevas])].map((x) => x.b), todas, 1.8) : general;
+    let v = detalle ? encuadre([...dentro].map((x) => x.b), todas, 1.8) : general;
     const antes = out.at(-1), igual = antes && Math.abs(v.z - antes.z) < 0.12 && Math.hypot(v.x - antes.x, v.y - antes.y) < 120;
     out.push({ t: +c.t.toFixed(3), ...v, foco: foco.i, golpe: !!(igual || c.clave) });
   });

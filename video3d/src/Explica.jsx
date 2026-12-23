@@ -211,7 +211,7 @@ function Subtitulos({ e, t }) {
   const entra = interpolate(pagT, [-0.05, 0.1], [0.9, 1], { ...clamp, easing: salida });
   let notaPuesta = false;
   return (
-    <div style={{ position: 'absolute', top: 215, left: 60, right: 60, textAlign: 'center', fontFamily: 'Archivo Black', fontSize: tam, lineHeight: 1.2, color: '#fff', WebkitTextStroke: `12px ${TINTA}`, paintOrder: 'stroke fill', textShadow: `0 7px 0 ${TINTA}`, transform: `scale(${entra})` }}>
+    <div style={{ position: 'absolute', top: 215, left: 60, right: 60, textAlign: 'center', textWrap: 'balance', fontFamily: 'Archivo Black', fontSize: tam, lineHeight: 1.2, color: '#fff', WebkitTextStroke: `12px ${TINTA}`, paintOrder: 'stroke fill', textShadow: `0 7px 0 ${TINTA}`, transform: `scale(${entra})` }}>
       {pag.map((p, i) => {
         const dicha = p.t0 <= tv + 0.02, salto = p === actual ? 1 + 0.07 * Math.exp(-Math.max(0, tv - p.t0) * 9) : 1;
         const nota = p.clave && e.nota && !notaPuesta; if (nota) notaPuesta = true;
@@ -232,6 +232,7 @@ function Subtitulos({ e, t }) {
 // Guion: portada (texto, por defecto el título), portadaClave (palabra que se resalta, por defecto la más larga) y
 // portadaEtiqueta (píldora de arriba; por defecto, el gancho que se está oyendo).
 const SALIDA = 10, RAYOS = [['#ff8a00', '#ffb11f'], ['#0a9e8f', '#1cc4ae'], ['#e5345f', '#ff5f82'], ['#1f6fe5', '#4592ff'], ['#2f9e44', '#4cc264']];
+const COMUNES = new Set('tiene tienen puede pueden porque cuando donde hasta desde tener hacen hacer nuestro nuestra fuera entre sobre como para solo'.split(' '));
 const finPortada = (render, fps) => Math.round((render.portada?.dura ?? 0.9) * fps);
 const hash = (s) => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 function FondoPortada({ render, f, fin }) {
@@ -257,17 +258,17 @@ function TituloPortada({ render, f, fin }) {
   if (f >= fin + 6) return null;
   const po = render.portada || { texto: render.titulo || '' }, hn = !!po.honduras, palabras = String(po.texto).split(/\s+/).filter(Boolean);
   const claves = new Set(String(po.clave || '').split(/\s+/).map(norm).filter(Boolean));
-  if (!claves.size) claves.add(palabras.map(norm).sort((a, b) => b.length - a.length)[0]);
+  if (!claves.size) claves.add(palabras.map(norm).sort((a, b) => COMUNES.has(a) - COMUNES.has(b) || b.length - a.length)[0]);
   const largo = String(po.texto).length, tam = Math.min(largo <= 18 ? 136 : largo <= 28 ? 120 : largo <= 38 ? 104 : 90, 860 / (Math.max(...palabras.map((w) => w.length)) * 0.68));
   const etq = String(po.etiqueta || ''), va = interpolate(f, [fin, fin + 6], [0, 1], { ...clamp, easing: Easing.in(Easing.quad) });
   const ola = (i) => { const d = f - i * 3; return d < 0 ? 1 : 1 + 0.1 * Math.exp(-d / 4); };
   return (
     <div style={{ position: 'absolute', left: 50, right: 50, top: 160, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26, opacity: 1 - va, transform: `translateY(${-260 * va}px) scale(${1 + 0.25 * va})` }}>
-      {etq && <div style={{ maxWidth: 900, fontFamily: 'Archivo Black', fontSize: etq.length <= 22 ? 46 : 38, lineHeight: 1.15, textAlign: 'center', color: TINTA, background: hn ? '#ffd60a' : '#ffffff', padding: '12px 34px', borderRadius: 40, transform: `rotate(${-2 + Math.sin(f * 0.3) * 1.2}deg)`, boxShadow: `0 8px 0 ${TINTA}` }}>{etq}</div>}
-      <div style={{ textAlign: 'center', fontFamily: 'Archivo Black', fontSize: tam, lineHeight: 1.12, color: '#fff', WebkitTextStroke: `14px ${TINTA}`, paintOrder: 'stroke fill', textShadow: `0 10px 0 ${TINTA}` }}>
+      {etq && <div style={{ maxWidth: 900, textWrap: 'balance', fontFamily: 'Archivo Black', fontSize: etq.length <= 22 ? 46 : 38, lineHeight: 1.15, textAlign: 'center', color: TINTA, background: hn ? '#ffd60a' : '#ffffff', padding: '12px 34px', borderRadius: 40, transform: `rotate(${-2 + Math.sin(f * 0.3) * 1.2}deg)`, boxShadow: `0 8px 0 ${TINTA}` }}>{etq}</div>}
+      <div style={{ textAlign: 'center', textWrap: 'balance', fontFamily: 'Archivo Black', fontSize: tam, lineHeight: 1.12, color: '#fff', WebkitTextStroke: `14px ${TINTA}`, paintOrder: 'stroke fill', textShadow: `0 10px 0 ${TINTA}` }}>
         {palabras.map((w, i) => claves.has(norm(w))
-          ? <span key={i} style={{ display: 'inline-block', margin: '6px 10px', padding: '0 22px', background: '#6b4fe0', borderRadius: 18, transform: `rotate(-2deg) scale(${ola(i)})`, color: AMARILLO, boxShadow: `0 10px 0 ${TINTA}` }}>{w}</span>
-          : <span key={i} style={{ display: 'inline-block', margin: '6px 10px', transform: `scale(${ola(i)})` }}>{w}</span>)}
+          ? <span key={i} style={{ display: 'inline-block', margin: '6px 17px', padding: '0 22px', background: '#6b4fe0', borderRadius: 18, transform: `rotate(-2deg) scale(${ola(i)})`, color: AMARILLO, boxShadow: `0 10px 0 ${TINTA}` }}>{w}</span>
+          : <span key={i} style={{ display: 'inline-block', margin: '6px 17px', transform: `scale(${ola(i)})` }}>{w}</span>)}
       </div>
     </div>);
 }
