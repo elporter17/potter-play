@@ -1,7 +1,7 @@
 // node --test (npm test): la cola de series 2D, una parte por día, la misma en las 4 redes
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas, leerCola, textoPost, tituloYouTube, HASHTAGS } from './serie2d-cola.mjs';
+import { partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas, leerCola, textoPost, tituloYouTube, etiquetas, HASHTAGS } from './serie2d-cola.mjs';
 
 const serie = (slug, n, titulo = slug) => ({ slug, titulo, episodios: Array.from({ length: n }, (_, i) => ({ parte: i + 1, gancho: `Gancho ${i + 1}` })) });
 const PARTES = partesDeCola([serie('a', 2), serie('b', 3)]);
@@ -13,10 +13,10 @@ test('la cola va serie por serie y parte por parte', () => {
   assert.equal(PARTES[1].final, true); assert.equal(PARTES[2].final, false); assert.equal(PARTES[4].partes, 3);
 });
 
-test('el orden real: Llamada 1-4, Ventana 1-4, Radio 1-3, Taza 1-4 (15 días)', () => {
+test('el orden real: Llamada 1-4, Ventana 1-4, Radio 1-3, Taza 1-4, Timbre 1-5, Muerto 1-5 (25 días)', () => {
   const partes = partesDeCola(leerCola());
-  assert.deepEqual(partes.map((p) => p.clave), ['llamada-317#1', 'llamada-317#2', 'llamada-317#3', 'llamada-317#4', 'ventana-de-enfrente#1', 'ventana-de-enfrente#2', 'ventana-de-enfrente#3', 'ventana-de-enfrente#4', 'radio-de-las-doce#1', 'radio-de-las-doce#2', 'radio-de-las-doce#3', 'la-tercera-taza#1', 'la-tercera-taza#2', 'la-tercera-taza#3', 'la-tercera-taza#4']);
-  assert.equal(diasRestantes(partes, { dias: {} }, '2026-12-16'), 15);
+  assert.deepEqual(partes.map((p) => p.clave), ['llamada-317#1', 'llamada-317#2', 'llamada-317#3', 'llamada-317#4', 'ventana-de-enfrente#1', 'ventana-de-enfrente#2', 'ventana-de-enfrente#3', 'ventana-de-enfrente#4', 'radio-de-las-doce#1', 'radio-de-las-doce#2', 'radio-de-las-doce#3', 'la-tercera-taza#1', 'la-tercera-taza#2', 'la-tercera-taza#3', 'la-tercera-taza#4', 'el-timbre-del-nueve#1', 'el-timbre-del-nueve#2', 'el-timbre-del-nueve#3', 'el-timbre-del-nueve#4', 'el-timbre-del-nueve#5', 'el-muerto-llego-tarde#1', 'el-muerto-llego-tarde#2', 'el-muerto-llego-tarde#3', 'el-muerto-llego-tarde#4', 'el-muerto-llego-tarde#5']);
+  assert.equal(diasRestantes(partes, { dias: {} }, '2026-12-16'), 25);
 });
 
 test('el primer día sale la primera parte; el día ya asignado no cambia', () => {
@@ -90,4 +90,19 @@ test('textos: gancho, parte y los 4 hashtags; sin pedir comentarios', () => {
   const yt = tituloYouTube({ ...PARTES[4], titulo: 'La radio de las doce' });
   assert.equal(yt, 'La radio de las doce · Parte 3 (final) #Shorts');
   assert.ok(tituloYouTube({ ...PARTES[0], titulo: 'x'.repeat(150) }).length <= 100);
+});
+
+test('hashtags: los del episodio si los trae; si no, los de siempre (también en días guardados antes)', () => {
+  const g = serie('c', 2); g.episodios[0].hashtags = ['humornegro', 'enredos', 'honduras', 'parte1'];
+  const [con, sin] = partesDeCola([g]);
+  assert.deepEqual(etiquetas(con), ['humornegro', 'enredos', 'honduras', 'parte1']);
+  assert.match(textoPost(con), /\n\n#humornegro #enredos #honduras #parte1$/); assert.doesNotMatch(textoPost(con), /terror/);
+  assert.equal('hashtags' in sin, false); assert.deepEqual(etiquetas(sin), HASHTAGS(2)); assert.match(textoPost(sin), /#suspenso #misterio #historiasdeterror #parte2$/);
+  assert.deepEqual(etiquetas({ parte: 3, hashtags: [] }), HASHTAGS(3));
+});
+
+test('las 4 series que ya estaban publican el mismo texto de antes', () => {
+  const suyas = partesDeCola(leerCola()).filter((p) => ['llamada-317', 'ventana-de-enfrente', 'radio-de-las-doce', 'la-tercera-taza'].includes(p.slug));
+  assert.equal(suyas.length, 15);
+  for (const p of suyas) { const { hashtags, ...antes } = p; assert.equal(textoPost(p), textoPost(antes), p.clave); }
 });

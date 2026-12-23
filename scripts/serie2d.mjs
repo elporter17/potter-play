@@ -124,7 +124,7 @@ async function prepararVideo() {
   if (!item) { avisoExtra(esSketch ? `📭 Sketches: la cola está vacía (${fecha}); hoy no sale ninguno.${banco()}` : `📭 Series 2D: la cola está vacía (${fecha}); hoy no sale ninguna parte. Agrega una serie a historias2d/cola.json.`); log('Cola vacía\n'); return null; }
   if (nueva || (o.parte && seco)) {
     // El avance del día se guarda UNA vez, antes de renderizar: un render de respaldo o una red que llega tarde ven la misma parte
-    estado = await cambiarEstado((e) => { e.dias[fecha] = { clave: item.clave, slug: item.slug, parte: item.parte, partes: item.partes, titulo: item.titulo, gancho: item.gancho, final: item.final, ...(esSketch ? { tipo: 'sketch', descripcion: item.descripcion, hashtags: item.hashtags } : {}), ...(item.fija ? { fija: item.fija } : {}), asignada: new Date().toISOString(), redes: {} }; }, local);
+    estado = await cambiarEstado((e) => { e.dias[fecha] = { clave: item.clave, slug: item.slug, parte: item.parte, partes: item.partes, titulo: item.titulo, gancho: item.gancho, final: item.final, ...(esSketch ? { tipo: 'sketch', descripcion: item.descripcion } : {}), ...(item.hashtags ? { hashtags: item.hashtags } : {}), ...(item.fija ? { fija: item.fija } : {}), asignada: new Date().toISOString(), redes: {} }; }, local);
     log(`Parte de ${fecha}: ${item.titulo} ${item.parte}/${item.partes} (${item.clave})\n`);
   }
   const d = estado.dias[fecha];

@@ -48,7 +48,7 @@ export async function renderParte(g, n, { salida, cuadros, voz = true, musica = 
   // Audio
   const voces = C.lineas.filter((l) => l.audio).map((l) => ({ t: l.ini, audio: l.audio, v: l.quien === 'narrador' ? 1 : 1.05 }));
   const pasos = [];
-  const audio = mezclar({ dur: C.dur, voces, efectos: [...C.efectos, ...pasos], ambientes: C.ambientes, intensidad: C.intensidad, semilla: hash(g.slug + n) % 100000, musica: musica && (g.estilo?.musica ?? true), comica: g.tipo === 'sketch' });
+  const audio = mezclar({ dur: C.dur, voces, efectos: [...C.efectos, ...pasos], ambientes: C.ambientes, intensidad: C.intensidad, semilla: hash(g.slug + n) % 100000, musica: musica && (g.estilo?.musica ?? true), comica: g.tipo === 'sketch' || g.estilo?.musica === 'comica' });
   const wav = path.join(dir, `${base}.wav`); fs.writeFileSync(wav, wav16(audio));
   // Volumen medido y corregido a −14 LUFS; si la medición falla, el loudnorm de una pasada
   const nivelado = path.join(dir, `${base}-nivelado.wav`), nivel = nivelar(ffmpegPath, wav, nivelado);

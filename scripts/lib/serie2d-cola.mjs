@@ -54,7 +54,7 @@ export function partesDeCola(series, publicados = {}, fechas = {}) {
   return series.filter((g) => !REDES.every((r) => aMano(publicados, g.slug, r))).flatMap((g) => {
     if (g.tipo === 'sketch') return [{ clave: `${g.slug}#1`, tipo: 'sketch', slug: g.slug, parte: 1, partes: 1, titulo: g.titulo, gancho: g.gancho || '', descripcion: g.descripcion || g.gancho || '', hashtags: g.hashtags || HASHTAGS_SKETCH, final: true, ...(fechas[g.slug] ? { fija: fechas[g.slug] } : {}) }];
     const eps = [...(g.episodios || [])].sort((a, b) => a.parte - b.parte);
-    return eps.map((e) => ({ clave: `${g.slug}#${e.parte}`, slug: g.slug, parte: e.parte, partes: eps.length, titulo: g.titulo, gancho: e.gancho || '', final: e.parte === eps.length }));
+    return eps.map((e) => ({ clave: `${g.slug}#${e.parte}`, slug: g.slug, parte: e.parte, partes: eps.length, titulo: g.titulo, gancho: e.gancho || '', final: e.parte === eps.length, ...(e.hashtags?.length ? { hashtags: e.hashtags } : {}) }));
   });
 }
 
@@ -122,16 +122,17 @@ export async function guardarEstado(estado, { local = false, cola = COLAS.serie 
 export async function cambiarEstado(fn, opts) { const e = await leerEstado(opts); await fn(e); await guardarEstado(e, opts); return e; }
 
 // ---------- textos por red ----------
+// Series: los hashtags de cada episodio (una comedia no es de terror); si no trae, estos
 export const HASHTAGS = (n) => ['suspenso', 'misterio', 'historiasdeterror', `parte${n}`];
 // Los nombres de una pieza en avisos y registros: «La llamada parte 2» o, si es un sketch, solo el título
 export const nombreDe = (d) => (d.tipo === 'sketch' ? d.titulo : `${d.titulo} parte ${d.parte}`);
-export const etiquetas = (d) => (d.tipo === 'sketch' ? d.hashtags || HASHTAGS_SKETCH : HASHTAGS(d.parte));
+export const etiquetas = (d) => (d.tipo === 'sketch' ? d.hashtags || HASHTAGS_SKETCH : d.hashtags?.length ? d.hashtags : HASHTAGS(d.parte));
 const etiquetaParte = (p) => `Parte ${p.parte}${p.final ? ' · Final' : ` de ${p.partes}`}`;
 // Facebook, Instagram y TikTok (este último lo pega el dueño en el borrador): título, parte, gancho y hashtags
 export function textoPost(p) {
   if (p.tipo === 'sketch') return `${p.titulo}\n\n${p.descripcion}\n\n${etiquetas(p).map((t) => `#${t}`).join(' ')}`;
   const gancho = String(p.gancho || '').trim().replace(/[.…]*$/, '');
-  return `${p.titulo} · ${etiquetaParte(p)}\n\n${gancho}…${p.final ? '' : `\n\nLa parte ${p.parte + 1} sale mañana.`}\n\n${HASHTAGS(p.parte).map((t) => `#${t}`).join(' ')}`;
+  return `${p.titulo} · ${etiquetaParte(p)}\n\n${gancho}…${p.final ? '' : `\n\nLa parte ${p.parte + 1} sale mañana.`}\n\n${etiquetas(p).map((t) => `#${t}`).join(' ')}`;
 }
 // YouTube: título corto con «Parte N» y #Shorts (máximo 100 caracteres)
 export function tituloYouTube(p) {

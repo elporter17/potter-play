@@ -61,7 +61,7 @@
       "gancho": "Su número lo llama cada noche",
       "portada": { "reloj": "3:17" },
       "descripcion": "Todas las noches, a las 3:17, su celular vibra una sola vez. Y quien llama es él mismo.",
-      "hashtags": ["suspenso", "historiasdeterror", "misterio", "parte1"],
+      "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte1"],
       "escenas": [
         {
           "fondo": "cuarto_noche", "lluvia": 0.8, "musica": 0.3, "desdeNegro": 2.4,
@@ -242,7 +242,7 @@
       "parte": 2, "titulo": "Llamada de las 3:17", "gancho": "La cámara lo grabó a las 3:17",
       "portada": { "reloj": "3:17" },
       "descripcion": "Puso una cámara para descubrir quién entraba a su casa a las 3:17. Lo que grabó era él.",
-      "hashtags": ["suspenso", "historiasdeterror", "misterio", "parte2"],
+      "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte2"],
       "escenas": [
         {
           "repaso": [
@@ -410,7 +410,7 @@
       "parte": 3, "titulo": "Llamada de las 3:17", "gancho": "Alguien vivió aquí antes que él",
       "portada": { "reloj": "3:17" },
       "descripcion": "El celular rojo tenía dueño. Y el vecino de abajo sabía quién era.",
-      "hashtags": ["suspenso", "historiasdeterror", "misterio", "parte3"],
+      "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte3"],
       "escenas": [
         {
           "repaso": [
@@ -571,7 +571,7 @@
       "portada": { "reloj": "3:17" },
       "cierre": "¿A qué hora te despertaste anoche?",
       "descripcion": "Un Daniel adentro. Otro tocando la puerta. Lucía tiene segundos para elegir.",
-      "hashtags": ["suspenso", "historiasdeterror", "misterio", "parte4"],
+      "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte4"],
       "escenas": [
         {
           "repaso": [

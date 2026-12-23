@@ -1,0 +1,3890 @@
+{
+ "tipo": "serie",
+ "slug": "el-timbre-del-nueve",
+ "titulo": "El timbre del nueve",
+ "muestra": {
+  "poses": [
+   [
+    "de_pie",
+    "de pie"
+   ],
+   [
+    "caminar_lento",
+    "caminar"
+   ],
+   [
+    "pensar",
+    "pensar"
+   ],
+   [
+    "sostener",
+    "sostener"
+   ],
+   [
+    "asustado",
+    "asustado"
+   ],
+   [
+    "linterna",
+    "linterna"
+   ]
+  ],
+  "expresiones": [
+   "neutral",
+   "sospecha",
+   "miedo",
+   "sorpresa",
+   "triste",
+   "sonrisa"
+  ],
+  "fondos": [
+   {
+    "fondo": "oficina",
+    "titulo": "estación: el tablero de timbres",
+    "objetos": [
+     {
+      "id": "tablero_timbres",
+      "x": 0.76,
+      "y": 0.33,
+      "z": 0,
+      "escala": 0.92,
+      "encendido": 9
+     }
+    ]
+   },
+   {
+    "fondo": "porteria",
+    "titulo": "entrada: libro de visitas y tinta",
+    "objetos": [
+     {
+      "id": "libro_visitas",
+      "x": 0.22,
+      "y": 0.625,
+      "z": 0,
+      "escala": 0.9,
+      "delante": true,
+      "mueble": 390
+     }
+    ],
+    "actores": [
+     {
+      "id": "selvin",
+      "x": 0.2,
+      "z": 0.55,
+      "pose": "de_pie",
+      "expresion": "sonrisa"
+     },
+     {
+      "id": "yadira",
+      "x": 0.7,
+      "z": 0.25,
+      "mira": "izq"
+     }
+    ]
+   },
+   {
+    "fondo": "hospital",
+    "titulo": "cuarto 14",
+    "objetos": [
+     {
+      "id": "almohadones",
+      "x": 0.172,
+      "y": 0.622,
+      "z": 0,
+      "escala": 1
+     },
+     {
+      "id": "manta",
+      "x": 0.42,
+      "y": 0.714,
+      "z": 0.45,
+      "escala": 1.2,
+      "delante": true,
+      "w": 405,
+      "h": 226
+     }
+    ],
+    "actores": [
+     {
+      "id": "anselmo",
+      "x": 0.425,
+      "y": 0.714,
+      "z": 0.45,
+      "escala": 0.78,
+      "pose": "recostado",
+      "mira": "der",
+      "mirada": "frente",
+      "expresion": "ojos_cerrados"
+     },
+     {
+      "id": "yadira",
+      "x": 0.85,
+      "z": 0.3,
+      "mira": "izq"
+     }
+    ]
+   },
+   {
+    "fondo": "depto_vacio",
+    "titulo": "cuarto 9: vacío",
+    "objetos": [
+     {
+      "id": "ventana_luz",
+      "oculto": true
+     }
+    ]
+   },
+   {
+    "fondo": "pasillo",
+    "titulo": "pasillo del hospital"
+   },
+   {
+    "fondo": "calle_noche"
+   }
+  ]
+ },
+ "estilo": {
+  "grano": 0.08,
+  "vineta": 0.58,
+  "tonoFrio": 0.18,
+  "musica": true
+ },
+ "pronunciar": {
+  "2:10": "dos y diez"
+ },
+ "narrador": {
+  "voz": "kokoro:em_alex",
+  "velocidad": 0.9,
+  "tono": -1.5
+ },
+ "personajes": {
+  "yadira": {
+   "nombre": "Yadira",
+   "genero": "f",
+   "edad": "joven",
+   "piel": "morena",
+   "ojos": "#2b1c12",
+   "pelo": {
+    "estilo": "recogido",
+    "color": "#1a1210"
+   },
+   "ropa": {
+    "tipo": "uniforme",
+    "color": "#3f8f8a",
+    "pantalon": "#3f8f8a",
+    "zapatos": "#e8ecec"
+   },
+   "accesorios": [
+    "reloj"
+   ],
+   "voz": {
+    "voz": "kokoro:ef_dora",
+    "tono": 0.8,
+    "velocidad": 1.02
+   },
+   "subtitulo": "#9FF0E4"
+  },
+  "olga": {
+   "nombre": "Licenciada Olga",
+   "genero": "f",
+   "edad": "mayor",
+   "piel": "clara",
+   "complexion": "robusto",
+   "ojos": "#3b3a34",
+   "pelo": {
+    "estilo": "rizado",
+    "color": "#8f8b86"
+   },
+   "ropa": {
+    "tipo": "cardigan",
+    "color": "#6b2f45",
+    "pantalon": "#e4e7ea",
+    "zapatos": "#e8ecec"
+   },
+   "accesorios": [
+    "lentes",
+    "arrugas"
+   ],
+   "voz": {
+    "voz": "kokoro:ef_dora",
+    "tono": -3.2,
+    "velocidad": 0.95
+   },
+   "subtitulo": "#FFC2CF"
+  },
+  "selvin": {
+   "nombre": "Selvin, el vigilante",
+   "genero": "m",
+   "edad": "adulto",
+   "piel": "trigueña",
+   "complexion": "robusto",
+   "ojos": "#2b2019",
+   "pelo": {
+    "estilo": "corto",
+    "color": "#17110d"
+   },
+   "ropa": {
+    "tipo": "chaqueta",
+    "color": "#33415e",
+    "pantalon": "#1f2430",
+    "zapatos": "#14161b"
+   },
+   "accesorios": [
+    "gorra",
+    "bigote",
+    "llavero"
+   ],
+   "colores": {
+    "gorra": "#33415e"
+   },
+   "voz": {
+    "voz": "kokoro:em_santa",
+    "tono": 1,
+    "velocidad": 1.03
+   },
+   "subtitulo": "#FFE08A"
+  },
+  "anselmo": {
+   "nombre": "El paciente del catorce",
+   "genero": "m",
+   "edad": "mayor",
+   "piel": "media",
+   "complexion": "delgado",
+   "ojos": "#4a3a2a",
+   "pelo": {
+    "estilo": "corto",
+    "color": "#dcd9d3"
+   },
+   "ropa": {
+    "tipo": "camiseta",
+    "color": "#b9cfd6",
+    "interior": "#a9c1ca",
+    "pantalon": "#b9cfd6",
+    "zapatos": "#b9cfd6"
+   },
+   "accesorios": [
+    "arrugas",
+    "barba_corta"
+   ],
+   "parpadeo": false,
+   "nota": "no habla: contesta cerrando los ojos"
+  },
+  "marlen": {
+   "nombre": "Marlen",
+   "genero": "f",
+   "edad": "adulto",
+   "piel": "media",
+   "ojos": "#4a3a2a",
+   "pelo": {
+    "estilo": "ondulado",
+    "color": "#4a2c1a"
+   },
+   "ropa": {
+    "tipo": "blusa",
+    "color": "#d98a3d",
+    "pantalon": "#3a4258",
+    "zapatos": "#2a2420"
+   },
+   "accesorios": [
+    "bufanda",
+    "ojeras"
+   ],
+   "colores": {
+    "bufanda": "#efe3cf"
+   },
+   "voz": {
+    "voz": "kokoro:ef_dora",
+    "tono": -1.2,
+    "velocidad": 0.93
+   },
+   "subtitulo": "#FFCF9E"
+  },
+  "agente": {
+   "nombre": "Agente",
+   "genero": "m",
+   "edad": "adulto",
+   "piel": "morena",
+   "pelo": {
+    "estilo": "rapado",
+    "color": "#17110d"
+   },
+   "ropa": {
+    "tipo": "policia",
+    "color": "#26344f",
+    "pantalon": "#1c2436",
+    "zapatos": "#111318"
+   },
+   "accesorios": [
+    "radio_hombro"
+   ],
+   "nota": "no habla"
+  }
+ },
+ "episodios": [
+  {
+   "parte": 1,
+   "titulo": "El timbre del nueve",
+   "portada": {},
+   "gancho": "El cuarto nueve está vacío. Y pide ayuda.",
+   "descripcion": "En este hospital hay un cuarto cerrado y vacío. Cada noche, a las 2:10, alguien toca el timbre desde ahí.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "parte1"
+   ],
+   "escenas": [
+    {
+     "fondo": "oficina",
+     "oscuridad": 0.5,
+     "objetos": [
+      {
+       "id": "tablero_timbres",
+       "x": 0.72,
+       "y": 0.47,
+       "z": 0,
+       "escala": 0.92,
+       "encendido": 9
+      }
+     ],
+     "actores": [
+      {
+       "id": "yadira",
+       "x": 0.26,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "der",
+       "expresion": "miedo"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "acercar": 0.1
+     },
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "Cada noche, a las 2:10, alguien pide ayuda desde el cuarto nueve. Y el cuarto nueve está vacío.",
+       "antes": 0.45,
+       "acciones": [
+        {
+         "en": -0.6,
+         "sonido": "campanita",
+         "volumen": 1
+        },
+        {
+         "en": 0.15000000000000002,
+         "sonido": "campanita",
+         "volumen": 0.8
+        },
+        {
+         "en": "@nueve",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.7,
+           0.5
+          ],
+          "acercar": 0.06,
+          "dur": 1.4
+         }
+        },
+        {
+         "en": "@vacío.",
+         "efecto": "golpe"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "oscuridad": 0.42,
+     "ambiente": "cuarto",
+     "objetos": [
+      {
+       "id": "libro_visitas",
+       "x": 0.22,
+       "y": 0.625,
+       "z": 0,
+       "escala": 0.9,
+       "delante": true,
+       "mueble": 390
+      }
+     ],
+     "actores": [
+      {
+       "id": "selvin",
+       "x": 0.2,
+       "z": 0.55,
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "sonrisa"
+      },
+      {
+       "id": "yadira",
+       "x": 0.72,
+       "z": 0.22,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "selvin",
+       "expresion": "sonrisa"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.46,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "rotulo": "Noche 1",
+     "musica": 0.25,
+     "lineas": [
+      {
+       "texto": "Yadira llegó de enfermera al turno de noche.",
+       "antes": 0.2
+      },
+      {
+       "quien": "selvin",
+       "texto": "Firme aquí, licen. ¿O me va a poner la huella, como los viejitos?",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.27,
+           0.5
+          ],
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "selvin",
+       "texto": "A las dos hay cafecito aquí abajo. No me lo desprecie.",
+       "antes": 0.2
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "oscuridad": 0.42,
+     "ambiente": "cuarto",
+     "objetos": [
+      {
+       "id": "libro_visitas",
+       "x": 0.22,
+       "y": 0.625,
+       "z": 0,
+       "escala": 0.9,
+       "delante": true,
+       "mueble": 390
+      }
+     ],
+     "actores": [
+      {
+       "id": "selvin",
+       "x": 0.2,
+       "z": 0.55,
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "serio"
+      },
+      {
+       "id": "marlen",
+       "x": 0.68,
+       "z": 0.25,
+       "pose": "abrazarse",
+       "mira": "izq",
+       "mirada": "selvin",
+       "expresion": "angustiado"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.46,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "musica": 0.25,
+     "lineas": [
+      {
+       "quien": "marlen",
+       "texto": "Disculpe. ¿No ha ingresado un señor Anselmo Rivas?",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "marlen",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "selvin",
+       "texto": "Ya le dije ayer, señora. Aquí no hay ningún Anselmo.",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "selvin",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "oficina",
+     "oscuridad": 0.5,
+     "objetos": [
+      {
+       "id": "tablero_timbres",
+       "x": 0.76,
+       "y": 0.33,
+       "z": 0,
+       "escala": 0.92
+      }
+     ],
+     "actores": [
+      {
+       "id": "olga",
+       "x": 0.6,
+       "z": 0.32,
+       "pose": "brazos_cruzados",
+       "mira": "izq",
+       "mirada": "yadira",
+       "expresion": "serio"
+      },
+      {
+       "id": "yadira",
+       "x": 0.24,
+       "z": 0.28,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "olga",
+       "expresion": "neutral"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.44,
+       0.5
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": 0.3,
+     "lineas": [
+      {
+       "quien": "olga",
+       "texto": "El nueve está cerrado por una gotera. Al paciente lo pasamos al catorce, con todo y cama.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "olga",
+          "acercar": 0.05,
+          "dur": 0.8
+         }
+        }
+       ]
+      },
+      {
+       "quien": "olga",
+       "texto": "Si suena el nueve, usted no vaya.",
+       "antes": 0.35
+      },
+      {
+       "quien": "yadira",
+       "texto": "¿Y cómo va a sonar, si está vacío?",
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "primer",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": 0,
+         "quien": "yadira",
+         "expresion": "confundido"
+        },
+        {
+         "en": "fin",
+         "quien": "olga",
+         "expresion": "sospecha"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "ojos_cerrados"
+      },
+      {
+       "id": "yadira",
+       "x": 0.82,
+       "z": 0.36,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "anselmo",
+       "expresion": "triste"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.56
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": 0.25,
+     "lineas": [
+      {
+       "texto": "En el catorce está don Fausto. No habla y no se mueve.",
+       "antes": 0.2
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "mano",
+      "mano": "anselmo",
+      "mancha": "#2f56c9"
+     },
+     "transicion": "corte",
+     "musica": 0.25,
+     "ambiente": "monitor",
+     "lineas": [
+      {
+       "texto": "Tenía el pulgar manchado de azul. Yadira se lo limpió.",
+       "antes": 0.1
+      }
+     ]
+    },
+    {
+     "fondo": "pasillo",
+     "transicion": "negro",
+     "rotulo": "2:10",
+     "musica": "silencio",
+     "actores": [
+      {
+       "id": "yadira",
+       "x": 0.2,
+       "z": 0.1,
+       "pose": "de_perfil",
+       "mira": "der",
+       "expresion": "miedo"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "acercar": 0.2
+     },
+     "lineas": [
+      {
+       "texto": "A las 2:10 sonó el nueve. Y Yadira fue.",
+       "antes": 0.9,
+       "acciones": [
+        {
+         "en": -0.8,
+         "sonido": "campanita",
+         "volumen": 0.8
+        },
+        {
+         "en": -0.050000000000000044,
+         "sonido": "campanita",
+         "volumen": 0.6400000000000001
+        },
+        {
+         "en": "@nueve.",
+         "quien": "yadira",
+         "a": 0.47,
+         "z": 0.95,
+         "pose": "caminar",
+         "luego": "de_perfil"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "depto_vacio",
+     "oscuridad": 0.6,
+     "objetos": [
+      {
+       "id": "ventana_luz",
+       "oculto": true
+      }
+     ],
+     "transicion": "negro",
+     "musica": 0.35,
+     "actores": [
+      {
+       "id": "yadira",
+       "x": 0.5,
+       "z": 0.28,
+       "pose": "linterna",
+       "mira": "izq",
+       "expresion": "miedo"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "texto": "No había cama. No había paciente. Ni siquiera había timbre.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@Ni",
+         "camara": {
+          "plano": "primer",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.8
+         }
+        },
+        {
+         "en": "@Ni",
+         "quien": "yadira",
+         "mira": "der",
+         "expresion": "terror"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "cuaderno",
+      "titulo": "TURNO DE NOCHE",
+      "lineas": [
+       "2:10   Sonó el 9.",
+       "2:10   Sonó el 9.",
+       "2:10   Sonó el 9.",
+       "2:10   Sonó el 9.",
+       "",
+       "Ya sé quién llama."
+      ],
+      "marca": 5,
+      "marcaEn": 4.6
+     },
+     "transicion": "negro",
+     "musica": 0.3,
+     "cola": 1.1,
+     "lineas": [
+      {
+       "texto": "La enfermera anterior lo había anotado todas las noches. Hasta la última página.",
+       "antes": 0.3
+      },
+      {
+       "quien": "yadira",
+       "texto": "«Ya sé quién llama».",
+       "fuera": true,
+       "antes": 0.4,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": "fin",
+         "efecto": "golpe"
+        }
+       ]
+      },
+      {
+       "texto": "Después de eso, no volvió a escribir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parte": 2,
+   "titulo": "El timbre del nueve",
+   "portada": {},
+   "gancho": "Alguien entra de noche al cuarto catorce",
+   "descripcion": "El timbre de un cuarto vacío suena cada noche a las 2:10. Yadira corrió a buscarlo y vio salir a alguien de otro cuarto.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "parte2"
+   ],
+   "escenas": [
+    {
+     "repaso": [
+      {
+       "fondo": "depto_vacio",
+       "oscuridad": 0.6,
+       "objetos": [
+        {
+         "id": "ventana_luz",
+         "oculto": true
+        }
+       ],
+       "actores": [
+        {
+         "id": "yadira",
+         "x": 0.5,
+         "z": 0.28,
+         "pose": "linterna",
+         "mira": "izq",
+         "expresion": "miedo"
+        }
+       ],
+       "camara": {
+        "plano": "completo",
+        "a": [
+         0.5,
+         0.45
+        ],
+        "acercar": 0.06
+       }
+      },
+      {
+       "fondo": "oficina",
+       "oscuridad": 0.5,
+       "objetos": [
+        {
+         "id": "tablero_timbres",
+         "x": 0.72,
+         "y": 0.47,
+         "z": 0,
+         "escala": 0.92,
+         "encendido": 9
+        }
+       ],
+       "actores": [
+        {
+         "id": "yadira",
+         "x": 0.26,
+         "z": 0.3,
+         "pose": "de_pie",
+         "mira": "der",
+         "expresion": "miedo"
+        }
+       ],
+       "camara": {
+        "plano": "completo",
+        "a": [
+         0.5,
+         0.5
+        ],
+        "acercar": 0.06
+       }
+      },
+      {
+       "inserto": {
+        "tipo": "cuaderno",
+        "titulo": "TURNO DE NOCHE",
+        "lineas": [
+         "2:10   Sonó el 9.",
+         "2:10   Sonó el 9.",
+         "2:10   Sonó el 9.",
+         "2:10   Sonó el 9.",
+         "",
+         "Ya sé quién llama."
+        ],
+        "marca": 5,
+        "marcaEn": 0.2
+       }
+      }
+     ],
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "En este hospital, el timbre del cuarto nueve suena cada noche. El cuarto nueve está vacío. Y la única que supo quién llamaba ya no está.",
+       "antes": 0.2
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "oscuridad": 0.42,
+     "ambiente": "cuarto",
+     "objetos": [
+      {
+       "id": "libro_visitas",
+       "x": 0.22,
+       "y": 0.625,
+       "z": 0,
+       "escala": 0.9,
+       "delante": true,
+       "mueble": 390
+      }
+     ],
+     "actores": [
+      {
+       "id": "selvin",
+       "x": 0.2,
+       "z": 0.55,
+       "pose": "sostener",
+       "mira": "der",
+       "expresion": "sonrisa",
+       "objeto": "taza"
+      },
+      {
+       "id": "yadira",
+       "x": 0.72,
+       "z": 0.22,
+       "pose": "sostener",
+       "objeto": "taza",
+       "mira": "izq",
+       "mirada": "selvin",
+       "expresion": "neutral"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.46,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "rotulo": "Noche 2",
+     "musica": 0.25,
+     "lineas": [
+      {
+       "quien": "yadira",
+       "texto": "¿Qué pasó con la enfermera de antes?",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "selvin",
+       "texto": "¿Reina? La cambiaron de turno de un día para otro. Se asustaba sola.",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "selvin",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "selvin",
+       "texto": "Aquí de noche no entra nadie, licen. Las llaves las tengo yo.",
+       "antes": 0.2
+      },
+      {
+       "quien": "selvin",
+       "texto": "Voy a dar mi ronda. Tómeselo, que se le enfría.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "completo",
+          "a": [
+           0.46,
+           0.52
+          ],
+          "acercar": 0.05,
+          "dur": 0.8
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "oscuridad": 0.42,
+     "ambiente": "cuarto",
+     "objetos": [
+      {
+       "id": "libro_visitas",
+       "x": 0.22,
+       "y": 0.625,
+       "z": 0,
+       "escala": 0.9,
+       "delante": true,
+       "mueble": 390
+      }
+     ],
+     "actores": [
+      {
+       "id": "yadira",
+       "x": 0.6,
+       "z": 0.22,
+       "pose": "sostener",
+       "objeto": "taza",
+       "mira": "der",
+       "expresion": "neutral"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.55,
+       0.5
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "rotulo": "2:10",
+     "musica": "silencio",
+     "lineas": [
+      {
+       "texto": "A las 2:10, el timbre se oyó hasta la entrada.",
+       "antes": 1,
+       "acciones": [
+        {
+         "en": -0.8,
+         "sonido": "campanita",
+         "volumen": 0.8
+        },
+        {
+         "en": -0.050000000000000044,
+         "sonido": "campanita",
+         "volumen": 0.6400000000000001
+        },
+        {
+         "en": -0.6,
+         "quien": "yadira",
+         "expresion": "sorpresa",
+         "mirada": "der"
+        },
+        {
+         "en": "@entrada.",
+         "quien": "yadira",
+         "objeto": "nada",
+         "a": 1.25,
+         "pose": "correr"
+        },
+        {
+         "en": "@entrada.",
+         "sonido": "pasos"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "pasillo",
+     "oscuridad": 0.5,
+     "transicion": "corte",
+     "musica": 0.45,
+     "actores": [
+      {
+       "id": "selvin",
+       "x": 0.72,
+       "z": 0.8,
+       "silueta": true,
+       "visible": false,
+       "pose": "de_perfil",
+       "mira": "der"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "acercar": 0.2
+     },
+     "lineas": [
+      {
+       "texto": "Yadira corrió al nueve. Pero la sombra salió de otra puerta.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@sombra",
+         "quien": "selvin",
+         "visible": true,
+         "a": 0.3,
+         "z": 0.86,
+         "pose": "caminar",
+         "luego": "de_perfil"
+        },
+        {
+         "en": "@sombra",
+         "sonido": "pasos"
+        }
+       ]
+      },
+      {
+       "texto": "Salió del catorce.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": -0.2,
+         "quien": "selvin",
+         "visible": false
+        },
+        {
+         "en": "fin",
+         "efecto": "golpe"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "ojos_cerrados"
+      },
+      {
+       "id": "yadira",
+       "x": 0.82,
+       "z": 0.36,
+       "pose": "respirar_agitado",
+       "mira": "izq",
+       "mirada": "anselmo",
+       "expresion": "miedo"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.56
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": 0.3,
+     "lineas": [
+      {
+       "texto": "Don Fausto seguía igual, con los ojos cerrados.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "mano",
+      "mano": "anselmo",
+      "mancha": "#2f56c9"
+     },
+     "transicion": "corte",
+     "musica": 0.35,
+     "ambiente": "monitor",
+     "lineas": [
+      {
+       "texto": "Pero tenía el pulgar azul otra vez. Y la tinta estaba fresca.",
+       "antes": 0.15
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "ojos_cerrados"
+      },
+      {
+       "id": "yadira",
+       "x": 0.5,
+       "z": 0.2,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "olga",
+       "expresion": "sospecha"
+      },
+      {
+       "id": "olga",
+       "x": 0.84,
+       "z": 0.3,
+       "pose": "brazos_cruzados",
+       "mira": "izq",
+       "mirada": "yadira",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.6,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "corte",
+     "musica": 0.35,
+     "lineas": [
+      {
+       "quien": "olga",
+       "texto": "¿Qué hace aquí?",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "olga",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "yadira",
+       "texto": "Alguien entró, licenciada. Yo lo vi salir.",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": 0,
+         "quien": "yadira",
+         "pose": "pecho",
+         "expresion": "decidido"
+        }
+       ]
+      },
+      {
+       "quien": "olga",
+       "texto": "Usted no vio nada. Y de esto no hable con nadie. Con nadie.",
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "primer",
+          "a": "olga",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": 0,
+         "quien": "olga",
+         "expresion": "enojo"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "cuaderno",
+      "titulo": "EXPEDIENTE · 14",
+      "lineas": [
+       "Nombre: Fausto Lara",
+       "Ingreso: de noche",
+       "Lo trajo: un sobrino",
+       "Visitas: ninguna",
+       "",
+       "Recibió: vigilancia"
+      ],
+      "marca": 3,
+      "marcaEn": 4.4
+     },
+     "transicion": "negro",
+     "musica": 0.3,
+     "lineas": [
+      {
+       "texto": "Yadira buscó el expediente. Lo trajo un sobrino, una noche. Y desde entonces, ni una sola visita.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "ojos_cerrados"
+      },
+      {
+       "id": "yadira",
+       "x": 0.6,
+       "z": 0.38,
+       "pose": "sujetar",
+       "mira": "izq",
+       "mirada": "anselmo",
+       "expresion": "triste"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.42,
+       0.56
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": "silencio",
+     "cola": 1.1,
+     "lineas": [
+      {
+       "texto": "Antes de irse, le acomodó la mano.",
+       "antes": 0.3
+      },
+      {
+       "texto": "Y don Fausto le apretó los dedos.",
+       "antes": 0.6,
+       "acciones": [
+        {
+         "en": "@apretó",
+         "camara": {
+          "plano": "primer",
+          "a": "anselmo",
+          "acercar": 0.06,
+          "dur": 0.5
+         }
+        },
+        {
+         "en": "@apretó",
+         "quien": "anselmo",
+         "expresion": "angustiado"
+        },
+        {
+         "en": "@apretó",
+         "quien": "yadira",
+         "pose": "asustado",
+         "expresion": "sorpresa"
+        },
+        {
+         "en": "fin",
+         "efecto": "golpe"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parte": 3,
+   "titulo": "El timbre del nueve",
+   "portada": {},
+   "gancho": "No habla ni se mueve. Pero le apretó la mano",
+   "descripcion": "Todos dicen que el paciente del catorce no siente nada. Esta noche, Yadira apagó la luz y se quedó a esperar con él.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "parte3"
+   ],
+   "escenas": [
+    {
+     "repaso": [
+      {
+       "fondo": "hospital",
+       "oscuridad": 0.48,
+       "objetos": [
+        {
+         "id": "almohadones",
+         "x": 0.172,
+         "y": 0.622,
+         "z": 0,
+         "escala": 1
+        },
+        {
+         "id": "manta",
+         "x": 0.42,
+         "y": 0.714,
+         "z": 0.45,
+         "escala": 1.2,
+         "delante": true,
+         "w": 405,
+         "h": 226
+        }
+       ],
+       "actores": [
+        {
+         "id": "anselmo",
+         "x": 0.425,
+         "y": 0.714,
+         "z": 0.45,
+         "escala": 0.78,
+         "pose": "recostado",
+         "mira": "der",
+         "mirada": "frente",
+         "expresion": "angustiado"
+        },
+        {
+         "id": "yadira",
+         "x": 0.7,
+         "z": 0.38,
+         "pose": "sujetar",
+         "mira": "izq",
+         "mirada": "anselmo",
+         "expresion": "sorpresa"
+        }
+       ],
+       "camara": {
+        "plano": "completo",
+        "a": [
+         0.44,
+         0.46
+        ],
+        "acercar": 0.06
+       }
+      },
+      {
+       "fondo": "oficina",
+       "oscuridad": 0.5,
+       "objetos": [
+        {
+         "id": "tablero_timbres",
+         "x": 0.6,
+         "y": 0.42,
+         "z": 0,
+         "escala": 0.92,
+         "encendido": 9
+        }
+       ],
+       "actores": [],
+       "camara": {
+        "plano": "medio",
+        "a": [
+         0.6,
+         0.46
+        ],
+        "acercar": 0.06
+       }
+      },
+      {
+       "inserto": {
+        "tipo": "mano",
+        "mano": "anselmo",
+        "mancha": "#2f56c9"
+       }
+      }
+     ],
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "Don Fausto no habla ni se mueve. Pero cada noche suena un timbre en un cuarto vacío, y él amanece con el pulgar lleno de tinta.",
+       "antes": 0.2
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "oscuridad": 0.42,
+     "ambiente": "cuarto",
+     "objetos": [
+      {
+       "id": "libro_visitas",
+       "x": 0.22,
+       "y": 0.625,
+       "z": 0,
+       "escala": 0.9,
+       "delante": true,
+       "mueble": 390
+      }
+     ],
+     "actores": [
+      {
+       "id": "selvin",
+       "x": 0.17,
+       "z": 0.55,
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "serio"
+      },
+      {
+       "id": "marlen",
+       "x": 0.52,
+       "z": 0.3,
+       "pose": "abrazarse",
+       "mira": "der",
+       "mirada": "yadira",
+       "expresion": "angustiado"
+      },
+      {
+       "id": "yadira",
+       "x": 0.86,
+       "z": 0.25,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "marlen",
+       "expresion": "neutral"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "rotulo": "Noche 3",
+     "musica": 0.25,
+     "lineas": [
+      {
+       "quien": "marlen",
+       "texto": "Señorita, ¿usted trabaja adentro? Busco a mi papá.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "marlen",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "selvin",
+       "texto": "Señora, por favor. Ya le dije que aquí no está.",
+       "antes": 0.12,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "selvin",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "oscuridad": 0.42,
+     "ambiente": "cuarto",
+     "objetos": [
+      {
+       "id": "libro_visitas",
+       "x": 0.22,
+       "y": 0.625,
+       "z": 0,
+       "escala": 0.9,
+       "delante": true,
+       "mueble": 390
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": [
+       0.25,
+       0.6
+      ],
+      "acercar": 0.1
+     },
+     "transicion": "corte",
+     "musica": 0.35,
+     "lineas": [
+      {
+       "texto": "Entonces Yadira vio el libro de visitas. El que no sabe firmar pone el pulgar. Con tinta azul.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": "@pulgar.",
+         "camara": {
+          "plano": "primer",
+          "a": [
+           0.3,
+           0.6
+          ],
+          "acercar": 0.05,
+          "dur": 1.2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "pasillo",
+     "oscuridad": 0.6,
+     "transicion": "negro",
+     "musica": 0.35,
+     "actores": [
+      {
+       "id": "yadira",
+       "x": 0.42,
+       "z": 0.25,
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "sorpresa"
+      }
+     ],
+     "camara": {
+      "plano": "primer",
+      "a": "yadira",
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "quien": "yadira",
+       "texto": "No es una mancha. Es una firma.",
+       "antes": 0.3,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": "@firma.",
+         "sonido": "golpe",
+         "volumen": 0.6
+        },
+        {
+         "en": "@firma.",
+         "quien": "yadira",
+         "expresion": "miedo"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "oscuridad": 0.42,
+     "ambiente": "cuarto",
+     "objetos": [
+      {
+       "id": "libro_visitas",
+       "x": 0.22,
+       "y": 0.625,
+       "z": 0,
+       "escala": 0.9,
+       "delante": true,
+       "mueble": 390
+      }
+     ],
+     "actores": [
+      {
+       "id": "selvin",
+       "x": 0.2,
+       "z": 0.55,
+       "pose": "sostener",
+       "mira": "der",
+       "expresion": "sonrisa",
+       "objeto": "taza"
+      },
+      {
+       "id": "yadira",
+       "x": 0.72,
+       "z": 0.22,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "selvin",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.46,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": 0.25,
+     "lineas": [
+      {
+       "quien": "selvin",
+       "texto": "¿Y mi café, licen? Ya son casi las dos.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "selvin",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "yadira",
+       "texto": "Ahorita bajo, Selvin. Vaya sirviéndolo.",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": 0,
+         "quien": "yadira",
+         "expresion": "sonrisa"
+        },
+        {
+         "en": "fin",
+         "quien": "yadira",
+         "expresion": "serio"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.6,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "ojos_cerrados"
+      },
+      {
+       "id": "yadira",
+       "x": 0.8,
+       "z": 0.42,
+       "pose": "encogido",
+       "mira": "izq",
+       "mirada": "anselmo",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.56
+      ],
+      "acercar": 0.1
+     },
+     "transicion": "negro",
+     "apagado": true,
+     "musica": "silencio",
+     "lineas": [
+      {
+       "texto": "Pero no bajó. Se escondió en el catorce, con la luz apagada, para verle la cara al que entraba.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "mano",
+      "mano": "anselmo",
+      "boton": true,
+      "aprieta": 4.9,
+      "tiembla": true
+     },
+     "transicion": "negro",
+     "rotulo": "2:10",
+     "musica": "silencio",
+     "ambiente": "monitor",
+     "lineas": [
+      {
+       "texto": "A las 2:10, lo único que se movió fue el pulgar de don Fausto. Buscaba un botón.",
+       "antes": 0.5,
+       "pausa": 0.3
+      }
+     ]
+    },
+    {
+     "fondo": "oficina",
+     "oscuridad": 0.5,
+     "objetos": [
+      {
+       "id": "tablero_timbres",
+       "x": 0.6,
+       "y": 0.42,
+       "z": 0,
+       "escala": 0.92,
+       "encendido": 9
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "medio",
+      "a": [
+       0.6,
+       0.46
+      ],
+      "acercar": 0.1
+     },
+     "transicion": "corte",
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "Y afuera sonó el nueve.",
+       "antes": 0.9,
+       "acciones": [
+        {
+         "en": -0.8,
+         "sonido": "campanita",
+         "volumen": 1
+        },
+        {
+         "en": -0.050000000000000044,
+         "sonido": "campanita",
+         "volumen": 0.8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "angustiado"
+      },
+      {
+       "id": "yadira",
+       "x": 0.8,
+       "z": 0.38,
+       "pose": "boca_tapada",
+       "mira": "izq",
+       "mirada": "anselmo",
+       "expresion": "sorpresa"
+      },
+      {
+       "id": "olga",
+       "x": 0.7,
+       "z": 0.95,
+       "escala": 0.8,
+       "y": 0.72,
+       "silueta": true,
+       "alfa": 0.42,
+       "visible": false,
+       "pose": "de_pie",
+       "mira": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.56
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": 0.35,
+     "cola": 1.2,
+     "lineas": [
+      {
+       "quien": "yadira",
+       "texto": "Era usted. Si me oye, cierre los ojos.",
+       "antes": 0.3,
+       "pausa": 1.3,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": "fin",
+         "camara": {
+          "plano": "primer",
+          "a": "anselmo",
+          "acercar": 0.04,
+          "dur": 0.3
+         }
+        },
+        {
+         "en": "fin",
+         "quien": "anselmo",
+         "expresion": "ojos_cerrados"
+        },
+        {
+         "en": 0.2,
+         "quien": "yadira",
+         "pose": "de_pie"
+        }
+       ]
+      },
+      {
+       "quien": "yadira",
+       "texto": "¿Alguien entra aquí de noche?",
+       "pausa": 1.3,
+       "acciones": [
+        {
+         "en": -0.25,
+         "quien": "anselmo",
+         "expresion": "angustiado"
+        },
+        {
+         "en": "fin",
+         "quien": "anselmo",
+         "expresion": "ojos_cerrados"
+        }
+       ]
+      },
+      {
+       "quien": "yadira",
+       "texto": "¿Hay alguien aquí ahorita?",
+       "pausa": 1.1,
+       "acciones": [
+        {
+         "en": -0.25,
+         "quien": "anselmo",
+         "expresion": "angustiado"
+        },
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.4
+         }
+        },
+        {
+         "en": 0,
+         "quien": "yadira",
+         "expresion": "miedo"
+        },
+        {
+         "en": "fin",
+         "camara": {
+          "plano": "primer",
+          "a": "anselmo",
+          "acercar": 0.08,
+          "dur": 0.2
+         }
+        },
+        {
+         "en": "fin",
+         "quien": "anselmo",
+         "expresion": "ojos_cerrados"
+        }
+       ]
+      },
+      {
+       "texto": "Los cerró. Y detrás de la cortina, alguien respiró.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.66,
+           0.42
+          ],
+          "acercar": 0.1,
+          "dur": 1.6
+         }
+        },
+        {
+         "en": -0.1,
+         "quien": "anselmo",
+         "expresion": "miedo"
+        },
+        {
+         "en": "@cortina,",
+         "quien": "olga",
+         "visible": true
+        },
+        {
+         "en": "@cortina,",
+         "quien": "yadira",
+         "mira": "izq",
+         "mirada": "arriba",
+         "expresion": "terror"
+        },
+        {
+         "en": "@respiró.",
+         "sonido": "respiracion"
+        },
+        {
+         "en": "fin",
+         "efecto": "golpe"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parte": 4,
+   "titulo": "El timbre del nueve",
+   "portada": {},
+   "gancho": "Había alguien detrás de la cortina",
+   "descripcion": "El paciente que no habla contesta cerrando los ojos. Y la respuesta que dio esta noche cambia todo.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "parte4"
+   ],
+   "escenas": [
+    {
+     "repaso": [
+      {
+       "fondo": "hospital",
+       "oscuridad": 0.48,
+       "objetos": [
+        {
+         "id": "almohadones",
+         "x": 0.172,
+         "y": 0.622,
+         "z": 0,
+         "escala": 1
+        },
+        {
+         "id": "manta",
+         "x": 0.42,
+         "y": 0.714,
+         "z": 0.45,
+         "escala": 1.2,
+         "delante": true,
+         "w": 405,
+         "h": 226
+        }
+       ],
+       "actores": [
+        {
+         "id": "anselmo",
+         "x": 0.425,
+         "y": 0.714,
+         "z": 0.45,
+         "escala": 0.78,
+         "pose": "recostado",
+         "mira": "der",
+         "mirada": "frente",
+         "expresion": "angustiado"
+        },
+        {
+         "id": "yadira",
+         "x": 0.8,
+         "z": 0.38,
+         "pose": "boca_tapada",
+         "mira": "izq",
+         "expresion": "terror"
+        },
+        {
+         "id": "olga",
+         "x": 0.7,
+         "z": 0.95,
+         "escala": 0.8,
+         "y": 0.72,
+         "silueta": true,
+         "alfa": 0.42,
+         "pose": "de_pie",
+         "mira": "izq"
+        }
+       ],
+       "camara": {
+        "plano": "medio",
+        "a": [
+         0.64,
+         0.35
+        ],
+        "acercar": 0.06
+       }
+      },
+      {
+       "fondo": "hospital",
+       "oscuridad": 0.48,
+       "objetos": [
+        {
+         "id": "almohadones",
+         "x": 0.172,
+         "y": 0.622,
+         "z": 0,
+         "escala": 1
+        },
+        {
+         "id": "manta",
+         "x": 0.42,
+         "y": 0.714,
+         "z": 0.45,
+         "escala": 1.2,
+         "delante": true,
+         "w": 405,
+         "h": 226
+        }
+       ],
+       "actores": [
+        {
+         "id": "anselmo",
+         "x": 0.425,
+         "y": 0.714,
+         "z": 0.45,
+         "escala": 0.78,
+         "pose": "recostado",
+         "mira": "der",
+         "mirada": "frente",
+         "expresion": "ojos_cerrados"
+        }
+       ],
+       "camara": {
+        "plano": "medio",
+        "a": [
+         0.32,
+         0.42
+        ],
+        "acercar": 0.06
+       }
+      }
+     ],
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "Don Fausto no habla, pero cierra los ojos para decir que sí. Y acaba de decir que hay alguien más en el cuarto.",
+       "antes": 0.2
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "angustiado"
+      },
+      {
+       "id": "yadira",
+       "x": 0.36,
+       "z": 0.1,
+       "pose": "asustado",
+       "mira": "der",
+       "mirada": "olga",
+       "expresion": "terror"
+      },
+      {
+       "id": "olga",
+       "x": 0.72,
+       "z": 0.6,
+       "pose": "dedo_arriba",
+       "mira": "izq",
+       "mirada": "yadira",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.56,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": "silencio",
+     "lineas": [
+      {
+       "quien": "olga",
+       "texto": "Baje la voz. Soy yo.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "olga",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "yadira",
+       "texto": "¿Usted es la que entra?",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": 0,
+         "quien": "yadira",
+         "pose": "de_pie",
+         "expresion": "enojo"
+        }
+       ]
+      },
+      {
+       "quien": "olga",
+       "texto": "No. Yo también lo estoy esperando.",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "olga",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": 0,
+         "quien": "olga",
+         "pose": "de_pie"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "pasillo",
+     "oscuridad": 0.55,
+     "transicion": "corte",
+     "musica": "silencio",
+     "actores": [
+      {
+       "id": "selvin",
+       "x": 0.74,
+       "z": 0.8,
+       "silueta": true,
+       "pose": "de_perfil",
+       "mira": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "acercar": 0.15
+     },
+     "lineas": [
+      {
+       "texto": "Afuera sonaron unas llaves. Llegaron hasta la puerta, y se fueron.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@llaves.",
+         "sonido": "pasos"
+        },
+        {
+         "en": "@llaves.",
+         "quien": "selvin",
+         "a": 0.5,
+         "z": 0.84,
+         "pose": "caminar_lento",
+         "luego": "de_perfil"
+        },
+        {
+         "en": "@fueron.",
+         "quien": "selvin",
+         "a": 0.24,
+         "z": 0.84,
+         "pose": "caminar",
+         "luego": "de_perfil"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "angustiado"
+      },
+      {
+       "id": "yadira",
+       "x": 0.5,
+       "z": 0.2,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "olga",
+       "expresion": "serio"
+      },
+      {
+       "id": "olga",
+       "x": 0.84,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "yadira",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.6,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": 0.3,
+     "lineas": [
+      {
+       "quien": "olga",
+       "texto": "Reina descubrió que era él quien llamaba. La pasé al turno de día para cuidarla.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "olga",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "yadira",
+       "texto": "¿Y por qué no me dijo nada?",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "olga",
+       "texto": "Porque no sabía de qué lado estaba usted.",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "primer",
+          "a": "olga",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "yadira",
+       "texto": "¿Y por qué suena el nueve?",
+       "antes": 0.25,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": 0,
+         "quien": "yadira",
+         "expresion": "confundido"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "mano",
+      "mano": "anselmo",
+      "boton": true,
+      "aprieta": 1.6
+     },
+     "transicion": "corte",
+     "musica": 0.3,
+     "ambiente": "monitor",
+     "lineas": [
+      {
+       "quien": "olga",
+       "texto": "Porque esta es la cama del nueve. El timbre se vino con ella.",
+       "fuera": true,
+       "antes": 0.15
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "angustiado"
+      },
+      {
+       "id": "yadira",
+       "x": 0.5,
+       "z": 0.2,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "olga",
+       "expresion": "serio"
+      },
+      {
+       "id": "olga",
+       "x": 0.84,
+       "z": 0.3,
+       "pose": "leer",
+       "mira": "izq",
+       "mirada": "yadira",
+       "expresion": "serio",
+       "objeto": "carta"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": [
+       0.8,
+       0.44
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "corte",
+     "musica": 0.35,
+     "lineas": [
+      {
+       "quien": "olga",
+       "texto": "Lo trajo un sobrino que nunca volvió. Y anoche, al que entra se le cayó esto.",
+       "antes": 0.2
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "cuaderno",
+      "titulo": "TRASPASO DE BIENES",
+      "lineas": [
+       "Entrego mi casa",
+       "y mi terreno.",
+       "",
+       "Firma del dueño:"
+      ],
+      "huella": true,
+      "huellaEn": 1.7
+     },
+     "transicion": "corte",
+     "musica": 0.35,
+     "lineas": [
+      {
+       "texto": "Cada noche, alguien le ponía el pulgar en un papel distinto. Le estaban robando todo, huella por huella.",
+       "antes": 0.2
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "angustiado"
+      },
+      {
+       "id": "yadira",
+       "x": 0.62,
+       "z": 0.4,
+       "pose": "sostener",
+       "mira": "izq",
+       "mirada": "anselmo",
+       "expresion": "serio",
+       "objeto": "carta"
+      },
+      {
+       "id": "olga",
+       "x": 0.86,
+       "z": 0.42,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "yadira",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.55
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": 0.3,
+     "lineas": [
+      {
+       "quien": "yadira",
+       "texto": "Don Fausto, ¿quién le hace esto?",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "primer",
+          "a": "anselmo",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "texto": "Yadira escribió el abecedario y fue señalando. Él cerraba los ojos en cada letra.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "completo",
+          "a": [
+           0.5,
+           0.55
+          ],
+          "acercar": 0.05,
+          "dur": 0.8
+         }
+        },
+        {
+         "en": "@cerraba",
+         "camara": {
+          "plano": "primer",
+          "a": "anselmo",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": "@ojos",
+         "quien": "anselmo",
+         "expresion": "ojos_cerrados"
+        },
+        {
+         "en": "@letra.",
+         "quien": "anselmo",
+         "expresion": "angustiado"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "cuaderno",
+      "titulo": "A B C D E F G H I J K L M",
+      "letra": 112,
+      "lineas": [
+       "NO SOY"
+      ]
+     },
+     "transicion": "corte",
+     "musica": "silencio",
+     "cola": 0.1,
+     "lineas": [
+      {
+       "quien": "yadira",
+       "texto": "No… soy…",
+       "fuera": true,
+       "antes": 0.6,
+       "pausa": 0.5
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "cuaderno",
+      "titulo": "A B C D E F G H I J K L M",
+      "letra": 112,
+      "lineas": [
+       "NO SOY",
+       "FAUSTO"
+      ],
+      "marca": 1,
+      "marcaEn": 0.6
+     },
+     "transicion": "corte",
+     "musica": "silencio",
+     "cola": 1.5,
+     "lineas": [
+      {
+       "quien": "yadira",
+       "texto": "Fausto.",
+       "fuera": true,
+       "antes": 0.1,
+       "acciones": [
+        {
+         "en": "fin",
+         "efecto": "golpe"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parte": 5,
+   "titulo": "El timbre del nueve",
+   "portada": {},
+   "gancho": "El paciente no se llama como dicen",
+   "descripcion": "Le robaban la casa con su propia huella y bajo otro nombre. Esta noche, Yadira aceptó el café y esperó.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "parte5"
+   ],
+   "sello": "PARTE 5 · FINAL",
+   "cierre": "¿Tú habrías ido al nueve?",
+   "escenas": [
+    {
+     "repaso": [
+      {
+       "fondo": "hospital",
+       "oscuridad": 0.48,
+       "objetos": [
+        {
+         "id": "almohadones",
+         "x": 0.172,
+         "y": 0.622,
+         "z": 0,
+         "escala": 1
+        },
+        {
+         "id": "manta",
+         "x": 0.42,
+         "y": 0.714,
+         "z": 0.45,
+         "escala": 1.2,
+         "delante": true,
+         "w": 405,
+         "h": 226
+        }
+       ],
+       "actores": [
+        {
+         "id": "anselmo",
+         "x": 0.425,
+         "y": 0.714,
+         "z": 0.45,
+         "escala": 0.78,
+         "pose": "recostado",
+         "mira": "der",
+         "mirada": "frente",
+         "expresion": "angustiado"
+        },
+        {
+         "id": "yadira",
+         "x": 0.78,
+         "z": 0.4,
+         "pose": "pensar",
+         "mira": "izq",
+         "mirada": "anselmo",
+         "expresion": "sospecha"
+        }
+       ],
+       "camara": {
+        "plano": "completo",
+        "a": [
+         0.5,
+         0.45
+        ],
+        "acercar": 0.06
+       }
+      },
+      {
+       "inserto": {
+        "tipo": "cuaderno",
+        "titulo": "TRASPASO DE BIENES",
+        "lineas": [
+         "Entrego mi casa",
+         "y mi terreno.",
+         "",
+         "Firma del dueño:"
+        ],
+        "huella": true
+       }
+      },
+      {
+       "inserto": {
+        "tipo": "cuaderno",
+        "titulo": "A B C D E F G H I J K L M",
+        "letra": 112,
+        "lineas": [
+         "NO SOY",
+         "FAUSTO"
+        ],
+        "marca": 1,
+        "marcaEn": 0.2
+       }
+      }
+     ],
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "A un paciente que no puede hablar le roban la casa con su propia huella. Y no se llama Fausto.",
+       "antes": 0.2
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "angustiado"
+      },
+      {
+       "id": "yadira",
+       "x": 0.62,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "olga",
+       "expresion": "serio"
+      },
+      {
+       "id": "olga",
+       "x": 0.88,
+       "z": 0.36,
+       "pose": "pensar",
+       "mira": "izq",
+       "mirada": "yadira",
+       "expresion": "sospecha"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.56,
+       0.54
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": 0.3,
+     "lineas": [
+      {
+       "quien": "olga",
+       "texto": "Lo ingresaron con otro nombre.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "olga",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "yadira",
+       "texto": "Para que nadie lo encuentre.",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": "fin",
+         "quien": "yadira",
+         "expresion": "sorpresa"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "oscuridad": 0.42,
+     "ambiente": "cuarto",
+     "objetos": [
+      {
+       "id": "libro_visitas",
+       "x": 0.22,
+       "y": 0.625,
+       "z": 0,
+       "escala": 0.9,
+       "delante": true,
+       "mueble": 390
+      }
+     ],
+     "actores": [
+      {
+       "id": "marlen",
+       "x": 0.62,
+       "z": 0.25,
+       "pose": "abrazarse",
+       "mira": "izq",
+       "expresion": "triste"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "acercar": 0.12
+     },
+     "transicion": "flash",
+     "musica": 0.35,
+     "lineas": [
+      {
+       "texto": "Entonces pensó en la señora de la entrada. La que preguntaba por su papá.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": "@papá.",
+         "camara": {
+          "plano": "medio",
+          "a": "marlen",
+          "acercar": 0.04,
+          "dur": 1
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "angustiado"
+      },
+      {
+       "id": "yadira",
+       "x": 0.7,
+       "z": 0.38,
+       "pose": "sujetar",
+       "mira": "izq",
+       "mirada": "anselmo",
+       "expresion": "angustiado"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.44,
+       0.56
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": "silencio",
+     "lineas": [
+      {
+       "quien": "yadira",
+       "texto": "¿Usted es don Anselmo Rivas?",
+       "antes": 0.3,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": "fin",
+         "camara": {
+          "plano": "primer",
+          "a": "anselmo",
+          "acercar": 0.05,
+          "dur": 0.4
+         }
+        }
+       ]
+      },
+      {
+       "texto": "Cerró los ojos. Y lloró.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": 0.1,
+         "quien": "anselmo",
+         "expresion": "ojos_cerrados"
+        },
+        {
+         "en": "@lloró.",
+         "quien": "anselmo",
+         "expresion": "llanto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "ojos_cerrados"
+      },
+      {
+       "id": "yadira",
+       "x": 0.62,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "olga",
+       "expresion": "decidido"
+      },
+      {
+       "id": "olga",
+       "x": 0.88,
+       "z": 0.36,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "yadira",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": "olga",
+      "acercar": 0.06
+     },
+     "transicion": "corte",
+     "musica": 0.4,
+     "lineas": [
+      {
+       "quien": "olga",
+       "texto": "¿Quién le dice a esa señora que aquí no está?",
+       "antes": 0.15
+      },
+      {
+       "quien": "yadira",
+       "texto": "El mismo que recibe a los pacientes de noche.",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "primer",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "oscuridad": 0.42,
+     "ambiente": "cuarto",
+     "objetos": [
+      {
+       "id": "libro_visitas",
+       "x": 0.22,
+       "y": 0.625,
+       "z": 0,
+       "escala": 0.9,
+       "delante": true,
+       "mueble": 390
+      }
+     ],
+     "actores": [
+      {
+       "id": "selvin",
+       "x": 0.2,
+       "z": 0.55,
+       "pose": "sostener",
+       "mira": "der",
+       "expresion": "sonrisa",
+       "objeto": "taza"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": "selvin",
+      "acercar": 0.12
+     },
+     "transicion": "flash",
+     "musica": 0.45,
+     "lineas": [
+      {
+       "texto": "El que tiene la tinta. El que tiene las llaves. El que invitaba a Yadira a un café a las dos, para que no viera.",
+       "antes": 0.15,
+       "acciones": [
+        {
+         "en": "@llaves.",
+         "sonido": "golpe",
+         "volumen": 0.5
+        },
+        {
+         "en": "@café",
+         "camara": {
+          "plano": "primer",
+          "a": "selvin",
+          "acercar": 0.05,
+          "dur": 1
+         }
+        },
+        {
+         "en": "fin",
+         "efecto": "golpe"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "porteria",
+     "oscuridad": 0.42,
+     "ambiente": "cuarto",
+     "objetos": [
+      {
+       "id": "libro_visitas",
+       "x": 0.22,
+       "y": 0.625,
+       "z": 0,
+       "escala": 0.9,
+       "delante": true,
+       "mueble": 390
+      }
+     ],
+     "actores": [
+      {
+       "id": "selvin",
+       "x": 0.2,
+       "z": 0.55,
+       "pose": "sostener",
+       "mira": "der",
+       "expresion": "sonrisa",
+       "objeto": "taza"
+      },
+      {
+       "id": "yadira",
+       "x": 0.72,
+       "z": 0.22,
+       "pose": "sostener",
+       "objeto": "taza",
+       "mira": "izq",
+       "mirada": "selvin",
+       "expresion": "sonrisa"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.46,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "rotulo": "Noche 4",
+     "musica": 0.25,
+     "lineas": [
+      {
+       "quien": "selvin",
+       "texto": "Su cafecito, licen. Voy a dar mi ronda.",
+       "antes": 0.3
+      },
+      {
+       "quien": "yadira",
+       "texto": "Vaya tranquilo. Aquí lo espero.",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "yadira",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": "fin",
+         "quien": "yadira",
+         "expresion": "serio"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.6,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "ojos_cerrados"
+      },
+      {
+       "id": "selvin",
+       "x": 0.6,
+       "z": 0.36,
+       "pose": "linterna",
+       "mira": "izq",
+       "mirada": "anselmo",
+       "expresion": "neutral"
+      },
+      {
+       "id": "olga",
+       "x": 0.9,
+       "z": 0.5,
+       "pose": "brazos_cruzados",
+       "mira": "izq",
+       "mirada": "selvin",
+       "expresion": "enojo",
+       "visible": false
+      },
+      {
+       "id": "agente",
+       "x": 0.42,
+       "z": 0.8,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "selvin",
+       "expresion": "serio",
+       "visible": false
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.52,
+       0.54
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "rotulo": "2:10",
+     "apagado": true,
+     "musica": "silencio",
+     "lineas": [
+      {
+       "quien": "selvin",
+       "texto": "La última firma, don Anselmo. Y ya no lo molesto.",
+       "antes": 0.6,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "selvin",
+          "acercar": 0.05,
+          "dur": 1.2
+         }
+        }
+       ]
+      },
+      {
+       "quien": "olga",
+       "texto": "¿Cómo dijo que se llama?",
+       "antes": 0.5,
+       "pausa": 0.9,
+       "acciones": [
+        {
+         "en": -0.4,
+         "efecto": "encender"
+        },
+        {
+         "en": -0.4,
+         "sonido": "clic"
+        },
+        {
+         "en": -0.4,
+         "quien": "olga",
+         "visible": true
+        },
+        {
+         "en": -0.4,
+         "quien": "agente",
+         "visible": true
+        },
+        {
+         "en": -0.4,
+         "camara": {
+          "plano": "completo",
+          "a": [
+           0.56,
+           0.52
+          ],
+          "acercar": 0.05,
+          "dur": 0.2
+         }
+        },
+        {
+         "en": 0,
+         "quien": "selvin",
+         "mira": "der",
+         "mirada": "olga",
+         "pose": "asustado",
+         "expresion": "terror",
+         "objeto": "nada"
+        },
+        {
+         "en": "fin",
+         "efecto": "golpe"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "calle_noche",
+     "niebla": 0.2,
+     "objetos": [
+      {
+       "id": "patrulla",
+       "x": 0.72,
+       "z": 0.55,
+       "luces": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "selvin",
+       "x": 0.44,
+       "z": 0.2,
+       "pose": "apretado",
+       "mira": "der",
+       "expresion": "triste"
+      },
+      {
+       "id": "agente",
+       "x": 0.2,
+       "z": 0.24,
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.48,
+       0.55
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": 0.35,
+     "lineas": [
+      {
+       "texto": "Selvin lo recibió una noche, solo y con las escrituras en la bolsa. Le cambió el nombre y le inventó un sobrino.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "oscuridad": 0.48,
+     "objetos": [
+      {
+       "id": "almohadones",
+       "x": 0.172,
+       "y": 0.622,
+       "z": 0,
+       "escala": 1
+      },
+      {
+       "id": "manta",
+       "x": 0.42,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 1.2,
+       "delante": true,
+       "w": 405,
+       "h": 226
+      }
+     ],
+     "actores": [
+      {
+       "id": "anselmo",
+       "x": 0.425,
+       "y": 0.714,
+       "z": 0.45,
+       "escala": 0.78,
+       "pose": "recostado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "ojos_cerrados"
+      },
+      {
+       "id": "marlen",
+       "x": 1.15,
+       "z": 0.36,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "anselmo",
+       "expresion": "sorpresa"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.56
+      ],
+      "acercar": 0.06
+     },
+     "transicion": "negro",
+     "musica": 0.3,
+     "lineas": [
+      {
+       "quien": "marlen",
+       "texto": "¿Papá?",
+       "antes": 0.9,
+       "pausa": 0.7,
+       "acciones": [
+        {
+         "en": -0.7,
+         "quien": "marlen",
+         "a": 0.7,
+         "pose": "caminar",
+         "luego": "sujetar"
+        },
+        {
+         "en": "fin",
+         "quien": "anselmo",
+         "expresion": "sorpresa"
+        },
+        {
+         "en": "fin",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.42,
+           0.46
+          ],
+          "acercar": 0.05,
+          "dur": 1
+         }
+        },
+        {
+         "en": "fin",
+         "quien": "marlen",
+         "expresion": "llanto"
+        }
+       ]
+      },
+      {
+       "texto": "Llevaba tres semanas preguntando en la puerta. Y él, al final del pasillo.",
+       "acciones": [
+        {
+         "en": "@él,",
+         "quien": "anselmo",
+         "expresion": "alivio"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "mano",
+      "mano": "anselmo",
+      "boton": true,
+      "aprieta": 3.1
+     },
+     "transicion": "negro",
+     "musica": 0.3,
+     "ambiente": "monitor",
+     "lineas": [
+      {
+       "texto": "Don Anselmo no pudo contestarle. Pero movió el pulgar.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "fondo": "oficina",
+     "oscuridad": 0.5,
+     "objetos": [
+      {
+       "id": "tablero_timbres",
+       "x": 0.6,
+       "y": 0.42,
+       "z": 0,
+       "escala": 0.92,
+       "encendido": 9
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "medio",
+      "a": [
+       0.6,
+       0.46
+      ],
+      "acercar": 0.08
+     },
+     "transicion": "corte",
+     "musica": 0.45,
+     "cola": 1.1,
+     "lineas": [
+      {
+       "texto": "El nueve sonó una última vez. Y esa noche, por fin, todos sabían quién llamaba.",
+       "antes": 0.9,
+       "acciones": [
+        {
+         "en": -0.8,
+         "sonido": "campanita",
+         "volumen": 1
+        },
+        {
+         "en": -0.050000000000000044,
+         "sonido": "campanita",
+         "volumen": 0.8
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -121,6 +121,13 @@ Salida en `out/motor2d/<slug>/`:
 
 **Objetos, más campos**: `oculto` (aparece con `cambia`), `voz: "locutor"` (el objeto se ilumina con el volumen de esa voz, por ejemplo la radio), `retrato: "abuelo"` (`foto_marco` dibuja el busto de ese personaje). Cada objeto recibe además el tiempo desde su último `cambia`, que usan las animaciones (vaho que se escribe, camioneta que cruza, pelota que rueda).
 
+**Hospital y recepción** (`scripts/lib/motor2d/objetos-hospital.mjs`, serie «El timbre del nueve»):
+- `tablero_timbres` (`cuartos: [6, 7, …]`, `encendido: 9`, `titulo`, `cols`): tablero con un foco por cuarto; el encendido parpadea en rojo y da luz.
+- `almohadones` y `manta` (`w`, `h`, `color`, con `"delante": true`): para acostar a alguien en la cama del fondo `hospital`, con la pose `recostado`, `y: 0.714` y `escala: 0.78`.
+- `libro_visitas` (`tinta`, `mueble`): libro abierto con almohadilla de tinta; con `mueble` lleva su mostrador y el actor atiende detrás.
+- Inserto `{ "tipo": "mano", "mano": "anselmo", "mancha": "#2f56c9", "boton": true, "aprieta": 1.5 }`: mano sobre la sábana; `mancha` pinta de tinta el pulgar y `boton` agrega un timbre con cable que se enciende en el segundo `aprieta`.
+- Inserto `cuaderno` con `"huella": true` (o un color) y `huellaEn`: huella digital debajo de la última línea. `letra` (px, 40 por defecto) agranda las líneas para una revelación.
+
 **Portadas**: `{ "reloj": "3:17" }` (reloj digital rojo), `{ "numero": "7" }` (ventana encendida con el número escrito) o `{ "icono": "radio", "hora": "12:00" }` (radio y reloj de pared).
 
 **Sonidos nuevos**: chirrido (`dur`, dedo en el vidrio), cortinilla (`grave`), clic, crujido (`dur`), campanadas (`veces`), sirena (`dur`), fuego (`dur`), estallido, corte y vehiculo (`dur`). Ambiente nuevo: `calle`. **Filtro de voz** nuevo: `radio` (banda AM con estática y zumbido).
@@ -167,7 +174,7 @@ Salida en `out/motor2d/<slug>/`:
   - linterna, linterna_arriba, tocar_puerta, abrir_puerta, mirar_ventana, tocar_vidrio, escribir_vidrio, escuchar, alcanzar, subir;
   - agacharse, de_rodillas, sentado, sentado_brazos, sentado_miedo, acostado_despierta.
 - **Ciclos** (se repiten mientras dura la pose): caminar, caminar_lento, caminar_linterna, correr, escribir, tocar_puerta, temblar, respirar_agitado, escribir_vidrio, forcejear y buscar.
-- **Expresiones**: neutral, serio, miedo, terror, sorpresa, triste, llanto, enojo, sospecha, alivio, sonrisa, sonrisa_rara, pensativo, decidido, cansado, dormido, confundido, angustiado e inexpresivo.
+- **Expresiones**: neutral, serio, miedo, terror, sorpresa, triste, llanto, enojo, sospecha, alivio, sonrisa, sonrisa_rara, pensativo, decidido, cansado, dormido, confundido, angustiado, inexpresivo y ojos_cerrados (sin la rendija de «dormido»).
 
 ## Cómo armar una serie nueva solo con JSON
 No hace falta tocar código mientras la historia quepa en el catálogo.
@@ -347,3 +354,13 @@ Un sketch por día, el mismo en las 4 redes, con el mismo código y las mismas r
 - **Textos**: título, `descripcion` y `hashtags` del guion. YouTube lleva «<Título> #Shorts».
 - **Avisos**: cuando quedan ≤ 3 días de cola (con la lista del banco) y cuando está vacía.
 - **Comandos**: los de las series con `--tipo sketch`; en local, el estado queda en `out/sketch2d-estado.json`.
+
+## Series de humor y enredos
+
+Una serie (`"tipo": "serie"`) también puede ser comedia, con el dibujo y las reglas de siempre. Ejemplo: `historias2d/el-muerto-llego-tarde.json` (5 partes).
+- **Música**: `"estilo": { "musica": "comica" }` usa la pista de pizzicato de los sketches en vez de la de suspenso. Con `"musica": "silencio"` en una escena o acción se calla.
+- **Luz**: baja `vineta`, `grano` y `tonoFrio`, y dale a cada escena `oscuridad` (0,3 a 0,45) y `luces` cálidas para que los fondos de noche y los de día se vean de la misma serie.
+- **Objetos** (`scripts/lib/motor2d/objetos-enredo.mjs`):
+  - `ataud_abierto` (`dentro: "televisor"`): va en `x` 0.5, `y` 0.5, `z` 0 sobre el fondo `velorio` y tapa la caja cerrada que ya trae pintada.
+  - `televisor` (`encendida`), `zapatos` (`color`) y `sobre` (`para`, `sello`, `giro`).
+- **Sonido**: `ladrido` (`veces`, 2 por defecto).

@@ -44,7 +44,9 @@ export const SONIDOS_COMICOS = {
   // Frenazo del bus: chillido de llantas
   frenazo(buf, t, v = 1, r = azar(219)) { let fase = 0; suma(buf, t, 0.8, (x) => { fase += TAU * (1150 - 350 * x + 60 * blanco(r)) / SR; return v * 0.13 * Math.sin(fase) * Math.min(1, x / 0.03) * Math.min(1, (0.8 - x) / 0.2); }); },
   // El sistema que se cae: tonos digitales que bajan
-  sistema(buf, t, v = 1) { [784, 587, 392, 196].forEach((f, i) => suma(buf, t + i * 0.12, 0.13, (x) => v * 0.12 * Math.sign(Math.sin(TAU * f * x)) * Math.min(1, (0.13 - x) / 0.02))); }
+  sistema(buf, t, v = 1) { [784, 587, 392, 196].forEach((f, i) => suma(buf, t + i * 0.12, 0.13, (x) => v * 0.12 * Math.sign(Math.sin(TAU * f * x)) * Math.min(1, (0.13 - x) / 0.02))); },
+  // Perro que ladra: dos ladridos (o.veces)
+  ladrido(buf, t, v = 1, r = azar(227), o = {}) { for (let k = 0; k < (o?.veces ?? 2); k++) { let fase = 0; const lp = pasaBajos(0.22), l = 0.2; suma(buf, t + k * 0.36, l, (x) => { const q = x / l; fase = (fase + (300 + 380 * Math.sin(Math.PI * Math.min(1, q * 1.5)) - 120 * q) / SR) % 1; return v * 0.75 * lp((fase * 2 - 1) * 0.8 + 0.7 * blanco(r)) * Math.min(1, x / 0.012) * (1 - q) ** 0.8; }); } }
 };
 
 export const AMBIENTES_COMICOS = {

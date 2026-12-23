@@ -256,5 +256,12 @@ import { FONDOS_DIA, OBJETOS_DIA } from './fondos-dia.mjs';
 import { FONDOS_OFICIO, OBJETOS_OFICIO } from './fondos-oficio.mjs';
 Object.assign(FONDOS, FONDOS_DEPTO, FONDOS_BARRIO, FONDOS_DIA, FONDOS_OFICIO);
 Object.assign(OBJETOS, OBJETOS_DEPTO, OBJETOS_BARRIO, OBJETOS_DIA, OBJETOS_OFICIO);
+// Objetos de hospital y recepción (objetos-hospital.mjs)
+import { OBJETOS_HOSPITAL } from './objetos-hospital.mjs';
+Object.assign(OBJETOS, OBJETOS_HOSPITAL);
 NOMBRES_FONDOS.splice(0, NOMBRES_FONDOS.length, ...Object.keys(FONDOS));
 NOMBRES_OBJETOS.splice(0, NOMBRES_OBJETOS.length, ...Object.keys(OBJETOS));
+// Objetos para enredos (objetos-enredo.mjs): ataúd abierto, televisor, zapatos y sobre
+import { OBJETOS_ENREDO } from './objetos-enredo.mjs';
+Object.assign(OBJETOS, OBJETOS_ENREDO);
+NOMBRES_OBJETOS.push(...Object.keys(OBJETOS_ENREDO));
