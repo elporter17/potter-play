@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Motor 2D vertical (1080×1920) para historias narradas y series de suspenso, SIN IA de pago: personajes articulados
+// Motor 2D vertical (1080×1920) para historias narradas, series de suspenso y sketches de comedia (30–45 s), SIN IA de pago: personajes articulados
 // dibujados en código, fondos paramétricos, luz y lluvia, cámara, voz Kokoro local por personaje, música y efectos
 // sintetizados. Formato del guion: docs/motor-2d.md · guiones en historias2d/<slug>.json
 //   node scripts/motor2d.mjs historias2d/<slug>.json --validar            (solo revisa el guion)
@@ -7,7 +7,7 @@
 //   node scripts/motor2d.mjs historias2d/<slug>.json --parte 1|all        (MP4 en out/motor2d/<slug>/)
 //   node scripts/motor2d.mjs historias2d/<slug>.json --hoja                 (PNG de personajes en poses/expresiones y de fondos, para aprobar)
 //   node scripts/motor2d.mjs historias2d/<slug>.json --parte 1 --escenas 3,5-8   (muestra: solo esas escenas, sin portada ni tarjeta)
-// Opciones: --sin-voz (subtítulos con tiempos estimados, sin audio de voz) · --sin-musica · --crf 20 · --forzar (deja pasar < 60 s)
+// Opciones: --sin-voz (subtítulos con tiempos estimados, sin audio de voz) · --sin-musica · --crf 20 · --forzar (deja pasar una duración fuera de los límites)
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
@@ -15,7 +15,7 @@ import ffmpegPath from 'ffmpeg-static';
 import './lib/env-file.mjs';
 import { parseCli } from './lib/cli.mjs';
 import { fileURLToPath } from 'node:url';
-import { cargar, validar, compilar, DURACION_MIN } from './lib/motor2d/guion.mjs';
+import { cargar, validar, compilar, limites } from './lib/motor2d/guion.mjs';
 import { crearRender, fuentes } from './lib/motor2d/render.mjs';
 import { hojaPersonajes, hojaFondos } from './lib/motor2d/hojas.mjs';
 import { mezclar, wav16 } from './lib/motor2d/sonido.mjs';
@@ -33,7 +33,9 @@ export async function renderParte(g, n, { salida, cuadros, voz = true, musica = 
   const t0 = Date.now();
   const C = compilar(g, n, { voz, cacheDir: path.join(dir, 'voz-cache'), log, soloEscenas });
   log(`Parte ${n}: ${C.dur.toFixed(1)} s · ${C.escenas.length} escenas · ${C.lineas.length} líneas${C.usoRespaldo ? ' · VOZ DE RESPALDO (SAPI): instala Kokoro para la versión final' : ''}${C.sinVoz ? ' · sin voz' : ''}\n`);
-  if (C.dur < DURACION_MIN && !forzar && !cuadros && !soloEscenas) throw new Error(`La parte ${n} dura ${C.dur.toFixed(1)} s: el mínimo es ${DURACION_MIN} s. Alarga el guion (o --forzar para una prueba).`);
+  const [min, max] = limites(g), libre = forzar || cuadros || soloEscenas;
+  if (C.dur < min && !libre) throw new Error(`La parte ${n} dura ${C.dur.toFixed(1)} s: el mínimo es ${min} s. Alarga el guion (o --forzar para una prueba).`);
+  if (C.dur > max && !libre) throw new Error(`El sketch dura ${C.dur.toFixed(1)} s: el máximo es ${max} s. Recórtalo (o --forzar para una prueba).`);
   const R = crearRender(C, { root: ROOT });
   if (R.fueraZona.length) log(`AVISO: subtítulos fuera de la zona segura: ${R.fueraZona.join(' | ')}\n`);
   if (cuadros) {
@@ -44,7 +46,7 @@ export async function renderParte(g, n, { salida, cuadros, voz = true, musica = 
   // Audio
   const voces = C.lineas.filter((l) => l.audio).map((l) => ({ t: l.ini, audio: l.audio, v: l.quien === 'narrador' ? 1 : 1.05 }));
   const pasos = [];
-  const audio = mezclar({ dur: C.dur, voces, efectos: [...C.efectos, ...pasos], ambientes: C.ambientes, intensidad: C.intensidad, semilla: hash(g.slug + n) % 100000, musica: musica && (g.estilo?.musica ?? true) });
+  const audio = mezclar({ dur: C.dur, voces, efectos: [...C.efectos, ...pasos], ambientes: C.ambientes, intensidad: C.intensidad, semilla: hash(g.slug + n) % 100000, musica: musica && (g.estilo?.musica ?? true), comica: g.tipo === 'sketch' });
   const wav = path.join(dir, `${base}.wav`); fs.writeFileSync(wav, wav16(audio));
   const mp4 = path.join(dir, `${base}.mp4`), frames = Math.ceil(C.dur * FPS);
   const args = ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(FPS), '-i', 'pipe:0', '-i', wav,

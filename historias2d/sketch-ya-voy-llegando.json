@@ -1,0 +1,91 @@
+{
+  "tipo": "sketch",
+  "titulo": "Ya voy llegando",
+  "gancho": "Cuando dice «ya voy llegando» y…",
+  "ganchoDur": 2.8,
+  "descripcion": "Dice que ya va llegando. La cobija opina otra cosa. Humor catracho con personajes inventados.",
+  "hashtags": ["honduras", "humorcatracho", "yavoyllegando", "catrachos", "comedia"],
+  "muestra": { "fondos": ["cuarto_dia"], "poses": [["al_oido", "al oído"], ["al_oido_reclamo", "reclamo"], ["brazos_abiertos", "brazos"], ["manos_cintura", "cintura"], ["palma_frente", "palma"], ["gesticular", "gesticular"]], "expresiones": ["culpa", "reclamo", "asombro", "descaro", "picaro", "seco"] },
+  "pronunciar": { "like": "laik", "Wilmer": "Wílmer" },
+  "personajes": {
+    "wilmer": {
+      "nombre": "Wilmer", "genero": "m", "edad": "joven", "piel": "#c98f62", "ojos": "#4a2c18",
+      "pelo": { "estilo": "despeinado", "color": "#1d1210" },
+      "ropa": { "tipo": "camiseta", "color": "#ffffff", "interior": "#2f7fd1", "pantalon": "#3f6fa8", "manga": "corta" },
+      "accesorios": ["barba_corta"],
+      "voz": { "voz": "kokoro:em_santa", "tono": 0.5, "velocidad": 1.1 }, "subtitulo": "#9ED8FF"
+    },
+    "karla": {
+      "nombre": "Karla", "genero": "f", "edad": "joven", "piel": "#dcae86", "ojos": "#3a2416",
+      "pelo": { "estilo": "suelto", "color": "#3a1d14" },
+      "ropa": { "tipo": "vestido", "color": "#e8493f", "pantalon": "#e8493f", "zapatos": "#f2c230", "manga": "corta" },
+      "accesorios": ["aretes"],
+      "voz": { "voz": "kokoro:ef_dora", "tono": 1.8, "velocidad": 1.12 }, "subtitulo": "#FFC2DC"
+    }
+  },
+  "escenas": [
+    {
+      "fondo": "cuarto_dia", "musica": 0.5,
+      "actores": [
+        { "id": "wilmer", "x": 0.55, "y": 0.655, "z": 0.3, "escala": 1, "pose": "recostado_ronca", "expresion": "dormido", "mira": "der", "mirada": "frente" },
+        { "id": "karla", "x": 0.82, "z": 0.62, "pose": "al_oido_reclamo", "expresion": "reclamo", "mira": "izq", "mirada": "wilmer" }
+      ],
+      "camara": { "plano": "medio", "a": "wilmer", "acercar": 0.2 },
+      "lineas": [
+        { "quien": "karla", "fuera": true, "filtro": "telefono", "texto": "¡Wilmer! ¿Dónde venís? ¡Una hora llevo esperándote!", "acciones": [
+          { "en": -0.05, "sonido": "vibra" },
+          { "en": 0.12, "quien": "wilmer", "pose": "recostado_brinco", "expresion": "susto", "emote": "sorpresa", "dur": 0.9, "sonido": "resorte" },
+          { "en": "@venís", "quien": "wilmer", "pose": "recostado_telefono", "expresion": "culpa" }
+        ] },
+        { "quien": "wilmer", "texto": "¡Ya voy llegando, amor! Aquí en el semáforo.", "acciones": [
+          { "en": 0, "quien": "wilmer", "expresion": "inocente" },
+          { "en": "@semáforo", "quien": "wilmer", "expresion": "picaro", "mirada": "camara" }
+        ] },
+        { "quien": "karla", "fuera": true, "filtro": "telefono", "texto": "¿En cuál semáforo?", "acciones": [ { "en": "@cuál", "quien": "wilmer", "expresion": "susto", "mirada": "arriba" }, { "en": "@cuál", "efecto": "zoom_seco", "quien": "wilmer", "nivel": 2.5 } ] },
+        { "quien": "wilmer", "texto": "En el… rojo.", "pausa": 0.25, "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "wilmer", "dur": 0 }, "quien": "wilmer", "expresion": "pensativo" },
+          { "en": "@rojo", "quien": "wilmer", "expresion": "culpa", "mirada": "camara", "sonido": "plop" }
+        ] },
+        { "quien": "karla", "fuera": true, "filtro": "telefono", "texto": "A ver, pitá.", "acciones": [ { "en": "fin", "quien": "wilmer", "expresion": "susto", "mirada": "izq", "emote": "gota" } ] },
+        { "silencio": 0.6, "acciones": [ { "en": 0.3, "quien": "wilmer", "mirada": "der" } ] },
+        { "quien": "wilmer", "texto": "¡Pip, pip!", "velocidad": 1, "tono": 4, "pausa": 0, "acciones": [
+          { "en": 0, "camara": { "plano": "primer", "a": "wilmer", "dur": 0 }, "quien": "wilmer", "expresion": "inocente", "mirada": "camara" }
+        ] },
+        { "silencio": 0.7, "acciones": [ { "en": 0, "camara": { "plano": "medio", "a": "wilmer", "dur": 0 } }, { "en": 0, "sonido": "grillitos", "dur": 0.7 }, { "en": 0, "quien": "wilmer", "expresion": "culpa" } ] },
+        { "quien": "karla", "fuera": true, "filtro": "telefono", "texto": "¿Ese es el carro?", "acciones": [ { "en": "@carro", "quien": "wilmer", "mirada": "izq" } ] },
+        { "quien": "wilmer", "texto": "Es que anda ronco. Le dio sereno anoche.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "wilmer", "dur": 0 } }, { "en": 0, "quien": "wilmer", "expresion": "descaro", "mirada": "frente" } ] },
+        { "quien": "karla", "fuera": true, "filtro": "telefono", "texto": "Qué raro. Tu carro tiene cobija de tigre.", "pausa": 0, "acciones": [ { "en": "@Tu", "camara": { "plano": "primer", "a": "wilmer", "dur": 1.1 } }, { "en": "@cobija", "quien": "wilmer", "expresion": "asombro", "mirada": "camara" } ] },
+        { "silencio": 0.95, "acciones": [
+          { "en": 0, "sonido": "rayon" },
+          { "en": 0, "camara": { "plano": "completo", "a": "wilmer", "con": "karla", "dur": 0.14 } },
+          { "en": 0.2, "sonido": "tantan" },
+          { "en": 0.25, "quien": "wilmer", "mirada": "karla", "pose": "recostado_cobija", "expresion": "susto" },
+          { "en": 0.3, "quien": "karla", "emote": "enojo", "lado": "izq", "dur": 1.6 }
+        ] },
+        { "quien": "wilmer", "texto": "¿Y a vos quién te abrió?", "acciones": [ { "en": 0, "quien": "wilmer", "expresion": "culpa" } ] },
+        { "quien": "karla", "texto": "Tu mamá. Dice que a la chamba tampoco has llegado… ¡desde el lunes!", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "karla", "dur": 0 }, "quien": "karla", "pose": "manos_cintura", "expresion": "seco" },
+          { "en": "@desde", "quien": "karla", "pose": "reclamar", "expresion": "furia", "sonido": "impacto" }
+        ] },
+        { "quien": "karla", "texto": "Denle like si el suyo también «ya viene». Y sígannos, que este no llega.", "acciones": [
+          { "en": 0, "camara": { "plano": "primer", "a": "karla", "dur": 0 }, "quien": "karla", "expresion": "seco", "pose": "secreto", "mirada": "camara" },
+          { "en": "@este", "quien": "karla", "expresion": "incredulo", "mirada": "wilmer" }
+        ] },
+        { "quien": "karla", "texto": "¡Es que vos llegás tarde a todo!", "acciones": [
+          { "en": 0, "camara": { "plano": "completo", "a": "wilmer", "con": "karla", "dur": 0 }, "quien": "karla", "pose": "brazos_abiertos", "expresion": "reclamo", "mirada": "wilmer" }
+        ] },
+        { "quien": "wilmer", "texto": "¿A todo? Si anoche te quejaste de que llegué muy rápido.", "pausa": 0, "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "wilmer", "dur": 0 }, "quien": "wilmer", "expresion": "descaro", "pose": "recostado", "mirada": "karla" },
+          { "en": "@rápido", "quien": "wilmer", "expresion": "guino", "mirada": "camara" },
+          { "en": "@rápido", "quien": "karla", "expresion": "asombro", "pose": "de_pie", "mirada": "camara" }
+        ] },
+        { "silencio": 1.35, "acciones": [
+          { "en": 0, "sonido": "redoble" },
+          { "en": 0.1, "camara": { "plano": "primer", "a": "karla", "dur": 0 } },
+          { "en": 0.55, "camara": { "plano": "completo", "a": "wilmer", "con": "karla", "dur": 0 }, "quien": "wilmer", "pose": "recostado_cobija", "expresion": "culpa", "mirada": "camara" },
+          { "en": 0.55, "cambia": { "cama_tigre": { "tapado": 1 } } }
+        ] }
+      ]
+    }
+  ]
+}

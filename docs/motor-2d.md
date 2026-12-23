@@ -14,7 +14,7 @@ node scripts/motor2d.mjs historias2d/<slug>.json --parte 1 --escenas 3,5-8  # mu
 node scripts/motor2d.mjs historias2d/<slug>.json --parte 2                  # MP4 de una parte
 node scripts/motor2d.mjs historias2d/<slug>.json --parte all                # todas las partes
 ```
-Opciones: `--sin-voz` (tiempos estimados, sin audio de voz), `--sin-musica`, `--crf 20`, `--forzar` (deja pasar menos de 60 s, solo para pruebas) y `--salida <carpeta>`.
+Opciones: `--sin-voz` (tiempos estimados, sin audio de voz), `--sin-musica`, `--crf 20`, `--forzar` (deja pasar una duración fuera de límites, solo para pruebas) y `--salida <carpeta>`.
 
 Salida en `out/motor2d/<slug>/`:
 - `<slug>-parte-N.mp4`: H.264 con AAC a 48 kHz y loudnorm a −14 LUFS.
@@ -35,7 +35,7 @@ Salida en `out/motor2d/<slug>/`:
 
 ```jsonc
 {
-  "tipo": "serie",                       // o "historia" (una sola parte: «escenas» en la raíz)
+  "tipo": "serie",                       // o "historia" (una sola parte: «escenas» en la raíz) o "sketch" (comedia de 30 a 45 s, ver «Sketches»)
   "titulo": "Llamada de las 3:17",
   "muestra": { "fondos": ["cuarto_noche", "sala"] },   // qué fondos salen en --hoja
   "estilo": { "grano": 0.08, "vineta": 0.62, "tonoFrio": 0.24, "musica": true },
@@ -202,10 +202,56 @@ Ejemplos completos:
 - `historias2d/ventana-de-enfrente.json` (4 partes; vaho, reflejo, foto ampliada, identificación y cuaderno);
 - `historias2d/radio-de-las-doce.json` (3 partes; radio con voz propia, cintillos, incendio y pantalla dividida).
 
+## Sketches (comedia corta, `"tipo": "sketch"`)
+
+Una sola parte de **30 a 45 s**, a color, con dos o tres personajes que hablan entre ellos y un remate al final. Ejemplos: `historias2d/sketch-fiado.json` y `historias2d/sketch-ya-voy-llegando.json`. El dibujo cómico (cabeza grande, ojos grandes, cejas gruesas, dientes, manos con dedos) solo se activa con este tipo: las series y las historias se dibujan igual que siempre.
+
+Las `escenas` van en la raíz, como en una `historia`. Diferencias:
+- **Arranque**: no hay portada, pastilla ni tarjeta final. El cuadro 0 ya es la escena y la primera voz entra antes de 0,3 s. `gancho` es una etiqueta blanca arriba durante `ganchoDur` segundos (3 por defecto).
+- **Ritmo**: las líneas van casi pegadas (`antes` 0,04 y `pausa` 0,12 por defecto).
+- **Pausa cómica**: una línea `{ "silencio": 0.8, "acciones": [...] }`. Nadie habla y la música se corta (con `"musica": true` sigue).
+- **Voz**: cada personaje lleva su `voz` con `tono` (semitonos) y `velocidad`; una línea puede cambiarlos con sus propios `tono` (se suma) y `velocidad`. El texto se sesea antes de sintetizar, porque la voz local lee con la z de España. El subtítulo no cambia. `like` se pronuncia con `"pronunciar": { "like": "laik" }`.
+
+El validador rechaza un sketch si:
+- dura menos de 30 s o más de 45 s estimados. El tiempo real suele salir entre 1 y 4 s más corto que el estimado, así que apunta a 33 s o más;
+- la primera línea no habla enseguida;
+- la petición de like y seguir no aparece **exactamente una vez**, o cae en el primer tercio;
+- alguien pide comentar, etiquetar o compartir.
+
+**Cámara**: planos `dos` (dos personajes de cuerpo casi entero) y `busto`, además de los de siempre. `"a": "chepe", "con": "mirna"` centra entre los dos. La cara queda en el tercio superior para que el subtítulo no la tape.
+
+**Acciones nuevas**:
+- `{ "efecto": "zoom_seco", "quien": "chepe", "nivel": 2.6, "golpes": 3 }`: acercamiento de golpe a una cara, en uno o varios saltos. Dura hasta el siguiente cambio de `camara`, o `dur` segundos.
+- `{ "efecto": "rayas", "quien": "chepe", "dur": 0.6 }`: rayas de impacto alrededor de la cara.
+- `{ "quien": "chepe", "emote": "gota", "dur": 1.3, "lado": "izq" }`: gota, enojo, duda, sorpresa, idea, puntos, corazon, mareo o sueño.
+- `"mirada": "camara"`: el personaje gira la cara hacia el público.
+
+**Catálogo cómico** (también se puede usar en otros tipos, pero está pensado para la cara cómica):
+- **Expresiones**: culpa, descaro, reclamo, furia, asombro, incredulo, seco, picaro, guino, inocente, susto, orgullo, pena y carcajada.
+- **Poses**: manos_cintura, brazos_abiertos, a_mi_que, rogar, palma_frente, rascarse, al_oido, al_oido_reclamo, mostrar, revisar, dedo_arriba, puntillas, pecho, secreto, de_la_barra, de_la_barra_grito, apretado, desmayo, recostado, recostado_telefono, recostado_ronca, recostado_brinco y recostado_cobija. Las `recostado*` llevan `y` en el actor (la altura del colchón) y `escala`.
+- **Ciclos**: reclamar, gesticular, negar, llamar_gente y de_puntillas.
+- **En la mano** (`objeto`): huevos, cuaderno, yuca, billete, papel, lonchera y bolsa. `"nada"` la vacía.
+- **Ropa y accesorios**: camiseta (`interior` es la franja), corbata, aretes, tubos y lapiz_oreja.
+- **Sonidos**: redoble, trombon, rayon, resorte, plop, zas, impacto, tantan, caja, campanita, pito, grillitos (`dur`), brillo, palmada, frenazo y sistema.
+
+**Fondos de día** (`scripts/lib/motor2d/fondos-dia.mjs`), con su ambiente y sus puntos:
+
+| Fondo | Puntos | Objetos fijos que se pueden ajustar |
+| --- | --- | --- |
+| `cuarto_dia` | cama, puerta, centro, frente | ventilador, cama_tigre (`tapado` 0–1) |
+| `pulperia` | mostrador, cliente, puerta, centro | mostrador |
+| `banco` | caja, cliente, fila, centro | ventanilla (`caido`), turno (`numero`) |
+| `oficina_dia` | escritorio, jefe, puerta, centro | reloj_pared (`hora`), escritorio_dia |
+| `bus` | puerta, izq, centro, der, fondo | paisaje_bus (`parado`), asientos_bus, barra_bus |
+
+Un objeto con `capa` (0–1) se dibuja entre los actores según su `z`: quien tenga una `z` mayor queda detrás (por ejemplo, la señora detrás del mostrador).
+
+**Cómo se escribe uno**: conflicto en la primera línea, frases de 3 a 12 palabras, giro hacia la mitad, petición de like y seguir en boca de un personaje como parte del chiste y remate en la última línea, seguido de una pausa de alrededor de 1 s con la reacción. Doble sentido sí, sin nombrar nunca el acto. Nada de personas reales, marcas, menores en doble sentido ni burla de víctimas, etnias, orientación, enfermedades o acentos.
+
 ## Reglas que aplica el motor
 - **Portada (primer cuadro)**: reloj rojo (`portada.reloj`), número en la ventana (`portada.numero`) o radio (`portada.icono`), título, pastilla «PARTE N» y gancho. Con `--escenas` no hay portada.
 - **Gancho**: los primeros 3 s llevan el texto del gancho. En esta serie, además, suena el tono de llamada.
-- **Duración**: cada parte dura al menos 60 s; si no, el render se detiene.
+- **Duración**: cada parte dura al menos 60 s; un sketch, de 30 a 45 s. Si no, el render se detiene.
 - **Tarjeta final**: «PARTE N+1 EN MI PERFIL». En la última parte va «FIN» y el `cierre`. Nunca se pide comentar ni compartir.
 - **Texto**: sin flechas, ≈ ni emojis; el validador los rechaza porque salen como cuadros. Todo el texto va dentro de la zona segura y el render avisa si algún subtítulo se sale.
 - **Planos cerrados**: llevan luz de relleno, así que la cara se ve aunque el cuarto esté a oscuras.
