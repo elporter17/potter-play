@@ -1,0 +1,88 @@
+{
+  "id": "explica-planeta-lluvia-de-vidrio",
+  "motor": "explica",
+  "titulo": "El planeta donde llueve vidrio",
+  "categoria": "curiosidad",
+  "etiquetas": ["espacio", "planetas", "exoplaneta", "nasa", "datosrandom", "curiosidades"],
+  "descripcion": "En HD 189733 b puede llover vidrio, y de lado: el viento sopla a unos 7.000 km/h. Está a 63 años luz.",
+  "musica": "lofi",
+  "paleta": { "a": "#bcd6ff", "b": "#2f6fe0" },
+  "gancho": "Y tú que lloras porque se te mojó la ropa tendida.",
+  "picardia": "Precioso de lejos y te corta de cerca. Red flag azul.",
+  "dibujos": {
+    "planeta_vidrio": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 520\"><circle cx=\"260\" cy=\"260\" r=\"244\" fill=\"#2f6fe0\"/><path d=\"M40 160 C140 120 220 190 330 150 C400 126 450 140 474 146 A244 244 0 0 1 502 224 C420 200 350 250 250 226 C160 206 90 240 20 226 A244 244 0 0 1 40 160 Z\" fill=\"#6fa8ff\"/><path d=\"M18 290 C110 260 200 320 310 290 C390 268 450 290 503 280 A244 244 0 0 1 480 364 C390 330 320 380 220 356 C140 338 90 360 40 366 A244 244 0 0 1 18 290 Z\" fill=\"#8fc0ff\"/><path d=\"M96 440 C190 400 290 450 430 432 A244 244 0 0 1 340 490 C260 470 190 490 150 478 A244 244 0 0 1 96 440 Z\" fill=\"#6fa8ff\"/><path d=\"M260 16 A244 244 0 0 1 260 504 A190 244 0 0 0 260 16 Z\" fill=\"#12307a\" opacity=\"0.45\"/><ellipse cx=\"160\" cy=\"110\" rx=\"60\" ry=\"26\" fill=\"#fff\" opacity=\"0.45\" transform=\"rotate(-32 160 110)\"/></svg>",
+    "lluvia_vidrio": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 420\"><g transform=\"translate(150 60) rotate(4) scale(1)\"><path d=\"M0 0 L120 -26 L190 6 L70 30 Z\" fill=\"#d6f6ff\"/><path d=\"M0 0 L120 -26 L190 6 Z\" fill=\"#fff\"/><path d=\"M-120 -4 H-24 M-90 22 H-10\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.55\"/></g><g transform=\"translate(520 110) rotate(-4) scale(1.25)\"><path d=\"M0 0 L120 -26 L190 6 L70 30 Z\" fill=\"#d6f6ff\"/><path d=\"M0 0 L120 -26 L190 6 Z\" fill=\"#fff\"/><path d=\"M-120 -4 H-24 M-90 22 H-10\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.55\"/></g><g transform=\"translate(240 200) rotate(3) scale(1.35)\"><path d=\"M0 0 L120 -26 L190 6 L70 30 Z\" fill=\"#d6f6ff\"/><path d=\"M0 0 L120 -26 L190 6 Z\" fill=\"#fff\"/><path d=\"M-120 -4 H-24 M-90 22 H-10\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.55\"/></g><g transform=\"translate(620 280) rotate(6) scale(1)\"><path d=\"M0 0 L120 -26 L190 6 L70 30 Z\" fill=\"#d6f6ff\"/><path d=\"M0 0 L120 -26 L190 6 Z\" fill=\"#fff\"/><path d=\"M-120 -4 H-24 M-90 22 H-10\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.55\"/></g><g transform=\"translate(170 350) rotate(-5) scale(1.05)\"><path d=\"M0 0 L120 -26 L190 6 L70 30 Z\" fill=\"#d6f6ff\"/><path d=\"M0 0 L120 -26 L190 6 Z\" fill=\"#fff\"/><path d=\"M-120 -4 H-24 M-90 22 H-10\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.55\"/></g><g transform=\"translate(480 370) rotate(2) scale(0.8)\"><path d=\"M0 0 L120 -26 L190 6 L70 30 Z\" fill=\"#d6f6ff\"/><path d=\"M0 0 L120 -26 L190 6 Z\" fill=\"#fff\"/><path d=\"M-120 -4 H-24 M-90 22 H-10\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.55\"/></g></svg>",
+    "tendedero": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 420\"><path d=\"M30 60 Q350 110 670 60\" stroke=\"#fff\" stroke-width=\"8\" fill=\"none\"/><rect x=\"16\" y=\"20\" width=\"24\" height=\"390\" rx=\"8\" fill=\"#8a5a34\"/><rect x=\"660\" y=\"20\" width=\"24\" height=\"390\" rx=\"8\" fill=\"#8a5a34\"/><path d=\"M110 80 L160 88 Q190 116 220 92 L270 94 L320 150 L280 184 L262 170 V300 H118 V166 L100 178 L64 140 Z\" fill=\"#e8554a\"/><path d=\"M220 92 L270 94 L320 150 L280 184 L262 170 V300 H200 Z\" fill=\"#c23a30\"/><path d=\"M400 92 H560 L574 310 H500 L484 180 L462 310 H388 Z\" fill=\"#3f6fd8\"/><path d=\"M484 92 H560 L574 310 H500 L484 180 Z\" fill=\"#2f55ac\"/><g fill=\"#ffd23f\"><rect x=\"120\" y=\"70\" width=\"14\" height=\"34\" rx=\"5\"/><rect x=\"246\" y=\"78\" width=\"14\" height=\"34\" rx=\"5\"/><rect x=\"416\" y=\"76\" width=\"14\" height=\"34\" rx=\"5\"/><rect x=\"532\" y=\"68\" width=\"14\" height=\"34\" rx=\"5\"/></g></svg>",
+    "nube_vidrio": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 440\"><path d=\"M110 270 C40 270 20 180 96 160 C96 80 200 50 254 100 C300 20 440 30 460 120 C560 100 630 190 560 260 C540 290 160 290 110 270 Z\" fill=\"#4f86ec\"/><path d=\"M110 270 C80 262 60 240 62 216 C200 250 420 250 590 200 C590 226 580 246 560 260 C540 290 160 290 110 270 Z\" fill=\"#2f5fc4\"/><ellipse cx=\"240\" cy=\"130\" rx=\"60\" ry=\"24\" fill=\"#a9c8ff\" opacity=\"0.8\"/><g fill=\"#eafaff\" stroke=\"#8fd8f5\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M150 320 l22 -22 l26 18 l-10 34 l-30 2 Z\"/><path d=\"M270 350 l28 -20 l22 26 l-18 28 l-28 -6 Z\"/><path d=\"M390 314 l24 -20 l26 20 l-12 32 l-28 0 Z\"/><path d=\"M490 356 l24 -18 l22 22 l-14 28 l-26 -4 Z\"/><path d=\"M200 402 l20 -16 l20 18 l-12 24 l-22 -2 Z\"/><path d=\"M380 408 l20 -16 l20 18 l-12 24 l-22 -2 Z\"/></g></svg>",
+    "paraguas_roto": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 560\"><path d=\"M240 60 V470 Q240 520 200 520 Q160 520 160 480\" stroke=\"#3a3f55\" stroke-width=\"20\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M20 270 C30 120 130 50 240 50 C350 50 450 120 460 270 C430 240 390 240 360 270 C330 240 280 240 240 270 C200 240 150 240 120 270 C90 240 50 240 20 270 Z\" fill=\"#8a5fe0\"/><path d=\"M240 50 C350 50 450 120 460 270 C430 240 390 240 360 270 C340 160 300 90 240 50 Z\" fill=\"#6f45c4\"/><g fill=\"#1c1645\"><path d=\"M90 170 l46 -14 l18 40 l-40 20 Z\"/><path d=\"M210 110 l50 6 l-6 46 l-50 -8 Z\"/><path d=\"M330 180 l44 -18 l22 38 l-42 22 Z\"/><path d=\"M190 210 l36 -10 l10 30 l-36 8 Z\"/></g><g fill=\"#e6fbff\"><path d=\"M60 60 L150 176 L120 190 Z\"/><path d=\"M250 0 L244 140 L214 132 Z\"/><path d=\"M430 70 L356 196 L336 176 Z\"/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "Hay un planeta donde lo que llueve puede ser vidrio. Y ni siquiera cae: te llega de lado.",
+      "clave": "puede ser vidrio",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"planeta_vidrio","x":0.5,"y":0.53,"ancho":640,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"lluvia_vidrio","x":0.5,"y":0.52,"ancho":860,"anim":"pop","en":"vidrio"},
+        {"etiqueta":"llueve de lado","x":0.5,"y":0.735,"color":"#d93427","tam":54,"en":"lado"}
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "La culpa es del viento: ahí sopla a unos 7.000 kilómetros por hora.",
+      "voz": "La culpa es del viento: ahí sopla a unos siete mil kilómetros por hora.",
+      "clave": "7.000 kilómetros",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"tendedero","x":0.5,"y":0.52,"ancho":800,"anim":"pop","idle":"sacudir","en":0},
+        {"numero":"7.000 km/h","x":0.5,"y":0.7,"color":"#d93427","tam":96,"en":"7.000"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Se llama HD 189733 b y está a 63 años luz. Desde acá se ve azul, igualito a la Tierra.",
+      "voz": "Se llama hache de uno ocho nueve siete tres tres be, y está a sesenta y tres años luz. Desde acá se ve azul, igualito a la Tierra.",
+      "clave": "63 años luz",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"planeta_vidrio","x":0.34,"y":0.54,"ancho":520,"anim":"pop","en":0},
+        {"svg":"tierra","x":0.8,"y":0.41,"ancho":240,"anim":"pop","en":"Tierra"},
+        {"numero":"63 años luz","x":0.5,"y":0.725,"color":"#2f6fd0","tam":80,"en":"63"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Pero ese azul no es agua. Son nubes con partículas de silicato: la materia prima del vidrio.",
+      "clave": "no es agua",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"nube_vidrio","x":0.5,"y":0.51,"ancho":800,"anim":"pop","idle":"flotar","en":0},
+        {"etiqueta":"silicatos","x":0.5,"y":0.7,"color":"#2f6fe0","tam":58,"en":"silicato"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Y de día hace casi 1.100 grados. O sea: ni paraguas, ni bloqueador, ni nada.",
+      "voz": "Y de día hace casi mil cien grados. O sea: ni paraguas, ni bloqueador, ni nada.",
+      "clave": "1.100 grados",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"paraguas_roto","x":0.38,"y":0.52,"ancho":500,"anim":"pop","en":0},
+        {"svg":"termometro","x":0.8,"y":0.5,"ancho":190,"anim":"pop","en":"grados"},
+        {"numero":"1.100 °C","x":0.5,"y":0.72,"color":"#d93427","tam":88,"en":"1.100"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que cuando llueva, deja de quejarte: aquí por lo menos es agua.",
+      "clave": "es agua",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"HD 189733 b: atmósfera a más de 1.000 °C donde llueve vidrio de lado con vientos de 7.000 km/h; está a 63 años luz y es azul como la Tierra vista de lejos","fuente":"NASA (https://science.nasa.gov/resource/blue-and-bizarre/)"},
+    {"dato":"«Posiblemente» llueve vidrio; de día casi 2.000 °F (unos 1.090 °C); el azul viene de nubes con partículas de silicato, no de un océano","fuente":"NASA, nota de prensa del Hubble, 2013 (https://www.nasa.gov/news-release/nasa-hubble-finds-a-true-blue-planet/)"}
+  ],
+  "nota": "La lluvia de vidrio es la interpretación de lo que vio el Hubble, no una foto: por eso dice «puede ser». El color azul sí se midió."
+}

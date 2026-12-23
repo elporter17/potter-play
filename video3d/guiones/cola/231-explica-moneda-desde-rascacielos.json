@@ -1,0 +1,90 @@
+{
+  "id": "explica-moneda-desde-rascacielos",
+  "motor": "explica",
+  "titulo": "¿Y si te cae una moneda del cielo?",
+  "categoria": "curiosidad",
+  "etiquetas": ["quepasaria", "fisica", "mitos", "moneda", "datosrandom", "curiosidades"],
+  "descripcion": "Una moneda que cae de un rascacielos no mata: el aire la frena a unos 40 km/h. Ese mito es falso.",
+  "musica": "pop",
+  "paleta": { "a": "#d6efff", "b": "#2f6fd0" },
+  "gancho": "Te dijeron que esto mataba. Te vieron la cara.",
+  "picardia": "Tanto escándalo por un centavo.",
+  "dibujos": {
+    "globo_moneda": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 640\"><path d=\"M210 400 C200 460 230 500 210 560\" stroke=\"#fff\" stroke-width=\"7\" fill=\"none\"/><path d=\"M210 20 C330 20 390 110 390 200 C390 300 300 380 226 396 L240 424 H180 L194 396 C120 380 30 300 30 200 C30 110 90 20 210 20 Z\" fill=\"#e8394d\"/><path d=\"M210 20 C330 20 390 110 390 200 C390 300 300 380 226 396 C330 300 330 100 210 20 Z\" fill=\"#b8263a\"/><ellipse cx=\"130\" cy=\"130\" rx=\"30\" ry=\"56\" fill=\"#fff\" opacity=\"0.45\" transform=\"rotate(24 130 130)\"/><rect x=\"150\" y=\"556\" width=\"120\" height=\"70\" rx=\"12\" fill=\"#4d5b73\"/><rect x=\"150\" y=\"592\" width=\"120\" height=\"34\" rx=\"12\" fill=\"#39455a\"/><circle cx=\"180\" cy=\"576\" r=\"8\" fill=\"#6be08a\"/></svg>",
+    "moneda_centavo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 260\"><circle cx=\"130\" cy=\"130\" r=\"122\" fill=\"#b8652e\"/><circle cx=\"130\" cy=\"130\" r=\"104\" fill=\"#d9884a\"/><path d=\"M130 26 A104 104 0 0 1 130 234 A78 104 0 0 0 130 26 Z\" fill=\"#c4743a\"/><path d=\"M112 96 L142 76 V184 M108 184 H176\" stroke=\"#7a3d16\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M56 96 Q70 62 104 50\" stroke=\"#ffd9b0\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "moneda_aire": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 560\"><g stroke=\"#fff\" stroke-width=\"20\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\"0.92\"><path d=\"M70 540 V260 M30 310 L70 250 L110 310\"/><path d=\"M210 540 V320 M170 370 L210 310 L250 370\"/><path d=\"M350 540 V260 M310 310 L350 250 L390 310\"/></g><g transform=\"translate(120 30) scale(.7)\"><circle cx=\"130\" cy=\"130\" r=\"122\" fill=\"#b8652e\"/><circle cx=\"130\" cy=\"130\" r=\"104\" fill=\"#d9884a\"/><path d=\"M130 26 A104 104 0 0 1 130 234 A78 104 0 0 0 130 26 Z\" fill=\"#c4743a\"/><path d=\"M112 96 L142 76 V184 M108 184 H176\" stroke=\"#7a3d16\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M56 96 Q70 62 104 50\" stroke=\"#ffd9b0\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+    "moneda_frente": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 560\"><path d=\"M60 560 C50 480 60 440 70 400 C20 250 90 90 250 80 C400 74 480 170 470 290 L506 360 Q512 380 480 384 L476 430 Q470 480 400 474 L390 560 Z\" fill=\"#f2c39b\"/><path d=\"M70 400 C20 250 90 90 250 80 C330 76 400 104 440 160 C360 150 330 200 330 250 C300 230 260 250 268 300 C240 380 160 420 70 400 Z\" fill=\"#4a3426\"/><circle cx=\"408\" cy=\"270\" r=\"13\" fill=\"#2a1d18\"/><path d=\"M380 236 q30 -16 56 0\" stroke=\"#4a3426\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M420 420 q24 -10 44 0\" stroke=\"#9a4a3a\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"372\" cy=\"350\" rx=\"26\" ry=\"16\" fill=\"#ff9a8a\" opacity=\"0.5\"/><g transform=\"translate(560 150) rotate(28) scale(.44) translate(-130 -130)\"><circle cx=\"130\" cy=\"130\" r=\"122\" fill=\"#b8652e\"/><circle cx=\"130\" cy=\"130\" r=\"104\" fill=\"#d9884a\"/><path d=\"M130 26 A104 104 0 0 1 130 234 A78 104 0 0 0 130 26 Z\" fill=\"#c4743a\"/><path d=\"M112 96 L142 76 V184 M108 184 H176\" stroke=\"#7a3d16\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M56 96 Q70 62 104 50\" stroke=\"#ffd9b0\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></g><g stroke=\"#ffd23f\" stroke-width=\"13\" stroke-linecap=\"round\"><path d=\"M478 210 l18 6\"/><path d=\"M470 170 l10 -26\"/><path d=\"M500 262 l28 16\"/></g></svg>",
+    "boligrafo_cae": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 700\"><g stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" opacity=\"0.8\"><path d=\"M90 60 V260\"/><path d=\"M330 40 V240\"/><path d=\"M50 160 V320\"/><path d=\"M370 150 V310\"/></g><rect x=\"156\" y=\"40\" width=\"108\" height=\"60\" rx=\"22\" fill=\"#1f4f9e\"/><path d=\"M146 90 H274 V500 H146 Z\" fill=\"#2f7fe0\"/><path d=\"M222 90 H274 V500 H222 Z\" fill=\"#1f5fb8\"/><rect x=\"264\" y=\"100\" width=\"26\" height=\"180\" rx=\"12\" fill=\"#dfe5ee\"/><rect x=\"140\" y=\"470\" width=\"140\" height=\"44\" rx=\"10\" fill=\"#dfe5ee\"/><path d=\"M150 514 H270 L226 640 H194 Z\" fill=\"#cfd6e0\"/><path d=\"M220 514 H270 L226 640 H210 Z\" fill=\"#a9b4c4\"/><path d=\"M196 640 H224 L210 684 Z\" fill=\"#1d1d2b\"/><path d=\"M168 120 V440\" stroke=\"#a9d0ff\" stroke-width=\"12\" stroke-linecap=\"round\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "¿Y si te cae una moneda desde un rascacielos? No te mata. Ni un hoyo te hace.",
+      "clave": "No te mata",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"rascacielos","x":0.72,"y":0.5,"ancho":270,"anim":"pop","en":0},
+        {"svg":"persona_espacio_sin_traje","x":0.26,"y":0.625,"ancho":190,"anim":"pop","en":"cae"},
+        {"svg":"moneda_centavo","x":0.3,"y":0.36,"ancho":150,"anim":"pop","idle":"sacudir","en":"moneda"},
+        {"etiqueta":"mito","x":0.27,"y":0.75,"color":"#d93427","tam":60,"en":"No"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Si no hubiera aire, sí daría miedo: llegaría a más de 300 kilómetros por hora.",
+      "voz": "Si no hubiera aire, sí daría miedo: llegaría a más de trescientos kilómetros por hora.",
+      "clave": "Si no hubiera aire",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"moneda_centavo","x":0.5,"y":0.5,"ancho":520,"anim":"pop","en":0},
+        {"svg":"flecha_peso","x":0.82,"y":0.5,"ancho":150,"anim":"pop","en":"miedo"},
+        {"numero":"+300 km/h","x":0.5,"y":0.715,"color":"#d93427","tam":92,"en":"300"}
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Pero el aire la frena. A los 15 metros ya no acelera más, y baja a unos 40 kilómetros por hora.",
+      "voz": "Pero el aire la frena. A los quince metros ya no acelera más, y baja a unos cuarenta kilómetros por hora.",
+      "clave": "el aire la frena",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"moneda_aire","x":0.5,"y":0.49,"ancho":520,"anim":"pop","en":0},
+        {"numero":"40 km/h","x":0.5,"y":0.71,"color":"#2f9e5a","tam":96,"en":"40"},
+        {"etiqueta":"aire","x":0.82,"y":0.5,"color":"#2f6fd0","tam":54,"en":"aire"}
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Un físico lo probó con globos de helio y las monedas le cayeron encima. Dijo que es como un dedazo suave en la frente.",
+      "clave": "un dedazo",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"moneda_frente","x":0.42,"y":0.57,"ancho":640,"anim":"pop","en":0},
+        {"svg":"globo_moneda","x":0.8,"y":0.4,"ancho":240,"anim":"pop","idle":"flotar","en":"globos"},
+        {"etiqueta":"dedazo","x":0.72,"y":0.72,"color":"#d93427","tam":56,"en":"dedazo"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Peor sería un bolígrafo: si cae de punta, puede ir a más de 300 kilómetros por hora. Mejor no tires nada.",
+      "voz": "Peor sería un bolígrafo: si cae de punta, puede ir a más de trescientos kilómetros por hora. Mejor no tires nada.",
+      "clave": "de punta",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"boligrafo_cae","x":0.5,"y":0.5,"ancho":430,"anim":"pop","en":0},
+        {"numero":"+300 km/h","x":0.5,"y":0.725,"color":"#d93427","tam":86,"en":"300"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que si un día te cae dinero del cielo, no corras: agáchate y recógelo.",
+      "clave": "dinero del cielo",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"Un centavo deja de acelerar tras unos 15 m y cae a unos 40 km/h; sin aire llegaría a unos 335 km/h; Louis Bloomfield lo simuló con globos de helio y túneles de viento; un bolígrafo de punta podría llegar a unos 320 km/h","fuente":"Scientific American (https://www.scientificamerican.com/article/could-a-penny-dropped-off/)"},
+    {"dato":"Al físico Louis Bloomfield las monedas de prueba no le hicieron daño: se sienten como un golpecito en la frente","fuente":"NBC News / Life’s Little Mysteries (https://www.nbcnews.com/news/amp/wbna46629273)"}
+  ],
+  "nota": "La cuenta es con el centavo de dólar, plano y liviano. Una moneda más pesada golpea más, y tirar cosas desde un edificio es peligroso: el video lo dice."
+}

@@ -1,0 +1,89 @@
+{
+  "id": "explica-pez-rape-novio-pegado",
+  "motor": "explica",
+  "titulo": "El novio que se queda pegado",
+  "categoria": "curiosidad",
+  "etiquetas": ["pezrape", "oceano", "animales", "ciencia", "datosrandom", "curiosidades"],
+  "descripcion": "En algunos peces rape de aguas profundas, el macho muerde a la hembra y se funde con ella para siempre.",
+  "musica": "lofi",
+  "paleta": { "a": "#d8c2ef", "b": "#6f4f80" },
+  "gancho": "¿Tu pareja es muy pegajosa? Este se fusiona.",
+  "picardia": "Perdió la cabeza por ella. Y casi es literal.",
+  "dibujos": {
+    "rape_hembra": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 560\"><path d=\"M400 120 Q420 20 540 30 Q610 38 620 100\" stroke=\"#6b5a78\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"622\" cy=\"122\" r=\"58\" fill=\"#bdf7ff\" opacity=\"0.28\"/><circle cx=\"622\" cy=\"122\" r=\"36\" fill=\"#7fefff\" opacity=\"0.6\"/><circle cx=\"622\" cy=\"122\" r=\"20\" fill=\"#fff\"/><path d=\"M130 300 L16 190 L50 300 L16 420 Z\" fill=\"#4a3558\"/><path d=\"M340 112 L380 60 L400 116 L440 78 L450 126 Z\" fill=\"#4a3558\"/><path d=\"M110 300 C130 160 250 100 400 106 C560 112 660 200 664 300 C660 420 540 500 390 500 C230 500 126 430 110 300 Z\" fill=\"#6f4f80\"/><path d=\"M110 300 C126 430 230 500 390 500 C540 500 660 420 664 300 C600 400 480 440 360 430 C240 422 150 380 110 300 Z\" fill=\"#573c66\"/><path d=\"M664 280 C600 260 500 300 470 350 C500 440 580 440 640 400 C660 370 668 320 664 280 Z\" fill=\"#1d1026\"/><g fill=\"#f4f6f8\"><path d=\"M640 278 l-8 54 l-20 -48 Z M600 284 l-10 56 l-20 -44 Z M558 300 l-12 52 l-18 -36 Z M516 322 l-10 40 l-16 -20 Z M632 402 l-14 -52 l-20 58 Z M590 418 l-14 -54 l-18 52 Z M546 418 l-14 -46 l-14 36 Z\"/></g><circle cx=\"500\" cy=\"210\" r=\"36\" fill=\"#fff\"/><circle cx=\"510\" cy=\"214\" r=\"18\" fill=\"#1d1026\"/><circle cx=\"516\" cy=\"206\" r=\"6\" fill=\"#fff\"/><path d=\"M462 176 q36 -30 72 -10\" stroke=\"#3a2648\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M536 176 l22 -14 M540 188 l26 -6\" stroke=\"#1d1026\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M300 330 C260 340 230 390 250 430 C300 420 330 380 330 340 Z\" fill=\"#4a3558\"/><g fill=\"#8a689c\"><circle cx=\"230\" cy=\"230\" r=\"14\"/><circle cx=\"280\" cy=\"190\" r=\"10\"/><circle cx=\"200\" cy=\"290\" r=\"9\"/><circle cx=\"370\" cy=\"160\" r=\"12\"/><circle cx=\"330\" cy=\"250\" r=\"8\"/></g></svg>",
+    "rape_macho": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\"><path d=\"M210 90 L286 30 L268 92 L290 152 Z\" fill=\"#d9702a\"/><path d=\"M20 90 C40 36 90 20 140 24 C196 28 226 62 230 92 C224 126 190 154 138 156 C86 158 40 140 20 90 Z\" fill=\"#ff9a4a\"/><path d=\"M20 90 C40 140 86 158 138 156 C190 154 224 126 230 92 C180 126 90 130 20 90 Z\" fill=\"#d9702a\"/><path d=\"M110 24 q30 -24 60 6 Z\" fill=\"#d9702a\"/><circle cx=\"80\" cy=\"74\" r=\"22\" fill=\"#fff\"/><circle cx=\"74\" cy=\"76\" r=\"11\" fill=\"#1d1026\"/><path d=\"M24 104 l24 -6 l-4 18 l22 -12 l0 18 l18 -12\" stroke=\"#fff\" stroke-width=\"7\" fill=\"none\" stroke-linejoin=\"round\"/></svg>",
+    "rape_ocho": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 640\"><g transform=\"translate(0 10)\"><path d=\"M400 120 Q420 20 540 30 Q610 38 620 100\" stroke=\"#6b5a78\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"622\" cy=\"122\" r=\"58\" fill=\"#bdf7ff\" opacity=\"0.28\"/><circle cx=\"622\" cy=\"122\" r=\"36\" fill=\"#7fefff\" opacity=\"0.6\"/><circle cx=\"622\" cy=\"122\" r=\"20\" fill=\"#fff\"/><path d=\"M130 300 L16 190 L50 300 L16 420 Z\" fill=\"#4a3558\"/><path d=\"M340 112 L380 60 L400 116 L440 78 L450 126 Z\" fill=\"#4a3558\"/><path d=\"M110 300 C130 160 250 100 400 106 C560 112 660 200 664 300 C660 420 540 500 390 500 C230 500 126 430 110 300 Z\" fill=\"#6f4f80\"/><path d=\"M110 300 C126 430 230 500 390 500 C540 500 660 420 664 300 C600 400 480 440 360 430 C240 422 150 380 110 300 Z\" fill=\"#573c66\"/><path d=\"M664 280 C600 260 500 300 470 350 C500 440 580 440 640 400 C660 370 668 320 664 280 Z\" fill=\"#1d1026\"/><g fill=\"#f4f6f8\"><path d=\"M640 278 l-8 54 l-20 -48 Z M600 284 l-10 56 l-20 -44 Z M558 300 l-12 52 l-18 -36 Z M516 322 l-10 40 l-16 -20 Z M632 402 l-14 -52 l-20 58 Z M590 418 l-14 -54 l-18 52 Z M546 418 l-14 -46 l-14 36 Z\"/></g><circle cx=\"500\" cy=\"210\" r=\"36\" fill=\"#fff\"/><circle cx=\"510\" cy=\"214\" r=\"18\" fill=\"#1d1026\"/><circle cx=\"516\" cy=\"206\" r=\"6\" fill=\"#fff\"/><path d=\"M462 176 q36 -30 72 -10\" stroke=\"#3a2648\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M536 176 l22 -14 M540 188 l26 -6\" stroke=\"#1d1026\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M300 330 C260 340 230 390 250 430 C300 420 330 380 330 340 Z\" fill=\"#4a3558\"/><g fill=\"#8a689c\"><circle cx=\"230\" cy=\"230\" r=\"14\"/><circle cx=\"280\" cy=\"190\" r=\"10\"/><circle cx=\"200\" cy=\"290\" r=\"9\"/><circle cx=\"370\" cy=\"160\" r=\"12\"/><circle cx=\"330\" cy=\"250\" r=\"8\"/></g></g><g transform=\"translate(190 455) rotate(120) scale(0.42)\"><g transform=\"translate(-20 -90)\"><path d=\"M210 90 L286 30 L268 92 L290 152 Z\" fill=\"#d9702a\"/><path d=\"M20 90 C40 36 90 20 140 24 C196 28 226 62 230 92 C224 126 190 154 138 156 C86 158 40 140 20 90 Z\" fill=\"#ff9a4a\"/><path d=\"M20 90 C40 140 86 158 138 156 C190 154 224 126 230 92 C180 126 90 130 20 90 Z\" fill=\"#d9702a\"/><path d=\"M110 24 q30 -24 60 6 Z\" fill=\"#d9702a\"/><path d=\"M62 76 q18 14 36 0\" stroke=\"#7a3a10\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(260 488) rotate(105) scale(0.42)\"><g transform=\"translate(-20 -90)\"><path d=\"M210 90 L286 30 L268 92 L290 152 Z\" fill=\"#d9702a\"/><path d=\"M20 90 C40 36 90 20 140 24 C196 28 226 62 230 92 C224 126 190 154 138 156 C86 158 40 140 20 90 Z\" fill=\"#ff9a4a\"/><path d=\"M20 90 C40 140 86 158 138 156 C190 154 224 126 230 92 C180 126 90 130 20 90 Z\" fill=\"#d9702a\"/><path d=\"M110 24 q30 -24 60 6 Z\" fill=\"#d9702a\"/><path d=\"M62 76 q18 14 36 0\" stroke=\"#7a3a10\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(335 506) rotate(95) scale(0.42)\"><g transform=\"translate(-20 -90)\"><path d=\"M210 90 L286 30 L268 92 L290 152 Z\" fill=\"#d9702a\"/><path d=\"M20 90 C40 36 90 20 140 24 C196 28 226 62 230 92 C224 126 190 154 138 156 C86 158 40 140 20 90 Z\" fill=\"#ff9a4a\"/><path d=\"M20 90 C40 140 86 158 138 156 C190 154 224 126 230 92 C180 126 90 130 20 90 Z\" fill=\"#d9702a\"/><path d=\"M110 24 q30 -24 60 6 Z\" fill=\"#d9702a\"/><path d=\"M62 76 q18 14 36 0\" stroke=\"#7a3a10\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(412 508) rotate(88) scale(0.42)\"><g transform=\"translate(-20 -90)\"><path d=\"M210 90 L286 30 L268 92 L290 152 Z\" fill=\"#d9702a\"/><path d=\"M20 90 C40 36 90 20 140 24 C196 28 226 62 230 92 C224 126 190 154 138 156 C86 158 40 140 20 90 Z\" fill=\"#ff9a4a\"/><path d=\"M20 90 C40 140 86 158 138 156 C190 154 224 126 230 92 C180 126 90 130 20 90 Z\" fill=\"#d9702a\"/><path d=\"M110 24 q30 -24 60 6 Z\" fill=\"#d9702a\"/><path d=\"M62 76 q18 14 36 0\" stroke=\"#7a3a10\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(490 492) rotate(75) scale(0.42)\"><g transform=\"translate(-20 -90)\"><path d=\"M210 90 L286 30 L268 92 L290 152 Z\" fill=\"#d9702a\"/><path d=\"M20 90 C40 36 90 20 140 24 C196 28 226 62 230 92 C224 126 190 154 138 156 C86 158 40 140 20 90 Z\" fill=\"#ff9a4a\"/><path d=\"M20 90 C40 140 86 158 138 156 C190 154 224 126 230 92 C180 126 90 130 20 90 Z\" fill=\"#d9702a\"/><path d=\"M110 24 q30 -24 60 6 Z\" fill=\"#d9702a\"/><path d=\"M62 76 q18 14 36 0\" stroke=\"#7a3a10\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(150 390) rotate(150) scale(0.42)\"><g transform=\"translate(-20 -90)\"><path d=\"M210 90 L286 30 L268 92 L290 152 Z\" fill=\"#d9702a\"/><path d=\"M20 90 C40 36 90 20 140 24 C196 28 226 62 230 92 C224 126 190 154 138 156 C86 158 40 140 20 90 Z\" fill=\"#ff9a4a\"/><path d=\"M20 90 C40 140 86 158 138 156 C190 154 224 126 230 92 C180 126 90 130 20 90 Z\" fill=\"#d9702a\"/><path d=\"M110 24 q30 -24 60 6 Z\" fill=\"#d9702a\"/><path d=\"M62 76 q18 14 36 0\" stroke=\"#7a3a10\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(220 160) rotate(-125) scale(0.42)\"><g transform=\"translate(-20 -90)\"><path d=\"M210 90 L286 30 L268 92 L290 152 Z\" fill=\"#d9702a\"/><path d=\"M20 90 C40 36 90 20 140 24 C196 28 226 62 230 92 C224 126 190 154 138 156 C86 158 40 140 20 90 Z\" fill=\"#ff9a4a\"/><path d=\"M20 90 C40 140 86 158 138 156 C190 154 224 126 230 92 C180 126 90 130 20 90 Z\" fill=\"#d9702a\"/><path d=\"M110 24 q30 -24 60 6 Z\" fill=\"#d9702a\"/><path d=\"M62 76 q18 14 36 0\" stroke=\"#7a3a10\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(290 130) rotate(-110) scale(0.42)\"><g transform=\"translate(-20 -90)\"><path d=\"M210 90 L286 30 L268 92 L290 152 Z\" fill=\"#d9702a\"/><path d=\"M20 90 C40 36 90 20 140 24 C196 28 226 62 230 92 C224 126 190 154 138 156 C86 158 40 140 20 90 Z\" fill=\"#ff9a4a\"/><path d=\"M20 90 C40 140 86 158 138 156 C190 154 224 126 230 92 C180 126 90 130 20 90 Z\" fill=\"#d9702a\"/><path d=\"M110 24 q30 -24 60 6 Z\" fill=\"#d9702a\"/><path d=\"M62 76 q18 14 36 0\" stroke=\"#7a3a10\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></g></g></svg>",
+    "rape_fusion": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 460\"><path d=\"M0 0 H300 C340 80 344 150 330 230 C344 310 340 380 300 460 H0 Z\" fill=\"#6f4f80\"/><path d=\"M0 330 C120 370 230 370 336 330 C338 380 324 420 300 460 H0 Z\" fill=\"#573c66\"/><path d=\"M520 230 L636 130 L606 232 L636 334 Z\" fill=\"#d9702a\"/><path d=\"M420 124 q40 -56 90 14 Z\" fill=\"#d9702a\"/><path d=\"M556 230 C540 140 420 100 330 170 V292 C420 362 540 320 556 230 Z\" fill=\"#ff9a4a\"/><path d=\"M556 230 C540 320 420 362 330 292 C420 320 500 300 556 230 Z\" fill=\"#d9702a\"/><path d=\"M318 150 C370 170 372 290 318 312 C290 280 290 190 318 150 Z\" fill=\"#b8707a\"/><g stroke=\"#e8394d\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M40 130 C140 120 220 210 330 206 S 450 186 510 204\"/><path d=\"M40 330 C160 330 230 262 330 256 S 440 276 500 256\"/><path d=\"M180 176 q20 -50 70 -60\"/><path d=\"M430 200 q20 -40 60 -44\"/><path d=\"M190 292 q30 50 70 50\"/></g><g fill=\"#fff\"><path d=\"M250 204 l26 -14 v28 Z\" transform=\"rotate(200 262 204)\"/><path d=\"M470 196 l26 -14 v28 Z\" transform=\"rotate(180 482 196)\"/></g></svg>",
+    "rape_uno": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 680\"><path d=\"M400 120 Q420 20 540 30 Q610 38 620 100\" stroke=\"#6b5a78\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"622\" cy=\"122\" r=\"58\" fill=\"#bdf7ff\" opacity=\"0.28\"/><circle cx=\"622\" cy=\"122\" r=\"36\" fill=\"#7fefff\" opacity=\"0.6\"/><circle cx=\"622\" cy=\"122\" r=\"20\" fill=\"#fff\"/><path d=\"M130 300 L16 190 L50 300 L16 420 Z\" fill=\"#4a3558\"/><path d=\"M340 112 L380 60 L400 116 L440 78 L450 126 Z\" fill=\"#4a3558\"/><path d=\"M110 300 C130 160 250 100 400 106 C560 112 660 200 664 300 C660 420 540 500 390 500 C230 500 126 430 110 300 Z\" fill=\"#6f4f80\"/><path d=\"M110 300 C126 430 230 500 390 500 C540 500 660 420 664 300 C600 400 480 440 360 430 C240 422 150 380 110 300 Z\" fill=\"#573c66\"/><path d=\"M664 280 C600 260 500 300 470 350 C500 440 580 440 640 400 C660 370 668 320 664 280 Z\" fill=\"#1d1026\"/><g fill=\"#f4f6f8\"><path d=\"M640 278 l-8 54 l-20 -48 Z M600 284 l-10 56 l-20 -44 Z M558 300 l-12 52 l-18 -36 Z M516 322 l-10 40 l-16 -20 Z M632 402 l-14 -52 l-20 58 Z M590 418 l-14 -54 l-18 52 Z M546 418 l-14 -46 l-14 36 Z\"/></g><circle cx=\"500\" cy=\"210\" r=\"36\" fill=\"#fff\"/><circle cx=\"510\" cy=\"214\" r=\"18\" fill=\"#1d1026\"/><circle cx=\"516\" cy=\"206\" r=\"6\" fill=\"#fff\"/><path d=\"M462 176 q36 -30 72 -10\" stroke=\"#3a2648\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M536 176 l22 -14 M540 188 l26 -6\" stroke=\"#1d1026\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M300 330 C260 340 230 390 250 430 C300 420 330 380 330 340 Z\" fill=\"#4a3558\"/><g fill=\"#8a689c\"><circle cx=\"230\" cy=\"230\" r=\"14\"/><circle cx=\"280\" cy=\"190\" r=\"10\"/><circle cx=\"200\" cy=\"290\" r=\"9\"/><circle cx=\"370\" cy=\"160\" r=\"12\"/><circle cx=\"330\" cy=\"250\" r=\"8\"/></g><g transform=\"translate(330 500) rotate(80) scale(.72)\"><g transform=\"translate(-30 -90)\"><path d=\"M210 90 L286 30 L268 92 L290 152 Z\" fill=\"#a0654a\"/><path d=\"M20 90 C40 36 90 20 140 24 C196 28 226 62 230 92 C224 126 190 154 138 156 C86 158 40 140 20 90 Z\" fill=\"#c98a6a\"/><path d=\"M20 90 C40 140 86 158 138 156 C190 154 224 126 230 92 C180 126 90 130 20 90 Z\" fill=\"#a0654a\"/><path d=\"M110 24 q30 -24 60 6 Z\" fill=\"#a0654a\"/><path d=\"M62 76 q18 14 36 0\" stroke=\"#7a3a10\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></g></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "En el fondo del mar, el macho de algunos peces rape muerde a la hembra… y ya nunca la suelta.",
+      "clave": "nunca la suelta",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"rape_hembra","x":0.55,"y":0.5,"ancho":780,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"rape_macho","x":0.22,"y":0.67,"ancho":250,"anim":"pop","rot":0,"en":"macho"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Es diminuto. En los casos más extremos, ella mide más de 60 veces lo que él.",
+      "voz": "Es diminuto. En los casos más extremos, ella mide más de sesenta veces lo que él.",
+      "clave": "60 veces",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"rape_hembra","x":0.5,"y":0.5,"ancho":860,"anim":"pop","en":0},
+        {"svg":"rape_macho","x":0.2,"y":0.68,"ancho":60,"anim":"pop","en":"diminuto"},
+        {"etiqueta":"él","x":0.3,"y":0.68,"color":"#d9702a","tam":46,"en":"diminuto"},
+        {"numero":"60 veces más","x":0.62,"y":0.725,"color":"#6b4fe0","tam":74,"en":"60"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "La encuentra por el olor, en plena oscuridad. La muerde, y poco a poco los dos cuerpos se unen.",
+      "clave": "se unen",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"rape_fusion","x":0.5,"y":0.52,"ancho":820,"anim":"pop","en":0},
+        {"etiqueta":"ella","x":0.24,"y":0.37,"color":"#573c66","tam":52,"en":"olor"},
+        {"etiqueta":"él","x":0.8,"y":0.37,"color":"#d9702a","tam":52,"en":"muerde"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Al final comparten hasta la sangre. Él pierde los ojos y come de lo que come ella.",
+      "clave": "comparten hasta la sangre",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"rape_uno","x":0.5,"y":0.51,"ancho":820,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"corazon_rojo","x":0.2,"y":0.64,"ancho":130,"anim":"pop","idle":"latido","en":"sangre"},
+        {"etiqueta":"sin ojos","x":0.68,"y":0.665,"color":"#a0654a","tam":48,"en":"ojos"},
+        {"etiqueta":"todo incluido","x":0.5,"y":0.75,"color":"#d93427","tam":50,"en":"come"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "A cambio, él la ayuda a tener crías. Y no es exclusivo: hallaron una con ocho machos pegados.",
+      "clave": "ocho machos",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"rape_ocho","x":0.5,"y":0.51,"ancho":860,"anim":"pop","idle":"flotar","en":0},
+        {"numero":"8 machos","x":0.5,"y":0.725,"color":"#d93427","tam":84,"en":"ocho"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Ocho mantenidos y ninguno lava los platos. Pobre señora.",
+      "clave": "Ocho mantenidos",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"En algunas especies el macho se funde con la hembra, pierde los ojos y comparten la sangre; la busca por el olfato; se capturó una hembra con ocho machos","fuente":"Natural History Museum, Londres (https://www.nhm.ac.uk/discover/bizarre-love-life-of-the-anglerfish.html)"},
+    {"dato":"En los casos más extremos la hembra mide más de 60 veces lo que el macho; comparten la circulación y él se alimenta de ella","fuente":"University of Washington, 2020 (https://www.washington.edu/news/2020/07/30/deep-sea-anglerfishes-have-evolved-a-new-type-of-immune-system/)"},
+    {"dato":"La cabeza del macho se disuelve en la hembra y sus sistemas circulatorios se unen","fuente":"Yale, 2024 (https://news.yale.edu/2024/05/23/sea-love-behind-unusual-sexual-parasitism-deep-water-anglerfish)"}
+  ],
+  "nota": "Solo pasa en algunas especies de rape de aguas profundas; en otras el macho se suelta después. No es el rape que se vende en la pescadería."
+}

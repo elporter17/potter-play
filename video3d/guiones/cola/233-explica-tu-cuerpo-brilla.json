@@ -1,0 +1,84 @@
+{
+  "id": "explica-tu-cuerpo-brilla",
+  "motor": "explica",
+  "titulo": "Tu cuerpo brilla en la oscuridad",
+  "categoria": "curiosidad",
+  "etiquetas": ["cuerpohumano", "luz", "ciencia", "japon", "datosrandom", "curiosidades"],
+  "descripcion": "Tu cuerpo suelta una luz unas mil veces más débil de lo que ven tus ojos. Brilla más la cara, y como a las 4 de la tarde.",
+  "musica": "lofi",
+  "paleta": { "a": "#c8ffe6", "b": "#2f9e86" },
+  "gancho": "Tienes luz propia, y no lo digo para ligarte.",
+  "picardia": "Veinte minutos a oscuras por foto, y sin cenita antes.",
+  "dibujos": {
+    "cuerpo_brilla": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 640\"><defs><radialGradient id=\"h\" cx=\".5\" cy=\".5\" r=\".5\"><stop offset=\"0\" stop-color=\"#c8ffe6\" stop-opacity=\".85\"/><stop offset=\".55\" stop-color=\"#5fe0b0\" stop-opacity=\".35\"/><stop offset=\"1\" stop-color=\"#5fe0b0\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"210\" cy=\"420\" r=\"208\" fill=\"url(#h)\" opacity=\"0.55\"/><circle cx=\"210\" cy=\"140\" r=\"138\" fill=\"url(#h)\"/><path d=\"M60 640 V430 C60 320 110 280 170 268 V230 H250 V268 C310 280 360 320 360 430 V640 H300 V440 V640 H120 V440 V640 Z\" fill=\"#2f9e86\"/><path d=\"M250 268 C310 280 360 320 360 430 V640 H300 V440 C290 360 280 310 250 268 Z\" fill=\"#1f7a68\"/><path d=\"M210 40 C270 40 296 84 292 140 C290 200 254 246 210 246 C166 246 130 200 128 140 C124 84 150 40 210 40 Z\" fill=\"#7ff0c4\"/><ellipse cx=\"164\" cy=\"172\" rx=\"30\" ry=\"24\" fill=\"#e6fff4\"/><ellipse cx=\"256\" cy=\"172\" rx=\"30\" ry=\"24\" fill=\"#e6fff4\"/><ellipse cx=\"210\" cy=\"206\" rx=\"36\" ry=\"18\" fill=\"#e6fff4\"/><circle cx=\"178\" cy=\"130\" r=\"9\" fill=\"#14493e\"/><circle cx=\"242\" cy=\"130\" r=\"9\" fill=\"#14493e\"/><path d=\"M190 202 q20 16 40 0\" stroke=\"#14493e\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "cara_brilla": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 560\"><defs><radialGradient id=\"k\" cx=\".5\" cy=\".5\" r=\".5\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\"1\"/><stop offset=\".5\" stop-color=\"#c8ffe6\" stop-opacity=\".8\"/><stop offset=\"1\" stop-color=\"#5fe0b0\" stop-opacity=\"0\"/></radialGradient></defs><path d=\"M90 230 C90 100 160 40 240 40 C320 40 390 100 390 230 V320 C390 450 320 520 240 520 C160 520 90 450 90 320 Z\" fill=\"#2f6f8f\"/><path d=\"M80 240 C70 100 150 16 240 16 C330 16 410 100 400 240 C376 160 330 120 240 120 C150 120 104 160 80 240 Z\" fill=\"#16324a\"/><ellipse cx=\"74\" cy=\"300\" rx=\"22\" ry=\"40\" fill=\"#24566f\"/><ellipse cx=\"406\" cy=\"300\" rx=\"22\" ry=\"40\" fill=\"#24566f\"/><path d=\"M130 240 q34 -20 68 0 M282 240 q34 -20 68 0\" stroke=\"#16324a\" stroke-width=\"11\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M148 276 q18 14 36 0 M296 276 q18 14 36 0\" stroke=\"#16324a\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"350\" r=\"76\" fill=\"url(#k)\"/><circle cx=\"330\" cy=\"350\" r=\"76\" fill=\"url(#k)\"/><circle cx=\"240\" cy=\"424\" r=\"70\" fill=\"url(#k)\"/><path d=\"M200 418 q40 28 80 0\" stroke=\"#1f5a6a\" stroke-width=\"11\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "reloj_cuatro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 420\"><circle cx=\"210\" cy=\"210\" r=\"200\" fill=\"#2b2d44\"/><circle cx=\"210\" cy=\"210\" r=\"170\" fill=\"#f7f4ea\"/><path d=\"M210 210 L357 295 A170 170 0 0 1 210 380 Z\" fill=\"#7ff0c4\"/><g stroke=\"#2b2d44\" stroke-width=\"14\" stroke-linecap=\"round\"><path d=\"M210 58 v24 M210 338 v24 M58 210 h24 M338 210 h24\"/></g><path d=\"M210 210 L210 90\" stroke=\"#2b2d44\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M210 210 L288 255\" stroke=\"#e8554a\" stroke-width=\"20\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"210\" r=\"18\" fill=\"#e8554a\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "Tu cuerpo brilla en la oscuridad. En serio: ahora mismo estás soltando luz.",
+      "clave": "brilla en la oscuridad",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"cuerpo_brilla","x":0.5,"y":0.53,"ancho":600,"anim":"pop","idle":"latido","en":0},
+        {"etiqueta":"este eres tú","x":0.5,"y":0.735,"color":"#1f7a68","tam":52,"en":"ahora"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "No lo notas porque es una luz unas mil veces más débil de lo que alcanzan a ver tus ojos.",
+      "clave": "mil veces más débil",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"ojo","x":0.5,"y":0.48,"ancho":680,"anim":"pop","en":0},
+        {"svg":"tache","x":0.5,"y":0.48,"ancho":330,"anim":"pop","en":"débil"},
+        {"numero":"1.000 veces menos","x":0.5,"y":0.69,"color":"#d93427","tam":70,"en":"mil"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "La vieron en Japón: metieron a cinco hombres a un cuarto negro, frente a una cámara súper sensible.",
+      "clave": "cinco hombres",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"cuerpo_brilla","x":0.29,"y":0.53,"ancho":410,"anim":"pop","en":0},
+        {"svg":"camara_foto","x":0.74,"y":0.52,"ancho":400,"anim":"pop","en":"cámara"},
+        {"numero":"5 voluntarios","x":0.5,"y":0.715,"color":"#6b4fe0","tam":66,"en":"cinco"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Lo que más brilla es la cara, sobre todo los cachetes y la zona de la boca.",
+      "clave": "la cara",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"cara_brilla","x":0.5,"y":0.51,"ancho":580,"anim":"pop","idle":"latido","en":0},
+        {"etiqueta":"cachetes","x":0.2,"y":0.68,"color":"#1f7a68","tam":48,"en":"cachetes"},
+        {"etiqueta":"boca","x":0.74,"y":0.7,"color":"#1f7a68","tam":48,"en":"boca"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Y tiene horario: brillas más como a las 4 de la tarde y menos en la mañana. No es calor, es química de tus células.",
+      "voz": "Y tiene horario: brillas más como a las cuatro de la tarde y menos en la mañana. No es calor, es química de tus células.",
+      "clave": "4 de la tarde",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"reloj_cuatro","x":0.5,"y":0.5,"ancho":560,"anim":"pop","en":0},
+        {"numero":"4 p. m.","x":0.5,"y":0.7,"color":"#1f7a68","tam":92,"en":"4"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Con razón en la mañana andas apagado. No es flojera: es ciencia.",
+      "clave": "andas apagado",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"El cuerpo emite luz unas 1.000 veces por debajo de lo que ve el ojo; máximo hacia las 16:00, débil en la mañana; más en mejillas y boca; cinco voluntarios hombres, unos 20 minutos por imagen; no depende de la temperatura","fuente":"Kobayashi, Kikuchi y Okamura, PLOS ONE, 2009 (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006256)"},
+    {"dato":"La luz viene de reacciones químicas del cuerpo, no del calor; la boca y las mejillas brillan más","fuente":"National Geographic (https://www.nationalgeographic.com/science/article/photographing-the-glow-of-the-human-body)"}
+  ],
+  "nota": "El estudio midió solo a cinco hombres de veintitantos años. Los colores del dibujo son inventados para que se vea: a simple vista no se nota nada."
+}
