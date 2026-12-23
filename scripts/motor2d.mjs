@@ -19,6 +19,7 @@ import { cargar, validar, compilar, limites } from './lib/motor2d/guion.mjs';
 import { crearRender, fuentes } from './lib/motor2d/render.mjs';
 import { hojaPersonajes, hojaFondos } from './lib/motor2d/hojas.mjs';
 import { mezclar, wav16 } from './lib/motor2d/sonido.mjs';
+import { nivelar } from './lib/motor2d/volumen.mjs';
 import { W, H, FPS, hash } from './lib/motor2d/util.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -48,9 +49,12 @@ export async function renderParte(g, n, { salida, cuadros, voz = true, musica = 
   const pasos = [];
   const audio = mezclar({ dur: C.dur, voces, efectos: [...C.efectos, ...pasos], ambientes: C.ambientes, intensidad: C.intensidad, semilla: hash(g.slug + n) % 100000, musica: musica && (g.estilo?.musica ?? true), comica: g.tipo === 'sketch' });
   const wav = path.join(dir, `${base}.wav`); fs.writeFileSync(wav, wav16(audio));
+  // Sketch: volumen medido y corregido a −14 LUFS. Las series y las historias siguen con el loudnorm de una pasada
+  const nivelado = path.join(dir, `${base}-nivelado.wav`), nivel = g.tipo === 'sketch' ? nivelar(ffmpegPath, wav, nivelado) : null;
+  if (nivel) log(`Volumen: ${nivel.lufs} LUFS, pico ${nivel.pico} dBTP (+${nivel.ganancia} dB)\n`);
   const mp4 = path.join(dir, `${base}.mp4`), frames = Math.ceil(C.dur * FPS);
-  const args = ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(FPS), '-i', 'pipe:0', '-i', wav,
-    '-filter_complex', '[1:a]aresample=48000,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]', '-map', '0:v', '-map', '[a]', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',
+  const args = ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(FPS), '-i', 'pipe:0', '-i', nivel ? nivelado : wav,
+    '-filter_complex', nivel ? '[1:a]anull[a]' : '[1:a]aresample=48000,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]', '-map', '0:v', '-map', '[a]', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',
     '-c:v', 'libx264', '-preset', 'medium', '-crf', String(crf), '-profile:v', 'high', '-g', String(FPS * 2), '-c:a', 'aac', '-b:a', '192k', '-ac', '2', '-t', C.dur.toFixed(3), '-movflags', '+faststart', mp4];
   const ff = spawn(ffmpegPath, args, { stdio: ['pipe', 'ignore', 'pipe'] }); let err = '';
   ff.stderr.on('data', (d) => { err += d; }); ff.stdin.on('error', () => {});
@@ -62,7 +66,7 @@ export async function renderParte(g, n, { salida, cuadros, voz = true, musica = 
     if (!ff.stdin.write(Buffer.from(cv.data()))) await new Promise((r) => ff.stdin.once('drain', r));
     const p = Math.floor((100 * (i + 1)) / frames); if (p !== ult && p % 10 === 0) { ult = p; log(`  ${p}% (${i + 1}/${frames}, ${((Date.now() - tr) / (i + 1)).toFixed(0)} ms/cuadro)\n`); }
   }
-  ff.stdin.end(); await hecho; fs.rmSync(wav, { force: true });
+  ff.stdin.end(); await hecho; fs.rmSync(wav, { force: true }); fs.rmSync(nivelado, { force: true });
   const ep = C.ep, meta = {
     archivo: path.basename(mp4), serie: g.slug, titulo: g.titulo, parte: g.tipo === 'serie' ? n : null, partes: g.episodios.length, tipo: g.tipo,
     duracion: +C.dur.toFixed(2), fps: FPS, ancho: W, alto: H, cover_ms: 0, gancho: ep.gancho,
