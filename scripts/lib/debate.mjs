@@ -2,10 +2,12 @@
 // respuesta correcta en internet es publicar la incorrecta). Sin IA, con estilo de cuaderno y pizarrón escrito a mano.
 //   error   «Mi profe me lo marcó mal y yo digo que está bien»: una tarea resuelta MAL con toda seguridad; la gente
 //           entra a corregir y a explicar por qué
-//   divide  «El 90 % falla»: operaciones y acertijos que parten a la gente en dos bandos (6 ÷ 2(1+2): ¿1 o 9?)
+//   divide  «El 90 % falla»: operaciones y acertijos que parten a la gente en dos bandos (100 − 50 ÷ 2: ¿75 o 25?)
 //   cuenta  «¿Cuántos ves?»: cuadrados, triángulos o rectángulos; casi nadie da el mismo número
-// La respuesta NO se da en la publicación: scripts/comentarios.mjs la publica como comentario unas horas después
-// (clave { modo: 'debate', revelar }), y mientras tanto contesta sin decir quién tiene razón.
+// Cada operación tiene UNA sola lectura: nada de multiplicación escondida (2(1+2)) ni ÷ seguido de una fracción (debate.test.mjs lo revisa).
+// En Facebook e Instagram la respuesta NO se da en la publicación: scripts/comentarios.mjs la publica como comentario unas horas después
+// (clave { modo: 'debate', revelar }), y mientras tanto contesta sin decir quién tiene razón. En TikTok y
+// YouTube no hay bot: ahí el video la enseña al acabarse cada reloj (titular y explica).
 // Solo matemáticas, lógica y datos curiosos sin riesgo: nunca salud, noticias ni nada que confunda si se lee suelto.
 import { MARCA } from './marca.mjs';
 import { createCanvas } from '@napi-rs/canvas';
@@ -46,13 +48,13 @@ const DATOS = [
   ['¿Cuál es el país más grande del mundo?', 'China', 'Rusia', 'Rusia, con unos 17 millones de km²; China es el cuarto.'],
   ['¿Cuántos continentes tocan el ecuador?', '2', '3', 'América, África y Asia (por Indonesia).']
 ];
-function errorMate() {
+export function errorMate() {
   const t = entre(0, 7);
   if (t === 0) { const a = entre(2, 9), b = entre(2, 9), c = entre(2, 9); return [`${a} + ${b} × ${c} =`, fmt((a + b) * c), fmt(a + b * c), `Primero la multiplicación: ${b} × ${c} = ${b * c}, y después ${a} + ${b * c} = ${a + b * c}.`]; }
   if (t === 1) { const a = entre(12, 30), b = entre(2, 9), c = entre(2, 9); return [`${a} − ${b} + ${c} =`, fmt(a - (b + c)), fmt(a - b + c), `Suma y resta van de izquierda a derecha: ${a} − ${b} = ${a - b}, y ${a - b} + ${c} = ${a - b + c}.`]; }
   if (t === 2) { const [a, b] = azar([[2, 3], [2, 5], [3, 4], [2, 4], [3, 5]]), n = a + b, d = a * b; return [`1/${a} + 1/${b} =`, `2/${a + b}`, `${n}/${d}`, `No se suman los de abajo: 1/${a} + 1/${b} = ${b}/${d} + ${a}/${d} = ${n}/${d}.`]; }
   if (t === 3) { const a = entre(3, 9); return [`${a}² =`, fmt(2 * a), fmt(a * a), `Al cuadrado es ${a} × ${a} = ${a * a}, no ${a} × 2.`]; }
-  if (t === 4) { const a = entre(2, 9); return [`−${a}² =`, fmt(a * a), fmt(-a * a), `La potencia va primero y el signo después: −(${a}²) = −${a * a}. Si fuera (−${a})², sí daría ${a * a}.`]; }
+  if (t === 4) { const a = entre(2, 9); return [`(−${a})² =`, fmt(-a * a), fmt(a * a), `Es (−${a}) × (−${a}), y negativo por negativo da positivo: ${a * a}.`]; }
   if (t === 5) { const [a, b] = azar([[5, 25], [2, 15], [4, 35], [3, 45]]); return [`0,${a} + 0,${b} =`, `0,${a + b}`, fmt((a / 10 + b / 100).toFixed(2)), `0,${a} es 0,${a}0; 0,${a}0 + 0,${b} = ${fmt((a / 10 + b / 100).toFixed(2))}.`]; }
   if (t === 6) { const p = azar([10, 20, 25, 30]), n = azar([40, 50, 60, 80]); return [`El ${p} % de ${n} =`, fmt(p), fmt((p * n) / 100), `${p} % de ${n} = ${n} × ${p} ÷ 100 = ${(p * n) / 100}.`]; }
   const a = entre(3, 9); return [`${a} × 0 + ${a} =`, '0', fmt(a), `Primero ${a} × 0 = 0, y después 0 + ${a} = ${a}.`];
@@ -63,7 +65,7 @@ function error() {
   return {
     tipo: 'error', gancho: [['Mi profe me lo marcó', false], ['MAL', true], ['y yo digo que está', false], ['BIEN', true]],
     voz: 'Mi profe me marcó esto mal. Yo digo que está bien. ¿Quién tiene razón?',
-    correcta: bien, comun: malo, explica, pregunta: mate ? `${pregunta} ${bien}` : pregunta,
+    correcta: bien, comun: malo, explica, titular: `El profe tenía razón: ${bien}`, pregunta: mate ? `${pregunta} ${bien}` : pregunta,
     texto: `😤 Mi profe me lo marcó MAL… y yo digo que está BIEN. ¿Quién tiene razón: yo o el profe? 🤔${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #tarea #profe`,
     revelar: `✅ La respuesta: ${bien}. ${explica} Tenían razón los que corrigieron 👏 (y el profe 😅)`,
     dibujar(ctx, b, p = 1) {
@@ -94,12 +96,12 @@ function error() {
 }
 
 // ---------- «El 90 % falla» ----------
-const DIVIDE = [
-  ['6 ÷ 2(1+2) = ?', '9', '1', 'Con la regla de siempre (× y ÷ de izquierda a derecha): 6 ÷ 2 = 3, y 3 × 3 = 9. Algunas calculadoras dan 1 porque toman 2(1+2) como un solo bloque: por eso divide a internet.'],
-  ['8 ÷ 2(2+2) = ?', '16', '1', 'De izquierda a derecha: 8 ÷ 2 = 4, y 4 × 4 = 16. Quien da 1 multiplica primero 2(2+2).'],
+export const DIVIDE = [
+  ['100 − 50 ÷ 2 = ?', '75', '25', 'Primero la división: 50 ÷ 2 = 25. Después 100 − 25 = 75.'],
+  ['Una camisa de $100 sube 20 % y después baja 20 %. ¿Cuánto cuesta ahora?', '$96', '$100', 'Sube a $120, y el 20 % de $120 es $24: queda en $96.'],
   ['1 + 1 + 1 + 1 + 1 + 1 × 0 + 1 = ?', '6', '0', 'Primero la multiplicación: 1 × 0 = 0. Queda 1 + 1 + 1 + 1 + 1 + 0 + 1 = 6.'],
   ['3 − 3 × 6 + 2 = ?', '−13', '2', 'Primero 3 × 6 = 18. Después 3 − 18 + 2 = −13.'],
-  ['9 − 3 ÷ 1/3 + 1 = ?', '1', '9', '3 ÷ 1/3 = 9 (dividir entre un tercio es multiplicar por 3). Queda 9 − 9 + 1 = 1.'],
+  ['Un caracol en un pozo de 10 metros sube 3 cada día y resbala 2 cada noche. ¿Qué día sale?', 'El 8', 'El 10', 'Gana 1 metro por día: tras 7 noches va en 7, y el día 8 sube 3 y sale.'],
   ['7 + 7 ÷ 7 + 7 × 7 − 7 = ?', '50', '56', '7 ÷ 7 = 1 y 7 × 7 = 49. Queda 7 + 1 + 49 − 7 = 50.'],
   ['50 + 50 − 25 × 0 + 2 + 2 = ?', '104', '4', '25 × 0 = 0. Queda 50 + 50 − 0 + 2 + 2 = 104.'],
   ['2 + 2 × 2 − 2 ÷ 2 = ?', '5', '3', '2 × 2 = 4 y 2 ÷ 2 = 1. Queda 2 + 4 − 1 = 5.'],
@@ -107,9 +109,9 @@ const DIVIDE = [
   ['5 máquinas hacen 5 piezas en 5 minutos. ¿Cuánto tardan 100 máquinas en hacer 100 piezas?', '5 min', '100 min', 'Cada máquina hace 1 pieza en 5 minutos, así que 100 máquinas hacen 100 piezas en los mismos 5 minutos.'],
   ['Unas algas se duplican cada día y cubren el lago en 48 días. ¿En cuántos días cubren la mitad?', '47', '24', 'Si se duplican cada día, un día antes de cubrirlo todo cubrían la mitad: el día 47.'],
   ['Un granjero tiene 17 ovejas. Todas menos 9 se escapan. ¿Cuántas le quedan?', '9', '8', '«Todas menos 9 se escapan»: se quedan 9.'],
-  ['¿Cuántos meses del año tienen 28 días?', '12', '1', 'Todos los meses tienen (al menos) 28 días: los 12.'],
+  ['¿Cuántos meses del año tienen al menos 28 días?', '12', '1', 'Todos llegan a 28 días: los 12. Febrero es el único que a veces no pasa de ahí.'],
   ['En una carrera adelantas al que va de segundo. ¿En qué lugar quedas?', 'Segundo', 'Primero', 'Si lo adelantas, ocupas su lugar: quedas de segundo.'],
-  ['Si 3 gatos cazan 3 ratones en 3 minutos, ¿cuántos gatos cazan 100 ratones en 100 minutos?', '3', '100', 'Cada gato caza 1 ratón cada 3 minutos: en 100 minutos, 3 gatos cazan unos 100.']
+  ['Si 3 gatos cazan 3 ratones en 3 minutos, ¿cuántos gatos cazan 99 ratones en 99 minutos?', '3', '99', 'Cada gato caza 1 ratón cada 3 minutos: 33 en 99 minutos. Con 3 gatos, 99.']
 ];
 function divide() {
   const [pregunta, bien, malo, explica] = azar(DIVIDE), sello = rng(pregunta), opciones = Math.random() < 0.5 ? [bien, malo] : [malo, bien];
@@ -117,7 +119,7 @@ function divide() {
   return {
     tipo: 'divide', gancho: [['El', false], ['90 %', true], ['falla esta.', false], ['¿Y tú?', true]],
     voz: corta ? 'Casi todos fallan esta. ¿Cuánto te da?' : 'Casi todos fallan este acertijo. ¿Tú qué dices?',
-    correcta: bien, comun: malo, explica, pregunta,
+    correcta: bien, comun: malo, explica, titular: `La respuesta: ${bien}`, pregunta,
     texto: `🤯 El 90 % falla esta: ${pregunta}\n¿${opciones[0]} o ${opciones[1]}? 🤔${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #logica #acertijo`,
     revelar: `✅ La respuesta: ${bien}. ${explica}`,
     dibujar(ctx, b, p = 1) {
@@ -174,7 +176,7 @@ function cuenta() {
   return {
     tipo: 'cuenta', gancho: [['¿Cuántos', false], [que, true], ['ves?', false]],
     voz: `¿Cuántos ${que} ves? Casi nadie acierta.`,
-    correcta: String(total), comun: String(comun), explica, pregunta: `¿Cuántos ${que} hay?`,
+    correcta: String(total), comun: String(comun), explica, titular: `Son ${total} ${que}`, pregunta: `¿Cuántos ${que} hay?`,
     texto: `👀 ¿Cuántos ${que} ves? Solo 1 de cada 10 acierta a la primera 👀${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #observacion #cuantosves`,
     revelar: `✅ Son ${total} ${que}. ${explica}`,
     dibujar(ctx, b, p = 1) {
