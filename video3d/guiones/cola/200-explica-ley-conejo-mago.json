@@ -1,0 +1,87 @@
+{
+  "id": "explica-ley-conejo-mago",
+  "motor": "explica",
+  "titulo": "Conejos prohibidos, salvo magos",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "australia", "leyesraras", "conejos", "mascotas", "curiosidades"],
+  "descripcion": "En Queensland, Australia, no se puede tener un conejo de mascota. Los permisos son para cosas como investigación, circos y actos de magia.",
+  "musica": "pop",
+  "paleta": { "a": "#e3d4ff", "b": "#9b7fe0" },
+  "gancho": "Hay un lugar donde tu mascota necesita saber magia.",
+  "picardia": "Ya sabes cómo son los conejos: no se aguantan las ganas.",
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "En Queensland, Australia, es ilegal tener un conejo de mascota. A menos que seas mago.",
+      "clave": "seas mago",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "conejo_mago", "x": 0.5, "y": 0.51, "ancho": 560, "anim": "pop", "idle": "balanceo", "en": 0 },
+        { "etiqueta": "ilegal", "x": 0.23, "y": 0.34, "color": "#d93427", "en": "ilegal" },
+        { "numero": "¿eres mago?", "x": 0.5, "y": 0.745, "color": "#6b4fe0", "tam": 70, "en": "mago" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "El gobierno solo da permisos para investigación, exhibiciones, circos y actos de magia.",
+      "clave": "permisos",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "documento", "x": 0.3, "y": 0.5, "ancho": 380, "anim": "slideIn", "desde": "abajo", "en": 0 },
+        { "svg": "conejo_mago", "x": 0.72, "y": 0.5, "ancho": 380, "anim": "pop", "en": "magia" },
+        { "etiqueta": "permiso", "x": 0.3, "y": 0.68, "color": "#2f9e5a", "en": "permisos" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "¿Qué hicieron los pobres conejos? Se volvieron plaga: hay demasiados y no paran.",
+      "clave": "plaga",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "colinas", "x": 0.5, "y": 0.74, "ancho": 2000, "anim": "fade", "sombra": false, "en": 0 },
+        { "svg": "conejo", "x": 0.5, "y": 0.52, "ancho": 270, "anim": "pop", "en": 0 },
+        { "svg": "conejo", "x": 0.2, "y": 0.56, "ancho": 220, "anim": "pop", "en": "plaga" },
+        { "svg": "conejo", "x": 0.8, "y": 0.56, "ancho": 220, "anim": "pop", "en": "demasiados" },
+        { "svg": "conejo", "x": 0.35, "y": 0.64, "ancho": 190, "anim": "pop", "en": "paran" },
+        { "svg": "conejo", "x": 0.66, "y": 0.64, "ancho": 190, "anim": "pop", "en": "paran" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Se comen los cultivos, gastan el suelo y cuestan unos 200 millones de dólares australianos al año.",
+      "voz": "Se comen los cultivos, gastan el suelo y cuestan unos doscientos millones de dólares australianos al año.",
+      "clave": "200 millones",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "conejo", "x": 0.3, "y": 0.52, "ancho": 360, "anim": "pop", "en": 0 },
+        { "svg": "zanahoria", "x": 0.6, "y": 0.5, "ancho": 130, "anim": "pop", "en": "cultivos" },
+        { "svg": "monedas", "x": 0.76, "y": 0.58, "ancho": 360, "anim": "pop", "en": "200" },
+        { "numero": "200 millones", "x": 0.5, "y": 0.725, "color": "#d93427", "tam": 80, "en": "200" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Y si te cachan con uno en casa, la multa puede pasar de 70.000 dólares australianos.",
+      "voz": "Y si te cachan con uno en casa, la multa puede pasar de setenta mil dólares australianos.",
+      "clave": "la multa",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "casa", "x": 0.32, "y": 0.5, "ancho": 430, "anim": "pop", "en": 0 },
+        { "svg": "conejo", "x": 0.32, "y": 0.61, "ancho": 140, "anim": "pop", "en": "casa" },
+        { "svg": "monedas", "x": 0.74, "y": 0.52, "ancho": 400, "anim": "slideIn", "desde": "derecha", "en": "multa" },
+        { "numero": "+70.000", "x": 0.72, "y": 0.65, "color": "#d93427", "tam": 88, "en": "70" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que ensaya bien el truco: el conejo tiene que desaparecer de verdad.",
+      "clave": "desaparecer",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "En Queensland no se puede tener un conejo como mascota; hay permisos limitados para investigación, exhibición pública, actos de magia y circos; los conejos cuestan unos 200 millones de dólares al año", "fuente": "Gobierno de Queensland, Business Queensland (https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/animals/invasive/restricted/rabbit); Logan City Council (https://www.logan.qld.gov.au/community/environment-and-sustainability/biosecurity-and-pest-management/pest-animals/rabbits-and-hares)" },
+    { "dato": "La multa máxima es de 500 unidades de sanción (71.875 dólares australianos en una versión anterior de la página)", "fuente": "Logan City Council; Business Queensland" }
+  ],
+  "nota": "El permiso no es automático por ser mago: hay que pedirlo y cumplir condiciones. El valor de la unidad de sanción cambia con los años; «más de 70.000» queda por debajo del máximo."
+}

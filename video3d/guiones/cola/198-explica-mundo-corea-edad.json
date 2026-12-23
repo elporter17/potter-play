@@ -1,0 +1,83 @@
+{
+  "id": "explica-mundo-corea-edad",
+  "motor": "explica",
+  "titulo": "El país que rejuveneció por ley",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "coreadelsur", "leyesraras", "edad", "curiosidades"],
+  "descripcion": "En junio de 2023 los surcoreanos pasaron a tener uno o dos años menos en los papeles: la ley dejó atrás la forma tradicional de contar la edad.",
+  "musica": "pop",
+  "paleta": { "a": "#ffd3e0", "b": "#f08fae" },
+  "gancho": "Un país entero se quitó años, y sin cirugía.",
+  "picardia": "Cumplías años con la resaca de Año Nuevo. Regalo completo.",
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "En 2023, los surcoreanos se hicieron uno o dos años más jóvenes de un día para otro. Por ley.",
+      "voz": "En dos mil veintitrés, los surcoreanos se hicieron uno o dos años más jóvenes de un día para otro. Por ley.",
+      "clave": "más jóvenes",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "abuelo", "x": 0.27, "y": 0.52, "ancho": 300, "anim": "slideIn", "desde": "izquierda", "en": 0 },
+        { "svg": "flecha", "x": 0.5, "y": 0.5, "ancho": 200, "anim": "pop", "sombra": false, "en": "jóvenes" },
+        { "svg": "persona", "x": 0.74, "y": 0.52, "ancho": 290, "anim": "slideIn", "desde": "derecha", "en": "jóvenes" },
+        { "numero": "1 o 2 años menos", "x": 0.5, "y": 0.735, "color": "#d93427", "tam": 66, "en": "dos" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Con la cuenta tradicional de Corea del Sur, un bebé nacía con un año ya cumplido.",
+      "clave": "un año",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "bebe", "x": 0.35, "y": 0.52, "ancho": 440, "anim": "pop", "en": 0 },
+        { "svg": "pastel", "x": 0.74, "y": 0.55, "ancho": 320, "anim": "pop", "en": "cumplido" },
+        { "numero": "1 año", "x": 0.74, "y": 0.37, "color": "#6b4fe0", "tam": 84, "en": "año" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y cada primero de enero todos sumaban otro, sin importar cuándo cumplieran.",
+      "clave": "primero de enero",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "calendario", "x": 0.5, "y": 0.5, "ancho": 660, "anim": "pop", "en": 0 },
+        { "numero": "+1 para todos", "x": 0.5, "y": 0.69, "color": "#d93427", "tam": 78, "en": "todos" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "O sea que un bebé nacido el 31 de diciembre, al día siguiente ya tenía dos años.",
+      "voz": "O sea que un bebé nacido el treinta y uno de diciembre, al día siguiente ya tenía dos años.",
+      "clave": "dos años",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "bebe", "x": 0.5, "y": 0.52, "ancho": 460, "anim": "pop", "en": 0 },
+        { "etiqueta": "31 de diciembre", "x": 0.3, "y": 0.34, "color": "#2f6fd0", "en": "31" },
+        { "numero": "¡2 años!", "x": 0.72, "y": 0.68, "color": "#d93427", "tam": 92, "en": "dos" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Desde junio de 2023, la cuenta oficial es la del cumpleaños, como en casi todo el mundo.",
+      "voz": "Desde junio de dos mil veintitrés, la cuenta oficial es la del cumpleaños, como en casi todo el mundo.",
+      "clave": "cumpleaños",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "documento", "x": 0.32, "y": 0.5, "ancho": 400, "anim": "slideIn", "desde": "abajo", "en": 0 },
+        { "svg": "pastel", "x": 0.72, "y": 0.54, "ancho": 380, "anim": "pop", "en": "cumpleaños" },
+        { "etiqueta": "oficial", "x": 0.32, "y": 0.69, "color": "#2f9e5a", "en": "oficial" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "La única crema antiarrugas que sí funciona se vota en el Congreso.",
+      "clave": "antiarrugas",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "Desde el 28 de junio de 2023 Corea del Sur usa la edad internacional en lo administrativo y civil; en la cuenta tradicional se nacía con un año y se sumaba otro cada 1 de enero", "fuente": "Library of Congress, In Custodia Legis (https://blogs.loc.gov/law/2023/01/koreans-becoming-younger-unification-of-age-counting-systems/); Al Jazeera (https://www.aljazeera.com/news/2023/6/28/s-koreans-become-younger-after-age-counting-method-changed)" },
+    { "dato": "Un bebé nacido el 31 de diciembre cumplía dos años al día siguiente", "fuente": "Library of Congress, In Custodia Legis; se deduce de la regla anterior" }
+  ],
+  "nota": "Excepciones: servicio militar, curso escolar y edad para beber siguen con la «edad por año»; por eso «la cuenta oficial» y no «para todo». Muchos trámites ya usaban la edad internacional."
+}

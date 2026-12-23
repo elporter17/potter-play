@@ -1,0 +1,85 @@
+{
+  "id": "explica-mundo-isla-hans-licor",
+  "motor": "explica",
+  "titulo": "La guerra que se peleó con licor",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "canada", "dinamarca", "islas", "fronteras", "curiosidades"],
+  "descripcion": "Canadá y Dinamarca se disputaron una roca del Ártico durante casi 50 años dejándose banderas y botellas. En 2022 la partieron en dos.",
+  "musica": "pop",
+  "paleta": { "a": "#d5ecff", "b": "#7fb0dc" },
+  "gancho": "Así deberían ser todas las guerras: con brindis incluido.",
+  "picardia": "Te invaden y encima te dejan algo de tomar. Qué detallazo.",
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "Dos países pelearon casi 50 años por esta roca. Sus armas: banderas y botellas de licor.",
+      "voz": "Dos países pelearon casi cincuenta años por esta roca. Sus armas: banderas y botellas de licor.",
+      "clave": "botellas de licor",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_roca", "x": 0.5, "y": 0.55, "ancho": 900, "anim": "pop", "en": 0 },
+        { "svg": "bandera_canada", "x": 0.26, "y": 0.39, "ancho": 240, "anim": "caer", "en": "banderas" },
+        { "svg": "bandera_dinamarca", "x": 0.76, "y": 0.39, "ancho": 240, "anim": "caer", "en": "banderas" },
+        { "svg": "botella_licor", "x": 0.5, "y": 0.4, "ancho": 125, "anim": "caer", "en": "botellas" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Es la isla Hans, entre Canadá y Groenlandia: poco más de un kilómetro cuadrado de piedra pelada.",
+      "clave": "isla Hans",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "isla_roca", "x": 0.5, "y": 0.53, "ancho": 860, "anim": "pop", "en": 0 },
+        { "numero": "1,3 km²", "x": 0.5, "y": 0.35, "color": "#2f6fd0", "tam": 90, "en": "kilómetro" },
+        { "etiqueta": "sin árboles, sin gente", "x": 0.5, "y": 0.7, "color": "#1d1d2b", "en": "pelada" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Llegaban los daneses, ponían su bandera y dejaban una botella para los canadienses.",
+      "clave": "daneses",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_roca", "x": 0.5, "y": 0.6, "ancho": 860, "anim": "pop", "en": 0 },
+        { "svg": "bandera_dinamarca", "x": 0.637, "y": 0.477, "ancho": 360, "anim": "caer", "en": "bandera" },
+        { "svg": "botella_licor", "x": 0.35, "y": 0.457, "ancho": 130, "anim": "caer", "en": "botella" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Después llegaban los canadienses, cambiaban la bandera y dejaban whisky.",
+      "clave": "whisky",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_roca", "x": 0.5, "y": 0.6, "ancho": 860, "anim": "pop", "en": 0 },
+        { "svg": "bandera_canada", "x": 0.637, "y": 0.477, "ancho": 360, "anim": "caer", "en": "cambiaban" },
+        { "svg": "botella_licor", "x": 0.35, "y": 0.457, "ancho": 130, "anim": "ninguna", "en": 0 },
+        { "svg": "botella_licor", "x": 0.23, "y": 0.505, "ancho": 130, "anim": "caer", "en": "whisky" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "En 2022 firmaron la paz: partieron la roca en dos. Y así Canadá y Dinamarca ya son vecinos por tierra.",
+      "voz": "En dos mil veintidós firmaron la paz: partieron la roca en dos. Y así Canadá y Dinamarca ya son vecinos por tierra.",
+      "clave": "en dos",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_roca", "x": 0.5, "y": 0.54, "ancho": 860, "anim": "pop", "en": 0 },
+        { "svg": "bandera_canada", "x": 0.27, "y": 0.37, "ancho": 300, "anim": "pop", "en": "Canadá" },
+        { "svg": "bandera_dinamarca", "x": 0.75, "y": 0.37, "ancho": 300, "anim": "pop", "en": "Dinamarca" },
+        { "numero": "2022", "x": 0.5, "y": 0.7, "color": "#6b4fe0", "tam": 100, "en": "2022" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Medio siglo de pleito, y el único herido fue el hígado.",
+      "clave": "hígado",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "La isla Hans mide 1,3 km²; tropas de los dos países dejaban su bandera y una botella; el 14 de junio de 2022 acordaron dividirla por una cresta natural", "fuente": "Library of Congress, In Custodia Legis (https://blogs.loc.gov/law/2022/06/the-hans-island-peace-agreement-between-canada-denmark-and-greenland/); National Geographic (https://www.nationalgeographic.com/history/article/how-hans-island-sparked-whisky-war-between-canada-denmark)" },
+    { "dato": "La disputa venía de 1973 (49 años) y el acuerdo creó una frontera terrestre entre Canadá y Dinamarca", "fuente": "NBC News (https://www.nbcnews.com/news/world/denmark-canadian-deal-hans-island-ends-49-year-old-feud-arctic-isle-rcna33644); Library of Congress" }
+  ],
+  "nota": "Groenlandia es territorio autónomo del Reino de Dinamarca. La botella dibujada no lleva marca."
+}

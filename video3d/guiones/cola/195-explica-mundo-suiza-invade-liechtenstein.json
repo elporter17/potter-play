@@ -1,0 +1,84 @@
+{
+  "id": "explica-mundo-suiza-invade-liechtenstein",
+  "motor": "explica",
+  "titulo": "El ejército que invadió por error",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "suiza", "liechtenstein", "historiasreales", "curiosidades"],
+  "descripcion": "En 2007, 170 soldados suizos se perdieron de noche y entraron a Liechtenstein sin querer. Dieron la vuelta y nadie se había enterado.",
+  "musica": "pop",
+  "paleta": { "a": "#cfe3ff", "b": "#6f97d6" },
+  "gancho": "Perderse es normal. Perderse con todo y ejército, no tanto.",
+  "picardia": "Ciento setenta personas, y ninguna quiso preguntar por dónde era.",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Suiza invadió otro país por accidente. Y el país invadido ni se enteró.",
+      "clave": "por accidente",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "soldado", "x": 0.27, "y": 0.5, "ancho": 430, "anim": "slideIn", "desde": "izquierda", "en": 0 },
+        { "svg": "bandera_liechtenstein", "x": 0.71, "y": 0.49, "ancho": 420, "anim": "pop", "en": "país" },
+        { "etiqueta": "¡ups!", "x": 0.71, "y": 0.65, "color": "#d93427", "en": "accidente" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Fue en 2007: 170 soldados marchaban de noche y con lluvia, en un entrenamiento.",
+      "voz": "Fue en dos mil siete: ciento setenta soldados marchaban de noche y con lluvia, en un entrenamiento.",
+      "clave": "170 soldados",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "soldado", "x": 0.22, "y": 0.55, "ancho": 250, "anim": "slideIn", "desde": "izquierda", "en": 0 },
+        { "svg": "soldado", "x": 0.5, "y": 0.53, "ancho": 270, "anim": "slideIn", "desde": "izquierda", "en": "soldados" },
+        { "svg": "soldado", "x": 0.78, "y": 0.55, "ancho": 250, "anim": "slideIn", "desde": "izquierda", "en": "soldados" },
+        { "svg": "lluvia", "x": 0.5, "y": 0.42, "ancho": 900, "anim": "fade", "sombra": false, "en": "lluvia" },
+        { "numero": "170 soldados", "x": 0.5, "y": 0.735, "color": "#2f6fd0", "tam": 72, "en": "soldados" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Se perdieron y cruzaron la frontera con Liechtenstein, que ahí no estaba ni marcada. Caminaron más de un kilómetro.",
+      "clave": "frontera",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "frontera_mapa", "x": 0.5, "y": 0.5, "ancho": 820, "anim": "pop", "en": 0 },
+        { "svg": "pin_mal", "x": 0.62, "y": 0.43, "ancho": 110, "anim": "caer", "en": "cruzaron" },
+        { "numero": "+1 km", "x": 0.5, "y": 0.7, "color": "#d93427", "tam": 96, "en": "kilómetro" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Llevaban fusiles, pero sin balas. Cuando vieron dónde estaban, dieron la vuelta y se fueron.",
+      "clave": "sin balas",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "soldado", "x": 0.36, "y": 0.5, "ancho": 330, "anim": "pop", "en": 0 },
+        { "svg": "flecha_giro", "x": 0.73, "y": 0.54, "ancho": 260, "anim": "pop", "sombra": false, "en": "vuelta" },
+        { "svg": "bandera_suiza", "x": 0.75, "y": 0.38, "ancho": 280, "anim": "pop", "en": "fueron" },
+        { "etiqueta": "sin balas", "x": 0.36, "y": 0.725, "color": "#1d1d2b", "en": "balas" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Liechtenstein no tiene ejército. Su vocero solo dijo que esas cosas pasan.",
+      "clave": "no tiene ejército",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "montana", "x": 0.5, "y": 0.56, "ancho": 680, "anim": "slideIn", "desde": "abajo", "en": 0 },
+        { "svg": "bandera_liechtenstein", "x": 0.5, "y": 0.36, "ancho": 300, "anim": "pop", "en": "Liechtenstein" },
+        { "etiqueta": "esas cosas pasan", "x": 0.5, "y": 0.73, "color": "#2f9e5a", "en": "cosas" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Y uno que se pierde hasta con el GPS encendido.",
+      "clave": "GPS",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "En 2007 unos 170 infantes suizos cruzaron por error y de noche la frontera sin marcar con Liechtenstein, con fusiles pero sin munición, entre uno y dos kilómetros; dieron la vuelta y nadie lo había notado", "fuente": "NBC News / AP (https://www.nbcnews.com/news/amp/wbna17425047); The Local Switzerland (https://www.thelocal.ch/20200228/swiss-history-army-attacked-liechtenstein-three-times-by-mistake)" },
+    { "dato": "Liechtenstein no tiene ejército y su vocero le restó importancia («These things happen»)", "fuente": "The Local Switzerland; ABC News (https://abcnews.go.com/International/story?id=2921407)" }
+  ],
+  "nota": "La distancia varía según el medio (de algo más de 1 km a 2 km): por eso «más de un kilómetro»."
+}
