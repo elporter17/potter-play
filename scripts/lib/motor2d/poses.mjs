@@ -158,7 +158,9 @@ export const EXPRESIONES = {
   susto: E({ cejaIn: 1.1, cejaOut: 0.8, parpado: 0, pupila: 0.4, boca: -0.5, abre: 0.6, ojo: 0.36, sudor: true }),
   orgullo: E({ cejaIn: 0.3, cejaOut: 0.2, parpado: 0.95, boca: 0.8 }),
   pena: E({ cejaIn: 1, cejaOut: -0.6, parpado: 0.2, boca: -0.8, ojo: 0.1, rubor: 0.3 }),
-  carcajada: E({ cejaIn: 0.6, cejaOut: 0.5, parpado: 0.96, boca: 1, abre: 0.85, rubor: 0.4 })
+  carcajada: E({ cejaIn: 0.6, cejaOut: 0.5, parpado: 0.96, boca: 1, abre: 0.85, rubor: 0.4 }),
+  // Párpados cerrados del todo («dormido» deja una rendija): para quien contesta cerrando los ojos
+  ojos_cerrados: E({ parpado: 1, inferior: 0.68, cejaIn: 0.15, boca: -0.1 })
 };
 
 export const HABLA_VISEMAS = ['A', 'E', 'I', 'O', 'U', 'M', 'F', 'reposo'];
