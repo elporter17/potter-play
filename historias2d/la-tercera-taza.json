@@ -269,12 +269,7 @@
    "portada": {},
    "gancho": "La abuela sirve tres tazas. Solo viven dos.",
    "descripcion": "Mamá Chela es ciega y cada noche sirve tres tazas de café. En su casa solo viven dos personas.",
-   "hashtags": [
-    "suspenso",
-    "thriller",
-    "misterio",
-    "parte1"
-   ],
+   "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte1"],
    "escenas": [
     {
      "fondo": "comedor",
@@ -801,12 +796,7 @@
    "portada": {},
    "gancho": "La voz del cuarto cerrado sabía su nombre",
    "descripcion": "Alguien le habló a Nora desde el cuarto que lleva diecinueve años cerrado. Su abuela dice que sabe quién es.",
-   "hashtags": [
-    "suspenso",
-    "thriller",
-    "misterio",
-    "parte2"
-   ],
+   "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte2"],
    "escenas": [
     {
      "repaso": [
@@ -1361,12 +1351,7 @@
    "portada": {},
    "gancho": "El hombre del cuarto no es su papá",
    "descripcion": "El hombre del cuarto cerrado no es el papá de Nora. Y la única llave está en el delantal de su abuela.",
-   "hashtags": [
-    "suspenso",
-    "thriller",
-    "misterio",
-    "parte3"
-   ],
+   "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte3"],
    "escenas": [
     {
      "repaso": [
@@ -1939,12 +1924,7 @@
    "sello": "PARTE 4 · FINAL",
    "cierre": "¿Tú abrirías la puerta?",
    "descripcion": "Nora por fin sabe quién vive en el cuarto cerrado, y por qué su abuela sirve una taza de más.",
-   "hashtags": [
-    "suspenso",
-    "thriller",
-    "misterio",
-    "final"
-   ],
+   "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte4"],
    "escenas": [
     {
      "fondo": "dormitorio",

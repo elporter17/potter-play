@@ -420,12 +420,7 @@
     "hora": "12:00"
    },
    "descripcion": "Heredó la radio de su abuelo. A las doce en punto se encendió sola y dio las noticias del día de mañana.",
-   "hashtags": [
-    "misterio",
-    "suspenso",
-    "historiasdeterror",
-    "parte1"
-   ],
+   "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte1"],
    "escenas": [
     {
      "fondo": "sala_vieja",
@@ -1114,12 +1109,7 @@
     "hora": "5:00"
    },
    "descripcion": "La radio anunció que un niño sería atropellado a las cinco. Inés llegó antes.",
-   "hashtags": [
-    "misterio",
-    "suspenso",
-    "historiasdeterror",
-    "parte2"
-   ],
+   "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte2"],
    "escenas": [
     {
      "fondo": "sala_vieja",
@@ -1982,12 +1972,7 @@
    "sello": "PARTE 3 · FINAL",
    "cierre": "¿Y si mañana la radio dice tu nombre?",
    "descripcion": "La radio anunció que a las tres la casa no volvería a abrir sus puertas. Inés se fue. Leo no.",
-   "hashtags": [
-    "misterio",
-    "suspenso",
-    "historiasdeterror",
-    "parte3"
-   ],
+   "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte3"],
    "escenas": [
     {
      "fondo": "sala_vieja",

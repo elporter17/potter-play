@@ -354,3 +354,13 @@ Un sketch por día, el mismo en las 4 redes, con el mismo código y las mismas r
 - **Textos**: título, `descripcion` y `hashtags` del guion. YouTube lleva «<Título> #Shorts».
 - **Avisos**: cuando quedan ≤ 3 días de cola (con la lista del banco) y cuando está vacía.
 - **Comandos**: los de las series con `--tipo sketch`; en local, el estado queda en `out/sketch2d-estado.json`.
+
+## Series de humor y enredos
+
+Una serie (`"tipo": "serie"`) también puede ser comedia, con el dibujo y las reglas de siempre. Ejemplo: `historias2d/el-muerto-llego-tarde.json` (5 partes).
+- **Música**: `"estilo": { "musica": "comica" }` usa la pista de pizzicato de los sketches en vez de la de suspenso. Con `"musica": "silencio"` en una escena o acción se calla.
+- **Luz**: baja `vineta`, `grano` y `tonoFrio`, y dale a cada escena `oscuridad` (0,3 a 0,45) y `luces` cálidas para que los fondos de noche y los de día se vean de la misma serie.
+- **Objetos** (`scripts/lib/motor2d/objetos-enredo.mjs`):
+  - `ataud_abierto` (`dentro: "televisor"`): va en `x` 0.5, `y` 0.5, `z` 0 sobre el fondo `velorio` y tapa la caja cerrada que ya trae pintada.
+  - `televisor` (`encendida`), `zapatos` (`color`) y `sobre` (`para`, `sello`, `giro`).
+- **Sonido**: `ladrido` (`veces`, 2 por defecto).
