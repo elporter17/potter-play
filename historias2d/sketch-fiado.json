@@ -1,0 +1,105 @@
+{
+  "tipo": "sketch",
+  "titulo": "El fiado de la pulpería",
+  "gancho": "Cuando le debés hasta el cepillo a la pulpería",
+  "ganchoDur": 3.2,
+  "descripcion": "Doña Mirna no fía… pero todo lo cuenta. Humor catracho con personajes inventados.",
+  "hashtags": ["honduras", "humorcatracho", "pulperia", "catrachos", "comedia"],
+  "muestra": { "fondos": ["pulperia"], "poses": [["rogar", "rogar"], ["revisar", "revisar"], ["reclamar", "reclamar"], ["manos_cintura", "reclamo"], ["a_mi_que", "a mí qué"], ["secreto", "secreto"]], "expresiones": ["inocente", "reclamo", "culpa", "asombro", "picaro", "seco"] },
+  "pronunciar": { "like": "laik" },
+  "personajes": {
+    "chepe": {
+      "nombre": "Chepe", "genero": "m", "edad": "joven", "piel": "#c79468", "complexion": "delgado", "ojos": "#4a2c18",
+      "pelo": { "estilo": "despeinado", "color": "#231510" },
+      "ropa": { "tipo": "camiseta", "color": "#2f7fd1", "interior": "#ffffff", "pantalon": "#5a4636", "zapatos": "#f07f2e", "manga": "corta" },
+      "voz": { "voz": "kokoro:em_alex", "tono": 1.5, "velocidad": 1.08 }, "subtitulo": "#9ED8FF"
+    },
+    "mirna": {
+      "nombre": "Doña Mirna", "genero": "f", "edad": "mayor", "piel": "#d6a67c", "complexion": "robusto", "ojos": "#3a2416",
+      "pelo": { "estilo": "corto", "color": "#5a4a48" },
+      "ropa": { "tipo": "delantal", "color": "#e86aa0", "interior": "#fff1c9", "pantalon": "#7a4fa0", "zapatos": "#3a2a2a", "manga": "corta" },
+      "accesorios": ["tubos", "aretes"],
+      "voz": { "voz": "kokoro:ef_dora", "tono": -1.5, "velocidad": 1.1 }, "subtitulo": "#FFC2DC"
+    }
+  },
+  "escenas": [
+    {
+      "fondo": "pulperia", "musica": 0.5,
+      "actores": [
+        { "id": "chepe", "x": 0.13, "z": 0.12, "pose": "rogar", "expresion": "inocente", "mira": "der", "mirada": "mirna" },
+        { "id": "mirna", "x": 0.7, "z": 0.5, "pose": "manos_cintura", "expresion": "seco", "mira": "izq", "mirada": "chepe" }
+      ],
+      "camara": { "plano": "dos", "a": "chepe", "con": "mirna", "acercar": 0.25 },
+      "lineas": [
+        { "quien": "chepe", "texto": "¡Doña Mirna! Fíeme un cartón de huevos. Mañana le pago.", "acciones": [
+          { "en": -0.05, "quien": "chepe", "a": 0.25, "pose": "correr", "luego": "rogar", "velocidad": 0.55, "sonido": "campanita", "volumen": 0.7 },
+          { "en": "@Mañana", "quien": "chepe", "pose": "pecho" }
+        ] },
+        { "quien": "mirna", "texto": "¿Mañana? ¡Eso me dijiste en marzo!", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "mirna", "dur": 0 }, "quien": "mirna", "expresion": "reclamo", "pose": "reclamar" },
+          { "en": "@marzo", "quien": "mirna", "emote": "enojo", "sonido": "impacto" }
+        ] },
+        { "quien": "chepe", "texto": "¿Ve? Yo nunca cambio de opinión.", "pausa": 0.2, "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "chepe", "dur": 0 }, "quien": "chepe", "expresion": "descaro", "pose": "a_mi_que" },
+          { "en": "@opinión", "quien": "chepe", "mirada": "camara" }
+        ] },
+        { "quien": "mirna", "texto": "Arroz, jabón, un cepillo de dientes… ¡Debés ochocientos lempiras!", "acciones": [
+          { "en": -0.1, "camara": { "plano": "busto", "a": "mirna", "dur": 0 }, "quien": "mirna", "expresion": "seco", "pose": "revisar", "objeto": "cuaderno", "mirada": "abajo" },
+          { "en": "@jabón", "sonido": "plop" }, { "en": "@dientes", "sonido": "plop" },
+          { "en": "@Debés", "quien": "mirna", "expresion": "reclamo", "pose": "mostrar", "mirada": "chepe" },
+          { "en": "@ochocientos", "sonido": "caja" }
+        ] },
+        { "quien": "chepe", "texto": "El cepillo se lo devuelvo. Casi ni lo uso.", "acciones": [
+          { "en": 0, "camara": { "plano": "dos", "a": "chepe", "con": "mirna", "dur": 0 }, "quien": "chepe", "expresion": "inocente", "pose": "pecho" },
+          { "en": "@Casi", "camara": { "plano": "primer", "a": "chepe", "dur": 0 }, "quien": "chepe", "expresion": "culpa" }
+        ] },
+        { "silencio": 0.9, "acciones": [
+          { "en": 0, "camara": { "plano": "primer", "a": "mirna", "dur": 0 }, "quien": "mirna", "expresion": "seco", "pose": "de_pie", "mirada": "camara", "objeto": "cuaderno" },
+          { "en": 0, "sonido": "grillitos", "dur": 0.9 }
+        ] },
+        { "quien": "mirna", "texto": "Si no es por tu mujer, ya te hubiera quitado el saludo. Ella sí está al día.", "acciones": [
+          { "en": 0, "camara": { "plano": "dos", "a": "chepe", "con": "mirna", "dur": 0 }, "quien": "mirna", "expresion": "incredulo", "pose": "revisar", "mirada": "abajo" },
+          { "en": "@Ella", "quien": "chepe", "expresion": "orgullo", "pose": "manos_cintura" }
+        ] },
+        { "quien": "mirna", "texto": "Le paga todo el muchacho del gas.", "pausa": 0, "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "mirna", "dur": 0 }, "quien": "mirna", "expresion": "inocente", "pose": "gesticular" },
+          { "en": "@gas", "quien": "chepe", "expresion": "asombro", "pose": "de_pie", "mirada": "camara" }
+        ] },
+        { "silencio": 0.75, "acciones": [
+          { "en": 0, "sonido": "rayon" },
+          { "en": 0, "camara": { "plano": "dos", "a": "chepe", "con": "mirna", "dur": 0 } },
+          { "en": 0.12, "efecto": "zoom_seco", "quien": "chepe", "nivel": 2.7, "sonido": "impacto" }
+        ] },
+        { "quien": "chepe", "texto": "¿Cuál gas? ¡Si en mi casa cocinamos con leña!", "pausa": 0.05, "acciones": [
+          { "en": 0, "camara": { "plano": "primer", "a": "chepe", "dur": 0 }, "quien": "chepe", "expresion": "susto", "pose": "brazos_abiertos", "mirada": "mirna" },
+          { "en": "@leña", "efecto": "rayas", "quien": "chepe", "sonido": "tantan" },
+          { "en": "@leña", "quien": "mirna", "expresion": "culpa", "pose": "boca_tapada", "objeto": "nada", "mirada": "camara" }
+        ] },
+        { "silencio": 1.0, "acciones": [
+          { "en": 0.1, "camara": { "plano": "primer", "a": "mirna", "dur": 0 } },
+          { "en": 0.2, "quien": "mirna", "emote": "gota", "dur": 1.6, "sonido": "plop" }
+        ] },
+        { "quien": "mirna", "texto": "Dele like y siga la cuenta, mijo, que yo no he dicho nada.", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "mirna", "dur": 0 }, "quien": "mirna", "pose": "secreto", "expresion": "culpa", "mirada": "camara" },
+          { "en": 0, "quien": "chepe", "expresion": "pensativo", "pose": "pensar", "mirada": "arriba" }
+        ] },
+        { "quien": "chepe", "texto": "Doña Mirna… ¿y ese muchacho paga puntual?", "acciones": [
+          { "en": 0, "camara": { "plano": "dos", "a": "chepe", "con": "mirna", "dur": 0 }, "quien": "mirna", "pose": "manos_cintura", "expresion": "incredulo", "mirada": "chepe" },
+          { "en": "@ese", "quien": "chepe", "expresion": "picaro", "mirada": "mirna", "emote": "idea", "sonido": "campanita" }
+        ] },
+        { "quien": "mirna", "texto": "Todos los viernes.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "mirna", "dur": 0 }, "quien": "mirna", "expresion": "seco" } ] },
+        { "quien": "chepe", "texto": "Entonces apúntele los huevos a él.", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "chepe", "dur": 0 }, "quien": "chepe", "expresion": "descaro", "pose": "dedo_arriba" }
+        ] },
+        { "silencio": 0.55, "acciones": [ { "en": 0, "camara": { "plano": "primer", "a": "mirna", "dur": 0 }, "quien": "mirna", "expresion": "asombro", "mirada": "camara" } ] },
+        { "quien": "mirna", "texto": "¡Huevos es lo que te sobra a vos!", "pausa": 0, "acciones": [
+          { "en": 0, "camara": { "plano": "dos", "a": "chepe", "con": "mirna", "dur": 0 }, "quien": "mirna", "expresion": "furia", "pose": "reclamar", "mirada": "chepe" },
+          { "en": "@sobra", "quien": "chepe", "expresion": "guino", "pose": "a_mi_que", "mirada": "camara" },
+          { "en": "fin", "sonido": "redoble" },
+          { "en": "fin", "efecto": "zoom_seco", "quien": "chepe", "nivel": 2.5 }
+        ] },
+        { "silencio": 0.85 }
+      ]
+    }
+  ]
+}

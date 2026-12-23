@@ -1,0 +1,86 @@
+{
+  "tipo": "sketch",
+  "titulo": "¡Súbale, que va vacío!",
+  "gancho": "«¡Súbale, que va vacío!» (mentira)",
+  "ganchoDur": 3,
+  "descripcion": "Siempre cabe uno más. El que no cabe es el chofer. Humor catracho con personajes inventados.",
+  "hashtags": ["honduras", "humorcatracho", "bus", "catrachos", "comedia"],
+  "muestra": { "fondos": ["bus"], "poses": [["llamar_gente", "llamar"], ["de_la_barra", "barra"], ["de_la_barra_grito", "barra grito"], ["apretado", "apretado"], ["mostrar", "mostrar"], ["secreto", "secreto"]], "expresiones": ["descaro", "reclamo", "culpa", "susto", "picaro", "seco"] },
+  "pronunciar": { "like": "laik" },
+  "personajes": {
+    "cobrador": {
+      "nombre": "El cobrador", "genero": "m", "edad": "joven", "piel": "#b98559", "complexion": "delgado", "ojos": "#4a2c18",
+      "pelo": { "estilo": "corto", "color": "#1d1210" },
+      "ropa": { "tipo": "camiseta", "color": "#f2b51d", "interior": "#2a1a18", "pantalon": "#3f6fa8", "zapatos": "#ffffff", "manga": "corta" },
+      "accesorios": ["gorra_reves"], "colores": { "gorra_reves": "#d3392f" },
+      "voz": { "voz": "kokoro:em_alex", "tono": 2.5, "velocidad": 1.18 }, "subtitulo": "#FFE27A"
+    },
+    "rosa": {
+      "nombre": "Doña Rosa", "genero": "f", "edad": "mayor", "piel": "#cf9d74", "complexion": "robusto", "altura": 0.92, "ojos": "#3a2416",
+      "pelo": { "estilo": "moño", "color": "#6b5a55" },
+      "ropa": { "tipo": "vestido", "color": "#8d5bc2", "pantalon": "#8d5bc2", "zapatos": "#5a3420", "manga": "corta" },
+      "accesorios": ["aretes"],
+      "voz": { "voz": "kokoro:ef_dora", "tono": -2, "velocidad": 1.08 }, "subtitulo": "#E3CCFF"
+    },
+    "tono": {
+      "nombre": "Toño", "genero": "m", "edad": "adulto", "piel": "#d4a67e", "complexion": "medio", "ojos": "#4a2c18",
+      "pelo": { "estilo": "raya", "color": "#3a2018" },
+      "ropa": { "tipo": "camisa", "color": "#ffffff", "pantalon": "#5a4636", "zapatos": "#2a1a18" },
+      "accesorios": ["corbata", "lentes"], "colores": { "corbata": "#2f7fd1" },
+      "voz": { "voz": "kokoro:em_santa", "tono": -1.5, "velocidad": 1.1 }, "subtitulo": "#9ED8FF"
+    },
+    "extra1": { "nombre": "Pasajero", "genero": "m", "edad": "adulto", "piel": "#c08a60", "pelo": { "estilo": "rizado", "color": "#20130f" }, "ropa": { "tipo": "camiseta", "color": "#e8493f", "interior": "#ffffff", "pantalon": "#3c4a63", "manga": "corta" } },
+    "extra2": { "nombre": "Pasajera", "genero": "f", "edad": "joven", "piel": "#dcae86", "pelo": { "estilo": "flequillo", "color": "#4a2418" }, "ropa": { "tipo": "camiseta", "color": "#23a6a6", "interior": "#ffe08a", "pantalon": "#4a5670", "manga": "corta" } },
+    "extra3": { "nombre": "Señor dormido", "genero": "m", "edad": "mayor", "piel": "#cb9a70", "pelo": { "estilo": "calvo", "color": "#d9d4d0" }, "ropa": { "tipo": "camisa", "color": "#6bb39a", "pantalon": "#5a4636" }, "accesorios": ["sombrero", "bigote"] }
+  },
+  "escenas": [
+    {
+      "fondo": "bus", "musica": 0.5,
+      "actores": [
+        { "id": "cobrador", "x": 0.16, "z": 0.08, "pose": "llamar_gente", "expresion": "descaro", "mira": "izq", "mirada": "camara" },
+        { "id": "rosa", "x": 0.44, "z": 0.2, "pose": "de_la_barra", "expresion": "reclamo", "mira": "izq", "mirada": "cobrador", "objeto": "nada" },
+        { "id": "tono", "x": 0.74, "z": 0.22, "pose": "de_la_barra", "expresion": "cansado", "mira": "izq", "mirada": "camara", "objeto": "nada" },
+        { "id": "extra1", "x": 0.29, "z": 0.62, "pose": "apretado", "expresion": "seco", "mira": "der", "mirada": "camara" },
+        { "id": "extra2", "x": 0.59, "z": 0.62, "pose": "apretado", "expresion": "pena", "mira": "izq", "mirada": "camara" },
+        { "id": "extra3", "x": 0.92, "z": 0.55, "pose": "apretado", "expresion": "dormido", "mira": "izq" }
+      ],
+      "camara": { "plano": "completo", "a": "cobrador", "con": "tono", "temblor": 2 },
+      "lineas": [
+        { "quien": "cobrador", "texto": "¡Súbale, súbale, súbale, que va vacío!", "acciones": [ { "en": -0.05, "sonido": "pito" } ] },
+        { "quien": "rosa", "texto": "¿Vacío? ¡Si llevo un codo en la oreja, y ni es mío!", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "rosa", "dur": 0, "temblor": 2 }, "quien": "rosa", "pose": "de_la_barra_grito", "expresion": "furia" }
+        ] },
+        { "quien": "cobrador", "texto": "¡Córranse, por favor, que atrás hay campo!", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "cobrador", "dur": 0, "temblor": 2 }, "quien": "cobrador", "mira": "der", "mirada": "tono" } ] },
+        { "quien": "tono", "texto": "¡Pero si atrás ya es otro bus!", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "tono", "dur": 0, "temblor": 2 }, "quien": "tono", "pose": "de_la_barra_grito", "expresion": "reclamo" }, { "en": "@otro", "sonido": "impacto" } ] },
+        { "quien": "tono", "texto": "Señora… algo me está puyando.", "acciones": [
+          { "en": 0, "camara": { "plano": "dos", "a": "rosa", "con": "tono", "dur": 0, "temblor": 1.5 }, "quien": "tono", "pose": "de_la_barra", "expresion": "culpa", "mirada": "rosa" },
+          { "en": "@puyando", "quien": "tono", "mirada": "abajo", "emote": "gota" },
+          { "en": "@puyando", "quien": "rosa", "mira": "der", "mirada": "tono", "expresion": "seco" }
+        ] },
+        { "quien": "rosa", "texto": "Es la yuca, mijo.", "acciones": [ { "en": 0, "quien": "rosa", "pose": "mostrar", "objeto": "yuca", "expresion": "inocente", "sonido": "resorte" } ] },
+        { "quien": "tono", "texto": "¿Y por qué está tibia?", "acciones": [ { "en": 0, "camara": { "plano": "primer", "a": "tono", "dur": 0 }, "quien": "tono", "expresion": "incredulo", "mirada": "rosa" } ] },
+        { "quien": "rosa", "texto": "Porque desde el mercado la llevo bien agarrada.", "pausa": 0, "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "rosa", "dur": 0 }, "quien": "rosa", "expresion": "picaro" } ] },
+        { "silencio": 0.9, "acciones": [ { "en": 0, "camara": { "plano": "primer", "a": "tono", "dur": 0 }, "quien": "tono", "expresion": "asombro", "mirada": "camara" }, { "en": 0, "sonido": "grillitos", "dur": 0.9 } ] },
+        { "quien": "cobrador", "texto": "Dele like y siga la cuenta, que aquí siempre cabe uno más.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "cobrador", "dur": 0, "temblor": 2 }, "quien": "cobrador", "pose": "secreto", "expresion": "guino", "mirada": "camara" } ] },
+        { "quien": "tono", "texto": "¡Bajan en la esquina! ¡Dígale al chofer que ya me pasé!", "acciones": [ { "en": 0, "camara": { "plano": "completo", "a": "cobrador", "con": "tono", "dur": 0, "temblor": 2 }, "quien": "tono", "pose": "de_la_barra_grito", "expresion": "reclamo", "mirada": "cobrador" } ] },
+        { "quien": "cobrador", "texto": "¿Cuál chofer? ¿No era usted el que venía manejando?", "pausa": 0, "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "cobrador", "dur": 0, "temblor": 2 }, "quien": "cobrador", "pose": "a_mi_que", "expresion": "incredulo", "mirada": "tono" }
+        ] },
+        { "silencio": 1.0, "acciones": [
+          { "en": 0, "sonido": "rayon" },
+          { "en": 0, "camara": { "plano": "completo", "a": "cobrador", "con": "tono", "dur": 0, "temblor": 0.2 } },
+          { "en": 0, "quien": "cobrador", "expresion": "susto", "mirada": "camara", "pose": "a_mi_que" }, { "en": 0, "quien": "rosa", "expresion": "susto", "mirada": "camara" }, { "en": 0, "quien": "tono", "expresion": "susto", "mirada": "camara", "pose": "de_la_barra" },
+          { "en": 0, "quien": "extra1", "expresion": "susto" }, { "en": 0, "quien": "extra2", "expresion": "susto" }
+        ] },
+        { "quien": "rosa", "texto": "¡Agárrense todos! ¡Pero de la yuca no!", "pausa": 0.1, "acciones": [
+          { "en": -0.05, "sonido": "frenazo" }, { "en": 0, "efecto": "sacudida", "dur": 2.4, "fuerza": 1.6 },
+          { "en": 0, "camara": { "plano": "dos", "a": "rosa", "con": "tono", "dur": 0 }, "quien": "rosa", "expresion": "asombro", "mirada": "tono" },
+          { "en": "@Pero", "quien": "tono", "expresion": "culpa", "mirada": "abajo" },
+          { "en": "@yuca", "efecto": "zoom_seco", "quien": "rosa", "nivel": 2.2 }, { "en": "@yuca", "quien": "rosa", "expresion": "furia" },
+          { "en": "fin", "sonido": "redoble" }
+        ] },
+        { "silencio": 1.0 }
+      ]
+    }
+  ]
+}
