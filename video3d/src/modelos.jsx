@@ -21,7 +21,8 @@ export function useModelos(rutas) {
   const [espera] = useState(() => delayRender(`modelos ${clave}`));
   useEffect(() => {
     Promise.all(rutas.map(cargar)).then((escenas) => {
-      escenas.forEach((g) => g.scene.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } }));
+      // Los árboles, flores y piedras de Kenney vienen marcados como metal al 100 %: sin nada que reflejar, sus caras en sombra salían negras
+      escenas.forEach((g) => g.scene.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; for (const x of [o.material].flat()) if (x.metalness && !x.metalnessMap) { x.metalness = 0; x.roughness = 0.8; } } }));
       setListos(Object.fromEntries(rutas.map((r, i) => [r, escenas[i]])));
     }).catch((e) => { console.error('No se pudieron cargar los modelos', e); setListos({}); });
   }, [clave]);

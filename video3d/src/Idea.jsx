@@ -55,9 +55,9 @@ export const Idea = ({ render }) => {
       </AbsoluteFill>
       {v && <Etiqueta texto={pv < 0.5 ? '👁️ Así lo ves tú' : `Así lo ve alguien con ${NOMBRE_VISION[v.tipo]}`} alfa={clamp(t / 0.4) * clamp((e.dur - t) / 0.3)} />}
       {e.contador && <Contador c={e.contador} t={t} dur={e.dur} />}
-      {e.tipo === 'portada' ? <Portada g={render} t={t} /> : e.tipo === 'cierre' && render.categoria ? <Cierre t={t} /> : <Subtitulos escena={e} t={t} />}
+      {e.tipo === 'portada' ? <Portada g={render} t={t} /> : e.tipo === 'cierre' && render.categoria ? <Cierre t={t} pedido={escenas.some((x) => x.pedir)} /> : <Subtitulos escena={e} t={t} />}
       {e.tipo !== 'portada' && e.tipo !== 'cierre' && <div style={{ position: 'absolute', bottom: 120, left: 70, display: 'flex', alignItems: 'center', gap: 12 }}><Logo size={54} /><span style={{ fontFamily: 'Archivo Black', fontSize: 32, color: 'rgba(255,255,255,0.85)', textShadow: '0 2px 8px rgba(0,0,0,0.5)' }}>Potter Play</span></div>}
-      {escenas.map((x, i) => (<Sequence key={i} from={Math.round((x.inicio + 0.25) * fps)} durationInFrames={Math.ceil((x.voz + 0.2) * fps)}><Audio src={staticFile(x.audio)} /></Sequence>))}
+      {escenas.map((x, i) => (<Sequence key={i} from={Math.round((x.inicio + (x.vozEn ?? 0.25)) * fps)} durationInFrames={Math.ceil((x.voz + 0.2) * fps)}><Audio src={staticFile(x.audio)} /></Sequence>))}
       {(render.sfx || []).map((s, i) => (<Sequence key={`s${i}`} from={Math.max(0, Math.round(s.t * fps))} durationInFrames={Math.round(3 * fps)}><Audio src={staticFile(`sfx/${s.s}.wav`)} volume={s.v} /></Sequence>))}
       <Audio src={staticFile('musica.wav')} volume={0.14} />
     </AbsoluteFill>

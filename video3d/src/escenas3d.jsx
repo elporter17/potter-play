@@ -6,6 +6,7 @@ import { useThree } from '@react-three/fiber';
 import * as THREE from 'three';
 import { Paisaje, Personaje } from './modelos.jsx';
 import { Efectos, Cielo } from './efectos.jsx';
+import { brilla } from './objetos.jsx';
 // Reparto del video: cada personaje del código («female-c») lo hace otro distinto en cada video (Dato.jsx llena REPARTO)
 export const REPARTO = { mapa: {} };
 export const PJ = (m, n) => m?.[`personajes/character-${REPARTO.mapa[n] || n}`];
@@ -39,6 +40,8 @@ export function Luces({ sol, intensidad, niebla = [25, 90], colorNiebla, cielo =
     {cielo && <Cielo />}
     <fog attach="fog" args={[colorNiebla || A.niebla, niebla[0], niebla[1]]} />
     <hemisphereLight args={A.hemi} />
+    {/* Contraluz sin sombra desde el lado contrario al sol: recorta la silueta de objetos y personajes */}
+    <directionalLight position={(sol || A.sol).map((v, i) => (i === 1 ? v * 0.6 : -v))} color={A.hemi[0]} intensity={(intensidad ?? A.intensidad) * 0.4} />
     <directionalLight position={sol || A.sol} color={A.solColor} intensity={intensidad ?? A.intensidad} castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-12} shadow-camera-right={12} shadow-camera-top={12} shadow-camera-bottom={-12} shadow-bias={-0.0004} />
   </>);
 }
@@ -56,8 +59,8 @@ const GEO = {
   etiqueta: new THREE.CylinderGeometry(0.465, 0.465, 0.32, 32, 1, true).translate(0, 0.65, 0)
 };
 const MAT = {
-  cuerpo: new THREE.MeshPhysicalMaterial({ color: '#e8f7ff', transparent: true, opacity: 0.38, roughness: 0.05, metalness: 0, clearcoat: 1, side: THREE.DoubleSide, depthWrite: false }),
-  agua: new THREE.MeshStandardMaterial({ color: '#2f9bf0', transparent: true, opacity: 0.88, roughness: 0.15 }),
+  cuerpo: brilla(new THREE.MeshPhysicalMaterial({ color: '#e8f7ff', transparent: true, opacity: 0.38, roughness: 0.05, metalness: 0, clearcoat: 1, side: THREE.DoubleSide, depthWrite: false })),
+  agua: brilla(new THREE.MeshStandardMaterial({ color: '#2f9bf0', transparent: true, opacity: 0.88, roughness: 0.15 })),
   tapa: new THREE.MeshStandardMaterial({ color: '#1b5fd1', roughness: 0.4 }),
   etiqueta: new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.6, side: THREE.DoubleSide })
 };

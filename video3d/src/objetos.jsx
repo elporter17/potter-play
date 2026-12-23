@@ -5,7 +5,11 @@ import { useMemo, useLayoutEffect, useRef } from 'react';
 import * as THREE from 'three';
 
 // ---------- objetos hechos con código ----------
-const M = (o) => new THREE.MeshStandardMaterial(o);
+// El oro, el metal y el vidrio reflejan un estudio de luces (Dato.jsx llama a ponerReflejos una vez); el resto no, para no encarecer el render
+const brillantes = new Set(); let reflejo = null;
+const brilla = (mat) => { brillantes.add(mat); if (reflejo) mat.envMap = reflejo; mat.envMapIntensity = mat.metalness > 0.3 ? 0.9 : 0.22; return mat; }; // el vidrio, apenas: con más, el agua sale blanca
+export function ponerReflejos(textura) { reflejo = textura; for (const mat of brillantes) { mat.envMap = textura; mat.needsUpdate = true; } }
+const M = (o) => { const mat = new THREE.MeshStandardMaterial(o); return o.metalness > 0.3 || o.roughness < 0.2 ? brilla(mat) : mat; };
 const perfilBotella = [[0, 0], [0.4, 0], [0.45, 0.06], [0.46, 0.25], [0.43, 0.32], [0.46, 0.4], [0.46, 0.98], [0.4, 1.12], [0.2, 1.32], [0.15, 1.42], [0.15, 1.52], [0, 1.52]];
 const lathe = (pts, n = 32) => new THREE.LatheGeometry(pts.map(([x, y]) => new THREE.Vector2(x, y)), n);
 function corazon() {
@@ -22,7 +26,7 @@ const PROC = {
     [lathe([[0, 0.03], [0.42, 0.03], [0.43, 0.25], [0.4, 0.32], [0.43, 0.4], [0.43, 0.9], [0, 0.9]]), M({ color: '#2f9bf0', transparent: true, opacity: 0.88, roughness: 0.15 })],
     [new THREE.CylinderGeometry(0.465, 0.465, 0.32, 32, 1, true).translate(0, 0.65, 0), M({ color: '#ffffff', roughness: 0.6, side: THREE.DoubleSide })],
     [new THREE.CylinderGeometry(0.17, 0.17, 0.14, 24).translate(0, 1.58, 0), M({ color: '#1b5fd1', roughness: 0.4 })],
-    [lathe(perfilBotella), new THREE.MeshPhysicalMaterial({ color: '#e8f7ff', transparent: true, opacity: 0.38, roughness: 0.05, clearcoat: 1, side: THREE.DoubleSide, depthWrite: false })]
+    [lathe(perfilBotella), brilla(new THREE.MeshPhysicalMaterial({ color: '#e8f7ff', transparent: true, opacity: 0.38, roughness: 0.05, clearcoat: 1, side: THREE.DoubleSide, depthWrite: false }))]
   ],
   moneda: () => [
     [new THREE.CylinderGeometry(0.5, 0.5, 0.12, 40).translate(0, 0.06, 0), M({ color: '#f2c14e', metalness: 0.9, roughness: 0.25 })],
@@ -50,6 +54,7 @@ const PROC = {
     [new THREE.BoxGeometry(2.2, 0.08, 1.2).translate(0, 0.02, 0), M({ color: '#eef2f5', roughness: 0.8 })]
   ]
 };
+export { brilla };
 export const OBJETOS_CODIGO = Object.keys(PROC);
 
 // Las piezas (geometría + material + posición dentro del objeto) normalizadas a 1 de alto
