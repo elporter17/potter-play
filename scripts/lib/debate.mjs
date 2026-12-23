@@ -71,9 +71,9 @@ function error() {
       const x = b.x + 150, ancho = b.w - 210, paso = Math.round(b.h / 12);
       let y = b.y + paso * 1.6;
       escribir(ctx, 'Tarea:', x, y, { size: Math.round(paso * 0.62), color: '#6b7fae', p: clamp(p * 4) });
-      y += paso * 1.15;
       const fp = ajustar(ctx, pregunta, ancho, mate ? 120 : 74, 46, MANO, 700);
-      fp.lineas.forEach((l, i) => escribir(ctx, l, x, y + i * fp.size * 1.25, { size: fp.size, color: TINTA, p: clamp((p - 0.1) * 3 - i * 0.6) }));
+      y += Math.max(paso * 1.15, fp.size * 0.95 + 24); // que una operación grande no pise «Tarea:»
+      fp.lineas.forEach((l, i) => escribir(ctx, l, x, y + i * fp.size * 1.25, { size: fp.size, color: TINTA, p: clamp((p - 0.1) * Math.max(3, (1 + 0.6 * (fp.lineas.length - 1)) / 0.9) - i * 0.6) }));
       y += fp.lineas.length * fp.size * 1.25 + paso * 0.5;
       const fr = ajustar(ctx, mate ? malo : `R: ${malo}`, ancho - 220, mate ? 150 : 96, 40, MANO, 700, 1);
       const anchoR = escribir(ctx, fr.lineas[0], x + (mate ? 40 : 0), y + fr.size * 0.4, { size: fr.size, color: TINTA, p: clamp((p - 0.45) * 4) });
@@ -125,7 +125,7 @@ function divide() {
       const x = b.x + 70, ancho = b.w - 140;
       const f = ajustar(ctx, pregunta, ancho, corta ? 112 : 64, corta ? 56 : 42, MANO, 700);
       const alto = f.lineas.length * f.size * 1.25, y0 = b.y + (corta ? b.h * 0.3 : b.h * 0.12) + f.size * 0.6;
-      f.lineas.forEach((l, i) => escribir(ctx, l, b.x + b.w / 2, y0 + i * f.size * 1.25, { size: f.size, color: TIZA, p: clamp(p * 2.4 - i * 0.5), align: 'center', tiza: true }));
+      f.lineas.forEach((l, i) => escribir(ctx, l, b.x + b.w / 2, y0 + i * f.size * 1.25, { size: f.size, color: TIZA, p: clamp(p * Math.max(2.4, 1 + 0.5 * (f.lineas.length - 1)) - i * 0.5), align: 'center', tiza: true }));
       // Los dos bandos
       const q = clamp((p - 0.6) / 0.35), yo = Math.max(y0 + alto + 90, b.y + b.h * 0.68);
       if (q > 0) {
@@ -281,18 +281,25 @@ export function escritorio(ctx, W, H) {
   for (let i = 0; i < 40; i++) { ctx.strokeStyle = `rgba(255,220,180,${0.02 + r() * 0.03})`; ctx.lineWidth = 2 + r() * 3; const y = r() * H; ctx.beginPath(); ctx.moveTo(0, y); ctx.bezierCurveTo(W * 0.3, y + (r() - 0.5) * 60, W * 0.7, y + (r() - 0.5) * 60, W, y + (r() - 0.5) * 40); ctx.stroke(); }
 }
 // El gancho arriba: palabras en blanco y las resaltadas en amarillo, el tamaño más grande que quepa en 2 líneas
-export function gancho(ctx, partes, { W = 1080, y = 90, max = 92, ancho = W - 120 } = {}) {
+export function gancho(ctx, partes, { W = 1080, y = 90, max = 92, ancho = W - 120, base = '#ffffff', acento = AMARILLO, sombra = false, parejo = false, fuente = BLACK } = {}) {
   const palabras = partes.flatMap(([t, r]) => t.split(' ').map((w) => ({ w, r })));
   let size = max, lineas;
   for (; size >= 48; size -= 4) {
-    ctx.font = `400 ${size}px ${BLACK}`; lineas = [[]]; let a = 0;
+    ctx.font = `400 ${size}px ${fuente}`; lineas = [[]]; let a = 0;
     for (const p of palabras) { const w = ctx.measureText(`${p.w} `).width; if (a + w > ancho && lineas.at(-1).length) { lineas.push([]); a = 0; } lineas.at(-1).push(p); a += w; }
     if (lineas.length <= 2) break;
+  }
+  // parejo: dos líneas de largo parecido (que no quede una palabra sola abajo)
+  if (parejo && lineas.length === 2) {
+    const mide = (l) => ctx.measureText(l.map((p) => p.w).join(' ')).width, todas = lineas.flat();
+    const cortes = todas.slice(1).map((_, i) => [todas.slice(0, i + 1), todas.slice(i + 1)]);
+    lineas = cortes.sort((a, b) => Math.max(...a.map(mide)) - Math.max(...b.map(mide)))[0];
   }
   ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
   lineas.forEach((l, i) => {
     const total = ctx.measureText(l.map((p) => p.w).join(' ')).width; let x = (W - total) / 2;
-    for (const p of l) { ctx.fillStyle = p.r ? AMARILLO : '#ffffff'; ctx.fillText(p.w, x, y + size * (i + 0.85) * 1.1); x += ctx.measureText(`${p.w} `).width; }
+    for (const p of l) { if (sombra) { ctx.strokeStyle = 'rgba(0,0,0,0.55)'; ctx.lineWidth = 12; ctx.lineJoin = 'round'; ctx.strokeText(p.w, x, y + size * (i + 0.85) * 1.1); }
+      ctx.fillStyle = p.r ? acento : base; ctx.fillText(p.w, x, y + size * (i + 0.85) * 1.1); x += ctx.measureText(`${p.w} `).width; }
   });
   return y + size * lineas.length * 1.1;
 }

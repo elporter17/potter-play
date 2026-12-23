@@ -56,7 +56,7 @@ export function crear(nivel, usados, h) {
   const piensa = L.piensa;
   const sonidos = [[0, 'whoosh'], [0.1, 'pop'], [piensa - 3, 'tock'], [piensa - 2, 'tick'], [piensa - 1, 'tick'], [piensa, 'whoosh'], [piensa + RECORRE, 'tada']];
   return {
-    piensa, fijo: true, finExtra: FIN, revelaEnRonda: true, sello: `¡LA ${LETRAS[buena]}!`, selloTras: RECORRE, yReloj: 1345,
+    piensa, fijo: true, arranqueEn: 1.3, finExtra: FIN, revelaEnRonda: true, sello: `¡LA ${LETRAS[buena]}!`, selloTras: RECORRE, yReloj: 1345,
     pregunta: '¿Qué cuerda llega al 🏆?', opciones: [...Array(n).keys()].map((i) => LETRAS[i]), respuesta: buena,
     resp: `Cuerda ${LETRAS[buena]}`, datos: { n, puntos, abajo, buena }, sonidos
   };
