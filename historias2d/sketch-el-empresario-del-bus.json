@@ -9,10 +9,11 @@
     "cobrador": { "elenco": "cobrador" },
     "rosa": { "elenco": "rosa" }
   },
+  "actores": [{ "id": "elias", "x": 0.2 }, { "id": "rosa", "x": 0.52 }, { "id": "cobrador", "x": 0.82 }],
   "lineas": [
-    "elias (orgullo, con telefono): ¡Vendé las tres casas y comprá el *edificio*!",
+    { "linea": "elias (orgullo): ¡Vendé las tres casas y comprá el *edificio*!", "pose": "al_oido", "objeto": "telefono" },
     "rosa (secreto, a cobrador): Qué señor más *importante*.",
-    "elias (orgullo, con telefono): ¡Que me esperen! Voy en mi *camioneta*.",
+    { "linea": "elias (orgullo): ¡Que me esperen! Voy en mi *camioneta*.", "pose": "al_oido", "objeto": "telefono" },
     "cobrador (seco, a elias): Su pasaje, caballero. Son *trece*.",
     "elias (duda, a cobrador): ¿Trece mil?",
     "cobrador (seco, a elias): Trece *pelados*.",
@@ -23,7 +24,7 @@
     "elias (susto, a cobrador): Es la otra *línea*.",
     "rosa (burla, a elias): Conteste, pues. Ahí dice «*Mami*».",
     "rosa (pedir): Denle like y sígannos, que el señor invita.",
-    "elias (pena, con telefono): ¿Aló, mami? Sí, ya llevo las *tortillas*.",
+    { "linea": "elias (pena): ¿Aló, mami? Sí, ya llevo las *tortillas*.", "pose": "al_oido", "objeto": "telefono" },
     "cobrador (reclamo, a elias): ¿Y mis trece *lempiras*?",
     "elias (descaro, remate, a cobrador): Cárguelos a la cuenta del *edificio*."
   ]

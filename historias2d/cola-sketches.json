@@ -19,7 +19,11 @@
     "sketch-la-abuela-y-el-banco",
     "sketch-fin-de-ano",
     "sketch-regreso-a-la-chamba",
-    "sketch-dia-de-reyes"
+    "sketch-dia-de-reyes",
+    "sketch-me-presta",
+    "sketch-no-hace-nada",
+    "sketch-la-cuesta-de-enero",
+    "sketch-la-adivina"
   ],
   "fechas": {
     "sketch-fin-de-ano": "2027-01-01",
@@ -40,6 +44,10 @@
     "sketch-la-pomada": ["tt"],
     "sketch-la-direccion": ["tt"],
     "sketch-el-aumento": ["tt"],
-    "sketch-la-abuela-y-el-banco": ["tt"]
+    "sketch-la-abuela-y-el-banco": ["tt"],
+    "sketch-fin-de-ano": ["tt"],
+    "sketch-regreso-a-la-chamba": ["tt"],
+    "sketch-dia-de-reyes": ["tt"],
+    "sketch-la-dieta": ["tt"]
   }
 }
