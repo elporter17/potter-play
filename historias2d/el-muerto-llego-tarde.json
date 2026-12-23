@@ -1,0 +1,1254 @@
+{
+ "tipo": "serie",
+ "slug": "el-muerto-llego-tarde",
+ "titulo": "El muerto llegó tarde",
+ "muestra": {
+  "poses": [
+   [
+    "de_pie",
+    "de pie"
+   ],
+   [
+    "brazos_cruzados",
+    "brazos cruzados"
+   ],
+   [
+    "caminar",
+    "caminar"
+   ],
+   [
+    "sostener",
+    "sostener"
+   ],
+   [
+    "señalar",
+    "señalar"
+   ],
+   [
+    "encoger_hombros",
+    "encoger hombros"
+   ]
+  ],
+  "expresiones": [
+   "neutral",
+   "sospecha",
+   "sorpresa",
+   "enojo",
+   "triste",
+   "sonrisa"
+  ],
+  "fondos": [
+   {
+    "fondo": "velorio",
+    "titulo": "velorio: la caja cerrada"
+   },
+   {
+    "fondo": "velorio",
+    "titulo": "velorio: lo que había en la caja",
+    "objetos": [
+     {
+      "id": "ataud_abierto",
+      "x": 0.5,
+      "y": 0.5,
+      "z": 0,
+      "dentro": "televisor"
+     }
+    ]
+   },
+   {
+    "fondo": "cocina_vieja",
+    "titulo": "cocina_vieja: donde se dice la verdad"
+   },
+   {
+    "fondo": "puerta_entrada",
+    "titulo": "puerta_entrada: los zapatos",
+    "objetos": [
+     {
+      "id": "zapatos",
+      "x": 0.72,
+      "y": 0.68,
+      "z": 0.3
+     }
+    ]
+   },
+   {
+    "fondo": "calle_barrio",
+    "dia": true,
+    "titulo": "calle_barrio: el cartero",
+    "objetos": [
+     {
+      "id": "perro",
+      "x": 0.82,
+      "y": 0.83,
+      "z": 0.3
+     }
+    ],
+    "actores": [
+     {
+      "id": "cartero",
+      "x": 0.4,
+      "z": 0.3,
+      "pose": "sostener",
+      "objeto": "carta"
+     }
+    ]
+   },
+   {
+    "fondo": "sala_dia",
+    "titulo": "sala_dia: la tele, ya pagada",
+    "objetos": [
+     {
+      "id": "televisor",
+      "x": 0.4,
+      "y": 0.62,
+      "z": 0.4,
+      "nuevo": true,
+      "encendida": true
+     }
+    ]
+   }
+  ]
+ },
+ "estilo": {
+  "grano": 0.03,
+  "vineta": 0.32,
+  "tonoFrio": 0.03,
+  "musica": "comica"
+ },
+ "pronunciar": {},
+ "narrador": {
+  "voz": "kokoro:em_alex",
+  "velocidad": 1,
+  "tono": -1.2
+ },
+ "personajes": {
+  "tila": {
+   "nombre": "Doña Tila",
+   "genero": "f",
+   "edad": "mayor",
+   "piel": "trigueña",
+   "ojos": "#3b2a1c",
+   "pelo": {
+    "estilo": "recogido",
+    "color": "#6d625c"
+   },
+   "ropa": {
+    "tipo": "vestido",
+    "color": "#3a2b45",
+    "zapatos": "#1d181c"
+   },
+   "accesorios": [
+    "collar",
+    "aretes"
+   ],
+   "voz": {
+    "voz": "kokoro:ef_dora",
+    "tono": -2.6,
+    "velocidad": 1
+   },
+   "subtitulo": "#E2CCFF",
+   "nota": "la viuda"
+  },
+  "delmy": {
+   "nombre": "Delmy",
+   "genero": "f",
+   "edad": "joven",
+   "piel": "morena",
+   "ojos": "#2b1c12",
+   "pelo": {
+    "estilo": "rizado",
+    "color": "#241610"
+   },
+   "ropa": {
+    "tipo": "blusa",
+    "color": "#e2a52f",
+    "pantalon": "#2f4a6d",
+    "zapatos": "#f0ead8"
+   },
+   "accesorios": [
+    "aretes"
+   ],
+   "voz": {
+    "voz": "kokoro:ef_dora",
+    "tono": 1,
+    "velocidad": 1.08
+   },
+   "subtitulo": "#FFD98A",
+   "nota": "la vecina de al lado"
+  },
+  "evaristo": {
+   "nombre": "Evaristo Paz",
+   "genero": "m",
+   "edad": "mayor",
+   "piel": "morena",
+   "complexion": "delgado",
+   "ojos": "#2b2019",
+   "pelo": {
+    "estilo": "corto",
+    "color": "#b9b4ac"
+   },
+   "ropa": {
+    "tipo": "camisa",
+    "color": "#e9e2d0",
+    "pantalon": "#4a4036",
+    "zapatos": "#5a3a22"
+   },
+   "accesorios": [
+    "sombrero",
+    "mochila"
+   ],
+   "colores": {
+    "sombrero": "#8a6a3f",
+    "mochila": "#7a4a24"
+   },
+   "voz": {
+    "voz": "kokoro:em_santa",
+    "tono": -1.5,
+    "velocidad": 1
+   },
+   "subtitulo": "#BFE8C4",
+   "nota": "el muerto"
+  },
+  "fermin": {
+   "nombre": "Don Fermín",
+   "genero": "m",
+   "edad": "mayor",
+   "piel": "clara",
+   "complexion": "robusto",
+   "ojos": "#3a2c20",
+   "pelo": {
+    "estilo": "calvo",
+    "color": "#4a3c33"
+   },
+   "ropa": {
+    "tipo": "chaleco",
+    "color": "#7a3030",
+    "interior": "#e6dcc4",
+    "pantalon": "#33302c",
+    "zapatos": "#1c1612"
+   },
+   "accesorios": [
+    "bigote",
+    "llavero"
+   ],
+   "voz": {
+    "voz": "kokoro:em_santa",
+    "tono": 2.4,
+    "velocidad": 1.08
+   },
+   "subtitulo": "#FFB59E",
+   "nota": "cuida la cuartería y cobra la renta"
+  },
+  "selvin": {
+   "nombre": "Selvin",
+   "genero": "m",
+   "edad": "joven",
+   "piel": "media",
+   "complexion": "delgado",
+   "ojos": "#2b2019",
+   "pelo": {
+    "estilo": "raya",
+    "color": "#17110d"
+   },
+   "ropa": {
+    "tipo": "camisa",
+    "color": "#8fb7d9",
+    "pantalon": "#262c3a",
+    "zapatos": "#15110e"
+   },
+   "accesorios": [
+    "lentes",
+    "corbata"
+   ],
+   "voz": {
+    "voz": "kokoro:em_alex",
+    "tono": 2.8,
+    "velocidad": 1.12
+   },
+   "subtitulo": "#9ED8FF",
+   "nota": "el de las cuotas"
+  },
+  "cartero": {
+   "nombre": "El cartero",
+   "genero": "m",
+   "edad": "mayor",
+   "piel": "morena",
+   "complexion": "delgado",
+   "ojos": "#2b2019",
+   "pelo": {
+    "estilo": "corto",
+    "color": "#b9b4ac"
+   },
+   "ropa": {
+    "tipo": "camisa",
+    "color": "#4f6f94",
+    "pantalon": "#2b3345",
+    "zapatos": "#5a3a22"
+   },
+   "accesorios": [
+    "gorra",
+    "bigote",
+    "mochila"
+   ],
+   "colores": {
+    "mochila": "#7a4a24"
+   },
+   "nota": "nunca habla"
+  },
+  "hilario": {
+   "nombre": "Hilario",
+   "genero": "m",
+   "edad": "mayor",
+   "piel": "morena",
+   "complexion": "delgado",
+   "ojos": "#2b2019",
+   "pelo": {
+    "estilo": "corto",
+    "color": "#b9b4ac"
+   },
+   "ropa": {
+    "tipo": "camisa",
+    "color": "#e9e2d0",
+    "pantalon": "#4a4036",
+    "zapatos": "#5a3a22"
+   },
+   "accesorios": [
+    "gorra",
+    "mochila"
+   ],
+   "colores": {
+    "mochila": "#7a4a24"
+   },
+   "voz": {
+    "voz": "kokoro:em_santa",
+    "tono": -1.5,
+    "velocidad": 1
+   },
+   "subtitulo": "#BFE8C4",
+   "nota": "solo en la parte 5"
+  }
+ },
+ "episodios": [
+  {
+   "parte": 1,
+   "titulo": "El muerto llegó tarde",
+   "portada": {},
+   "gancho": "El muerto llegó a su propio velorio",
+   "descripcion": "Diecinueve años de casada, y ningún vecino le había visto la cara al marido de doña Tila. Hasta la noche del velorio.",
+   "hashtags": [
+    "humornegro",
+    "intriga",
+    "honduras",
+    "parte1"
+   ],
+   "escenas": [
+    {
+     "fondo": "velorio",
+     "oscuridad": 0.42,
+     "luces": [
+      {
+       "tipo": "punto",
+       "x": 60,
+       "y": 826,
+       "radio": 620,
+       "color": "#ffcf8a",
+       "fuerza": 0.7
+      },
+      {
+       "tipo": "punto",
+       "x": 1010,
+       "y": 826,
+       "radio": 620,
+       "color": "#ffcf8a",
+       "fuerza": 0.7
+      },
+      {
+       "tipo": "punto",
+       "x": 540,
+       "y": 900,
+       "radio": 1000,
+       "color": "#ffe2b8",
+       "fuerza": 0.6
+      }
+     ],
+     "musica": 0.3,
+     "actores": [
+      {
+       "id": "evaristo",
+       "x": 0.17,
+       "z": 0.25,
+       "pose": "de_pie",
+       "expresion": "sonrisa",
+       "mira": "der"
+      },
+      {
+       "id": "fermin",
+       "x": 0.59,
+       "z": 0.42,
+       "pose": "asustado",
+       "expresion": "terror",
+       "mira": "izq"
+      },
+      {
+       "id": "delmy",
+       "x": 0.86,
+       "z": 0.25,
+       "pose": "boca_tapada",
+       "expresion": "sorpresa",
+       "mira": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.45
+      ],
+      "acercar": 0.05
+     },
+     "cola": 0.3,
+     "lineas": [
+      {
+       "texto": "El muerto llegó a su propio velorio. Cuarenta minutos tarde.",
+       "antes": 0.15,
+       "pausa": 0.35,
+       "acciones": [
+        {
+         "en": 0.3,
+         "quien": "evaristo",
+         "pose": "saludar"
+        },
+        {
+         "en": "@Cuarenta",
+         "sonido": "redoble",
+         "volumen": 0.7
+        },
+        {
+         "en": "@Cuarenta",
+         "camara": {
+          "plano": "medio",
+          "a": "evaristo",
+          "y": 0.38,
+          "acercar": 0.05,
+          "dur": 0
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "velorio",
+     "oscuridad": 0.42,
+     "luces": [
+      {
+       "tipo": "punto",
+       "x": 60,
+       "y": 826,
+       "radio": 620,
+       "color": "#ffcf8a",
+       "fuerza": 0.7
+      },
+      {
+       "tipo": "punto",
+       "x": 1010,
+       "y": 826,
+       "radio": 620,
+       "color": "#ffcf8a",
+       "fuerza": 0.7
+      },
+      {
+       "tipo": "punto",
+       "x": 540,
+       "y": 900,
+       "radio": 1000,
+       "color": "#ffe2b8",
+       "fuerza": 0.6
+      }
+     ],
+     "transicion": "negro",
+     "rotulo": "Una hora antes",
+     "musica": 0.3,
+     "actores": [
+      {
+       "id": "tila",
+       "x": 0.24,
+       "z": 0.3,
+       "pose": "abrazarse",
+       "expresion": "triste",
+       "mira": "der"
+      },
+      {
+       "id": "delmy",
+       "x": 0.78,
+       "z": 0.3,
+       "pose": "de_pie",
+       "expresion": "serio",
+       "mira": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "acercar": 0.1
+     },
+     "lineas": [
+      {
+       "texto": "Velaban a Evaristo Paz, el marido de doña Tila. Diecinueve años casados, y ningún vecino le había visto la cara.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@ningún",
+         "camara": {
+          "plano": "medio",
+          "a": "tila",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "velorio",
+     "oscuridad": 0.42,
+     "luces": [
+      {
+       "tipo": "punto",
+       "x": 60,
+       "y": 826,
+       "radio": 620,
+       "color": "#ffcf8a",
+       "fuerza": 0.7
+      },
+      {
+       "tipo": "punto",
+       "x": 1010,
+       "y": 826,
+       "radio": 620,
+       "color": "#ffcf8a",
+       "fuerza": 0.7
+      },
+      {
+       "tipo": "punto",
+       "x": 540,
+       "y": 900,
+       "radio": 1000,
+       "color": "#ffe2b8",
+       "fuerza": 0.6
+      }
+     ],
+     "musica": 0.3,
+     "actores": [
+      {
+       "id": "tila",
+       "x": 0.24,
+       "z": 0.3,
+       "pose": "abrazarse",
+       "expresion": "triste",
+       "mira": "der"
+      },
+      {
+       "id": "delmy",
+       "x": 0.78,
+       "z": 0.3,
+       "pose": "de_pie",
+       "expresion": "serio",
+       "mira": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.53
+      ],
+      "acercar": 0.05
+     },
+     "cola": 0.35,
+     "lineas": [
+      {
+       "quien": "delmy",
+       "texto": "Vivo pared de por medio, doña Tila, y nunca se oyó nada.",
+       "antes": 0.1,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "delmy",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        }
+       ]
+      },
+      {
+       "quien": "tila",
+       "texto": "Es que Evaristo era rapidito. Cuando una se daba cuenta, ya se había ido.",
+       "antes": 0.15,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "tila",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        },
+        {
+         "en": 0,
+         "quien": "tila",
+         "pose": "encoger_hombros"
+        },
+        {
+         "en": "fin",
+         "quien": "delmy",
+         "expresion": "incredulo"
+        },
+        {
+         "en": "fin",
+         "camara": {
+          "plano": "primer",
+          "a": "delmy",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        },
+        {
+         "en": "fin",
+         "sonido": "plop"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "velorio",
+     "oscuridad": 0.42,
+     "luces": [
+      {
+       "tipo": "punto",
+       "x": 60,
+       "y": 826,
+       "radio": 620,
+       "color": "#ffcf8a",
+       "fuerza": 0.7
+      },
+      {
+       "tipo": "punto",
+       "x": 1010,
+       "y": 826,
+       "radio": 620,
+       "color": "#ffcf8a",
+       "fuerza": 0.7
+      },
+      {
+       "tipo": "punto",
+       "x": 540,
+       "y": 900,
+       "radio": 1000,
+       "color": "#ffe2b8",
+       "fuerza": 0.6
+      }
+     ],
+     "musica": 0.3,
+     "actores": [
+      {
+       "id": "fermin",
+       "x": 0.27,
+       "z": 0.25,
+       "pose": "pecho",
+       "expresion": "orgullo",
+       "mira": "der"
+      },
+      {
+       "id": "delmy",
+       "x": 0.76,
+       "z": 0.3,
+       "pose": "brazos_cruzados",
+       "expresion": "sospecha",
+       "mira": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": "fermin",
+      "acercar": 0.05
+     },
+     "cola": 0.35,
+     "lineas": [
+      {
+       "quien": "fermin",
+       "texto": "Yo sí lo conocí. ¡Éramos uña y mugre!",
+       "antes": 0.1
+      },
+      {
+       "quien": "delmy",
+       "texto": "¿Y usted cuál era, don Fermín?",
+       "antes": 0.1,
+       "pausa": 0.45,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "delmy",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        },
+        {
+         "en": "fin",
+         "quien": "fermin",
+         "expresion": "enojo",
+         "pose": "de_pie"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "velorio",
+     "oscuridad": 0.42,
+     "luces": [
+      {
+       "tipo": "punto",
+       "x": 60,
+       "y": 826,
+       "radio": 620,
+       "color": "#ffcf8a",
+       "fuerza": 0.7
+      },
+      {
+       "tipo": "punto",
+       "x": 1010,
+       "y": 826,
+       "radio": 620,
+       "color": "#ffcf8a",
+       "fuerza": 0.7
+      },
+      {
+       "tipo": "punto",
+       "x": 540,
+       "y": 900,
+       "radio": 1000,
+       "color": "#ffe2b8",
+       "fuerza": 0.6
+      }
+     ],
+     "musica": 0.3,
+     "actores": [
+      {
+       "id": "selvin",
+       "x": 0.17,
+       "z": 0.25,
+       "pose": "leer",
+       "expresion": "serio",
+       "mira": "der",
+       "objeto": "papel"
+      },
+      {
+       "id": "tila",
+       "x": 0.88,
+       "z": 0.3,
+       "pose": "abrazarse",
+       "expresion": "triste",
+       "mira": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.53
+      ],
+      "acercar": 0.05
+     },
+     "cola": 0.35,
+     "lineas": [
+      {
+       "quien": "selvin",
+       "texto": "Mi pésame, señora. Vengo por la tele. Su marido debe catorce cuotas.",
+       "antes": 0.1,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "selvin",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        }
+       ]
+      },
+      {
+       "quien": "tila",
+       "texto": "Ahí está él. Cóbrele.",
+       "antes": 0.15,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "completo",
+          "a": [
+           0.5,
+           0.53
+          ],
+          "acercar": 0.05,
+          "dur": 0
+         }
+        },
+        {
+         "en": 0,
+         "quien": "tila",
+         "pose": "señalar",
+         "expresion": "serio"
+        },
+        {
+         "en": "fin",
+         "sonido": "redoble",
+         "volumen": 0.6
+        },
+        {
+         "en": "fin",
+         "quien": "selvin",
+         "expresion": "confundido"
+        }
+       ]
+      },
+      {
+       "quien": "selvin",
+       "texto": "¿Y por qué la caja está cerrada?",
+       "antes": 0.1,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "selvin",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        }
+       ]
+      },
+      {
+       "quien": "tila",
+       "texto": "Él la pidió así. Nunca le gustó dar la cara.",
+       "antes": 0.1,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "tila",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        },
+        {
+         "en": 0,
+         "quien": "tila",
+         "pose": "abrazarse",
+         "expresion": "triste"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "calle_barrio",
+     "dia": true,
+     "transicion": "negro",
+     "musica": 0.35,
+     "objetos": [
+      {
+       "id": "perro",
+       "x": 0.86,
+       "y": 0.84,
+       "z": 0.4,
+       "flip": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "cartero",
+       "x": 0.24,
+       "z": 0.25,
+       "pose": "sostener",
+       "expresion": "neutral",
+       "mira": "der",
+       "objeto": "carta"
+      },
+      {
+       "id": "fermin",
+       "x": 0.66,
+       "z": 0.3,
+       "pose": "abrazar",
+       "expresion": "sonrisa",
+       "mira": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.55
+      ],
+      "acercar": 0.05
+     },
+     "lineas": [
+      {
+       "texto": "De Evaristo solo llegaban cartas, una al mes. El cartero tocaba dos veces, el perro ladraba, y don Fermín recibía todo.",
+       "antes": 0.2,
+       "acciones": [
+        {
+         "en": "@tocaba",
+         "sonido": "toc"
+        },
+        {
+         "en": "@dos",
+         "sonido": "toc"
+        },
+        {
+         "en": "@ladraba,",
+         "sonido": "ladrido",
+         "volumen": 0.6
+        },
+        {
+         "en": "@recibía",
+         "quien": "fermin",
+         "pose": "sostener",
+         "objeto": "carta"
+        },
+        {
+         "en": "@recibía",
+         "quien": "cartero",
+         "pose": "de_pie",
+         "objeto": null
+        }
+       ]
+      },
+      {
+       "texto": "También cobraba la renta para una dueña que nadie había visto.",
+       "antes": 0.1,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "fermin",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        },
+        {
+         "en": 0,
+         "quien": "fermin",
+         "expresion": "sospecha"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "velorio",
+     "oscuridad": 0.42,
+     "luces": [
+      {
+       "tipo": "punto",
+       "x": 60,
+       "y": 826,
+       "radio": 620,
+       "color": "#ffcf8a",
+       "fuerza": 0.7
+      },
+      {
+       "tipo": "punto",
+       "x": 1010,
+       "y": 826,
+       "radio": 620,
+       "color": "#ffcf8a",
+       "fuerza": 0.7
+      },
+      {
+       "tipo": "punto",
+       "x": 540,
+       "y": 900,
+       "radio": 1000,
+       "color": "#ffe2b8",
+       "fuerza": 0.6
+      }
+     ],
+     "transicion": "negro",
+     "musica": "silencio",
+     "actores": [
+      {
+       "id": "evaristo",
+       "x": 0.17,
+       "z": 0.25,
+       "pose": "de_pie",
+       "expresion": "sonrisa",
+       "mira": "der",
+       "visible": false
+      },
+      {
+       "id": "fermin",
+       "x": 0.59,
+       "z": 0.42,
+       "pose": "de_pie",
+       "expresion": "neutral",
+       "mira": "izq"
+      },
+      {
+       "id": "delmy",
+       "x": 0.86,
+       "z": 0.25,
+       "pose": "de_pie",
+       "expresion": "neutral",
+       "mira": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.55,
+       0.53
+      ],
+      "acercar": 0.05
+     },
+     "cola": 0.4,
+     "lineas": [
+      {
+       "texto": "Esa noche tocaron. Dos veces.",
+       "antes": 0.5,
+       "pausa": 1,
+       "acciones": [
+        {
+         "en": -0.4,
+         "sonido": "toc"
+        },
+        {
+         "en": -0.05,
+         "sonido": "toc"
+        },
+        {
+         "en": "fin",
+         "sonido": "ladrido",
+         "volumen": 0.6
+        },
+        {
+         "en": "@tocaron.",
+         "quien": "fermin",
+         "pose": "de_perfil",
+         "expresion": "sospecha"
+        }
+       ]
+      },
+      {
+       "quien": "evaristo",
+       "texto": "Perdonen la tardanza. Soy Evaristo Paz.",
+       "antes": 0.1,
+       "acciones": [
+        {
+         "en": -0.1,
+         "quien": "evaristo",
+         "visible": true
+        },
+        {
+         "en": -0.1,
+         "camara": {
+          "plano": "medio",
+          "a": "evaristo",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        },
+        {
+         "en": "@Soy",
+         "quien": "evaristo",
+         "pose": "pecho"
+        }
+       ]
+      },
+      {
+       "quien": "fermin",
+       "texto": "¡Don Evaristo! ¡Está igualito!",
+       "antes": 0.7,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": -0.6,
+         "camara": {
+          "plano": "completo",
+          "a": [
+           0.55,
+           0.53
+          ],
+          "acercar": 0.05,
+          "dur": 0
+         }
+        },
+        {
+         "en": -0.6,
+         "quien": "fermin",
+         "pose": "asustado",
+         "expresion": "terror"
+        },
+        {
+         "en": -0.6,
+         "quien": "delmy",
+         "pose": "boca_tapada",
+         "expresion": "sorpresa"
+        },
+        {
+         "en": -0.55,
+         "sonido": "tantan",
+         "volumen": 0.8
+        },
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "fermin",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        },
+        {
+         "en": 0.05,
+         "quien": "fermin",
+         "pose": "brazos_abiertos",
+         "expresion": "sonrisa"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "cocina_vieja",
+     "oscuridad": 0.3,
+     "luces": [
+      {
+       "tipo": "punto",
+       "x": 560,
+       "y": 760,
+       "radio": 1150,
+       "color": "#ffe2b8",
+       "fuerza": 0.75
+      }
+     ],
+     "transicion": "corte",
+     "musica": 0.2,
+     "actores": [
+      {
+       "id": "delmy",
+       "x": 0.2,
+       "z": 0.25,
+       "pose": "reclamar",
+       "expresion": "sorpresa",
+       "mira": "der"
+      },
+      {
+       "id": "tila",
+       "x": 0.8,
+       "z": 0.28,
+       "pose": "abrazarse",
+       "expresion": "angustiado",
+       "mira": "izq"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.53
+      ],
+      "acercar": 0.05
+     },
+     "cola": 1.1,
+     "lineas": [
+      {
+       "quien": "delmy",
+       "texto": "¡Doña Tila, su marido está vivo!",
+       "antes": 0.15
+      },
+      {
+       "quien": "tila",
+       "texto": "No puede ser, mija.",
+       "antes": 0.1,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "tila",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        }
+       ]
+      },
+      {
+       "quien": "delmy",
+       "texto": "¡Si anda saludando!",
+       "antes": 0.05,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "delmy",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        }
+       ]
+      },
+      {
+       "quien": "tila",
+       "texto": "No puede ser… porque yo nunca he tenido marido.",
+       "antes": 0.3,
+       "pausa": 0.2,
+       "musica": "silencio",
+       "acciones": [
+        {
+         "en": 0,
+         "musica": "silencio"
+        },
+        {
+         "en": 0,
+         "camara": {
+          "plano": "primer",
+          "a": "tila",
+          "acercar": 0.12,
+          "dur": 0
+         }
+        },
+        {
+         "en": "fin",
+         "efecto": "golpe"
+        },
+        {
+         "en": "fin",
+         "quien": "delmy",
+         "expresion": "asombro",
+         "pose": "manos_cara"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

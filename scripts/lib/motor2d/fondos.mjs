@@ -258,3 +258,7 @@ Object.assign(FONDOS, FONDOS_DEPTO, FONDOS_BARRIO, FONDOS_DIA, FONDOS_OFICIO);
 Object.assign(OBJETOS, OBJETOS_DEPTO, OBJETOS_BARRIO, OBJETOS_DIA, OBJETOS_OFICIO);
 NOMBRES_FONDOS.splice(0, NOMBRES_FONDOS.length, ...Object.keys(FONDOS));
 NOMBRES_OBJETOS.splice(0, NOMBRES_OBJETOS.length, ...Object.keys(OBJETOS));
+// Objetos para enredos (objetos-enredo.mjs): ataúd abierto, televisor, zapatos y sobre
+import { OBJETOS_ENREDO } from './objetos-enredo.mjs';
+Object.assign(OBJETOS, OBJETOS_ENREDO);
+NOMBRES_OBJETOS.push(...Object.keys(OBJETOS_ENREDO));
