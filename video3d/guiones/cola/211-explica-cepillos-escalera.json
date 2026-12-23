@@ -1,0 +1,90 @@
+{
+  "id": "explica-cepillos-escalera",
+  "motor": "explica",
+  "titulo": "Los cepillos de la escalera",
+  "categoria": "comofunciona",
+  "etiquetas": ["comofunciona", "calle", "objetos", "seguridad", "centrocomercial", "curiosidades"],
+  "descripcion": "Los cepillos de la escalera eléctrica no son para limpiar zapatos: te alejan de la rendija donde se atoran los cordones y la ropa.",
+  "musica": "electro",
+  "paleta": { "a": "#dbe4ee", "b": "#8fa3b8" },
+  "gancho": "Ese cepillito no es para tus zapatos, aunque así lo uses.",
+  "picardia": "En esa rendija no se mete nada. Ni la puntita del zapato.",
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "¿Has visto los cepillos a los lados de la escalera eléctrica? No son un lustrabotas: son un sistema de seguridad.",
+      "clave": "los cepillos",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "escalera_electrica", "x": 0.5, "y": 0.5, "ancho": 780, "anim": "pop", "en": 0 },
+        { "marca": true, "x": 0.3, "y": 0.53, "radio": 90, "en": "cepillos" },
+        { "etiqueta": "estos", "x": 0.2, "y": 0.725, "color": "#d93427", "a": [0.28, 0.575], "en": "lados" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Entre el escalón que se mueve y la pared que está fija queda una rendija. Y ahí se puede atorar algo.",
+      "clave": "una rendija",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "escalera_rendija", "x": 0.5, "y": 0.49, "ancho": 880, "anim": "pop", "en": 0 },
+        { "etiqueta": "escalón", "x": 0.24, "y": 0.7, "color": "#2f6fd0", "a": [0.3, 0.58], "en": "escalón" },
+        { "etiqueta": "pared fija", "x": 0.77, "y": 0.7, "color": "#6b4fe0", "a": [0.68, 0.56], "en": "pared" },
+        { "marca": true, "x": 0.593, "y": 0.572, "radio": 58, "en": "rendija" },
+        { "etiqueta": "rendija", "x": 0.5, "y": 0.755, "color": "#d93427", "a": [0.585, 0.6], "en": "rendija" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "El cepillo empuja lejos de ahí lo que te cuelga: la falda, los cordones, la correa del bolso.",
+      "clave": "lo que te cuelga",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "falda", "x": 0.26, "y": 0.39, "ancho": 320, "anim": "pop", "en": "falda" },
+        { "svg": "tenis_cordon", "x": 0.67, "y": 0.45, "ancho": 460, "anim": "pop", "en": "cordones" },
+        { "svg": "bolso", "x": 0.42, "y": 0.65, "ancho": 290, "anim": "pop", "en": "correa" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Y también es un truco mental: sientes el roce en el pie y te quitas solito, sin pensarlo.",
+      "clave": "un truco mental",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "escalera_rendija", "x": 0.5, "y": 0.58, "ancho": 860, "anim": "pop", "en": 0 },
+        { "svg": "tenis_cordon", "x": 0.345, "y": 0.538, "ancho": 440, "anim": "slideIn", "desde": "izquierda", "en": "roce" },
+        { "etiqueta": "¡roce!", "x": 0.74, "y": 0.38, "color": "#d93427", "a": [0.52, 0.55], "en": "roce" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "En inglés se llaman deflectores de falda. Pero esa falda no es la tuya: es el panel de metal de al lado.",
+      "clave": "deflectores de falda",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "escalera_rendija", "x": 0.5, "y": 0.57, "ancho": 840, "anim": "pop", "en": 0 },
+        { "svg": "falda", "x": 0.24, "y": 0.34, "ancho": 220, "anim": "pop", "en": "falda" },
+        { "svg": "tache", "x": 0.24, "y": 0.34, "ancho": 170, "anim": "pop", "en": "no es" },
+        { "etiqueta": "esta es la «falda»", "x": 0.68, "y": 0.77, "color": "#6b4fe0", "a": [0.655, 0.63], "en": "panel" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que los zapatos se limpian en casa. Ahí vas de pasajero, no de cliente.",
+      "clave": "de pasajero",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "escalera_electrica": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 640 640\"><path d='M30 600 L170 120 H470 L610 600 Z' fill='#5b6572'/><path d='M120 560 H520 L500 484 H140 Z' fill='#78838f'/><path d='M120 560 H520' stroke='#f5c542' stroke-width='9.0'/><path d='M140 484 H500 L481 413 H159 Z' fill='#8d98a6'/><path d='M140 484 H500' stroke='#f5c542' stroke-width='8.3'/><path d='M159 413 H481 L464 348 H176 Z' fill='#78838f'/><path d='M159 413 H481' stroke='#f5c542' stroke-width='7.6'/><path d='M176 348 H464 L449 288 H191 Z' fill='#8d98a6'/><path d='M176 348 H464' stroke='#f5c542' stroke-width='6.9'/><path d='M191 288 H449 L435 236 H205 Z' fill='#78838f'/><path d='M191 288 H449' stroke='#f5c542' stroke-width='6.2'/><path d='M205 236 H435 L424 193 H216 Z' fill='#8d98a6'/><path d='M205 236 H435' stroke='#f5c542' stroke-width='5.5'/><path d='M216 193 H424 L415 159 H225 Z' fill='#78838f'/><path d='M216 193 H424' stroke='#f5c542' stroke-width='4.8'/><path d='M225 159 H415 L410 140 H230 Z' fill='#8d98a6'/><path d='M225 159 H415' stroke='#f5c542' stroke-width='4.1'/><path d='M120 580 L230 140 L204 140 L66 580 Z' fill='#c3ccd6'/><path d='M520 580 L410 140 L436 140 L574 580 Z' fill='#aab5c1'/><path d='M66 580 L204 140 V60 L30 470 V580 Z' fill='#bfe6f7' opacity='0.75'/><path d='M574 580 L436 140 V60 L610 470 V580 Z' fill='#a5d4ea' opacity='0.75'/><path d='M30 560 V470 Q30 440 44 410 L190 74 Q200 50 214 56 Q226 62 218 84' fill='none' stroke='#23262f' stroke-width='26' stroke-linecap='round' stroke-linejoin='round'/><path d='M610 560 V470 Q610 440 596 410 L450 74 Q440 50 426 56 Q414 62 422 84' fill='none' stroke='#23262f' stroke-width='26' stroke-linecap='round' stroke-linejoin='round'/><path d='M116.0 560.0 l30 -4 M118.6 550.5 l30 -4 M121.2 540.9 l30 -4 M123.8 531.4 l30 -4 M126.4 521.9 l30 -4 M129.0 512.3 l30 -4 M131.6 502.8 l30 -4 M134.2 493.3 l30 -4 M136.8 483.7 l30 -4 M139.4 474.2 l30 -4 M142.0 464.7 l30 -4 M144.7 455.1 l30 -4 M147.3 445.6 l30 -4 M149.9 436.0 l30 -4 M152.5 426.5 l30 -4 M155.1 417.0 l30 -4 M157.7 407.4 l30 -4 M160.3 397.9 l30 -4 M162.9 388.4 l30 -4 M165.5 378.8 l30 -4 M168.1 369.3 l30 -4 M170.7 359.8 l30 -4 M173.3 350.2 l30 -4 M175.9 340.7 l30 -4 M178.5 331.2 l30 -4 M181.1 321.6 l30 -4 M183.7 312.1 l30 -4 M186.3 302.6 l30 -4 M188.9 293.0 l30 -4 M191.5 283.5 l30 -4 M194.1 274.0 l30 -4 M196.7 264.4 l30 -4 M199.3 254.9 l30 -4 M202.0 245.3 l30 -4 M204.6 235.8 l30 -4 M207.2 226.3 l30 -4 M209.8 216.7 l30 -4 M212.4 207.2 l30 -4 M215.0 197.7 l30 -4 M217.6 188.1 l30 -4 M220.2 178.6 l30 -4 M222.8 169.1 l30 -4 M225.4 159.5 l30 -4 M228.0 150.0 l30 -4' stroke='#1d1d2b' stroke-width='5'/><path d='M524.0 560.0 l-30 -4 M521.4 550.5 l-30 -4 M518.8 540.9 l-30 -4 M516.2 531.4 l-30 -4 M513.6 521.9 l-30 -4 M511.0 512.3 l-30 -4 M508.4 502.8 l-30 -4 M505.8 493.3 l-30 -4 M503.2 483.7 l-30 -4 M500.6 474.2 l-30 -4 M498.0 464.7 l-30 -4 M495.3 455.1 l-30 -4 M492.7 445.6 l-30 -4 M490.1 436.0 l-30 -4 M487.5 426.5 l-30 -4 M484.9 417.0 l-30 -4 M482.3 407.4 l-30 -4 M479.7 397.9 l-30 -4 M477.1 388.4 l-30 -4 M474.5 378.8 l-30 -4 M471.9 369.3 l-30 -4 M469.3 359.8 l-30 -4 M466.7 350.2 l-30 -4 M464.1 340.7 l-30 -4 M461.5 331.2 l-30 -4 M458.9 321.6 l-30 -4 M456.3 312.1 l-30 -4 M453.7 302.6 l-30 -4 M451.1 293.0 l-30 -4 M448.5 283.5 l-30 -4 M445.9 274.0 l-30 -4 M443.3 264.4 l-30 -4 M440.7 254.9 l-30 -4 M438.0 245.3 l-30 -4 M435.4 235.8 l-30 -4 M432.8 226.3 l-30 -4 M430.2 216.7 l-30 -4 M427.6 207.2 l-30 -4 M425.0 197.7 l-30 -4 M422.4 188.1 l-30 -4 M419.8 178.6 l-30 -4 M417.2 169.1 l-30 -4 M414.6 159.5 l-30 -4 M412.0 150.0 l-30 -4' stroke='#1d1d2b' stroke-width='5'/><path d='M20 600 H620 L632 632 H8 Z' fill='#39404d'/><path d='M150 600 V630 M200 600 V630 M250 600 V630 M300 600 V630 M350 600 V630 M400 600 V630 M450 600 V630 M500 600 V630' stroke='#f5c542' stroke-width='8'/></svg>",
+    "escalera_rendija": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 640 460\"><rect x='4' y='4' width='632' height='452' rx='26' fill='#dfe8f0'/><clipPath id='er'><rect x='4' y='4' width='632' height='452' rx='26'/></clipPath><g clip-path='url(#er)'><rect x='410' y='4' width='90' height='452' fill='#aab5c1'/><rect x='500' y='4' width='140' height='452' fill='#7d8996'/><path d='M424 4 V456' stroke='#c9d2dc' stroke-width='8'/><rect x='376' y='280' width='34' height='180' fill='#1d1d2b'/><rect x='4' y='280' width='372' height='180' fill='#6b7683'/><path d='M20 280 v-22 h16 v22 M51 280 v-22 h16 v22 M82 280 v-22 h16 v22 M113 280 v-22 h16 v22 M144 280 v-22 h16 v22 M175 280 v-22 h16 v22 M206 280 v-22 h16 v22 M237 280 v-22 h16 v22 M268 280 v-22 h16 v22 M299 280 v-22 h16 v22 M330 280 v-22 h16 v22 M361 280 v-22 h16 v22' fill='#8d98a6'/><rect x='346' y='258' width='30' height='22' fill='#f5c542'/><rect x='4' y='300' width='372' height='10' fill='#55606c'/><rect x='392' y='148' width='30' height='58' rx='8' fill='#39404d'/><path d='M394 152 Q340 154 316 176 M394 158 Q340 160 316 182 M394 164 Q340 166 316 188 M394 170 Q340 172 316 194 M394 176 Q340 178 316 200 M394 182 Q340 184 316 206 M394 188 Q340 190 316 212 M394 194 Q340 196 316 218 M394 200 Q340 202 316 224' fill='none' stroke='#23262f' stroke-width='5' stroke-linecap='round'/></g></svg>",
+    "falda": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 340 340\"><path d='M104 20 H236 L318 300 Q170 344 22 300 Z' fill='#e0559a'/><path d='M200 20 H236 L318 300 Q270 316 226 322 Z' fill='#b93c7a'/><path d='M130 56 L92 312 M170 56 V324' stroke='#b93c7a' stroke-width='8' stroke-linecap='round'/><rect x='98' y='14' width='144' height='34' rx='10' fill='#8f2a5c'/><path d='M22 300 Q170 344 318 300' fill='none' stroke='#ffd0e6' stroke-width='10'/></svg>",
+    "tenis_cordon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 480 330\"><ellipse cx='240' cy='300' rx='210' ry='10' fill='#000000' opacity='0.18'/><path d='M40 120 Q60 84 110 92 L150 96 Q176 150 250 160 L380 186 Q446 200 446 252 V262 H40 Z' fill='#3f8fe0'/><path d='M40 200 Q160 220 446 236 V262 H40 Z' fill='#2f6fc0'/><path d='M30 256 H452 Q458 294 430 294 H54 Q26 294 30 256 Z' fill='#ffffff'/><path d='M40 120 Q60 84 110 92 L104 190 Q70 190 40 180 Z' fill='#2f6fc0'/><path d='M168 118 L206 166 M200 106 L240 164 M160 150 L226 118 M196 166 L262 128' stroke='#ffffff' stroke-width='11' stroke-linecap='round'/><path d='M236 120 Q300 40 350 90 Q380 130 430 90 Q460 70 466 110' fill='none' stroke='#ffffff' stroke-width='11' stroke-linecap='round'/><path d='M240 124 Q260 60 220 40 Q186 30 180 66' fill='none' stroke='#ffffff' stroke-width='11' stroke-linecap='round'/></svg>",
+    "bolso": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 340 400\"><path d='M70 190 Q60 20 170 20 Q280 20 270 190' fill='none' stroke='#7a4a24' stroke-width='18'/><path d='M40 180 H300 L322 350 Q324 384 290 384 H50 Q16 384 18 350 Z' fill='#c9803f'/><path d='M260 180 H300 L322 350 Q324 384 290 384 H250 Q280 380 278 350 Z' fill='#a5652d'/><path d='M40 180 H300 L306 240 Q170 290 34 240 Z' fill='#b56f33'/><rect x='150' y='236' width='40' height='46' rx='8' fill='#f5c542'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Su función es de seguridad: apartan cordones, faldas y correas del mecanismo, y el roce hace que la persona retire el pie", "fuente": "Mental Floss (https://www.mentalfloss.com/culture/design/why-escalators-have-brushes-on-sides)" },
+    { "dato": "Se llaman «skirt deflectors»; la «falda» es el panel metálico junto a los escalones, y entre los dos hay una rendija", "fuente": "Jalopnik (https://jalopnik.com/heres-what-those-brushes-on-escalator-sides-are-for-and-1848235830)" }
+  ],
+  "nota": "No todas las escaleras los llevan: depende del país y de la antigüedad del equipo. El dibujo de la rendija está muy exagerado."
+}

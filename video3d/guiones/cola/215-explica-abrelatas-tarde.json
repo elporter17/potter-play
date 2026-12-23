@@ -1,0 +1,91 @@
+{
+  "id": "explica-abrelatas-tarde",
+  "motor": "explica",
+  "titulo": "La lata que no sabían abrir",
+  "categoria": "curiosidad",
+  "etiquetas": ["inventos", "comida", "objetos", "cocina", "historia", "curiosidades"],
+  "descripcion": "La lata de comida se patentó en 1810 y el abrelatas llegó casi 50 años después. Mientras tanto, la etiqueta pedía cincel y martillo.",
+  "musica": "pop",
+  "paleta": { "a": "#f3e0b4", "b": "#c79a55" },
+  "gancho": "Inventaron la lata y se les olvidó un detallito.",
+  "picardia": "Para cenar no hacía falta saber cocinar: hacía falta un albañil.",
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "La lata de comida se patentó en 1810. El abrelatas llegó casi 50 años después.",
+      "voz": "La lata de comida se patentó en mil ochocientos diez. El abrelatas llegó casi cincuenta años después.",
+      "clave": "casi 50 años después",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "lata_vieja", "x": 0.32, "y": 0.5, "ancho": 400, "anim": "pop", "en": 0 },
+        { "numero": "1810", "x": 0.32, "y": 0.68, "color": "#2f6fd0", "tam": 92, "en": "1810" },
+        { "svg": "abrelatas_palanca", "x": 0.75, "y": 0.5, "ancho": 420, "anim": "pop", "en": "abrelatas" },
+        { "numero": "1855", "x": 0.75, "y": 0.63, "color": "#d93427", "tam": 92, "en": "casi" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "¿Y mientras tanto? La etiqueta traía instrucciones: córtela por la orilla, con cincel y martillo.",
+      "clave": "cincel y martillo",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "etiqueta_vieja", "x": 0.5, "y": 0.4, "ancho": 760, "anim": "pop", "en": 0 },
+        { "svg": "cincel_martillo", "x": 0.5, "y": 0.66, "ancho": 430, "anim": "pop", "en": "cincel" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "No exageraban. Aquellas latas eran de hierro, y vacías pesaban más que la comida que traían.",
+      "clave": "de hierro",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "balanza_lata", "x": 0.5, "y": 0.52, "ancho": 820, "anim": "pop", "en": 0 },
+        { "etiqueta": "la lata", "x": 0.24, "y": 0.7, "color": "#d93427", "en": "vacías" },
+        { "etiqueta": "la comida", "x": 0.76, "y": 0.62, "color": "#2f9e5a", "en": "comida" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "En 1855 un británico hizo el abrelatas de palanca. Tres años después, en Estados Unidos patentaron otro.",
+      "voz": "En mil ochocientos cincuenta y cinco, un británico hizo el abrelatas de palanca. Tres años después, en Estados Unidos patentaron otro.",
+      "clave": "abrelatas de palanca",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "abrelatas_palanca", "x": 0.5, "y": 0.48, "ancho": 760, "anim": "pop", "en": 0 },
+        { "numero": "1855", "x": 0.5, "y": 0.33, "color": "#2f6fd0", "tam": 96, "en": "1855" },
+        { "etiqueta": "el otro: 1858", "x": 0.5, "y": 0.66, "color": "#e07b1a", "en": "Tres" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y daba miedo usarlo. En muchas tiendas te abrían la lata ahí mismo, y te la llevabas destapada.",
+      "clave": "destapada",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "tendero", "x": 0.32, "y": 0.5, "ancho": 420, "anim": "pop", "en": 0 },
+        { "svg": "lata_abierta", "x": 0.74, "y": 0.57, "ancho": 340, "anim": "pop", "en": "abrían" },
+        { "etiqueta": "para llevar", "x": 0.74, "y": 0.73, "color": "#d93427", "en": "llevabas" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Casi medio siglo para abrir una lata. Y tú te rindes con el abrefácil.",
+      "clave": "el abrefácil",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "lata_vieja": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 360 440\"><ellipse cx='180' cy='426' rx='150' ry='10' fill='#000000' opacity='0.18'/><path d='M40 70 V380 Q40 420 180 420 Q320 420 320 380 V70 Z' fill='#8d8577'/><path d='M244 70 H320 V380 Q320 408 244 416 Z' fill='#6e675b'/><path d='M40 130 Q180 166 320 130 V330 Q180 366 40 330 Z' fill='#e9d9ae'/><path d='M244 150 Q290 144 320 130 V330 Q290 344 244 350 Z' fill='#cdbb8b'/><ellipse cx='180' cy='244' rx='66' ry='54' fill='#c23a2e'/><path d='M136 250 Q150 210 186 214 Q230 218 226 252 Q216 284 176 282 Q140 280 136 250 Z' fill='#7a2a1e'/><path d='M160 240 Q184 226 206 244' fill='none' stroke='#f3cdb8' stroke-width='8' stroke-linecap='round'/><ellipse cx='180' cy='70' rx='140' ry='42' fill='#b9b1a1'/><ellipse cx='180' cy='70' rx='112' ry='30' fill='#a39b8b'/><circle cx='180' cy='70' r='18' fill='#8d8577'/><path d='M64 104 V376' stroke='#c9c1b1' stroke-width='10' stroke-linecap='round' opacity='0.7'/><circle cx='70' cy='396' r='7' fill='#9c5a2a'/><circle cx='292' cy='110' r='8' fill='#9c5a2a'/></svg>",
+    "cincel_martillo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 460 420\"><g transform='rotate(18 140 250)'><path d='M118 400 L108 330 H172 L162 400 Z' fill='#cfd6df'/><path d='M140 330 H172 L162 400 H140 Z' fill='#a3afbc'/><rect x='116' y='150' width='48' height='184' rx='8' fill='#8f9aa6'/><rect x='142' y='150' width='22' height='184' fill='#6b7683'/><rect x='108' y='130' width='64' height='28' rx='8' fill='#5b6572'/></g><g transform='rotate(-28 300 160)'><rect x='280' y='110' width='38' height='270' rx='16' fill='#b56f33'/><rect x='302' y='110' width='16' height='270' rx='8' fill='#8f5222'/><path d='M212 60 H350 Q392 62 404 96 Q372 92 350 118 H212 Z' fill='#5b6572'/><path d='M212 92 H372 Q358 104 350 118 H212 Z' fill='#434c58'/><rect x='196' y='54' width='30' height='70' rx='8' fill='#8f9aa6'/></g></svg>",
+    "etiqueta_vieja": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 340\"><path d='M20 30 Q150 6 280 26 Q410 46 540 20 V310 Q410 334 280 312 Q150 292 20 318 Z' fill='#f3e6c4'/><path d='M20 30 V318 Q34 314 48 312 V26 Z M540 20 V310 Q526 314 512 316 V24 Z' fill='#d9c491'/><text x='280' y='92' text-anchor='middle' font-family='sans-serif' font-weight='bold' font-size='42' fill='#7a2a1e'>INSTRUCCIONES</text><path d='M80 112 H480' stroke='#7a2a1e' stroke-width='5'/><text x='280' y='170' text-anchor='middle' font-family='sans-serif' font-weight='bold' font-size='36' fill='#3a2a22'>Corte la tapa por</text><text x='280' y='218' text-anchor='middle' font-family='sans-serif' font-weight='bold' font-size='36' fill='#3a2a22'>la orilla con cincel</text><text x='280' y='266' text-anchor='middle' font-family='sans-serif' font-weight='bold' font-size='36' fill='#3a2a22'>y martillo.</text></svg>",
+    "abrelatas_palanca": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 520 300\"><ellipse cx='260' cy='284' rx='200' ry='10' fill='#000000' opacity='0.18'/><path d='M150 120 Q250 84 470 96 Q500 100 500 126 Q500 152 470 152 Q270 152 170 178 Z' fill='#b56f33'/><path d='M150 140 Q300 124 500 126 Q500 152 470 152 Q270 152 170 178 Z' fill='#8f5222'/><circle cx='458' cy='124' r='9' fill='#5b3417'/><circle cx='300' cy='126' r='9' fill='#5b3417'/><path d='M190 96 L190 186 L130 200 Q70 214 40 262 Q36 180 70 140 Q100 104 190 96 Z' fill='#cfd6df'/><path d='M190 140 V186 L130 200 Q70 214 40 262 Q60 180 190 140 Z' fill='#8f9aa6'/><path d='M120 108 L92 24 Q130 40 164 100 Z' fill='#dfe6ec'/><path d='M120 108 L92 24 Q116 60 140 104 Z' fill='#a3afbc'/><circle cx='150' cy='146' r='13' fill='#5b6572'/></svg>",
+    "lata_abierta": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 360 440\"><ellipse cx='180' cy='426' rx='150' ry='10' fill='#000000' opacity='0.18'/><path d='M40 110 V380 Q40 420 180 420 Q320 420 320 380 V110 Z' fill='#8d8577'/><path d='M244 110 H320 V380 Q320 408 244 416 Z' fill='#6e675b'/><path d='M40 170 Q180 206 320 170 V340 Q180 376 40 340 Z' fill='#e9d9ae'/><ellipse cx='180' cy='266' rx='60' ry='46' fill='#c23a2e'/><ellipse cx='180' cy='110' rx='140' ry='42' fill='#3a342b'/><path d='M60 116 Q100 92 180 92 Q260 92 300 116 Q260 146 180 146 Q100 146 60 116 Z' fill='#a8562e'/><circle cx='140' cy='114' r='14' fill='#c97a45'/><circle cx='210' cy='122' r='16' fill='#c97a45'/><path d='M42 100 L60 84 L72 98 L92 78 L108 92 L130 72 L150 88 L176 68 L200 88 L226 70 L246 90 L270 76 L286 96 L304 86 L318 104 Q300 72 180 68 Q60 72 42 100 Z' fill='#cfc7b7'/><path d='M52 96 Q20 20 130 6 Q240 0 270 74 Q180 60 52 96 Z' fill='#b9b1a1'/><path d='M70 82 Q50 34 134 22 Q214 16 244 64 Q170 52 70 82 Z' fill='#a39b8b'/></svg>",
+    "balanza_lata": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 700 520\"><ellipse cx='350' cy='504' rx='150' ry='10' fill='#000000' opacity='0.18'/><path d='M330 90 H370 V450 H330 Z' fill='#8a6a3c'/><path d='M350 90 H370 V450 H350 Z' fill='#6b4f29'/><path d='M250 490 Q256 448 350 446 Q444 448 450 490 Z' fill='#8a6a3c'/><g transform='rotate(-11 350 92)'><rect x='110' y='80' width='480' height='24' rx='12' fill='#d3a23f'/></g><circle cx='350' cy='92' r='26' fill='#f5c542'/><path d='M124 138 L54 372 M124 138 L194 372 M576 48 L506 272 M576 48 L646 272' stroke='#cfd6df' stroke-width='6'/><path d='M30 370 H218 Q210 420 124 420 Q38 420 30 370 Z' fill='#d3a23f'/><path d='M482 270 H670 Q662 320 576 320 Q490 320 482 270 Z' fill='#d3a23f'/><g transform='translate(66 226) scale(0.34)'><path d='M40 70 V380 Q40 420 180 420 Q320 420 320 380 V70 Z' fill='#a39b8b'/><path d='M244 70 H320 V380 Q320 408 244 416 Z' fill='#7d7567'/><path d='M40 130 Q180 166 320 130 V330 Q180 366 40 330 Z' fill='#e9d9ae'/><ellipse cx='180' cy='70' rx='140' ry='42' fill='#3a342b'/></g><path d='M506 268 Q500 214 546 212 Q560 180 600 194 Q650 196 648 268 Z' fill='#a8562e'/><circle cx='546' cy='240' r='15' fill='#c97a45'/><circle cx='598' cy='228' r='17' fill='#c97a45'/><circle cx='622' cy='252' r='11' fill='#8a4322'/></svg>",
+    "tendero": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 340 520\"><ellipse cx='170' cy='508' rx='130' ry='10' fill='#000000' opacity='0.18'/><rect x='106' y='400' width='46' height='100' rx='12' fill='#3a3f55'/><rect x='188' y='400' width='46' height='100' rx='12' fill='#2c3044'/><rect x='92' y='486' width='66' height='22' rx='11' fill='#1d1d2b'/><rect x='182' y='486' width='66' height='22' rx='11' fill='#1d1d2b'/><path d='M76 222 Q80 178 130 172 H210 Q260 178 264 222 V420 H76 Z' fill='#ffffff'/><path d='M210 172 Q260 178 264 222 V420 H222 Z' fill='#dfe6ec'/><path d='M106 176 V420 M234 176 V420' stroke='#c23a2e' stroke-width='8' opacity='0.5'/><path d='M112 236 H228 L244 440 H96 Z' fill='#3fae5a'/><path d='M124 236 L134 174 M216 236 L206 174' stroke='#2b8145' stroke-width='12'/><rect x='136' y='312' width='68' height='54' rx='8' fill='#2b8145'/><rect x='42' y='206' width='40' height='150' rx='20' fill='#ffffff'/><rect x='258' y='206' width='40' height='150' rx='20' fill='#dfe6ec'/><circle cx='62' cy='364' r='20' fill='#e0a878'/><circle cx='278' cy='364' r='20' fill='#e0a878'/><rect x='150' y='140' width='40' height='44' rx='12' fill='#cf9463'/><circle cx='170' cy='94' r='62' fill='#e0a878'/><path d='M108 82 Q104 26 170 26 Q236 26 232 82 Q220 56 170 54 Q120 56 108 82 Z' fill='#5b3417'/><circle cx='148' cy='94' r='7' fill='#2a1d18'/><circle cx='192' cy='94' r='7' fill='#2a1d18'/><path d='M170 114 Q146 104 128 126 Q150 134 170 122 Q190 134 212 126 Q194 104 170 114 Z' fill='#5b3417'/><path d='M154 134 Q170 144 186 134' fill='none' stroke='#8a4a2a' stroke-width='5' stroke-linecap='round'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Peter Durand patentó la lata en 1810; las primeras pesaban más que su contenido y una etiqueta pedía cincel y martillo; Robert Yeates hizo el abrelatas de palanca en 1855 y Ezra Warner patentó el suyo en 1858", "fuente": "Wikipedia, «Can opener» (https://en.wikipedia.org/wiki/Can_opener)" },
+    { "dato": "Latas de hierro de hasta 3/16 de pulgada; el abrelatas de Warner dejaba el borde filoso y en muchas tiendas el empleado abría la lata para el cliente", "fuente": "Connecticut History (https://connecticuthistory.org/the-first-us-can-opener-today-in-history/)" }
+  ],
+  "nota": "Antes de 1810 ya se guardaba comida en recipientes de hojalata; 1810 es la patente británica de Durand. Entre 1810 y 1855 son 45 años; hasta 1858, 48. El texto de la etiqueta es una traducción resumida."
+}
