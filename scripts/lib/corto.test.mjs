@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from './node-env.mjs';
 import { cargar, validar } from './motor2d/guion.mjs';
-import { expandir, INTENCIONES } from './motor2d/corto.mjs';
+import { esCorta, expandir, INTENCIONES } from './motor2d/corto.mjs';
 
 const DIR = path.join(ROOT, 'historias2d');
 const crudo = (slug) => JSON.parse(fs.readFileSync(path.join(DIR, `${slug}.json`), 'utf8'));
@@ -14,10 +14,13 @@ const BASE = ['chepe (reclamo): ¡Doña Mirna, esto no es *cerveza*!', 'mirna (s
 const camaras = (g) => g.escenas[0].lineas.flatMap((l) => l.acciones || []).filter((a) => a.camara).map((a) => a.camara);
 
 test('los guiones detallados salen igual que entraron', () => {
+  let vistos = 0;
   for (const f of fs.readdirSync(DIR).filter((x) => x.endsWith('.json') && !x.startsWith('cola'))) {
-    const g = crudo(f.replace('.json', '')); if (g.lineas) continue; // los cortos sí cambian
+    const g = crudo(f.replace('.json', '')); if (g.lineas || g.escenas?.some((e) => e.lineas?.some(esCorta))) continue; // los cortos sí cambian
+    vistos++;
     assert.deepEqual(expandir(structuredClone(g)), g, f);
   }
+  assert.ok(vistos >= 11); // las 4 series y los 7 sketches detallados
 });
 
 test('todos los sketches del repositorio son válidos', () => {
