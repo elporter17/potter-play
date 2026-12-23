@@ -12,6 +12,7 @@ export const formato = {
   n: 4,
   lineas: [{ texto: 'DETÉN', size: 150, color: 'acento' }, { texto: 'EL VIDEO EN', size: 100 }, { texto: '10.00', size: 190, color: 'acento' }, { texto: 'Pausa justo en la meta ⏸️', size: 54, color: 'rgba(255,255,255,0.85)' }],
   iconos: ['⏱️', '⏸️', '🎯', '😤'],
+  rapido: [['PAUSA EN EL', false], ['NÚMERO EXACTO', true]], // título del arranque rápido (la meta cambia en cada video)
   voz: 'Pausa el video justo cuando el cronómetro marque la meta. Casi nadie lo logra.',
   descripcion: '⏱️ Detén el video en 10.00: pausa justo en la meta. Cuatro rondas: normal, a ciegas, con distracciones y temblando. ¿Quién lo logra?',
   tags: ['retos', 'cronometro', 'reflejos', 'desafio', 'juegos'],

@@ -71,8 +71,8 @@ function error() {
       const x = b.x + 150, ancho = b.w - 210, paso = Math.round(b.h / 12);
       let y = b.y + paso * 1.6;
       escribir(ctx, 'Tarea:', x, y, { size: Math.round(paso * 0.62), color: '#6b7fae', p: clamp(p * 4) });
-      y += paso * 1.15;
       const fp = ajustar(ctx, pregunta, ancho, mate ? 120 : 74, 46, MANO, 700);
+      y += Math.max(paso * 1.15, fp.size * 0.95 + 24); // que una operación grande no pise «Tarea:»
       fp.lineas.forEach((l, i) => escribir(ctx, l, x, y + i * fp.size * 1.25, { size: fp.size, color: TINTA, p: clamp((p - 0.1) * 3 - i * 0.6) }));
       y += fp.lineas.length * fp.size * 1.25 + paso * 0.5;
       const fr = ajustar(ctx, mate ? malo : `R: ${malo}`, ancho - 220, mate ? 150 : 96, 40, MANO, 700, 1);
@@ -281,7 +281,7 @@ export function escritorio(ctx, W, H) {
   for (let i = 0; i < 40; i++) { ctx.strokeStyle = `rgba(255,220,180,${0.02 + r() * 0.03})`; ctx.lineWidth = 2 + r() * 3; const y = r() * H; ctx.beginPath(); ctx.moveTo(0, y); ctx.bezierCurveTo(W * 0.3, y + (r() - 0.5) * 60, W * 0.7, y + (r() - 0.5) * 60, W, y + (r() - 0.5) * 40); ctx.stroke(); }
 }
 // El gancho arriba: palabras en blanco y las resaltadas en amarillo, el tamaño más grande que quepa en 2 líneas
-export function gancho(ctx, partes, { W = 1080, y = 90, max = 92, ancho = W - 120 } = {}) {
+export function gancho(ctx, partes, { W = 1080, y = 90, max = 92, ancho = W - 120, base = '#ffffff', acento = AMARILLO, sombra = false } = {}) {
   const palabras = partes.flatMap(([t, r]) => t.split(' ').map((w) => ({ w, r })));
   let size = max, lineas;
   for (; size >= 48; size -= 4) {
@@ -292,7 +292,8 @@ export function gancho(ctx, partes, { W = 1080, y = 90, max = 92, ancho = W - 12
   ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
   lineas.forEach((l, i) => {
     const total = ctx.measureText(l.map((p) => p.w).join(' ')).width; let x = (W - total) / 2;
-    for (const p of l) { ctx.fillStyle = p.r ? AMARILLO : '#ffffff'; ctx.fillText(p.w, x, y + size * (i + 0.85) * 1.1); x += ctx.measureText(`${p.w} `).width; }
+    for (const p of l) { if (sombra) { ctx.strokeStyle = 'rgba(0,0,0,0.55)'; ctx.lineWidth = 12; ctx.lineJoin = 'round'; ctx.strokeText(p.w, x, y + size * (i + 0.85) * 1.1); }
+      ctx.fillStyle = p.r ? acento : base; ctx.fillText(p.w, x, y + size * (i + 0.85) * 1.1); x += ctx.measureText(`${p.w} `).width; }
   });
   return y + size * lineas.length * 1.1;
 }

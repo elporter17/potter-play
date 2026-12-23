@@ -5,6 +5,7 @@
 //   banderas  «Adivina las 10 banderas» (de fácil a difícil, tres opciones del mismo continente)
 //   node scripts/curiosidades-video.mjs --dry-run --formato quiz        (solo el video, en out/)
 //   node scripts/curiosidades-video.mjs --dry-run --formato top10 --still 5   (un cuadro en PNG)
+//   … --arranque rapido|clasico   (auto: rápido si va a TikTok o Facebook sin Instagram; ver scripts/lib/arranque.mjs)
 //   node scripts/curiosidades-video.mjs --facebook si [--no-historia]   (elige el formato que toca y publica; también como historia salvo --no-historia)
 // Datos: data/curiosidades/*.json. Historial (no repetir): data/curiosidades-video-historial.json (estado de Actions).
 import { MARCA } from './lib/marca.mjs';
@@ -32,6 +33,7 @@ import { mandarVideoATelegram, mandarDescripcion } from './lib/tg-video.mjs';
 import { hoyHN } from './lib/video3d-cola.mjs';
 import { ponerFondos, guardarStock } from './lib/stock.mjs';
 import { textoConTono, vozConTono, tonoDe, nivelReto } from './lib/tono.mjs';
+import { arranqueDe, momentosCortos, sinPedir, rondaDelMedio, inicioRemate } from './lib/arranque.mjs';
 import { avisoExtra } from './lib/video3d-cola.mjs';
 import * as GEO from './lib/geo-retos.mjs';
 import { RETOS } from './lib/retos/index.mjs';
@@ -161,8 +163,8 @@ function datos5(base, hist, temaPedido) {
       lineas: [{ texto: '5 COSAS', size: 140, color: T.acento }, { texto: deTema(tema).toUpperCase(), size: 110 }, { texto: 'QUE NADIE TE CONTÓ', size: 84 }],
       voz: vozConTono(`Cinco cosas ${deTema(tema)} que nadie te contó.`, clave) },
     ...datos.map((d, i) => ({ tipo: 'dato', dur: DATO, tema, idx: i, total: datos.length, n: i + 1, icono: d.icono, texto: d.dato, consulta: d.foto, sonidos: [[0, 'whoosh'], [0.05, 'pop']],
-      voz: `${i === 2 ? `${tonoDe(clave).medio} ` : ''}${d.dato}` })),
-    { ...cierre(tema, '¿CUÁNTAS YA SABÍAS?', `Sigue a ${MARCA} para más`), voz: tonoDe(clave).cierre }
+      voz: d.dato })),
+    cierre(tema, '¿CUÁNTAS YA SABÍAS?', `Sigue a ${MARCA} para más`)
   ];
   const texto = `🤯 5 cosas ${deTema(tema)} que nadie te contó. ¿Cuántas ya sabías? 👀${OCULTAR}Las 5:\n${datos.map((d, i) => `${i + 1}. ${d.dato}`).join('\n')}\n\n${tags('curiosidades', 'sabiasque', 'datoscuriosos', 'aprende', ...(T.tags || []))}`;
   return { formato: 'datos5', titulo: `5 cosas ${deTema(tema)} que nadie te contó`, escenas, texto, ids: datos.map((d) => d.id), tema5: tema };
@@ -527,11 +529,11 @@ const TIPO_TONO = { top10: 'dato', datos5: 'dato', comosehace: 'proceso', prefie
 const FECHA_TONO = new Date().toISOString().slice(0, 10);
 let EVITAR_TONO = [];
 const tipoTono = (p) => TIPO_TONO[p.formato] || 'reto';
-const claveTono = (p) => `${FECHA_TONO}|${p.titulo}|${p.formato}`;
+const claveTono = (p) => p.claveTono || `${FECHA_TONO}|${p.titulo}|${p.formato}`;
 const opTonoDe = (p) => ({ tipo: tipoTono(p), evitar: EVITAR_TONO });
 const fraseTono = (p) => tonoDe(claveTono(p), opTonoDe(p)).frase;
 const ganchoVoz = (p) => { const f = fraseTono(p).replace(/…$/, ''); return /[?!.]$/.test(f) ? f : `${f}.`; };
-function subirNivel(p) {
+function subirNivel(p, rapido = false) {
   const intro = p.escenas.find((e) => e.tipo === 'intro'), fin = p.escenas.findIndex((e) => e.tipo === 'cierre');
   const c = p.escenas.filter((e) => e.piensa != null && ['vf', 'opciones', 'cuadros', 'emoji', 'visual', 'memoria', 'nuevo'].includes(e.tipo));
   if (!intro || fin < 0 || c.length < 3) return p;
@@ -540,32 +542,67 @@ function subirNivel(p) {
   intro.y0 = 430;
   const nv = nivelReto(claveTono(p));
   intro._nivel = true;
-  intro.voz = `${ganchoVoz(p)} ${nv.voz} Las respuestas, hasta el final.`;
+  // Por frases: si con la voz el video no cabe en 59,5 s, el motor quita primero las que ya están escritas (opcional)
+  intro.voz = [ganchoVoz(p), nv.voz, 'Las respuestas, hasta el final.'];
+  intro.opcional = [1];
   intro.lineas = [{ texto: '«MUY FÁCILES», DIJERON 😏', size: 56, color: 'rgba(255,255,255,0.85)' }, ...intro.lineas.filter((l) => l.size > 60), { texto: 'SUBIMOS EL NIVEL', size: 84, color: acento }, { texto: 'Respuestas al final 👀', size: 54, color: 'rgba(255,255,255,0.85)' }];
   // Trivias, banderas, geo, GTA, Honduras, logos y acertijos (no las de cálculo ni las visuales): sin opciones; solo la
   // pregunta y el reloj, y la respuesta en el repaso del final (pedido del 2026-12-05). RETOS_CON_OPCIONES=1 las regresa.
   const TRIVIA = ['honduras', 'logos', 'acertijos'];
   if (process.env.RETOS_CON_OPCIONES !== '1') for (const e of c) if ((e.opciones?.length ?? 0) > 2 && ((e.tipo === 'opciones' && e.tema !== 'matematicas') || (e.tipo === 'nuevo' && TRIVIA.includes(e.modulo)))) e.sinOpciones = true;
   const sinOps = c.some((e) => e.sinOpciones);
-  if (sinOps) { intro.voz = intro.voz.replace(' Las respuestas', ' Y ahora sin opciones. Las respuestas'); intro.lineas[intro.lineas.length - 1].texto = 'Sin opciones 😈 · respuestas al final'; }
+  if (sinOps) { intro.voz.splice(2, 0, 'Y ahora sin opciones.'); intro.opcional.push(2); intro.lineas[intro.lineas.length - 1].texto = 'Sin opciones 😈 · respuestas al final'; }
   c.forEach((e, i) => {
     e.resp = respuestaDe(e);
     if (e.etiqueta) { const [niv, ...resto] = e.etiqueta.split(' · '); e.etiqueta = [SUBE[niv] || niv, ...resto].join(' · '); }
     if (i === c.length - 1) e.etiqueta = ['SOLO EL 1 % 💀', ...String(e.etiqueta || '').split(' · ').slice(1)].join(' · ');
-    if (e.tipo !== 'memoria' && !(e.tipo === 'nuevo' && (e.relojDesde || e.fijo))) { e.piensa = Math.max(2.5, Math.round(e.piensa * 0.8 * 2) / 2); e.sonidos = cuenta(e.piensa, 'pop'); }
-    e.dur = e.piensa + (e.finExtra ?? 0.8); e.ocultar = true;
+    if (e.tipo !== 'memoria' && !(e.tipo === 'nuevo' && (e.relojDesde || e.fijo))) { e.piensa = Math.max(2.5, Math.round(e.piensa * (rapido ? 0.9 : 0.8) * 2) / 2); e.sonidos = cuenta(e.piensa, 'pop'); }
+    e.dur = e.piensa + (e.finExtra ?? 0.8); e.ocultar = true; e.avisa = !p.sinRepaso && i < 2;
   });
   const n = c.length, paso = 0.45, a = Math.floor(n * 0.4);
   p.escenas.splice(fin, 1,
-    { tipo: 'respuestas', dur: 0.4 + n * paso + 2.4, paso, tema: intro.tema, voz: 'Ahora sí: las respuestas.', lista: c.map((e, i) => ({ n: i + 1, texto: e.resp })), sonidos: [[0, 'whoosh'], ...c.map((_, i) => [0.4 + i * paso, 'pop'])] },
-    { tipo: 'cierre', dur: 4.2, tema: intro.tema, y0: 470, sonidos: [[0, 'final']], voz: '¿Cuántas sacaste? Síguenos para el próximo.',
-      lineas: [{ texto: '¿CUÁNTAS SACASTE?', size: 96, color: acento }, { texto: `0 a ${a}: normal 😅`, size: 60 }, { texto: `${a + 1} a ${n - 1}: genio 🧠`, size: 60 }, { texto: `${n} de ${n}: mientes 🤥`, size: 60 }, { texto: `Sigue a ${MARCA} para más`, size: 54, color: acento }] });
+    { tipo: 'respuestas', dur: 0.4 + n * paso + 2.4, pisoDur: 0.4 + n * paso + 1.3, paso, tema: intro.tema, voz: 'Ahora sí: las respuestas.', lista: c.map((e, i) => ({ n: i + 1, texto: e.resp })), sonidos: [[0, 'whoosh'], ...c.map((_, i) => [0.4 + i * paso, 'pop'])] },
+    { tipo: 'cierre', dur: 4.2, tema: intro.tema, y0: 470, sonidos: [[0, 'final']], 
+      lineas: [{ texto: '¿CUÁNTAS SACASTE?', size: 96, color: acento }, { texto: `0 a ${a}: normal 😅`, size: 60 }, { texto: `${a + 1} a ${n - 1}: genio 🧠`, size: 60 }, { texto: `${n} de ${n}: mientes 🤥`, size: 60 }] });
   // Retos que ya revelan en cada ronda (vasos, cuerdas…: formato.sinRepaso): sin la escena de respuestas del final
   if (p.sinRepaso) p.escenas.splice(fin, 1);
-  if (p.sinRepaso) { intro.voz = intro.voz.replace(/ *Las respuestas, hasta el final\./, ''); intro.lineas[intro.lineas.length - 1].texto = '¿Hasta qué nivel llegas? 👀'; }
-  p.texto = `${nv.texto} Las respuestas, al final del video.\n${p.texto}`;
-  if (p.sinRepaso) p.texto = p.texto.replace(' Las respuestas, al final del video.', '');
+  if (p.sinRepaso) { intro.voz.pop(); intro.lineas[intro.lineas.length - 1].texto = '¿Hasta qué nivel llegas? 👀'; }
+  const aviso = [rapido ? '' : nv.texto, p.sinRepaso ? '' : 'Las respuestas, al final del video.'].filter(Boolean).join(' ');
+  if (aviso) p.texto = `${aviso}\n${p.texto}`;
   return p;
+}
+
+// ---------- arranque rápido y los tres momentos de tono (2026-12-22; scripts/lib/arranque.mjs) ----------
+const RONDAS_RAPIDO = new Set(['dato', 'vf', 'opciones', 'cuadros', 'visual', 'debate', 'prefieres', 'emoji', 'memoria', 'nuevo']);
+const rondasDe = (p) => p.escenas.filter((e) => e.idx != null && RONDAS_RAPIDO.has(e.tipo));
+// Quita la portada: el primer reto está en pantalla desde el cuadro 0, con el título encima mientras dura el gancho.
+// titulo: las líneas grandes de la portada (o formato.rapido) como [[texto, resaltado]]
+function montarRapido(p, titulo, frase) {
+  const k = p.escenas.findIndex((e) => e.tipo === 'intro'), e = rondasDe(p)[0];
+  if (k !== 0 || p.escenas[1] !== e) return false;
+  p.escenas.splice(0, 1);
+  e.arranque = e.propio ? { frase } : { frase, titulo };
+  // La cuenta atrás completa empieza cuando se va el gancho (los retos con tiempos propios ya la traen aparte)
+  if (!e.fijo && !e.relojDesde && e.piensa != null && !['memoria', 'debate'].includes(e.tipo)) {
+    const mas = 1.1; e.arranqueEn = mas; e.piensa += mas; e.dur += mas; e.sonidos = (e.sonidos || []).map(([t, ...x]) => [t < 0.3 ? t : t + mas, ...x]);
+  }
+  return true;
+}
+// Mitad y cierre: el remate entra en la ronda del medio cuando ya se acabó su tiempo, y la petición de like + seguir va una
+// sola vez, al final. Las noticias van limpias
+function ponerMomentos(p, m) {
+  const rondas = rondasDe(p), medio = rondas[rondaDelMedio(rondas.length)];
+  if (medio) medio.remate = { texto: m.medio, emoji: m.emoji, t0: inicioRemate(medio) };
+  const fin = p.escenas.at(-1);
+  if (fin?.tipo !== 'cierre') return;
+  const vozPropia = [fin.voz].flat().filter(Boolean).map(sinPedir).filter(Boolean);
+  // Los que ya cierran con su propia duda («¿Desapareció tu carta?…») se quedan con la suya
+  fin.voz = p.finPropio && vozPropia.length ? [...vozPropia, m.pedir] : [...vozPropia, m.final, m.pedir];
+  if (!p.finPropio) fin.opcional = [vozPropia.length];
+  if (fin.propio) return; // cara propia (¿Lo recuerdas?): el módulo dibuja su cierre
+  fin.pedir = true;
+  const lineas = fin.lineas.filter((l) => !/^Sigue a /.test(l.texto));
+  fin.lineas = p.finPropio ? lineas : [...(p.finCorto ? lineas.slice(0, 1) : lineas), { texto: m.final, size: 56, color: '#fff', parejo: true }];
 }
 
 // ---------- retos nuevos (scripts/lib/retos/*.mjs, 2026-11-29): un formato por reto y el «mixto» ----------
@@ -596,7 +633,7 @@ function videoReto(mod, hist) {
   if (mod.pantalla) for (const e of escenas) e.propio = mod.id; // cara propia: el módulo dibuja todo el cuadro
   const resp = mod.conRespuesta === false ? '' : `${OCULTAR}Respuestas:\n${rondas.map((e, i) => `${i + 1}. ${e.resp}`).join('\n')}`;
   const texto = `${f.descripcion}${resp}${mod.extraTexto ? mod.extraTexto(rondas) : ''}\n\n${tags(...(f.tags || ['retos']))}`;
-  return { formato: mod.id, titulo: f.titulo, escenas, texto, sinRepaso: !!f.sinRepaso, retosNuevos: { [mod.id]: nuevos }, clave: mod.conRespuesta === false ? undefined : { modo: 'puntaje', max: n } };
+  return { formato: mod.id, titulo: f.titulo, escenas, texto, rapido: f.rapido, finPropio: !!f.cierre?.[2], sinRepaso: !!f.sinRepaso, retosNuevos: { [mod.id]: nuevos }, clave: mod.conRespuesta === false ? undefined : { modo: 'puntaje', max: n } };
 }
 // «Mixto»: 8 retos de tipos distintos, de difícil a GOD (uno de cada módulo mezclable, al azar)
 function mixtoVideo(hist) {
@@ -662,11 +699,11 @@ function debateVideo() {
     { tipo: 'intro', dur: 2.6, tema: 'debate', portada: true, sonidos: introSonidos, iconos: ['🤯', '✏️', '🧮', '👀', '🔥'], voz: 'Cinco retos que dividen a internet.',
       lineas: [{ texto: '5 RETOS', size: 150, color: TEMAS.debate.acento }, { texto: 'QUE DIVIDEN', size: 110 }, { texto: 'A INTERNET', size: 110 }, { texto: '¿Cuántas sacas?', size: 56, color: 'rgba(255,255,255,0.85)' }] },
     ...ds.map((d, i) => ({ tipo: 'debate', dur: ESCRIBE + PIENSA + 2.8, escribe: ESCRIBE, piensa: PIENSA, idx: i, total: ds.length, tema: 'debate', debate: d, voz: d.voz, sonidos: sonidos(ESCRIBE, PIENSA) })),
-    { ...cierre('debate', '¿CUÁNTAS SACASTE?', 'Las respuestas, en unas horas en los comentarios'), voz: '¿Cuántas sacaste? En unas horas salen las respuestas en los comentarios.' }
+    { ...cierre('debate', '¿CUÁNTAS SACASTE?', 'Las respuestas, en unas horas en los comentarios') }
   ];
   const texto = `🤯 5 retos que dividen a internet. ¿Cuál te hizo dudar más? 👀${OCULTAR}Las respuestas, en los comentarios en unas horas 👀\n\n${tags('retos', 'debate', 'acertijos', 'matematicas', 'logica')}`;
   const revelar = `✅ Las respuestas:\n${ds.map((d, i) => `${i + 1}) ${d.correcta}. ${d.explica}`).join('\n')}\n¿Cuántas sacaste? 👀`;
-  return { formato: 'debate', titulo: '5 retos que dividen a internet', escenas, texto, clave: { modo: 'debate', revelar } };
+  return { formato: 'debate', rapido: [['5 RETOS', true], ['QUE DIVIDEN', false]], titulo: '5 retos que dividen a internet', escenas, texto, clave: { modo: 'debate', revelar } };
 }
 
 function prefieresVideo(hist) {
@@ -681,7 +718,7 @@ function prefieresVideo(hist) {
     cierre('prefieres', '¿CUÁL FUE LA MÁS DIFÍCIL?', 'Seguro hubo una que te hizo dudar 🤔')
   ];
   const texto = `🤔 ¿Qué prefieres? 8 decisiones imposibles en menos de un minuto.\n\n${elegidos.map((x, i) => `${i + 1}. ${x.icono_a} ${x.a} o ${x.icono_b} ${x.b}`).join('\n')}\n\n¿Cuál fue la más difícil para ti?\n\n${tags('queprefieres', 'dilemas', 'preguntas', 'juegos')}`;
-  return { formato: 'prefieres', titulo: '¿Qué prefieres?', escenas, texto, prefieres: elegidos.map((x) => x.id) };
+  return { formato: 'prefieres', titulo: '¿Qué prefieres?', rapido: [['8 DECISIONES', true], ['IMPOSIBLES', false]], finCorto: true, escenas, texto, prefieres: elegidos.map((x) => x.id) };
 }
 
 const CATEGORIA_EMOJI = { pelicula: '🎬 PELÍCULA', serie: '📺 SERIE', cancion: '🎵 CANCIÓN', pais: '🌎 PAÍS', personaje: '🦸 PERSONAJE', refran: '💬 REFRÁN' };
@@ -765,7 +802,7 @@ function comoSeHace(hist) {
     { ...cierre(T, '¿QUÉ FABRICAMOS LA PRÓXIMA?', 'Cada día, una fábrica nueva'), voz: '¿Qué fabricamos la próxima vez? Síguenos para verlo.' }
   ];
   const texto = `🏭 Así se ${hace} ${p.titulo} ${p.icono}, paso a paso: de la materia prima hasta la tienda.\n\n${p.pasos.map((x, i) => `${i + 1}. ${x.nombre[0] + x.nombre.slice(1).toLowerCase()}: ${x.texto}`).join('\n')}\n\n💡 ${p.dato}\n\n¿Qué quieres que mostremos la próxima vez?\n\n${tags('comosehace', 'asisehace', 'fabricas', 'procesos', 'curiosidades', 'aprende')}`;
-  return { formato: 'comosehace', titulo: `Cómo se ${hace} ${p.titulo}`, escenas, texto, comosehace: p.id, duracion: { min: 62, max: 88 } };
+  return { formato: 'comosehace', finPropio: true, titulo: `Cómo se ${hace} ${p.titulo}`, escenas, texto, comosehace: p.id, duracion: { min: 62, max: 88 } };
 }
 
 // ---------- principal ----------
@@ -774,6 +811,8 @@ async function main() {
     formato: { type: 'string', default: 'auto' }, tema: { type: 'string' }, facebook: { type: 'string', default: 'si' },
     historia: { type: 'boolean', default: true }, instagram: { type: 'string', default: 'si' },
     // TikTok: draft = también como borrador (la copia con solo efectos: allí se le pone la canción del momento)
+    // arranque: auto | rapido | clasico (scripts/lib/arranque.mjs)
+    arranque: { type: 'string', default: 'auto' },
     variante: { type: 'string' }, tiktok: { type: 'string', default: 'no' }, youtube: { type: 'string', default: 'si' }, 'dry-run': { type: 'boolean', default: false }, perfil: { type: 'boolean', default: false }, still: { type: 'string' }, 'solo-texto': { type: 'boolean', default: false }
   });
   const fx = setupNode(), emojiFont = fx.emoji ? `"${fx.emoji}"` : '';
@@ -803,17 +842,26 @@ async function main() {
   const pieza = (await hacer[formato]()) || quiz(base, hist);
   EVITAR_TONO = hist.tonos || [];
   const conNivel = CON_NIVEL.has(pieza.formato) || pieza.formato === 'mixto' || (RETOS[pieza.formato] && RETOS[pieza.formato].conRespuesta !== false);
-  if (conNivel && process.env.RETOS_FACILES !== '1') subirNivel(pieza);
+  const conTono = pieza.formato !== 'noticias', arranque = conTono ? arranqueDe(o) : 'clasico';
+  // En el arranque rápido el gancho se dice en unos 2 s: se busca una frase corta, y la misma va en la descripción
+  const momentos = conTono ? momentosCortos(claveTono(pieza), opTonoDe(pieza), arranque === 'rapido' ? { maxInicio: 34 } : {}) : null;
+  if (momentos) pieza.claveTono = momentos.clave;
+  const tituloRapido = pieza.rapido || pieza.escenas[0].lineas.filter((l) => l.size > 60).map((l) => [l.texto, !!l.color && l.color !== '#fff']);
+  if (conNivel && process.env.RETOS_FACILES !== '1') subirNivel(pieza, arranque === 'rapido');
+  const rapido = arranque === 'rapido' && montarRapido(pieza, tituloRapido, ganchoVoz(pieza));
   console.error(`Formato: ${pieza.titulo}`);
+  if (rapido) console.error('Arranque rápido: el primer reto, desde el cuadro 0');
   // Gancho hablado del tipo de video al empezar (los retos con «subimos el nivel» ya lo traen en su intro)
   const introT = pieza.escenas.find((e) => e.tipo === 'intro');
   if (pieza.formato !== 'noticias' && introT && !introT._nivel) {
     const cierreIntro = { prefieres: '¡Ocho decisiones imposibles!', eligeuno: 'Elige uno de cada grupo y elimina otro.' }[pieza.formato];
-    introT.voz = [ganchoVoz(pieza), introT.voz || cierreIntro].filter(Boolean).join(' ');
+    introT.voz = [ganchoVoz(pieza), introT.voz || cierreIntro].filter(Boolean);
+    if (introT.voz.length > 1 && ['prefieres', 'eligeuno', 'debate'].includes(pieza.formato)) introT.opcional = [1]; // ya está escrito en la portada
   }
+  if (momentos) ponerMomentos(pieza, momentos);
   if (o['solo-texto']) { // revisión de textos: descripción final y lo que se narra en cada escena, sin renderizar
     const txt = pieza.formato !== 'noticias' ? textoConTono(pieza.texto, claveTono(pieza), opTonoDe(pieza)) : pieza.texto;
-    console.log(JSON.stringify({ formato: pieza.formato, variante: pieza.variante, titulo: pieza.titulo, texto: txt, voz: pieza.escenas.map((e, i) => [i, e.tipo, [e.voz].flat().filter(Boolean).join(' | ')]) }));
+    console.log(JSON.stringify({ formato: pieza.formato, variante: pieza.variante, titulo: pieza.titulo, texto: txt, arranque: rapido ? 'rapido' : 'clasico', voz: pieza.escenas.map((e, i) => [i, e.tipo, [e.arranque?.frase, e.voz, e.remate && `(mitad) ${e.remate.texto}`].flat().filter(Boolean).join(' | ')]) }));
     return;
   }
 
@@ -822,13 +870,15 @@ async function main() {
   guardarStock();
 
   const outDir = path.join(ROOT, 'out'); fs.mkdirSync(outDir, { recursive: true });
+  // Retos y dilemas: transiciones y tensión. Sin portada el video puede ser más corto (46 s) en vez de rellenar con pausas
+  const dinamico = !['noticias', 'comosehace'].includes(pieza.formato), duracion = pieza.duracion || (rapido ? { min: 46, max: 59.5 } : undefined);
   const nombre = `quiz-${pieza.formato}-${new Date().toISOString().slice(0, 10)}-${(hist.total + 1)}`;
   const melodia = MELODIA_IDS[hist.total % MELODIA_IDS.length];
   if (o.still != null) {
     // Varios cuadros del mismo video: --still 4,9,13.5 (y la línea de tiempo de las escenas, para saber dónde mirar)
     for (const s of String(o.still).split(',')) {
       const png = path.join(outDir, `${nombre}-${s}s.png`);
-      await renderQuiz({ escenas: pieza.escenas, out: png, emojiFont, still: s, melodia });
+      await renderQuiz({ escenas: pieza.escenas, out: png, emojiFont, still: s, melodia, dinamico, duracion });
       console.log(png);
     }
     let t = 0; console.error(pieza.escenas.map((e) => { const r = `${t.toFixed(1)}s ${e.tipo}${e.modulo ? `:${e.modulo}` : ''} (${e.dur.toFixed(1)} s${e.piensa != null ? `, reloj hasta ${e.piensa}` : ''})`; t += e.dur; return r; }).join('\n') + `\nTotal: ${t.toFixed(1)} s`);
@@ -836,7 +886,7 @@ async function main() {
   }
   const video = path.join(outDir, `${nombre}.mp4`);
   const estilo = azar(ESTILO[pieza.formato] || ['pop']);
-  const r = await renderQuiz({ escenas: pieza.escenas, out: video, emojiFont, estilo, semilla: hist.total * 7919 + Date.now() % 1000, outIG: video.replace(/\.mp4$/, '-ig.mp4'), duracion: pieza.duracion });
+  const r = await renderQuiz({ escenas: pieza.escenas, out: video, emojiFont, estilo, semilla: hist.total * 7919 + Date.now() % 1000, outIG: video.replace(/\.mp4$/, '-ig.mp4'), dinamico, duracion });
   console.error(`Música: ${estilo}`);
   console.error(`${pieza.titulo} · ${r.duration.toFixed(1)} s · ${video}`);
   // Tono (scripts/lib/tono.mjs): la primera línea de la descripción, coloquial o picante; las noticias, limpias
@@ -849,7 +899,7 @@ async function main() {
   const sidecar = video.replace(/\.mp4$/, '.json');
   // El formato real en la base (videos.formato/meta): lo pedido (auto, estrella, variado, dilemas o uno concreto) y lo
   // que salió de verdad (si no había material, un quiz)
-  meta.registro = anotarFormato({ formato: o.formato, subformato: pieza.formato, titulo: pieza.titulo, tema: pieza.tema5 || o.tema, variante: pieza.variante, musica: estilo, narrado: !!r.narrado, duracion: Math.round(r.duration * 10) / 10 });
+  meta.registro = anotarFormato({ formato: o.formato, subformato: pieza.formato, titulo: pieza.titulo, tema: pieza.tema5 || o.tema, variante: pieza.variante, musica: estilo, arranque: rapido ? 'rapido' : 'clasico', narrado: !!r.narrado, duracion: Math.round(r.duration * 10) / 10 });
 
   if (o.perfil) await mandarAlPerfil({ video, pieza, duracion: r.duration });
   if (!o['dry-run'] && !o.perfil) {
