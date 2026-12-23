@@ -210,7 +210,8 @@ export function crearRender(C, { root }) {
     if (sp.repaso) { // «Anteriormente»: cuadros cortos de partes anteriores, sin color, con grano y un destello en cada corte
       const n = e.subs.length, d = (e.fin - e.ini) / n, i = clamp(Math.floor((t - e.ini) / d), 0, n - 1), s = e.subs[i];
       dibujarEscena(c, s, t); desaturar(c, 0.85, '#b08a5a', 0.18); grano(c, t, 0.22); rayas(c, 0.08);
-      const k = t - s.ini; if (k < 0.18) { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = `rgba(255,255,255,${0.7 * (1 - k / 0.18)})`; c.fillRect(0, 0, W, H); c.restore(); }
+      const k = t - s.ini; if (k < 0.18 && s.ini > 0) { // el primero no lleva destello: el cuadro 0 es la portada
+        c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = `rgba(255,255,255,${0.7 * (1 - k / 0.18)})`; c.fillRect(0, 0, W, H); c.restore(); }
       return nada;
     }
     if (sp.dividida) { // pantalla dividida: dos escenas en mitades verticales con un leve desfase
@@ -386,14 +387,24 @@ export function crearRender(C, { root }) {
   const ultima = g.tipo !== 'serie' || n(ep) >= g.episodios.length;
   function n(e) { return e.parte; }
 
+  // Título de la portada. Sin reloj, número ni icono se busca que quepa en dos líneas; si no cabe, el gancho baja lo necesario
+  const conCaja = !!(ep.portada?.reloj || ep.portada?.numero || ep.portada?.icono);
+  const tituloL = (() => {
+    const anchoT = SEGURA.x1 - SEGURA.x0 - 20, pal = titulo.split(/\s+/); let size, filas;
+    const intento = (desde, hasta, max) => { for (size = desde; size >= hasta; size -= 4) { ctx.font = `900 ${size}px "Playfair Display"`; filas = []; let cur = ''; for (const w of pal) { const p = cur ? cur + ' ' + w : w; if (ctx.measureText(p).width > anchoT && cur) { filas.push(cur); cur = w; } else cur = p; } filas.push(cur); if (filas.length <= max && filas.every((f) => ctx.measureText(f).width <= anchoT)) return true; } return false; };
+    if (conCaja) intento(118, 70, 3); else if (!intento(132, 84, 2)) intento(132, 70, 3);
+    return { size, filas, y: conCaja ? 318 : 400 };
+  })();
+  const ganchoY = conCaja || !gancho ? 720 : Math.max(720, tituloL.y + (tituloL.filas.length - 1) * tituloL.size * 1.02 + tituloL.size * 0.6 + 50 + gancho.filas.length * gancho.size * 0.55);
+
   function portada(t) {
     if (C.fragmento || comico) return;
     const k = t < 1.4 ? 1 : 1 - ease((t - 1.4) / 0.4); if (k <= 0) return;
     ctx.save(); ctx.globalAlpha = k;
+    if (!conCaja) { ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.fillRect(0, 0, W, H); }
     const gr = ctx.createLinearGradient(0, 0, 0, 900); gr.addColorStop(0, 'rgba(0,0,0,0.78)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, 900);
     // Título grande (serif) con brillo rojo
-    const P = ep.portada || {}, caja = P.reloj || P.numero || P.icono; const pal = titulo.split(/\s+/); let size = caja ? 118 : 132, filas;
-    for (; size >= 70; size -= 4) { ctx.font = `900 ${size}px "Playfair Display"`; filas = []; let cur = ''; for (const w of pal) { const p = cur ? cur + ' ' + w : w; if (ctx.measureText(p).width > SEGURA.x1 - SEGURA.x0 - 20 && cur) { filas.push(cur); cur = w; } else cur = p; } filas.push(cur); if (filas.length <= 3 && filas.every((f) => ctx.measureText(f).width <= SEGURA.x1 - SEGURA.x0 - 20)) break; }
+    const P = ep.portada || {}, { size, filas } = tituloL; ctx.font = `900 ${size}px "Playfair Display"`;
     const cx = (SEGURA.x0 + SEGURA.x1) / 2; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     if (P.numero) { // ventana encendida con un número escrito en el vaho
       ctx.save(); ctx.fillStyle = 'rgba(0,0,0,0.85)'; ctx.beginPath(); ctx.roundRect(cx - 250, 700, 500, 560, 30); ctx.fill(); const gv = ctx.createLinearGradient(0, 730, 0, 1230); gv.addColorStop(0, '#fff1cf'); gv.addColorStop(1, '#e7b56b'); ctx.fillStyle = gv; ctx.fillRect(cx - 220, 730, 440, 500);
@@ -405,7 +416,7 @@ export function crearRender(C, { root }) {
     if (P.reloj) { // reloj rojo enorme
       ctx.fillStyle = 'rgba(0,0,0,0.82)'; ctx.beginPath(); ctx.roundRect(cx - 400, 830, 800, 330, 40); ctx.fill(); ctx.strokeStyle = 'rgba(255,40,40,0.35)'; ctx.lineWidth = 4; ctx.stroke();
       relojDigital(ctx, ep.portada.reloj, cx, 995, 230); }
-    filas.forEach((f, i) => { const y = (caja ? 318 : 400) + i * size * 1.02; ctx.shadowColor = 'rgba(200,20,30,0.9)'; ctx.shadowBlur = 40; ctx.lineWidth = 12; ctx.strokeStyle = '#000'; ctx.strokeText(f, cx, y); ctx.fillStyle = '#F4EFE6'; ctx.fillText(f, cx, y); ctx.shadowBlur = 0; });
+    filas.forEach((f, i) => { const y = tituloL.y + i * size * 1.02; ctx.shadowColor = 'rgba(200,20,30,0.9)'; ctx.shadowBlur = 40; ctx.lineWidth = 12; ctx.strokeStyle = '#000'; ctx.strokeText(f, cx, y); ctx.fillStyle = '#F4EFE6'; ctx.fillText(f, cx, y); ctx.shadowBlur = 0; });
     ctx.restore();
   }
   // Sketch: la situación en una etiqueta blanca desde el primer cuadro (sin tapar la acción ni esperar a nadie)
@@ -421,7 +432,7 @@ export function crearRender(C, { root }) {
     if (g.tipo !== 'serie' || t > 3.3 || C.fragmento) return;
     const a = t < 3 ? 1 : 1 - (t - 3) / 0.3, txt = ep.sello || `PARTE ${ep.parte}`;
     ctx.save(); ctx.globalAlpha = a; ctx.font = '900 46px Montserrat'; const w = ctx.measureText(txt).width + 60, cx = (SEGURA.x0 + SEGURA.x1) / 2;
-    const P = ep.portada || {}, py = P.reloj || P.numero || P.icono ? 176 : 205; ctx.fillStyle = 'rgba(190,18,40,0.95)'; ctx.beginPath(); ctx.roundRect(cx - w / 2, py, w, 70, 35); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, cx, py + 37); ctx.restore();
+    const py = conCaja ? 176 : 205; ctx.fillStyle = 'rgba(190,18,40,0.95)'; ctx.beginPath(); ctx.roundRect(cx - w / 2, py, w, 70, 35); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, cx, py + 37); ctx.restore();
   }
   // Cintillo de noticiero (hora + lugar) que entra desde la izquierda, en la franja segura sobre los subtítulos
   function cintillo(K, ts, resta) {
@@ -467,7 +478,7 @@ export function crearRender(C, { root }) {
     acabado(ctx, { vineta: estilo.vineta ?? 0.6, grano: estilo.grano ?? 0.07, frame, tonoFrio: estilo.tonoFrio ?? 0.22 });
     // Textos
     portada(t); pastillaParte(t); if (comico && !C.fragmento) etiquetaSketch(t);
-    if (t < 3.35 && !C.fragmento && !comico && gancho) { const a = t < 3 ? 1 : 1 - (t - 3) / 0.35; textoFilas(ctx, gancho, t < 1.6 ? 720 : lerp(720, 470, ease((t - 1.6) / 0.4)), { color: '#FFD23C', trazo: 12, alfa: a, escala: 0.94 + 0.06 * ease(t / 0.2) }); }
+    if (t < 3.35 && !C.fragmento && !comico && gancho) { const a = t < 3 ? 1 : 1 - (t - 3) / 0.35; textoFilas(ctx, gancho, t < 1.6 ? ganchoY : lerp(ganchoY, 470, ease((t - 1.6) / 0.4)), { color: '#FFD23C', trazo: 12, alfa: a, escala: 0.94 + 0.06 * ease(t / 0.2) }); }
     if (e.spec.repaso && !C.fragmento) { const a = clamp((t - 1.5) / 0.3) * clamp((e.fin - t) / 0.3); if (a > 0) { ctx.save(); ctx.globalAlpha = a; ctx.font = '900 58px Montserrat'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; const cx = (SEGURA.x0 + SEGURA.x1) / 2, tx = 'ANTERIORMENTE';
       ctx.lineWidth = 10; ctx.strokeStyle = '#000'; ctx.strokeText(tx, cx, 1110); ctx.fillStyle = '#F4EFE6'; ctx.fillText(tx, cx, 1110); const w = ctx.measureText(tx).width; ctx.fillStyle = 'rgba(200,30,40,0.95)'; ctx.fillRect(cx - w / 2, 1150, w, 6); ctx.restore(); } }
     if (e.spec.rotulo && ts < 2.6) { const a = ts < 0.3 ? ts / 0.3 : ts > 2.2 ? 1 - (ts - 2.2) / 0.4 : 1; ctx.save(); ctx.globalAlpha = clamp(a); ctx.font = '900 112px "Playfair Display"'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
