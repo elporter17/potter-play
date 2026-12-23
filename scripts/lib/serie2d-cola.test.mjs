@@ -13,10 +13,10 @@ test('la cola va serie por serie y parte por parte', () => {
   assert.equal(PARTES[1].final, true); assert.equal(PARTES[2].final, false); assert.equal(PARTES[4].partes, 3);
 });
 
-test('el orden real: Llamada 1-4, Ventana 1-4, Radio 1-3, Taza 1-4 (15 días)', () => {
+test('el orden real: Llamada 1-4, Ventana 1-4, Radio 1-3, Taza 1-4, Timbre 1-5, Muerto 1-5 (25 días)', () => {
   const partes = partesDeCola(leerCola());
-  assert.deepEqual(partes.map((p) => p.clave), ['llamada-317#1', 'llamada-317#2', 'llamada-317#3', 'llamada-317#4', 'ventana-de-enfrente#1', 'ventana-de-enfrente#2', 'ventana-de-enfrente#3', 'ventana-de-enfrente#4', 'radio-de-las-doce#1', 'radio-de-las-doce#2', 'radio-de-las-doce#3', 'la-tercera-taza#1', 'la-tercera-taza#2', 'la-tercera-taza#3', 'la-tercera-taza#4']);
-  assert.equal(diasRestantes(partes, { dias: {} }, '2026-12-16'), 15);
+  assert.deepEqual(partes.map((p) => p.clave), ['llamada-317#1', 'llamada-317#2', 'llamada-317#3', 'llamada-317#4', 'ventana-de-enfrente#1', 'ventana-de-enfrente#2', 'ventana-de-enfrente#3', 'ventana-de-enfrente#4', 'radio-de-las-doce#1', 'radio-de-las-doce#2', 'radio-de-las-doce#3', 'la-tercera-taza#1', 'la-tercera-taza#2', 'la-tercera-taza#3', 'la-tercera-taza#4', 'el-timbre-del-nueve#1', 'el-timbre-del-nueve#2', 'el-timbre-del-nueve#3', 'el-timbre-del-nueve#4', 'el-timbre-del-nueve#5', 'el-muerto-llego-tarde#1', 'el-muerto-llego-tarde#2', 'el-muerto-llego-tarde#3', 'el-muerto-llego-tarde#4', 'el-muerto-llego-tarde#5']);
+  assert.equal(diasRestantes(partes, { dias: {} }, '2026-12-16'), 25);
 });
 
 test('el primer día sale la primera parte; el día ya asignado no cambia', () => {
