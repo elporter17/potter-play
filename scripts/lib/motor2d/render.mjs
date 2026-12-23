@@ -120,6 +120,8 @@ function textoFilas(ctx, L, cy, { activo = -1, color = '#fff', colorActivo = '#F
 }
 
 /* ---------- renderer ---------- */
+// De noche pero legible: en un celular con brillo medio, la oscuridad completa de los fondos se ve negra
+const LUZ_CELULAR = 0.68;
 export function crearRender(C, { root }) {
   fuentes(root);
   const { g, ep, escenas, lineas, personajes } = C, comico = g.tipo === 'sketch', estilo = { ...(comico ? { vineta: 0.1, grano: 0, tonoFrio: 0 } : {}), ...(g.estilo || {}) };
@@ -284,7 +286,7 @@ export function crearRender(C, { root }) {
     // Luces del fondo (se apagan con «apagon»)
     let on = sp.apagado ? 0 : 1; for (const f of e.efs) { const d = t - f.t; if (d < 0) continue; if (f.efecto === 'apagon') on = d < 0.5 ? (Math.floor(d * 20) % 2 ? 0.5 : 0.05) : 0; if (f.efecto === 'encender') on = d < 0.4 ? (Math.floor(d * 16) % 2 ? 0.2 : 0.8) : 1; }
     const base = F.luces({ dia: !!sp.dia }).filter((_, i) => !(sp.apagar || []).includes(i)).map((l) => ({ ...l, fuerza: (l.fuerza ?? 0.7) * (l.tipo === 'rect' ? 1 : on) }));
-    iluminar(c, { cam: aplicar, luces: [...base, ...(sp.luces || []), ...luces], oscuridad: (sp.oscuridad ?? F.oscuridad) + (1 - on) * 0.12 - 0.07 * relleno, t, flash: I });
+    iluminar(c, { cam: aplicar, luces: [...base, ...(sp.luces || []), ...luces], oscuridad: ((sp.oscuridad ?? F.oscuridad) + (1 - on) * 0.12 - 0.07 * relleno) * LUZ_CELULAR, t, flash: I });
     if (exterior && sp.lluvia) lluviaAfuera(c, t, typeof sp.lluvia === 'number' ? sp.lluvia : 1);
     for (const f of e.efs) if (f.efecto === 'flash' && t >= f.t && t < f.t + 0.3) { c.fillStyle = `rgba(255,255,255,${0.8 * (1 - (t - f.t) / 0.3)})`; c.fillRect(0, 0, W, H); }
     if (sp.humo) { c.save(); aplicar(c); humo(c, t, sp.humo); c.restore(); }
