@@ -19,7 +19,7 @@ test('las operaciones de «divide» dan lo que dice el banco y tienen una sola l
   assert.ok(operaciones.length >= 6);
   for (const [p, bien, malo] of operaciones) {
     assert.doesNotMatch(p, AMBIGUA);
-    assert.equal(calcula(p), num(bien), p);
+    assert.ok(Math.abs(calcula(p) - num(bien)) < 1e-9, `${p} ${bien} (da ${calcula(p)})`); // 0,1 × 0,1 da 0.010000000000000002 en JavaScript
     assert.notEqual(num(malo), num(bien), p);
   }
 });

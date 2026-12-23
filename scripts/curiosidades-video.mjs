@@ -722,9 +722,9 @@ function retosVideo() {
 // respuesta no sale en el video: el bot la publica en los comentarios unas horas después (clave «debate»)
 function debateVideo() {
   const usados = MEM.banco();
-  // 2026-12-23: un solo «divide» por video (son 50 y con 3 al día se acababan en 16 días; las figuras son 219), y ninguno si
-  // todos salieron en el último mes
-  const tipos = mezclar(['error', quedanDebate('divide', usados) ? 'divide' : 'error', 'cuenta', 'error', 'cuenta']), vistos = new Set(), ds = [];
+  // 2026-12-23: uno o dos «divide» por video (son 120 y las figuras 219: así duran parecido), y ninguno si todos salieron en
+  // el último mes
+  const quedan = quedanDebate('divide', usados), tipos = mezclar(['error', quedan ? 'divide' : 'error', 'cuenta', 'error', quedan > 1 ? azar(['divide', 'cuenta', 'cuenta']) : 'cuenta']), vistos = new Set(), ds = [];
   for (const t of tipos) { let d, k = 0; do { d = crearDebate(t, usados); } while (vistos.has(d.pregunta) && ++k < 20); vistos.add(d.pregunta); d.claves.forEach((c) => usados.add(c)); ds.push(d); }
   const ESCRIBE = 2.6, PIENSA = 5, aqui = RESPUESTA_AQUI; // aqui: la respuesta se ve en el video (TikTok y YouTube no tienen bot de comentarios)
   const sonidos = (escribe, piensa) => [[0, 'whoosh'], [0.05, 'pop'], ...Array.from({ length: piensa - 1 }, (_, k) => [escribe + piensa - (k + 1), k < 2 ? 'tock' : 'tick']), [escribe + piensa, aqui ? 'bien' : 'pop']];

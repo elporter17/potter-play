@@ -183,7 +183,8 @@ function contarTriangulos({ m, h, corta }) {
 export const figurasDebate = () => FIGURAS;
 
 function cuenta(usados) {
-  const t = azar(['cuadrados', 'cuadrados', 'triangulos', 'rectangulos']), [x] = elegir(FIGURAS[t], usados);
+  const clases = ['cuadrados', 'cuadrados', 'triangulos', 'rectangulos'], sirven = clases.filter((c) => FIGURAS[c].some((f) => !usados.reciente(f)));
+  const t = azar(sirven.length ? sirven : clases), [x] = elegir(FIGURAS[t], usados);
   const que = { cuadrados: 'cuadrados', triangulos: 'triángulos', rectangulos: 'rectángulos' }[t];
   let lineas, total, comun, explica;
   if (t === 'triangulos') {
