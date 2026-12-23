@@ -37,6 +37,8 @@ if (gancho && iPortada >= 0 && g.escenas[iPortada].texto && g.escenas[iPortada].
 // Formato «corto» (2026-11-27, plan de YouTube): 20-32 s, el gancho y el cierre vienen escritos en el guion; sin muletillas del tono
 const corto = g.formato === 'corto';
 if (!corto) g.escenas = guionConTono(g).escenas;
+// En el cierre se lee lo mismo que se oye: el texto viejo del guion pedía seguir otra vez (y a veces comentar) mientras la voz decía otra cosa
+if (!corto) for (const e of g.escenas) if (e.tipo === 'cierre' && e.voz) e.texto = e.voz;
 // Picardía (scripts/lib/picardia.mjs): una frase de doble sentido ligero al final de la tercera escena de contenido desde el final
 // (así no choca con la petición de seguir). Se apaga con VIDEO_PICARDIA=0
 const picardia = process.env.VIDEO_PICARDIA === '0' ? null : (g.picardia ?? PICARDIA[g.id]), contenidoP = g.escenas.filter((e) => e.tipo !== 'portada' && e.tipo !== 'cierre' && e.texto);
@@ -49,7 +51,8 @@ let t = 0;
 const escenas = g.escenas.map((e, i) => {
   const voz = audios[i].length / SR, archivo = `voz/${String(i).padStart(2, '0')}.wav`;
   fs.writeFileSync(path.join(PUB, archivo), wavBuffer(audios[i], SR));
-  const r = { ...e, audio: archivo, voz, inicio: t, dur: Math.max((MINIMO[e.tipo] || 3.5) * (corto ? 0.6 : 1), 0.25 + voz + 0.4) };
+  // La primera frase entra casi con el primer cuadro (la mayoría se va en el segundo 1–2)
+  const vozEn = i ? 0.2 : 0.03, r = { ...e, audio: archivo, voz, vozEn, inicio: t, dur: Math.max((MINIMO[e.tipo] || 3.5) * (corto ? 0.6 : 1), vozEn + voz + 0.3) };
   t += r.dur; return r;
 });
 // Un video no baja de MIN_TOTAL segundos; lo que falte se reparte entre las escenas de contenido. Antes eran 56 s (regla «55 como mínimo»)
