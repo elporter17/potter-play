@@ -345,7 +345,9 @@ export function nivelReto(clave) {
 }
 // El tono de un guion 3D o explicador: los temas delicados (historia, Honduras, noticias, minihistorias) van sin humor negro ni
 // doble sentido; noticias, minihistorias y los ids de abajo (hay muertos o desastres reales cerca), solo coloquial
-const DELICADOS = new Set(['explica-mundo-svalbard-cementerio', 'explica-como-se-forma-huracan', 'explica-ciudades-sin-humanos', 'explica-si-se-derrite-el-hielo']);
+const DELICADOS = new Set(['explica-mundo-svalbard-cementerio', 'explica-como-se-forma-huracan', 'explica-ciudades-sin-humanos', 'explica-si-se-derrite-el-hielo',
+  // Hablan de niños, bebés o crías: ni doble sentido ni humor negro
+  'explica-pez-payaso-cambia', 'explica-bebes-por-segundo', 'explica-chicle-tragado', 'explica-bostezo-contagioso', 'explica-mundo-corea-edad']);
 export function opTono(g) {
   const delicado = ['historia', 'honduras', 'noticia', 'minihistoria'].includes(g.categoria);
   const tipo = { comofunciona: 'proceso', minihistoria: 'historia' }[g.categoria] || 'dato';

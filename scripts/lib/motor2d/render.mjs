@@ -120,6 +120,8 @@ function textoFilas(ctx, L, cy, { activo = -1, color = '#fff', colorActivo = '#F
 }
 
 /* ---------- renderer ---------- */
+// De noche pero legible: en un celular con brillo medio, la oscuridad completa de los fondos se ve negra
+const LUZ_CELULAR = 0.68;
 export function crearRender(C, { root }) {
   fuentes(root);
   const { g, ep, escenas, lineas, personajes } = C, comico = g.tipo === 'sketch', estilo = { ...(comico ? { vineta: 0.1, grano: 0, tonoFrio: 0 } : {}), ...(g.estilo || {}) };
@@ -284,7 +286,7 @@ export function crearRender(C, { root }) {
     // Luces del fondo (se apagan con «apagon»)
     let on = sp.apagado ? 0 : 1; for (const f of e.efs) { const d = t - f.t; if (d < 0) continue; if (f.efecto === 'apagon') on = d < 0.5 ? (Math.floor(d * 20) % 2 ? 0.5 : 0.05) : 0; if (f.efecto === 'encender') on = d < 0.4 ? (Math.floor(d * 16) % 2 ? 0.2 : 0.8) : 1; }
     const base = F.luces({ dia: !!sp.dia }).filter((_, i) => !(sp.apagar || []).includes(i)).map((l) => ({ ...l, fuerza: (l.fuerza ?? 0.7) * (l.tipo === 'rect' ? 1 : on) }));
-    iluminar(c, { cam: aplicar, luces: [...base, ...(sp.luces || []), ...luces], oscuridad: (sp.oscuridad ?? F.oscuridad) + (1 - on) * 0.12 - 0.07 * relleno, t, flash: I });
+    iluminar(c, { cam: aplicar, luces: [...base, ...(sp.luces || []), ...luces], oscuridad: ((sp.oscuridad ?? F.oscuridad) + (1 - on) * 0.12 - 0.07 * relleno) * LUZ_CELULAR, t, flash: I });
     if (exterior && sp.lluvia) lluviaAfuera(c, t, typeof sp.lluvia === 'number' ? sp.lluvia : 1);
     for (const f of e.efs) if (f.efecto === 'flash' && t >= f.t && t < f.t + 0.3) { c.fillStyle = `rgba(255,255,255,${0.8 * (1 - (t - f.t) / 0.3)})`; c.fillRect(0, 0, W, H); }
     if (sp.humo) { c.save(); aplicar(c); humo(c, t, sp.humo); c.restore(); }
@@ -395,13 +397,13 @@ export function crearRender(C, { root }) {
     if (conCaja) intento(118, 70, 3); else if (!intento(132, 84, 2)) intento(132, 70, 3);
     return { size, filas, y: conCaja ? 318 : 400 };
   })();
-  const ganchoY = conCaja || !gancho ? 720 : Math.max(720, tituloL.y + (tituloL.filas.length - 1) * tituloL.size * 1.02 + tituloL.size * 0.6 + 50 + gancho.filas.length * gancho.size * 0.55);
+  const ganchoY = conCaja || !gancho ? 720 : 1495; // bajo las caras y bajo los subtítulos, que ya corren en el primer segundo
 
   function portada(t) {
     if (C.fragmento || comico) return;
     const k = t < 1.4 ? 1 : 1 - ease((t - 1.4) / 0.4); if (k <= 0) return;
     ctx.save(); ctx.globalAlpha = k;
-    if (!conCaja) { ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.fillRect(0, 0, W, H); }
+    if (!conCaja) { ctx.save(); ctx.globalCompositeOperation = 'color-dodge'; ctx.fillStyle = 'rgb(120,112,100)'; ctx.fillRect(0, 0, W, H); ctx.restore(); } // la escena se aclara: en la cuadrícula del perfil se tiene que ver quién sale
     const gr = ctx.createLinearGradient(0, 0, 0, 900); gr.addColorStop(0, 'rgba(0,0,0,0.78)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, 900);
     // Título grande (serif) con brillo rojo
     const P = ep.portada || {}, { size, filas } = tituloL; ctx.font = `900 ${size}px "Playfair Display"`;
