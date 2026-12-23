@@ -1,0 +1,86 @@
+{
+  "id": "explica-mundo-pinguino-general",
+  "motor": "explica",
+  "titulo": "El pingüino que es general",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "noruega", "escocia", "pinguinos", "animales", "curiosidades"],
+  "descripcion": "Sir Nils Olav vive en el zoológico de Edimburgo y es general de la Guardia Real de Noruega. El puesto pasa de un pingüino a otro desde 1972.",
+  "musica": "pop",
+  "paleta": { "a": "#bfe3ff", "b": "#5a93cf" },
+  "gancho": "Este general camina chistoso, y aun así todos lo saludan.",
+  "picardia": "Entró de mascota y terminó mandando. Como tu gato.",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Este pingüino es general. En serio: tiene rango en la Guardia Real de Noruega.",
+      "clave": "general",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "pinguino_general", "x": 0.5, "y": 0.5, "ancho": 520, "anim": "pop", "idle": "balanceo", "en": 0 },
+        { "svg": "bandera_noruega", "x": 0.83, "y": 0.33, "ancho": 230, "anim": "pop", "en": "Noruega" },
+        { "numero": "General", "x": 0.5, "y": 0.735, "color": "#d93427", "tam": 80, "en": "general" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Se llama Sir Nils Olav y vive en un zoológico de Edimburgo, en Escocia.",
+      "clave": "Sir Nils Olav",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "pinguino_general", "x": 0.38, "y": 0.5, "ancho": 420, "anim": "pop", "en": 0 },
+        { "svg": "pin_ok", "x": 0.77, "y": 0.5, "ancho": 200, "anim": "caer", "en": "Edimburgo" },
+        { "etiqueta": "Edimburgo, Escocia", "x": 0.68, "y": 0.69, "color": "#2f6fd0", "en": "Edimburgo" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "En 1972 los guardias noruegos lo adoptaron como mascota, y empezó desde abajo.",
+      "voz": "En mil novecientos setenta y dos los guardias noruegos lo adoptaron como mascota, y empezó desde abajo.",
+      "clave": "mascota",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "pinguino", "x": 0.5, "y": 0.52, "ancho": 420, "anim": "pop", "en": 0 },
+        { "svg": "corazon_rojo", "x": 0.78, "y": 0.39, "ancho": 170, "anim": "pop", "idle": "latido", "en": "adoptaron" },
+        { "numero": "1972", "x": 0.24, "y": 0.36, "color": "#6b4fe0", "tam": 90, "en": "1972" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Lo fueron ascendiendo: cabo, sargento, coronel. En 2008 hasta lo nombraron caballero.",
+      "voz": "Lo fueron ascendiendo: cabo, sargento, coronel. En dos mil ocho hasta lo nombraron caballero.",
+      "clave": "caballero",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "pinguino_general", "x": 0.68, "y": 0.52, "ancho": 380, "anim": "pop", "en": 0 },
+        { "etiqueta": "cabo", "x": 0.24, "y": 0.66, "color": "#2f9e5a", "en": "cabo" },
+        { "etiqueta": "sargento", "x": 0.26, "y": 0.58, "color": "#2f6fd0", "en": "sargento" },
+        { "etiqueta": "coronel", "x": 0.28, "y": 0.5, "color": "#6b4fe0", "en": "coronel" },
+        { "numero": "caballero", "x": 0.3, "y": 0.39, "color": "#e07b1a", "tam": 60, "en": "caballero" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "El puesto se hereda: ya van tres pingüinos con ese nombre. El tercero llegó a general en 2023.",
+      "voz": "El puesto se hereda: ya van tres pingüinos con ese nombre. El tercero llegó a general en dos mil veintitrés.",
+      "clave": "tres pingüinos",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "pinguino", "x": 0.2, "y": 0.54, "ancho": 260, "anim": "pop", "en": "hereda" },
+        { "svg": "pinguino", "x": 0.47, "y": 0.54, "ancho": 260, "anim": "pop", "en": "tres" },
+        { "svg": "pinguino_general", "x": 0.77, "y": 0.51, "ancho": 330, "anim": "pop", "en": "tercero" },
+        { "numero": "2023", "x": 0.5, "y": 0.71, "color": "#d93427", "tam": 86, "en": "2023" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Un pingüino asciende, y a ti ni las gracias te dan en el trabajo.",
+      "clave": "asciende",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "Sir Nils Olav III, pingüino rey del zoo de Edimburgo, fue ascendido a «Major General» de la Guardia Real noruega el 21 de agosto de 2023", "fuente": "Guinness World Records (https://www.guinnessworldrecords.com/news/2023/10/worlds-highest-ranking-penguin-sir-nils-olav-promoted-to-major-general-759192); Zoológico de Edimburgo (https://www.edinburghzoo.org.uk/news/sir-nils-olav-promoted-edinburgh-zoo)" },
+    { "dato": "Adoptado como mascota en 1972; cabo, sargento, coronel en jefe (2005) y caballero (2008); tres pingüinos han llevado el nombre", "fuente": "Guinness World Records; Wikipedia, «Nils Olav» (https://en.wikipedia.org/wiki/Nils_Olav)" }
+  ],
+  "nota": "El rango es honorífico. Uniforme y condecoraciones del dibujo son un chiste visual."
+}

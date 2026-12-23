@@ -1,0 +1,87 @@
+{
+  "id": "explica-ley-canada-monedas",
+  "motor": "explica",
+  "titulo": "Canadá le puso tope a las monedas",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "canada", "leyesraras", "dinero", "monedas", "curiosidades"],
+  "descripcion": "En Canadá la ley pone un máximo a lo que puedes obligar a que te acepten en monedas: 5 dólares en monedas de 5 centavos, 25 en monedas de un dólar.",
+  "musica": "pop",
+  "paleta": { "a": "#ffe3a8", "b": "#f2ae5a" },
+  "gancho": "Rompiste la alcancía, y resulta que no te la aceptan.",
+  "picardia": "Tener muchas no sirve de nada si no te las aceptan.",
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "En Canadá, si llegas a pagar con un cerro de monedas, te pueden decir que no. Por ley.",
+      "clave": "cerro de monedas",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "montana_monedas", "x": 0.42, "y": 0.52, "ancho": 680, "anim": "pop", "en": 0 },
+        { "svg": "mano_alto", "x": 0.82, "y": 0.52, "ancho": 240, "anim": "slideIn", "desde": "derecha", "en": "no" },
+        { "svg": "hoja_maple", "x": 0.2, "y": 0.36, "ancho": 170, "anim": "pop", "en": "Canadá" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Con monedas de 5 centavos, el tope es de 5 dólares. O sea, cien moneditas.",
+      "voz": "Con monedas de cinco centavos, el tope es de cinco dólares. O sea, cien moneditas.",
+      "clave": "5 dólares",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "montana_monedas", "x": 0.5, "y": 0.54, "ancho": 640, "anim": "pop", "en": 0 },
+        { "numero": "máximo $5", "x": 0.5, "y": 0.36, "color": "#d93427", "tam": 92, "en": "tope" },
+        { "etiqueta": "100 moneditas", "x": 0.5, "y": 0.7, "color": "#1d1d2b", "en": "cien" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Con las de un dólar, el tope sube a 25. Y con las de dos dólares, a 40.",
+      "voz": "Con las de un dólar, el tope sube a veinticinco. Y con las de dos dólares, a cuarenta.",
+      "clave": "el tope",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "monedas", "x": 0.29, "y": 0.52, "ancho": 420, "anim": "pop", "en": 0 },
+        { "svg": "monedas", "x": 0.73, "y": 0.52, "ancho": 420, "anim": "pop", "en": "dos" },
+        { "numero": "$25", "x": 0.29, "y": 0.37, "color": "#2f6fd0", "tam": 96, "en": "25" },
+        { "numero": "$40", "x": 0.73, "y": 0.37, "color": "#2f9e5a", "tam": 96, "en": "40" },
+        { "etiqueta": "de 1 dólar", "x": 0.29, "y": 0.64, "color": "#1d1d2b", "en": "dólar" },
+        { "etiqueta": "de 2 dólares", "x": 0.73, "y": 0.64, "color": "#1d1d2b", "en": "dos" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Si pagas con más que eso, nadie está obligado a aceptarte la alcancía.",
+      "clave": "la alcancía",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "alcancia", "x": 0.5, "y": 0.51, "ancho": 640, "anim": "pop", "idle": "balanceo", "en": 0 },
+        { "svg": "tache", "x": 0.79, "y": 0.41, "ancho": 190, "anim": "pop", "en": "aceptarte" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "¿Y si lo partes en varias compras? Tampoco: las del mismo día en el mismo lugar se suman.",
+      "clave": "se suman",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "monedas", "x": 0.17, "y": 0.47, "ancho": 240, "anim": "pop", "en": 0 },
+        { "svg": "mas", "x": 0.335, "y": 0.47, "ancho": 80, "anim": "pop", "sombra": false, "en": "varias" },
+        { "svg": "monedas", "x": 0.5, "y": 0.47, "ancho": 240, "anim": "pop", "en": "varias" },
+        { "svg": "mas", "x": 0.665, "y": 0.47, "ancho": 80, "anim": "pop", "sombra": false, "en": "compras" },
+        { "svg": "monedas", "x": 0.83, "y": 0.47, "ancho": 240, "anim": "pop", "en": "compras" },
+        { "numero": "= una sola", "x": 0.5, "y": 0.64, "color": "#d93427", "tam": 84, "en": "suman" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Allá no puedes vengarte pagando la multa con puras moneditas.",
+      "clave": "vengarte",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "La Currency Act (art. 8) limita el curso legal de las monedas por pago: 5 dólares en las de 5 centavos, 25 en las de 1 dólar y 40 en las de 2; las compras del mismo día en el mismo lugar se suman", "fuente": "Justice Canada, Currency Act, art. 8 (https://laws-lois.justice.gc.ca/eng/acts/C-52/section-8.html); Centre for Public Legal Education Alberta (https://www.cplea.ca/?p=4912)" },
+    { "dato": "Nadie está obligado a aceptar un pago en monedas que pase de esos topes", "fuente": "Canadian Coin News (https://canadiancoinnews.com/?p=458); Centre for Public Legal Education Alberta" }
+  ],
+  "nota": "Es un tope al curso legal, no un delito: si el comercio quiere, las puede aceptar."
+}

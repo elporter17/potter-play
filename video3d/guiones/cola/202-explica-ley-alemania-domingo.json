@@ -1,0 +1,80 @@
+{
+  "id": "explica-ley-alemania-domingo",
+  "motor": "explica",
+  "titulo": "Domingo sin podadora, por ley",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "alemania", "leyesraras", "domingo", "ruido", "curiosidades"],
+  "descripcion": "En las zonas residenciales de Alemania está prohibido usar la podadora los domingos y los feriados. Es una norma contra el ruido.",
+  "musica": "lofi",
+  "paleta": { "a": "#d8f2c4", "b": "#7cbf6a" },
+  "gancho": "Hay un país donde la flojera del domingo está protegida.",
+  "picardia": "Si vas a hacer ruido de noche, que no sea podando.",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En Alemania, la ley te prohíbe cortar el pasto con podadora un domingo.",
+      "clave": "te prohíbe",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "podadora", "x": 0.5, "y": 0.51, "ancho": 720, "anim": "pop", "idle": "sacudir", "en": 0 },
+        { "svg": "tache", "x": 0.5, "y": 0.5, "ancho": 330, "anim": "pop", "en": "prohíbe" },
+        { "svg": "bandera_alemania", "x": 0.8, "y": 0.33, "ancho": 220, "anim": "pop", "en": "Alemania" },
+        { "etiqueta": "domingo", "x": 0.24, "y": 0.345, "color": "#d93427", "en": "domingo" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "En las zonas de casas, no puedes usarla en todo el domingo. Y los feriados tampoco.",
+      "clave": "todo el domingo",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "calendario_domingo", "x": 0.5, "y": 0.51, "ancho": 600, "anim": "pop", "en": 0 },
+        { "etiqueta": "y feriados", "x": 0.5, "y": 0.72, "color": "#d93427", "en": "feriados" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y los demás días está prohibida de ocho de la noche a siete de la mañana.",
+      "clave": "ocho de la noche",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "reloj", "x": 0.36, "y": 0.5, "ancho": 430, "anim": "pop", "en": 0 },
+        { "svg": "luna", "x": 0.75, "y": 0.41, "ancho": 240, "anim": "pop", "en": "noche" },
+        { "numero": "8 pm a 7 am", "x": 0.5, "y": 0.7, "color": "#2f6fd0", "tam": 80, "en": "ocho" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "La sopladora de hojas está peor: casi siempre, solo de nueve a una y de tres a cinco.",
+      "clave": "sopladora",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "sopladora", "x": 0.5, "y": 0.45, "ancho": 680, "anim": "pop", "en": 0 },
+        { "numero": "9 a 1", "x": 0.3, "y": 0.67, "color": "#2f9e5a", "tam": 84, "en": "nueve" },
+        { "numero": "3 a 5", "x": 0.7, "y": 0.67, "color": "#2f9e5a", "tam": 84, "en": "tres" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "No es manía: es una norma contra el ruido. El domingo es para descansar.",
+      "clave": "contra el ruido",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "hamaca", "x": 0.5, "y": 0.56, "ancho": 860, "anim": "pop", "en": 0 },
+        { "svg": "zzz", "x": 0.36, "y": 0.37, "ancho": 200, "anim": "pop", "idle": "flotar", "sombra": false, "en": "descansar" },
+        { "svg": "silencio", "x": 0.72, "y": 0.37, "ancho": 230, "anim": "pop", "en": "ruido" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Por fin una ley que te obliga a hacer lo que ya hacías: nada.",
+      "clave": "nada",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "La 32.ª BImSchV (art. 7) prohíbe usar en exteriores de zonas residenciales las máquinas de su anexo los domingos y feriados todo el día, y los demás días de 20:00 a 7:00; la podadora es la n.º 32 del anexo", "fuente": "gesetze-im-internet.de (https://www.gesetze-im-internet.de/bimschv_32/__7.html y https://www.gesetze-im-internet.de/bimschv_32/anhang.html); Ministerio Federal de Medio Ambiente (https://www.bundesumweltministerium.de/themen/luft-laerm-mobilitaet/laerm/themenbereiche-laerm/geraete-und-maschinenlaerm)" },
+    { "dato": "Las sopladoras de hojas tampoco pueden usarse de 7 a 9, de 13 a 15 y de 17 a 20 h, salvo las que llevan la ecoetiqueta europea", "fuente": "gesetze-im-internet.de, art. 7; Ministerio Federal de Medio Ambiente" }
+  ],
+  "nota": "Las podadoras manuales sin motor no entran. «Casi siempre» cubre la excepción de la ecoetiqueta. No se da la cifra de la multa porque varía."
+}

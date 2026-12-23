@@ -1,0 +1,86 @@
+{
+  "id": "explica-mundo-isla-faisanes",
+  "motor": "explica",
+  "titulo": "La isla que cambia de país",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "espana", "francia", "islas", "fronteras", "curiosidades"],
+  "descripcion": "La isla de los Faisanes es de España medio año y de Francia el otro medio. La comparten desde un tratado de paz de 1659.",
+  "musica": "lofi",
+  "paleta": { "a": "#c9f0d2", "b": "#5fb57a" },
+  "gancho": "Hay un lugar que anda con dos países al mismo tiempo.",
+  "picardia": "Medio año con cada uno, y los dos enterados. Qué madurez.",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Esta isla cambia de país cada seis meses. Sin guerra, sin votar y sin moverse.",
+      "clave": "seis meses",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_rio", "x": 0.5, "y": 0.5, "ancho": 900, "anim": "pop", "en": 0 },
+        { "svg": "bandera_espana", "x": 0.3, "y": 0.36, "ancho": 230, "anim": "pop", "en": "país" },
+        { "svg": "bandera_francia", "x": 0.72, "y": 0.36, "ancho": 230, "anim": "pop", "en": "meses" },
+        { "numero": "cada 6 meses", "x": 0.5, "y": 0.7, "color": "#d93427", "tam": 80, "en": "seis" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Es la isla de los Faisanes. Está en un río, justo entre España y Francia.",
+      "clave": "isla de los Faisanes",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "isla_rio", "x": 0.5, "y": 0.52, "ancho": 920, "anim": "pop", "en": 0 },
+        { "etiqueta": "Francia", "x": 0.5, "y": 0.365, "color": "#2f6fd0", "en": "Francia" },
+        { "etiqueta": "España", "x": 0.5, "y": 0.675, "color": "#d93427", "en": "España" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "De febrero a julio la cuida España. De agosto a enero le toca a Francia.",
+      "clave": "le toca",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "calendario", "x": 0.5, "y": 0.62, "ancho": 520, "anim": "pop", "en": 0 },
+        { "svg": "bandera_espana", "x": 0.28, "y": 0.37, "ancho": 360, "anim": "slideIn", "desde": "izquierda", "en": "España" },
+        { "svg": "bandera_francia", "x": 0.74, "y": 0.37, "ancho": 360, "anim": "slideIn", "desde": "derecha", "en": "Francia" },
+        { "etiqueta": "feb a jul", "x": 0.27, "y": 0.49, "color": "#d93427", "en": "España" },
+        { "etiqueta": "ago a ene", "x": 0.73, "y": 0.49, "color": "#2f6fd0", "en": "enero" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Los dos reinos firmaron ahí la paz en 1659, y quedó como territorio de los dos.",
+      "voz": "Los dos reinos firmaron ahí la paz en mil seiscientos cincuenta y nueve, y quedó como territorio de los dos.",
+      "clave": "la paz",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "documento", "x": 0.5, "y": 0.52, "ancho": 480, "anim": "slideIn", "desde": "abajo", "en": 0 },
+        { "svg": "corona", "x": 0.27, "y": 0.36, "ancho": 230, "anim": "pop", "en": "reinos" },
+        { "svg": "corona", "x": 0.73, "y": 0.36, "ancho": 230, "anim": "pop", "en": "reinos" },
+        { "numero": "1659", "x": 0.5, "y": 0.72, "color": "#6b4fe0", "tam": 100, "en": "1659" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Mide unos 200 metros de largo, no vive nadie y casi nunca dejan entrar.",
+      "voz": "Mide unos doscientos metros de largo, no vive nadie y casi nunca dejan entrar.",
+      "clave": "no vive nadie",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_rio", "x": 0.5, "y": 0.52, "ancho": 900, "anim": "pop", "en": 0 },
+        { "numero": "200 m", "x": 0.5, "y": 0.345, "color": "#e07b1a", "tam": 90, "en": "200" },
+        { "svg": "tache", "x": 0.5, "y": 0.52, "ancho": 230, "anim": "pop", "en": "nadie" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Es una isla con custodia compartida: seis meses con mamá y seis con papá.",
+      "clave": "custodia compartida",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "España administra la isla del 1 de febrero al 31 de julio y Francia del 1 de agosto al 31 de enero; mide unos 200 m y casi no se permiten visitas", "fuente": "Euronews (https://www.euronews.com/2024/07/30/spanish-or-french-pheasant-island-is-about-to-swap-nationalities-again); Wikipedia, «Pheasant Island» (https://en.wikipedia.org/wiki/Pheasant_Island)" },
+    { "dato": "Es un condominio desde el Tratado de los Pirineos (1659), firmado en la propia isla; está deshabitada", "fuente": "Euronews; Wikipedia, «Pheasant Island»" }
+  ],
+  "nota": "La isla es de los dos desde 1659, pero el turno de seis meses se reguló con un acuerdo de 1901; el guion no dice que el turno venga de 1659."
+}

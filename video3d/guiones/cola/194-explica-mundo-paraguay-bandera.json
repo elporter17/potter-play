@@ -1,0 +1,82 @@
+{
+  "id": "explica-mundo-paraguay-bandera",
+  "motor": "explica",
+  "titulo": "La bandera que cambia por detrás",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "paraguay", "banderas", "sudamerica", "curiosidades"],
+  "descripcion": "La bandera de Paraguay tiene dos caras: por delante lleva el escudo nacional y por detrás un león que cuida un gorro rojo. Es la única bandera nacional con un escudo distinto en cada lado.",
+  "musica": "pop",
+  "paleta": { "a": "#ffd98a", "b": "#ff9f5a" },
+  "gancho": "Esta bandera esconde algo por detrás, y casi nadie la voltea.",
+  "picardia": "Un león cuidando un gorro. Hay trabajos peores, pero no muchos.",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Voltea la bandera de Paraguay y sale otra bandera. No es truco: tiene dos caras.",
+      "clave": "dos caras",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "bandera_paraguay_frente", "x": 0.5, "y": 0.42, "ancho": 640, "anim": "pop", "en": 0 },
+        { "svg": "bandera_paraguay_reverso", "x": 0.5, "y": 0.63, "ancho": 640, "anim": "pop", "en": "otra" },
+        { "etiqueta": "por delante", "x": 0.8, "y": 0.335, "color": "#d93427", "en": "Voltea" },
+        { "etiqueta": "por detrás", "x": 0.8, "y": 0.545, "color": "#2f6fd0", "en": "caras" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Por delante va el escudo nacional: una estrella dorada entre dos ramas, una de palma y otra de olivo.",
+      "clave": "estrella",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "escudo_paraguay_estrella", "x": 0.5, "y": 0.51, "ancho": 720, "anim": "pop", "en": 0 },
+        { "etiqueta": "palma", "x": 0.2, "y": 0.73, "color": "#2f9e5a", "a": [0.27, 0.55], "en": "palma" },
+        { "etiqueta": "olivo", "x": 0.8, "y": 0.73, "color": "#2f9e5a", "a": [0.73, 0.55], "en": "olivo" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Por detrás hay un león que cuida un gorro rojo, símbolo de la libertad. El lema dice: Paz y Justicia.",
+      "clave": "león",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "escudo_paraguay_leon", "x": 0.5, "y": 0.5, "ancho": 720, "anim": "pop", "en": 0 },
+        { "etiqueta": "gorro de la libertad", "x": 0.6, "y": 0.275, "color": "#d93427", "a": [0.67, 0.41], "en": "gorro" },
+        { "numero": "Paz y Justicia", "x": 0.5, "y": 0.735, "color": "#2f6fd0", "tam": 64, "en": "Paz" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Es la única bandera nacional con un escudo distinto en cada lado. Así quedó desde 1842.",
+      "voz": "Es la única bandera nacional con un escudo distinto en cada lado. Así quedó desde mil ochocientos cuarenta y dos.",
+      "clave": "única",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "escudo_paraguay_estrella", "x": 0.28, "y": 0.5, "ancho": 420, "anim": "slideIn", "desde": "izquierda", "en": 0 },
+        { "svg": "escudo_paraguay_leon", "x": 0.72, "y": 0.5, "ancho": 420, "anim": "slideIn", "desde": "derecha", "en": "distinto" },
+        { "numero": "1842", "x": 0.5, "y": 0.7, "color": "#6b4fe0", "tam": 100, "en": "1842" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "¿Y de quién es el león? Es el sello de Hacienda, la oficina que cuida el dinero del país.",
+      "clave": "Hacienda",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "escudo_paraguay_leon", "x": 0.36, "y": 0.48, "ancho": 480, "anim": "pop", "en": 0 },
+        { "svg": "monedas", "x": 0.72, "y": 0.6, "ancho": 420, "anim": "slideIn", "desde": "abajo", "en": "dinero" },
+        { "etiqueta": "Hacienda", "x": 0.36, "y": 0.68, "color": "#d93427", "en": "Hacienda" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Por delante, la patria. Por detrás, el que cobra los impuestos.",
+      "clave": "impuestos",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "La bandera de Paraguay lleva el escudo nacional (estrella, palma y olivo) en el anverso y el sello de Hacienda (león, gorro frigio, «Paz y Justicia») en el reverso; es el único Estado soberano con emblemas distintos en cada lado", "fuente": "Flags of the World, «Paraguay» (https://www.crwflags.com/fotw/flags/py.html); Wikipedia, «Flag of Paraguay» (https://en.wikipedia.org/wiki/Flag_of_Paraguay)" },
+    { "dato": "Los dos escudos quedaron fijados en 1842", "fuente": "ABC Color, «Rojo, blanco y azul» (https://www.abc.com.py/nacionales/rojo-blanco-y-azul-1397664.html); Wikipedia, «Flag of Paraguay»" }
+  ],
+  "nota": "Algunas listas suman a Moldavia y Arabia Saudita entre las banderas «con dos lados»; por eso el guion dice «escudo distinto en cada lado». Los escudos están simplificados."
+}

@@ -1,0 +1,2685 @@
+{
+ "tipo": "serie",
+ "slug": "la-tercera-taza",
+ "titulo": "La tercera taza",
+ "muestra": {
+  "poses": [
+   [
+    "de_pie",
+    "de pie"
+   ],
+   [
+    "caminar_lento",
+    "caminar lento"
+   ],
+   [
+    "sostener",
+    "sostener"
+   ],
+   [
+    "asustado",
+    "asustado"
+   ],
+   [
+    "tocar_puerta",
+    "tocar la puerta"
+   ],
+   [
+    "abrazar",
+    "abrazar"
+   ]
+  ],
+  "expresiones": [
+   "neutral",
+   "sospecha",
+   "miedo",
+   "terror",
+   "triste",
+   "alivio"
+  ],
+  "fondos": [
+   {
+    "fondo": "comedor",
+    "oscuridad": 0.5,
+    "objetos": [
+     {
+      "id": "reloj_pared",
+      "hora": "8:00"
+     },
+     {
+      "id": "taza",
+      "x": 0.38,
+      "y": 0.658,
+      "z": 0.3,
+      "escala": 1.25,
+      "delante": true,
+      "nuevo": true,
+      "humo": true
+     },
+     {
+      "id": "taza",
+      "x": 0.5,
+      "y": 0.658,
+      "z": 0.3,
+      "escala": 1.25,
+      "delante": true,
+      "nuevo": true,
+      "humo": true
+     },
+     {
+      "id": "taza",
+      "x": 0.62,
+      "y": 0.658,
+      "z": 0.3,
+      "escala": 1.25,
+      "delante": true,
+      "nuevo": true,
+      "humo": true
+     }
+    ],
+    "actores": [],
+    "titulo": "comedor: las tres tazas"
+   },
+   {
+    "fondo": "pasillo",
+    "titulo": "pasillo: el cuarto cerrado"
+   },
+   {
+    "fondo": "dormitorio",
+    "titulo": "dormitorio: el cuarto del papá"
+   },
+   {
+    "fondo": "cocina_vieja",
+    "dia": true
+   },
+   {
+    "fondo": "sala_vieja",
+    "titulo": "sala_vieja (sillón de la abuela)"
+   },
+   {
+    "fondo": "casa_noche"
+   },
+   {
+    "fondo": "puerta_entrada"
+   }
+  ]
+ },
+ "estilo": {
+  "grano": 0.08,
+  "vineta": 0.6,
+  "tonoFrio": 0.18,
+  "musica": true
+ },
+ "pronunciar": {},
+ "narrador": {
+  "voz": "kokoro:em_alex",
+  "velocidad": 0.9,
+  "tono": -1.5
+ },
+ "personajes": {
+  "nora": {
+   "nombre": "Nora",
+   "genero": "f",
+   "edad": "joven",
+   "piel": "trigueña",
+   "ojos": "#3b2a1c",
+   "pelo": {
+    "estilo": "cola",
+    "color": "#2a1a12"
+   },
+   "ropa": {
+    "tipo": "sudadera",
+    "color": "#8a4b3c",
+    "pantalon": "#2e3a52",
+    "zapatos": "#2a2420"
+   },
+   "voz": {
+    "voz": "kokoro:ef_dora"
+   },
+   "subtitulo": "#FFC9E0"
+  },
+  "abuela": {
+   "nombre": "Mamá Chela",
+   "genero": "f",
+   "edad": "mayor",
+   "piel": "morena",
+   "ojos": "#cfd6da",
+   "pelo": {
+    "estilo": "moño",
+    "color": "#d5d2cb"
+   },
+   "ropa": {
+    "tipo": "delantal",
+    "color": "#e6dcc8",
+    "interior": "#5a6b7d",
+    "pantalon": "#3f3a44",
+    "zapatos": "#2a2420"
+   },
+   "accesorios": [
+    "arrugas"
+   ],
+   "voz": {
+    "voz": "kokoro:ef_dora",
+    "tono": -3,
+    "velocidad": 0.88
+   },
+   "subtitulo": "#E2D2FF",
+   "nota": "es ciega: mira siempre al frente"
+  },
+  "elias": {
+   "nombre": "Elías Montoya",
+   "genero": "m",
+   "edad": "adulto",
+   "piel": "media",
+   "complexion": "delgado",
+   "ojos": "#2b2019",
+   "pelo": {
+    "estilo": "despeinado",
+    "color": "#4a4039"
+   },
+   "ropa": {
+    "tipo": "camisa",
+    "color": "#6d7466",
+    "pantalon": "#3a332c",
+    "zapatos": "#241d18"
+   },
+   "accesorios": [
+    "barba",
+    "ojeras"
+   ],
+   "voz": {
+    "voz": "kokoro:em_santa",
+    "velocidad": 0.92
+   },
+   "subtitulo": "#FFD9A8"
+  },
+  "chepe": {
+   "nombre": "Don Chepe",
+   "genero": "m",
+   "edad": "mayor",
+   "piel": "morena",
+   "pelo": {
+    "estilo": "corto",
+    "color": "#c9c6c0"
+   },
+   "ropa": {
+    "tipo": "camisa",
+    "color": "#8c7b56",
+    "pantalon": "#3d3a36",
+    "zapatos": "#231d18"
+   },
+   "accesorios": [
+    "sombrero",
+    "bigote"
+   ],
+   "voz": {
+    "voz": "kokoro:em_santa",
+    "tono": -3,
+    "velocidad": 0.9
+   },
+   "subtitulo": "#CFEFC2"
+  },
+  "ruben": {
+   "nombre": "Rubén",
+   "genero": "m",
+   "edad": "adulto",
+   "piel": "trigueña",
+   "ojos": "#2b2019",
+   "pelo": {
+    "estilo": "corto",
+    "color": "#17110d"
+   },
+   "ropa": {
+    "tipo": "camisa",
+    "color": "#3f6a85",
+    "pantalon": "#33302c",
+    "zapatos": "#231d18"
+   },
+   "accesorios": [
+    "bigote",
+    "mochila"
+   ],
+   "colores": {
+    "mochila": "#a8452f"
+   },
+   "nota": "el papá: solo en la foto y en el recuerdo; nunca habla"
+  },
+  "nina": {
+   "nombre": "Nora a los 6",
+   "genero": "f",
+   "edad": "niño",
+   "piel": "trigueña",
+   "ojos": "#3b2a1c",
+   "pelo": {
+    "estilo": "cola",
+    "color": "#2a1a12"
+   },
+   "ropa": {
+    "tipo": "vestido",
+    "color": "#e0b04a",
+    "zapatos": "#7a3a2a"
+   },
+   "nota": "solo en la foto"
+  }
+ },
+ "episodios": [
+  {
+   "parte": 1,
+   "titulo": "La tercera taza",
+   "portada": {
+    "reloj": "8:05"
+   },
+   "gancho": "La abuela sirve tres tazas. Solo viven dos.",
+   "descripcion": "Mamá Chela es ciega y cada noche sirve tres tazas de café. En su casa solo viven dos personas.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "parte1"
+   ],
+   "escenas": [
+    {
+     "fondo": "comedor",
+     "oscuridad": 0.5,
+     "objetos": [
+      {
+       "id": "reloj_pared",
+       "hora": "8:00"
+      },
+      {
+       "id": "taza",
+       "x": 0.38,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.5,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.62,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "abuela",
+       "x": 0.2,
+       "z": 0.35,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "neutral"
+      }
+     ],
+     "musica": 0.4,
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.48,
+       0.56
+      ],
+      "acercar": 0.12
+     },
+     "lineas": [
+      {
+       "texto": "La abuela de Nora es ciega, y cada noche sirve tres tazas de café. En esa casa solo viven dos.",
+       "antes": 1.2,
+       "acciones": [
+        {
+         "en": -1,
+         "sonido": "clic"
+        },
+        {
+         "en": "@solo",
+         "sonido": "golpe",
+         "volumen": 0.6
+        },
+        {
+         "en": "@tres",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.5,
+           0.64
+          ],
+          "acercar": 0.05,
+          "dur": 2
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "casa_noche",
+     "transicion": "negro",
+     "musica": 0.3,
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "acercar": 0.1
+     },
+     "lineas": [
+      {
+       "texto": "Nora no volvía a ese cafetal desde los seis años. Llegó para cuidar a su abuela, Mamá Chela.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "fondo": "comedor",
+     "oscuridad": 0.5,
+     "objetos": [
+      {
+       "id": "reloj_pared",
+       "hora": "8:00"
+      },
+      {
+       "id": "taza",
+       "x": 0.38,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.5,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.62,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "abuela",
+       "x": 0.2,
+       "z": 0.35,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "sonrisa"
+      },
+      {
+       "id": "nora",
+       "x": 0.82,
+       "z": 0.35,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "abuela",
+       "expresion": "neutral"
+      }
+     ],
+     "musica": 0.3,
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "quien": "abuela",
+       "texto": "Una para mí, una para vos… y una para la visita.",
+       "antes": 0.4
+      },
+      {
+       "quien": "nora",
+       "texto": "¿Cuál visita, abuela?",
+       "acciones": [
+        {
+         "en": 0,
+         "quien": "nora",
+         "expresion": "confundido"
+        },
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "nora",
+          "acercar": 0.05,
+          "dur": 0.8
+         }
+        }
+       ]
+      },
+      {
+       "quien": "abuela",
+       "texto": "Nunca la dejés sin servir.",
+       "pausa": 0.6,
+       "acciones": [
+        {
+         "en": 0,
+         "quien": "abuela",
+         "expresion": "serio"
+        },
+        {
+         "en": 0,
+         "camara": {
+          "plano": "primer",
+          "a": "abuela",
+          "acercar": 0.05,
+          "dur": 0.7
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "cocina_vieja",
+     "dia": true,
+     "transicion": "negro",
+     "rotulo": "Al amanecer",
+     "musica": 0.25,
+     "objetos": [
+      {
+       "id": "taza",
+       "x": 0.18,
+       "y": 0.512,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": false
+      }
+     ],
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.45,
+       "z": 0.3,
+       "pose": "pensar",
+       "mira": "izq",
+       "expresion": "confundido"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.38,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "texto": "Al amanecer, la tercera taza estaba vacía. Y lavada.",
+       "antes": 0.5,
+       "acciones": [
+        {
+         "en": "@lavada.",
+         "camara": {
+          "plano": "medio",
+          "a": "nora",
+          "acercar": 0.04,
+          "dur": 0.8
+         }
+        },
+        {
+         "en": "@lavada.",
+         "quien": "nora",
+         "expresion": "sospecha"
+        }
+       ]
+      },
+      {
+       "texto": "También aparecía la leña cortada y el techo reparado. La abuela tiene ochenta y un años.",
+       "pausa": 0.4
+      }
+     ]
+    },
+    {
+     "fondo": "pasillo",
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.27,
+       "z": 0.45,
+       "pose": "de_espaldas",
+       "mira": "der"
+      }
+     ],
+     "transicion": "negro",
+     "musica": 0.4,
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "acercar": 0.14
+     },
+     "lineas": [
+      {
+       "texto": "Al fondo del pasillo está el cuarto de su papá. Lleva diecinueve años cerrado con llave.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": "@cerrado",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.5,
+           0.52
+          ],
+          "acercar": 0.04,
+          "dur": 1.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "abuela",
+       "texto": "Esa puerta no se abre, mija.",
+       "fuera": true,
+       "antes": 0.4,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": 0,
+         "quien": "nora",
+         "pose": "de_pie",
+         "expresion": "sorpresa"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "comedor",
+     "oscuridad": 0.5,
+     "objetos": [
+      {
+       "id": "reloj_pared",
+       "hora": "8:04"
+      }
+     ],
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.78,
+       "z": 0.35,
+       "pose": "sostener",
+       "objeto": "taza",
+       "mira": "izq",
+       "expresion": "cansado"
+      }
+     ],
+     "transicion": "negro",
+     "rotulo": "Noche 4",
+     "musica": 0.35,
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "texto": "La cuarta noche, la abuela se durmió temprano. Nora solo se sirvió su taza.",
+       "antes": 0.4
+      }
+     ]
+    },
+    {
+     "fondo": "pasillo",
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.25,
+       "z": 0.3,
+       "pose": "de_espaldas",
+       "mira": "der"
+      }
+     ],
+     "apagado": true,
+     "transicion": "negro",
+     "musica": "silencio",
+     "camara": {
+      "plano": "general",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "acercar": 0.2
+     },
+     "lineas": [
+      {
+       "texto": "A las ocho y cinco, alguien encendió la luz. Debajo de la puerta cerrada.",
+       "antes": 0.5,
+       "acciones": [
+        {
+         "en": "@encendió",
+         "efecto": "encender"
+        },
+        {
+         "en": "@encendió",
+         "sonido": "clic"
+        },
+        {
+         "en": "@Debajo",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.5,
+           0.56
+          ],
+          "acercar": 0.08,
+          "dur": 1.6
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "pasillo",
+     "actores": [
+      {
+       "id": "nora",
+       "x": "centro",
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "miedo",
+       "mirada": "der"
+      }
+     ],
+     "musica": 0.4,
+     "camara": {
+      "plano": "primer",
+      "a": "nora",
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "quien": "nora",
+       "texto": "¿Abuela?",
+       "antes": 0.3,
+       "pausa": 0.5
+      },
+      {
+       "texto": "Pero la abuela roncaba en el otro cuarto.",
+       "acciones": [
+        {
+         "en": "@otro",
+         "quien": "nora",
+         "expresion": "terror",
+         "pose": "asustado"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "pasillo",
+     "actores": [],
+     "musica": "silencio",
+     "camara": {
+      "plano": "medio",
+      "a": [
+       0.5,
+       0.52
+      ],
+      "acercar": 0.12,
+      "temblor": 0.2
+     },
+     "cola": 1,
+     "lineas": [
+      {
+       "texto": "Tres golpes. Desde adentro.",
+       "antes": 1.7,
+       "pausa": 0.7,
+       "acciones": [
+        {
+         "en": -1.5,
+         "sonido": "toques"
+        },
+        {
+         "en": -1.5,
+         "efecto": "sacudida"
+        }
+       ]
+      },
+      {
+       "quien": "elias",
+       "texto": "Nora… cómo has crecido.",
+       "fuera": true,
+       "filtro": "pared",
+       "antes": 0.5,
+       "acciones": [
+        {
+         "en": "fin",
+         "efecto": "golpe"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parte": 2,
+   "titulo": "La tercera taza",
+   "portada": {
+    "reloj": "8:05"
+   },
+   "gancho": "La voz del cuarto cerrado sabía su nombre",
+   "descripcion": "Alguien le habló a Nora desde el cuarto que lleva diecinueve años cerrado. Su abuela dice que sabe quién es.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "parte2"
+   ],
+   "escenas": [
+    {
+     "repaso": [
+      {
+       "fondo": "comedor",
+       "oscuridad": 0.5,
+       "objetos": [
+        {
+         "id": "reloj_pared",
+         "hora": "8:00"
+        },
+        {
+         "id": "taza",
+         "x": 0.38,
+         "y": 0.658,
+         "z": 0.3,
+         "escala": 1.25,
+         "delante": true,
+         "nuevo": true,
+         "humo": true
+        },
+        {
+         "id": "taza",
+         "x": 0.5,
+         "y": 0.658,
+         "z": 0.3,
+         "escala": 1.25,
+         "delante": true,
+         "nuevo": true,
+         "humo": true
+        },
+        {
+         "id": "taza",
+         "x": 0.62,
+         "y": 0.658,
+         "z": 0.3,
+         "escala": 1.25,
+         "delante": true,
+         "nuevo": true,
+         "humo": true
+        }
+       ],
+       "actores": [
+        {
+         "id": "abuela",
+         "x": 0.2,
+         "z": 0.35,
+         "pose": "de_pie",
+         "mira": "der"
+        }
+       ],
+       "camara": {
+        "plano": "completo",
+        "a": [
+         0.48,
+         0.56
+        ],
+        "acercar": 0.06
+       }
+      },
+      {
+       "fondo": "pasillo",
+       "actores": [
+        {
+         "id": "nora",
+         "x": 0.25,
+         "z": 0.3,
+         "pose": "de_espaldas"
+        }
+       ],
+       "camara": {
+        "plano": "general",
+        "a": [
+         0.5,
+         0.5
+        ],
+        "acercar": 0.06
+       }
+      },
+      {
+       "fondo": "pasillo",
+       "actores": [
+        {
+         "id": "nora",
+         "x": "centro",
+         "pose": "asustado",
+         "expresion": "terror",
+         "mira": "der"
+        }
+       ],
+       "camara": {
+        "plano": "primer",
+        "a": "nora",
+        "acercar": 0.06
+       }
+      }
+     ],
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "Cada noche, la abuela de Nora sirve una taza para alguien que nadie ve. Esta noche, Nora no la sirvió.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "fondo": "pasillo",
+     "actores": [
+      {
+       "id": "nora",
+       "x": "centro",
+       "pose": "asustado",
+       "mira": "der",
+       "expresion": "miedo"
+      }
+     ],
+     "transicion": "negro",
+     "musica": "silencio",
+     "camara": {
+      "plano": "medio",
+      "a": "nora",
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "quien": "nora",
+       "texto": "¿Quién está ahí?",
+       "antes": 0.5,
+       "pausa": 0.6
+      },
+      {
+       "texto": "Nadie contestó. La luz se apagó, y la perilla giró una sola vez.",
+       "acciones": [
+        {
+         "en": "@apagó,",
+         "efecto": "apagon"
+        },
+        {
+         "en": "@perilla",
+         "sonido": "crujido",
+         "dur": 1.2
+        },
+        {
+         "en": "@perilla",
+         "quien": "nora",
+         "pose": "retroceder",
+         "expresion": "terror"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "oscuridad": 0.45,
+     "objetos": [
+      {
+       "id": "reloj_pared",
+       "hora": "8:20"
+      }
+     ],
+     "transicion": "negro",
+     "musica": 0.3,
+     "actores": [
+      {
+       "id": "abuela",
+       "x": "sillon",
+       "sentado": true,
+       "pose": "sentado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "serio"
+      },
+      {
+       "id": "nora",
+       "x": 0.7,
+       "z": 0.25,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "miedo"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.46,
+       0.55
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "quien": "abuela",
+       "texto": "No le serviste el café, ¿verdad?",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "abuela",
+          "acercar": 0.05,
+          "dur": 0.8
+         }
+        }
+       ]
+      },
+      {
+       "quien": "nora",
+       "texto": "Hay un hombre en ese cuarto.",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "nora",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "abuela",
+       "texto": "No es un hombre, mija. Es tu papá.",
+       "pausa": 0.7,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "primer",
+          "a": "abuela",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": "@papá.",
+         "sonido": "golpe",
+         "volumen": 0.6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "oscuridad": 0.42,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "retrato": "ruben",
+       "expresion": "sonrisa",
+       "escala": 1.2
+      }
+     ],
+     "camara": {
+      "plano": "primer",
+      "a": [
+       0.8,
+       0.42
+      ],
+      "acercar": 0.12
+     },
+     "musica": 0.35,
+     "lineas": [
+      {
+       "texto": "Rubén se fue al norte cuando Nora tenía seis años. Nunca volvió a llamar.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "oscuridad": 0.45,
+     "objetos": [
+      {
+       "id": "reloj_pared",
+       "hora": "8:21"
+      }
+     ],
+     "lluvia": 0.6,
+     "musica": 0.35,
+     "actores": [
+      {
+       "id": "abuela",
+       "x": "sillon",
+       "sentado": true,
+       "pose": "sentado",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "triste"
+      },
+      {
+       "id": "nora",
+       "x": 0.7,
+       "z": 0.25,
+       "pose": "boca_tapada",
+       "mira": "izq",
+       "expresion": "sorpresa"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": "abuela",
+      "acercar": 0.1
+     },
+     "lineas": [
+      {
+       "quien": "abuela",
+       "texto": "Volvió a los cuatro meses, una noche de lluvia. Enfermo y sin voz. Me pidió que no le dijera a nadie.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@Enfermo",
+         "camara": {
+          "plano": "primer",
+          "a": "nora",
+          "acercar": 0.05,
+          "dur": 1
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "pasillo",
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.36,
+       "z": 0.85,
+       "pose": "tocar_vidrio",
+       "mira": "der",
+       "expresion": "angustiado"
+      }
+     ],
+     "transicion": "negro",
+     "musica": "silencio",
+     "camara": {
+      "plano": "medio",
+      "a": "nora",
+      "acercar": 0.08
+     },
+     "lineas": [
+      {
+       "quien": "nora",
+       "texto": "¿Papá? Soy yo.",
+       "antes": 0.4,
+       "pausa": 0.4
+      },
+      {
+       "texto": "Del otro lado, alguien respiraba. Y no dijo nada.",
+       "antes": 1,
+       "acciones": [
+        {
+         "en": -0.8,
+         "sonido": "respiracion"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "comedor",
+     "oscuridad": 0.5,
+     "objetos": [
+      {
+       "id": "reloj_pared",
+       "hora": "11:30"
+      },
+      {
+       "id": "taza",
+       "x": 0.38,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.5,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.62,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.8,
+       "z": 0.35,
+       "pose": "sostener",
+       "objeto": "carta",
+       "mira": "izq",
+       "expresion": "decidido"
+      }
+     ],
+     "transicion": "negro",
+     "musica": 0.35,
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.54
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "texto": "Esa noche, Nora sirvió la tercera taza. Debajo dejó un papel con una sola pregunta.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@papel",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.55,
+           0.62
+          ],
+          "acercar": 0.04,
+          "dur": 1.4
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "cuaderno",
+      "titulo": " ",
+      "lineas": [
+       "¿Sos mi papá?"
+      ]
+     },
+     "musica": 0.35,
+     "lineas": [
+      {
+       "quien": "nora",
+       "texto": "¿Sos mi papá?",
+       "fuera": true,
+       "antes": 0.3,
+       "pausa": 0.5
+      }
+     ]
+    },
+    {
+     "fondo": "cocina_vieja",
+     "dia": true,
+     "transicion": "negro",
+     "rotulo": "Al amanecer",
+     "musica": 0.3,
+     "objetos": [
+      {
+       "id": "taza",
+       "x": 0.18,
+       "y": 0.512,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": false
+      }
+     ],
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.45,
+       "z": 0.3,
+       "pose": "leer",
+       "objeto": "carta",
+       "mira": "izq",
+       "expresion": "serio"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.4,
+       0.52
+      ],
+      "acercar": 0.12
+     },
+     "lineas": [
+      {
+       "texto": "Al amanecer, la taza estaba lavada. Y el papel tenía una respuesta.",
+       "antes": 0.5,
+       "acciones": [
+        {
+         "en": "@respuesta.",
+         "quien": "nora",
+         "expresion": "terror"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "cuaderno",
+      "titulo": " ",
+      "lineas": [
+       "¿Sos mi papá?",
+       "",
+       "No le digás",
+       "a tu abuela."
+      ],
+      "marca": 2,
+      "marcaEn": 1.6
+     },
+     "musica": "silencio",
+     "cola": 1.4,
+     "lineas": [
+      {
+       "quien": "elias",
+       "texto": "No le digás a tu abuela.",
+       "fuera": true,
+       "filtro": "pared",
+       "antes": 0.9,
+       "acciones": [
+        {
+         "en": "fin",
+         "efecto": "golpe"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parte": 3,
+   "titulo": "La tercera taza",
+   "portada": {
+    "reloj": "8:05"
+   },
+   "gancho": "El hombre del cuarto no es su papá",
+   "descripcion": "El hombre del cuarto cerrado no es el papá de Nora. Y la única llave está en el delantal de su abuela.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "parte3"
+   ],
+   "escenas": [
+    {
+     "repaso": [
+      {
+       "fondo": "sala_vieja",
+       "oscuridad": 0.45,
+       "actores": [
+        {
+         "id": "abuela",
+         "x": "sillon",
+         "sentado": true,
+         "pose": "sentado",
+         "mira": "der",
+         "expresion": "serio"
+        }
+       ],
+       "camara": {
+        "plano": "medio",
+        "a": "abuela",
+        "acercar": 0.06
+       }
+      },
+      {
+       "fondo": "pasillo",
+       "actores": [
+        {
+         "id": "nora",
+         "x": 0.36,
+         "z": 0.85,
+         "pose": "tocar_vidrio",
+         "mira": "der",
+         "expresion": "angustiado"
+        }
+       ],
+       "camara": {
+        "plano": "medio",
+        "a": "nora",
+        "acercar": 0.06
+       }
+      },
+      {
+       "inserto": {
+        "tipo": "cuaderno",
+        "titulo": " ",
+        "lineas": [
+         "¿Sos mi papá?",
+         "",
+         "No le digás",
+         "a tu abuela."
+        ]
+       }
+      }
+     ],
+     "musica": 0.4,
+     "lineas": [
+      {
+       "texto": "La abuela jura que el hombre del cuarto es su hijo. Él acaba de confesar que no.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "fondo": "carretera",
+     "lluvia": 0.5,
+     "transicion": "negro",
+     "musica": 0.35,
+     "actores": [
+      {
+       "id": "nora",
+       "x": "centro",
+       "z": 0.15,
+       "pose": "mirar_telefono",
+       "objeto": "telefono",
+       "mira": "der",
+       "expresion": "angustiado"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.55
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "texto": "Nora quiso pedir ayuda. No había señal, y el río se había llevado el puente.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@río",
+         "sonido": "trueno",
+         "volumen": 0.6
+        },
+        {
+         "en": "@puente.",
+         "quien": "nora",
+         "pose": "bajar_telefono",
+         "expresion": "miedo"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "casa_noche",
+     "musica": 0.3,
+     "actores": [
+      {
+       "id": "chepe",
+       "x": 0.33,
+       "z": 0.08,
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "serio"
+      },
+      {
+       "id": "nora",
+       "x": 0.68,
+       "z": 0.08,
+       "pose": "abrazarse",
+       "mira": "izq",
+       "expresion": "sospecha"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.58
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "quien": "chepe",
+       "texto": "Yo vi llegar a ese hombre hace diecinueve años. Traía la mochila de tu papá.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "chepe",
+          "acercar": 0.05,
+          "dur": 0.8
+         }
+        }
+       ]
+      },
+      {
+       "quien": "nora",
+       "texto": "¿Y era él?",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "nora",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        }
+       ]
+      },
+      {
+       "quien": "chepe",
+       "texto": "Traía la mochila. Pero no caminaba como él.",
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "primer",
+          "a": "chepe",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": "@Pero",
+         "quien": "chepe",
+         "expresion": "sospecha"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "sala_vieja",
+     "oscuridad": 0.5,
+     "objetos": [
+      {
+       "id": "reloj_pared",
+       "hora": "9:40"
+      }
+     ],
+     "transicion": "negro",
+     "musica": 0.3,
+     "actores": [
+      {
+       "id": "abuela",
+       "x": "sillon",
+       "sentado": true,
+       "pose": "sentado",
+       "mira": "der",
+       "expresion": "dormido"
+      },
+      {
+       "id": "nora",
+       "x": 0.52,
+       "z": 0.2,
+       "pose": "agacharse",
+       "mira": "izq",
+       "expresion": "decidido"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.4,
+       0.58
+      ],
+      "acercar": 0.14
+     },
+     "lineas": [
+      {
+       "texto": "Nora esperó a que su abuela se durmiera. La llave estaba en el delantal.",
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@llave",
+         "sonido": "clic"
+        },
+        {
+         "en": "@delantal.",
+         "quien": "nora",
+         "pose": "sostener",
+         "objeto": "llave"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "pasillo",
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.36,
+       "z": 0.85,
+       "pose": "girar_perilla",
+       "mira": "der",
+       "expresion": "miedo"
+      }
+     ],
+     "transicion": "negro",
+     "musica": "silencio",
+     "camara": {
+      "plano": "medio",
+      "a": "nora",
+      "acercar": 0.1
+     },
+     "lineas": [
+      {
+       "texto": "Diecinueve años cerrada, y la cerradura estaba recién aceitada.",
+       "antes": 0.6,
+       "acciones": [
+        {
+         "en": -0.4,
+         "sonido": "clic"
+        },
+        {
+         "en": "fin",
+         "sonido": "puerta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "dormitorio",
+     "oscuridad": 0.55,
+     "objetos": [
+      {
+       "id": "puerta",
+       "x": 0.885,
+       "y": 0.6146,
+       "escala": 1.02,
+       "abierta": 0.9
+      }
+     ],
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.74,
+       "z": 0.45,
+       "pose": "linterna",
+       "objeto": "linterna",
+       "mira": "izq",
+       "expresion": "miedo"
+      }
+     ],
+     "lluvia": 0.5,
+     "transicion": "negro",
+     "musica": 0.35,
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "texto": "El cuarto estaba vacío. La ventana, abierta.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": "@ventana,",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.45,
+           0.4
+          ],
+          "acercar": 0.05,
+          "dur": 1.2
+         }
+        },
+        {
+         "en": "@ventana,",
+         "sonido": "crujido",
+         "dur": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "dormitorio",
+     "oscuridad": 0.55,
+     "objetos": [
+      {
+       "id": "foto_marco",
+       "x": 0.29,
+       "y": 0.614,
+       "escala": 0.95,
+       "retrato": "nina",
+       "nuevo": true
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "primer",
+      "a": [
+       0.24,
+       0.57
+      ],
+      "acercar": 0.12
+     },
+     "musica": 0.35,
+     "lineas": [
+      {
+       "texto": "Junto a la cama había una foto de ella, a los seis años.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "fondo": "dormitorio",
+     "oscuridad": 0.55,
+     "objetos": [
+      {
+       "id": "puerta",
+       "x": 0.885,
+       "y": 0.6146,
+       "escala": 1.02,
+       "abierta": 0.9
+      },
+      {
+       "id": "carta",
+       "x": 0.3,
+       "y": 0.675,
+       "z": 0.4,
+       "delante": true,
+       "nuevo": true
+      },
+      {
+       "id": "carta",
+       "x": 0.37,
+       "y": 0.683,
+       "z": 0.4,
+       "delante": true,
+       "nuevo": true
+      },
+      {
+       "id": "carta",
+       "x": 0.44,
+       "y": 0.675,
+       "z": 0.4,
+       "delante": true,
+       "nuevo": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.62,
+       "z": 0.3,
+       "pose": "leer",
+       "objeto": "carta",
+       "mira": "izq",
+       "expresion": "confundido"
+      }
+     ],
+     "musica": 0.35,
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.48,
+       0.56
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "texto": "Dieciocho cartas devueltas. Todas, para su papá.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "inserto": {
+      "tipo": "identificacion",
+      "nombre": "Elías Montoya",
+      "foto": "elias",
+      "numero": "0000-0000-00000",
+      "fecha": "12/04/1979"
+     },
+     "musica": 0.35,
+     "lineas": [
+      {
+       "texto": "Y una identificación vieja. La cara no era la de Rubén. El nombre, tampoco.",
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "fondo": "dormitorio",
+     "oscuridad": 0.55,
+     "objetos": [
+      {
+       "id": "puerta",
+       "x": 0.885,
+       "y": 0.6146,
+       "escala": 1.02,
+       "abierta": 0.9
+      }
+     ],
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.5,
+       "z": 0.3,
+       "pose": "leer",
+       "objeto": "carta",
+       "mira": "izq",
+       "expresion": "miedo"
+      }
+     ],
+     "musica": "silencio",
+     "camara": {
+      "plano": "primer",
+      "a": "nora",
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "quien": "nora",
+       "texto": "Elías Montoya. ¿Quién sos?",
+       "antes": 0.3,
+       "pausa": 0.4
+      }
+     ]
+    },
+    {
+     "fondo": "dormitorio",
+     "oscuridad": 0.55,
+     "objetos": [
+      {
+       "id": "puerta",
+       "x": 0.885,
+       "y": 0.6146,
+       "escala": 1.02,
+       "abierta": 0.9
+      }
+     ],
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.42,
+       "z": 0.2,
+       "pose": "asustado",
+       "mira": "der",
+       "expresion": "terror"
+      },
+      {
+       "id": "elias",
+       "x": "puerta",
+       "z": 0.6,
+       "pose": "de_pie",
+       "mira": "izq",
+       "silueta": true,
+       "visible": false
+      }
+     ],
+     "musica": 0.5,
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.6,
+       0.5
+      ],
+      "acercar": 0.12,
+      "temblor": 0.2
+     },
+     "cola": 1.2,
+     "lineas": [
+      {
+       "texto": "Entonces oyó pasos. Y la puerta se cerró, despacio, detrás de ella.",
+       "antes": 0.9,
+       "acciones": [
+        {
+         "en": -0.8,
+         "sonido": "pasos"
+        },
+        {
+         "en": "@puerta",
+         "efecto": "puerta",
+         "abrir": 0,
+         "dur": 1.8
+        },
+        {
+         "en": "@puerta",
+         "sonido": "puerta"
+        },
+        {
+         "en": "@puerta",
+         "quien": "elias",
+         "visible": true
+        },
+        {
+         "en": "fin",
+         "efecto": "golpe"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parte": 4,
+   "titulo": "La tercera taza",
+   "portada": {
+    "reloj": "8:05"
+   },
+   "gancho": "Nora quedó encerrada con él",
+   "sello": "PARTE 4 · FINAL",
+   "cierre": "¿Tú abrirías la puerta?",
+   "descripcion": "Nora por fin sabe quién vive en el cuarto cerrado, y por qué su abuela sirve una taza de más.",
+   "hashtags": [
+    "suspenso",
+    "thriller",
+    "misterio",
+    "final"
+   ],
+   "escenas": [
+    {
+     "fondo": "dormitorio",
+     "oscuridad": 0.55,
+     "objetos": [
+      {
+       "id": "puerta",
+       "x": 0.885,
+       "y": 0.6146,
+       "escala": 1.02,
+       "abierta": 0
+      }
+     ],
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.32,
+       "z": 0.25,
+       "pose": "retroceder",
+       "mira": "der",
+       "expresion": "terror"
+      },
+      {
+       "id": "elias",
+       "x": 0.72,
+       "z": 0.3,
+       "pose": "sostener",
+       "objeto": "vela",
+       "mira": "izq",
+       "expresion": "serio"
+      }
+     ],
+     "musica": 0.45,
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.52,
+       0.52
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "quien": "elias",
+       "texto": "No grités. Cerré para que ella no oiga.",
+       "antes": 0.9,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "elias",
+          "acercar": 0.05,
+          "dur": 0.8
+         }
+        }
+       ]
+      },
+      {
+       "quien": "nora",
+       "texto": "¿Dónde está mi papá?",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "primer",
+          "a": "nora",
+          "acercar": 0.05,
+          "dur": 0.6
+         }
+        },
+        {
+         "en": 0,
+         "quien": "nora",
+         "expresion": "enojo"
+        }
+       ]
+      },
+      {
+       "texto": "Elías llevaba diecinueve años ensayando esa respuesta.",
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "primer",
+          "a": "elias",
+          "acercar": 0.05,
+          "dur": 0.8
+         }
+        },
+        {
+         "en": 0,
+         "quien": "elias",
+         "expresion": "triste"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "bosque",
+     "lluvia": 0.8,
+     "niebla": 0.35,
+     "oscuridad": 0.3,
+     "luces": [
+      {
+       "tipo": "punto",
+       "x": 540,
+       "y": 1000,
+       "radio": 800,
+       "color": "#9fb6e0",
+       "fuerza": 0.7
+      }
+     ],
+     "transicion": "fundido",
+     "musica": 0.4,
+     "actores": [
+      {
+       "id": "ruben",
+       "x": 0.3,
+       "z": 0.35,
+       "pose": "sostener",
+       "mira": "der",
+       "expresion": "decidido"
+      },
+      {
+       "id": "elias",
+       "x": 0.7,
+       "z": 0.35,
+       "pose": "abrazarse",
+       "mira": "izq",
+       "expresion": "miedo"
+      }
+     ],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.55
+      ],
+      "acercar": 0.1
+     },
+     "lineas": [
+      {
+       "quien": "elias",
+       "texto": "Viajamos juntos al norte. Una noche, el río nos separó. Antes me dio su mochila. Para mi mamá y mi niña, me dijo.",
+       "fuera": true,
+       "antes": 0.3,
+       "acciones": [
+        {
+         "en": "@separó.",
+         "efecto": "relampago"
+        },
+        {
+         "en": "@separó.",
+         "sonido": "trueno"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "puerta_entrada",
+     "transicion": "fundido",
+     "lluvia": 0.7,
+     "musica": 0.4,
+     "objetos": [
+      {
+       "id": "puerta_principal",
+       "abierta": 0.9
+      }
+     ],
+     "actores": [
+      {
+       "id": "elias",
+       "x": 0.57,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "triste"
+      },
+      {
+       "id": "abuela",
+       "x": 0.42,
+       "z": 0.25,
+       "pose": "abrazar",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "llanto"
+      }
+     ],
+     "camara": {
+      "plano": "medio",
+      "a": [
+       0.5,
+       0.55
+      ],
+      "acercar": 0.08
+     },
+     "lineas": [
+      {
+       "quien": "elias",
+       "texto": "Vine a entregarla. Llovía. Ella me abrazó y me dijo: hijo. No pude decirle que no.",
+       "fuera": true,
+       "antes": 0.3
+      }
+     ]
+    },
+    {
+     "fondo": "dormitorio",
+     "oscuridad": 0.55,
+     "objetos": [
+      {
+       "id": "puerta",
+       "x": 0.885,
+       "y": 0.6146,
+       "escala": 1.02,
+       "abierta": 0
+      }
+     ],
+     "actores": [
+      {
+       "id": "nora",
+       "x": 0.32,
+       "z": 0.25,
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "triste"
+      },
+      {
+       "id": "elias",
+       "x": 0.68,
+       "z": 0.3,
+       "pose": "sostener",
+       "objeto": "vela",
+       "mira": "izq",
+       "expresion": "triste"
+      }
+     ],
+     "transicion": "fundido",
+     "musica": 0.3,
+     "camara": {
+      "plano": "medio",
+      "a": "nora",
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "quien": "nora",
+       "texto": "¿Y las cartas?",
+       "antes": 0.3
+      },
+      {
+       "quien": "elias",
+       "texto": "Una por año, a la dirección que él llevaba. Todas volvieron. Menos la de este año.",
+       "pausa": 0.6,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "elias",
+          "acercar": 0.06,
+          "dur": 0.7
+         }
+        },
+        {
+         "en": "@Menos",
+         "camara": {
+          "plano": "primer",
+          "a": "elias",
+          "acercar": 0.05,
+          "dur": 0.8
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "dormitorio",
+     "oscuridad": 0.55,
+     "objetos": [
+      {
+       "id": "puerta",
+       "x": 0.885,
+       "y": 0.6146,
+       "escala": 1.02,
+       "abierta": 1
+      }
+     ],
+     "actores": [
+      {
+       "id": "abuela",
+       "x": 0.8,
+       "z": 0.45,
+       "pose": "de_pie",
+       "mira": "izq",
+       "mirada": "frente",
+       "expresion": "serio"
+      },
+      {
+       "id": "elias",
+       "x": 0.42,
+       "z": 0.25,
+       "pose": "de_pie",
+       "mira": "der",
+       "expresion": "sorpresa"
+      }
+     ],
+     "musica": 0.3,
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.6,
+       0.5
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "quien": "abuela",
+       "texto": "Yo lo supe desde el primer abrazo.",
+       "antes": 1,
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": -0.8,
+         "sonido": "puerta"
+        },
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "abuela",
+          "acercar": 0.05,
+          "dur": 0.9
+         }
+        }
+       ]
+      },
+      {
+       "quien": "abuela",
+       "texto": "Una madre conoce a su hijo. Pero vos también necesitabas una.",
+       "pausa": 0.6,
+       "acciones": [
+        {
+         "en": "@Pero",
+         "camara": {
+          "plano": "primer",
+          "a": "elias",
+          "acercar": 0.05,
+          "dur": 0.9
+         }
+        },
+        {
+         "en": "@Pero",
+         "quien": "elias",
+         "expresion": "llanto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "comedor",
+     "oscuridad": 0.5,
+     "objetos": [
+      {
+       "id": "reloj_pared",
+       "hora": "7:59"
+      },
+      {
+       "id": "taza",
+       "x": 0.38,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.5,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.62,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "abuela",
+       "x": 0.18,
+       "z": 0.35,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "sonrisa"
+      },
+      {
+       "id": "elias",
+       "x": 0.64,
+       "z": 0.55,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "alivio"
+      },
+      {
+       "id": "nora",
+       "x": 0.87,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "sonrisa"
+      }
+     ],
+     "transicion": "negro",
+     "musica": 0.3,
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.53
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "texto": "Esa noche, las tres tazas fueron para tres. Entonces la abuela sirvió una cuarta.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": "@cuarta.",
+         "camara": {
+          "plano": "medio",
+          "a": [
+           0.45,
+           0.63
+          ],
+          "acercar": 0.05,
+          "dur": 1
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "comedor",
+     "oscuridad": 0.5,
+     "objetos": [
+      {
+       "id": "reloj_pared",
+       "hora": "8:00"
+      },
+      {
+       "id": "taza",
+       "x": 0.33,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.44,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.55,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.66,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "abuela",
+       "x": 0.17,
+       "z": 0.35,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "sonrisa"
+      },
+      {
+       "id": "elias",
+       "x": 0.64,
+       "z": 0.55,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "confundido"
+      },
+      {
+       "id": "nora",
+       "x": 0.87,
+       "z": 0.3,
+       "pose": "de_pie",
+       "mira": "izq",
+       "expresion": "confundido"
+      }
+     ],
+     "musica": 0.2,
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.53
+      ],
+      "acercar": 0.06
+     },
+     "lineas": [
+      {
+       "quien": "nora",
+       "texto": "¿Y esa?",
+       "antes": 0.2
+      },
+      {
+       "quien": "abuela",
+       "texto": "Esa es para tu papá.",
+       "pausa": 0.5,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "abuela",
+          "acercar": 0.05,
+          "dur": 0.7
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fondo": "puerta_entrada",
+     "transicion": "negro",
+     "lluvia": 0.6,
+     "musica": "silencio",
+     "objetos": [
+      {
+       "id": "puerta_principal",
+       "abierta": 0
+      }
+     ],
+     "actores": [],
+     "camara": {
+      "plano": "completo",
+      "a": [
+       0.5,
+       0.5
+      ],
+      "acercar": 0.14
+     },
+     "lineas": [
+      {
+       "texto": "Tres golpes. En la puerta de la calle.",
+       "antes": 1.7,
+       "pausa": 0.4,
+       "acciones": [
+        {
+         "en": -1.5,
+         "sonido": "toques"
+        },
+        {
+         "en": -1.5,
+         "cambia": {
+          "puerta_principal": {
+           "tiembla": true
+          }
+         }
+        },
+        {
+         "en": 0,
+         "cambia": {
+          "puerta_principal": {
+           "tiembla": false
+          }
+         }
+        }
+       ]
+      },
+      {
+       "quien": "nora",
+       "texto": "El puente está caído. ¿Quién cruzaría ese río?",
+       "fuera": true
+      }
+     ]
+    },
+    {
+     "fondo": "comedor",
+     "oscuridad": 0.5,
+     "objetos": [
+      {
+       "id": "reloj_pared",
+       "hora": "8:05"
+      },
+      {
+       "id": "taza",
+       "x": 0.33,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.44,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.55,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      },
+      {
+       "id": "taza",
+       "x": 0.66,
+       "y": 0.658,
+       "z": 0.3,
+       "escala": 1.25,
+       "delante": true,
+       "nuevo": true,
+       "humo": true
+      }
+     ],
+     "actores": [
+      {
+       "id": "abuela",
+       "x": 0.3,
+       "z": 0.35,
+       "pose": "de_pie",
+       "mira": "der",
+       "mirada": "frente",
+       "expresion": "sonrisa"
+      },
+      {
+       "id": "nora",
+       "x": 0.84,
+       "z": 0.3,
+       "pose": "boca_tapada",
+       "mira": "izq",
+       "expresion": "llanto"
+      }
+     ],
+     "musica": 0.45,
+     "camara": {
+      "plano": "primer",
+      "a": "abuela",
+      "acercar": 0.05
+     },
+     "cola": 1.2,
+     "lineas": [
+      {
+       "quien": "abuela",
+       "texto": "Uno que ya cruzó peores. Abrile, que se le enfría el café.",
+       "antes": 0.4,
+       "acciones": [
+        {
+         "en": "@Abrile,",
+         "camara": {
+          "plano": "completo",
+          "a": [
+           0.5,
+           0.55
+          ],
+          "acercar": 0.06,
+          "dur": 1.4
+         }
+        },
+        {
+         "en": "fin",
+         "sonido": "puerta"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
