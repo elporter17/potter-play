@@ -33,6 +33,8 @@ const fmt = (n) => String(n).replace('.', ',').replace('-', '−');
 // ---------- «Error a propósito» ----------
 // Datos: la respuesta equivocada es la que mucha gente cree (así más gente se siente segura para corregir)
 const BANCO = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../data/retos/debate.json'), 'utf8'));
+const familiaDato = (x) => x.familia || x.id.replace(/^dato-(?=capital-)/, '');
+for (const x of BANCO.datos) x.familia = familiaDato(x);
 // Cuentas con el error más común. 2026-12-22: más números en los tipos que solo tenían 4 a 8 cuentas distintas
 const FRACCIONES = [[2, 3], [2, 5], [3, 4], [2, 4], [3, 5], [2, 7], [3, 7], [4, 5], [4, 7], [5, 6], [5, 7], [6, 7]];
 const DECIMALES = [2, 3, 4, 5, 6, 7].flatMap((a) => [15, 25, 35, 45, 55, 65].filter((b) => 10 * a + b < 100).map((b) => [a, b]));
@@ -67,11 +69,16 @@ function error(usados) {
       const x = b.x + 150, ancho = b.w - 210, paso = Math.round(b.h / 12);
       let y = b.y + paso * 1.6;
       escribir(ctx, 'Tarea:', x, y, { size: Math.round(paso * 0.62), color: '#6b7fae', p: clamp(p * 4) });
-      const fp = ajustar(ctx, pregunta, ancho, mate ? 120 : 74, 46, MANO, 700);
-      y += Math.max(paso * 1.15, fp.size * 0.95 + 24); // que una operación grande no pise «Tarea:»
+      const fr = ajustar(ctx, mate ? malo : `R: ${malo}`, ancho - 220, mate ? 150 : 96, 40, MANO, 700, 1);
+      const baja = (fp) => Math.max(paso * 1.15, fp.size * 0.95 + 24); // que una operación grande no pise «Tarea:»
+      const respuesta = (fp) => y + baja(fp) + fp.lineas.length * fp.size * 1.25 + paso * 0.5; // a qué altura queda la respuesta
+      let fp = ajustar(ctx, pregunta, ancho, mate ? 120 : 74, 46, MANO, 700);
+      // 2026-12-23: si el «¡Mal!» llega hasta la nota amarilla (pregunta larga en la imagen 4:5), la pregunta se achica
+      ctx.font = `700 ${fr.size}px ${MANO}`; const finMal = x + (mate ? 40 : 0) + ctx.measureText(fr.lineas[0]).width + fr.size * 2.6 + 30;
+      while (fp.size > 46 && finMal > b.x + b.w - 440 && respuesta(fp) + fr.size * 0.55 > b.y + b.h - 345) fp = ajustar(ctx, pregunta, ancho, fp.size - 2, 46, MANO, 700);
+      y += baja(fp);
       fp.lineas.forEach((l, i) => escribir(ctx, l, x, y + i * fp.size * 1.25, { size: fp.size, color: TINTA, p: clamp((p - 0.1) * Math.max(3, (1 + 0.6 * (fp.lineas.length - 1)) / 0.9) - i * 0.6) }));
       y += fp.lineas.length * fp.size * 1.25 + paso * 0.5;
-      const fr = ajustar(ctx, mate ? malo : `R: ${malo}`, ancho - 220, mate ? 150 : 96, 40, MANO, 700, 1);
       const anchoR = escribir(ctx, fr.lineas[0], x + (mate ? 40 : 0), y + fr.size * 0.4, { size: fr.size, color: TINTA, p: clamp((p - 0.45) * 4) });
       // La X roja del profe, y su nota
       const q = clamp((p - 0.72) / 0.2), cx = x + (mate ? 40 : 0) + anchoR + fr.size * 0.75, cy = y;
@@ -114,7 +121,7 @@ function divide(usados) {
         opciones.forEach((o, i) => {
           const cx = b.x + b.w * (i ? 0.72 : 0.28);
           ctx.strokeStyle = colores[i]; ctx.lineWidth = 6; ctx.beginPath(); ctx.ellipse(cx, yo, 170, 92, 0, 0, Math.PI * 2); ctx.stroke();
-          escribir(ctx, `¿${o}?`, cx, yo + 26, { size: ajustar(ctx, `¿${o}?`, 300, 84, 40, MANO, 700).size, color: colores[i], align: 'center', tiza: true });
+          escribir(ctx, `¿${o}?`, cx, yo + 26, { size: ajustar(ctx, `¿${o}?`, 300, 84, 30, MANO, 700, 1).size, color: colores[i], align: 'center', tiza: true });
         });
         escribir(ctx, 'o', b.x + b.w / 2, yo + 20, { size: 60, color: TIZA, align: 'center', tiza: true });
         ctx.globalAlpha = Math.min(1, ctx.globalAlpha / Math.max(q, 0.001));
@@ -155,7 +162,7 @@ function rayas({ f, c, huecos }) {
 const esquinas = (f, c) => Array.from({ length: (f - 1) * (c - 1) }, (_, i) => [1 + (i % (c - 1)), 1 + Math.floor(i / (c - 1))]);
 const lejos = ([a, b], [x, y]) => Math.max(Math.abs(a - x), Math.abs(b - y)) >= 2; // dos huecos que no se tocan
 function mallas(que, tams, conHuecos, max) {
-  const una = (f, c, huecos) => ({ id: `${que}-${f}x${c}${huecos.map((h) => `-${h.join('')}`).join('')}`, f, c, huecos });
+  const una = (f, c, huecos) => { const id = `${que}-${f}x${c}${huecos.map((h) => `-${h.join('')}`).join('')}`; return { id, familia: id === 'cuadrados-3x3' ? 'cuadrados-tablero' : id, f, c, huecos }; };
   return [...tams.map(([f, c]) => una(f, c, [])), ...conHuecos.flatMap(([f, c]) => {
     const e = esquinas(f, c); return [...e.map((h) => una(f, c, [h])), ...e.flatMap((h, i) => e.slice(i + 1).filter((g) => lejos(h, g)).map((g) => una(f, c, [h, g])))];
   })].filter((x) => contar(x, que === 'cuadrados').total <= max);
@@ -225,7 +232,8 @@ function cuenta(usados) {
 
 const GEN = { error, divide, cuenta };
 // Lo que identifica al reto: id, familia (compartida con sus gemelos de otros bancos) y todo lo que se anota al usarlo
-function firma(x) { const familia = x.familia || x.id; return { id: x.id, familia, claves: [familia, ...(x.claves || [])] }; }
+// (las capitales, «dato-capital-canada», comparten familia con los videos de capitales: «capital-canada»)
+function firma(x) { const familia = familiaDato(x); return { id: x.id, familia, claves: [familia, ...(x.claves || [])] }; }
 // Un reto de debate (tipo al azar si no se pide uno). clave: lo que scripts/comentarios.mjs necesita.
 // usados: lo que ya salió (vista de scripts/lib/memoria.mjs o un Set); quien lo usa anota d.claves
 export function crearDebate(tipo = azar(TIPOS_DEBATE), usados) {
