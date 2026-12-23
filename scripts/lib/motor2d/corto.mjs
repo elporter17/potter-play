@@ -55,7 +55,7 @@ const LUGARES = {
   banco: { casa: { x: 0.68, z: 0.62, de: ['cajero', 'jefe', 'oficinista'] }, otros: { 1: [[0.3, 0.16]], 2: [[0.13, 0.1], [0.4, 0.22]], 3: [[0.08, 0.1], [0.26, 0.24], [0.45, 0.12]] } },
   oficina_dia: { casa: { x: 0.76, z: 0.28, de: ['jefe', 'abogado'] }, otros: { 1: [[0.33, 0.18]], 2: [[0.24, 0.2], [0.5, 0.08]], 3: [[0.14, 0.24], [0.34, 0.08], [0.54, 0.2]] } }
 };
-const BUS = [[0.2, 0.08, false], [0.47, 0.2, true], [0.76, 0.22, true], [0.93, 0.5, true]];
+const BUS = [[0.24, 0.08, false], [0.47, 0.2, true], [0.76, 0.22, true], [0.93, 0.5, true]];
 const FUERTES = new Set(['reclamar', 'brazos_abiertos', 'negar', 'señalar', 'manos_cintura']);
 
 const sinTilde = (s) => s.toLocaleLowerCase('es').replace(/[áéíóúñ]/g, (c) => 'aeioun'['áéíóúñ'.indexOf(c)]);
@@ -127,7 +127,8 @@ function dirigir(es, g, donde, { ultima, r }) {
 
   // Cámara: nunca dos veces seguidas el mismo encuadre; cada tres cortes, un plano abierto para ubicarse
   let cam = null, cerrados = 0;
-  const temblor = bus ? { temblor: 2 } : {}, toma = (plano, a, con) => { cam = { plano, a, con }; cerrados = ['dos', 'completo', 'medio'].includes(plano) ? 0 : cerrados + 1; return { plano, a, ...(con ? { con } : {}), dur: 0, ...temblor }; };
+  // El temblor de cámara enseña el borde del dibujo si la toma ya llega a él: abierta o con alguien pegado a un lado
+  const temblor = (plano, a) => (!['busto', 'primer', 'detalle'].includes(plano) || X(a) < 0.3 || X(a) > 0.7 ? { temblor: 0 } : bus ? { temblor: 1.2 } : {}), toma = (plano, a, con) => { cam = { plano, a, con }; cerrados = ['dos', 'completo', 'medio'].includes(plano) ? 0 : cerrados + 1; return { plano, a, ...(con ? { con } : {}), dur: 0, ...temblor(plano, a) }; };
   const abierto = (a, b) => {
     const en = enPantalla().sort((p, q) => X(p) - X(q)); if (en.length < 2) return toma('medio', en[0] || a);
     const [i, d] = b && b !== a && en.includes(b) && en.includes(a) ? [a, b].sort((p, q) => X(p) - X(q)) : [en[0], en.at(-1)];
