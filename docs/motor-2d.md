@@ -253,6 +253,48 @@ Un objeto con `capa` (0–1) se dibuja entre los actores según su `z`: quien te
 
 **Cómo se escribe uno**: conflicto en la primera línea, frases de 3 a 12 palabras, giro hacia la mitad, petición de like y seguir en boca de un personaje como parte del chiste y remate en la última línea, seguido de una pausa de alrededor de 1 s con la reacción. Doble sentido sí, sin nombrar nunca el acto. Nada de personas reales, marcas, menores en doble sentido ni burla de víctimas, etnias, orientación, enfermedades o acentos.
 
+## Formato corto de sketch
+
+Se escribe qué pasa y el motor dirige. Al cargarlo se convierte en un guion detallado normal (`scripts/lib/motor2d/corto.mjs`), sin IA y siempre igual para el mismo texto. Los guiones detallados no cambian.
+
+```json
+{
+  "tipo": "sketch", "titulo": "El préstamo", "gancho": "Pedir un préstamo sin tener ni para el bus",
+  "descripcion": "Para que te presten, primero demostrá que no te hace falta.",
+  "fondo": "banco", "personajes": ["chepe", "cajera"],
+  "lineas": [
+    "chepe (suplica): Señorita, vengo por un préstamo. ¡Es *urgente*!",
+    "cajera (cuenta, con papel): Con gusto. Tráigame una constancia de que no lo *necesita*.",
+    "cajera (idea, giro): ¡Qué bueno! Entonces deposítelo *aquí*.",
+    "chepe (pedir): Denle like y sígannos, que eso todavía es gratis.",
+    "cajera (seco, remate): Lo único que le puedo prestar es el lapicero. Y está *amarrado*."
+  ]
+}
+```
+
+(Es un extracto; el completo es `historias2d/sketch-el-prestamo.json`.)
+
+Cada línea es `personaje (intención, modificadores): texto`. La palabra entre `*asteriscos*` es el golpe: ahí caen el gesto y el sonido.
+- **Intenciones**: explica, saludo, pregunta, suplica, cuenta, excusa, mentira, descaro, reclamo, furia, amenaza, sorpresa, susto, duda, sospecha, seco, orgullo, culpa, picaro, secreto, burla, pena, alivio, idea, orden y pedir (el like). Sin intención, el motor la deduce del texto.
+- **Marcas**: `giro` (a la mitad: silencio, rayón y zoom) y `remate` (la última línea lo es siempre).
+- **Modificadores**: `a mirna`, `con papel`, `entra izq`, `sale`, `por telefono`, `fuera`, `pausa 0.4` o un plano (`dos`, `busto`, `primer`…). Una línea `"pausa 0.8"` es un silencio.
+
+**Lo pone el motor**: el puesto de cada quien en el fondo, encuadres y cortes, pose, cara y mirada de quien habla y de quien escucha, emotes, sonidos, hasta 3 pausas cómicas si caben, zoom en el giro y el remate, hashtags y la pronunciación de «like».
+
+**Ajustar a mano**: una línea puede ser `{ "linea": "chepe (seco): …", "pose": "pensar", "camara": {…}, "pausa": 0.3, "acciones": […] }` o una línea detallada completa; `actores` y `objetos` en la raíz mueven o agregan. `--detallado` imprime el guion que resulta.
+
+### Elenco
+
+`scripts/lib/motor2d/elenco.mjs` tiene 16 personajes fijos: chepe, mirna, wilmer, karla, oscar, cajera, senora, cobrador, rosa, tono, nelson, jefe, abuela, lupe, tulio y maritza. En `personajes` va una lista de ids, o un objeto:
+
+```json
+"personajes": { "chepe": { "elenco": "chepe" }, "vecina": { "crear": { "genero": "f", "edad": "mayor", "oficio": "vendedora" } } }
+```
+
+- `crear` arma piel, pelo, ropa, accesorios, voz y color de subtítulo según género, edad (joven, adulto o mayor; no hay menores) y oficio. La semilla es `slug:id`: el mismo guion da siempre el mismo personaje. `"semilla": "…"` da otro.
+- Un creado nunca comparte ropa, peinado, voz ni color de subtítulo con los demás de la escena. Si dos del elenco comparten voz, se corre el tono de uno.
+- Lo que se escriba junto a `elenco` o `crear` (`ropa`, `voz`…) manda.
+
 ## Reglas que aplica el motor
 - **Portada (primer cuadro)**: reloj rojo (`portada.reloj`), número en la ventana (`portada.numero`) o radio (`portada.icono`), título, pastilla «PARTE N» y gancho. Con `--escenas` no hay portada. Sin reloj, número ni icono, el título se ajusta a dos líneas (si no cabe, el gancho baja) y el fondo se oscurece. El primer cuadro de un `repaso` no lleva destello, para que la portada no salga lavada.
 - **Gancho**: los primeros 3 s llevan el texto del gancho. En esta serie, además, suena el tono de llamada.
@@ -283,3 +325,14 @@ Las series salen solas, **una parte por día**, en el orden de `historias2d/cola
   - `--render --dry-run [--fecha AAAA-MM-DD] [--parte slug#n]` y `--publicar --redes fb,ig --dry-run` hacen todo en local, sin subir ni publicar. El estado queda en `out/serie2d-estado.json`.
 - **Agregar una serie**: su JSON en `historias2d/<slug>.json` (ver arriba) y su slug al final de `historias2d/cola.json`.
 
+## Publicación de los sketches (sketch2d.yml)
+
+Un sketch por día, el mismo en las 4 redes, con el mismo código y las mismas reglas que las series (`scripts/serie2d.mjs --tipo sketch`), pero con su cola y su estado.
+
+- **Cola**: `historias2d/cola-sketches.json`. Los `sketch-*.json` que no están en `sketches` son el **banco**: esperan aprobación y no salen. Aprobar uno es agregar su slug al final de la lista.
+- **Ya publicado a mano**: `"publicados": { "sketch-fiado": ["tt"] }`. En esas redes no se repite; en las demás sí sale. Con las 4 redes, se salta entero.
+- **Piezas**: `rendersketch2d` (madrugada) y `sketch2d` (un renglón por red, con `redes`).
+- **Estado**: kv `sketch2d:estado`.
+- **Textos**: título, `descripcion` y `hashtags` del guion. YouTube lleva «<Título> #Shorts». TikTok va como borrador.
+- **Avisos**: cuando quedan ≤ 3 días de cola (con la lista del banco) y cuando está vacía.
+- **Comandos**: los de las series con `--tipo sketch`; en local, el estado queda en `out/sketch2d-estado.json`.
