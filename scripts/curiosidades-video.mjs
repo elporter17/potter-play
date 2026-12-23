@@ -264,7 +264,7 @@ function banderas(hist, emojiFam = '', pedida) {
     grupos.forEach((g, i) => retos.push(RETO.gemelas(g, i, grupos.length, i < 3 ? 4.5 : 4)));
     titulo = 'Banderas gemelas: ¿cuál es cuál?';
     lineas = [{ texto: 'BANDERAS', size: 130 }, { texto: 'GEMELAS', size: 150, color: TEMAS.geografia.acento }, { texto: '¿CUÁL ES CUÁL?', size: 96 }];
-    texto0 = '👯 Banderas gemelas: casi iguales, pero no. ¿Cuántas distingues? El 90 % falla la última 👀';
+    texto0 = '👯 Banderas gemelas: casi iguales, pero no. ¿Cuántas distingues? La última es la más perra 👀';
   } else if (variante === 'capital') {
     const lista = nuevoUso(hist, 'capitalesB', GEO.CAPITALES.map((x) => x[0]), 10);
     usos.capitalesB = lista;
@@ -382,7 +382,7 @@ function geoVideo(hist, emojiFam, pedida) {
     usados.gemelas = grupos.map((g) => g.join('-'));
     grupos.forEach((g, i) => retos.push(RETO.gemelas(g, i, n, i < 3 ? 4.5 : 4)));
     lineas = [{ texto: 'BANDERAS', size: 130 }, { texto: 'GEMELAS', size: 150, color: TEMAS.geografia.acento }, { texto: '¿CUÁL ES CUÁL?', size: 96 }];
-    texto0 = '👯 Banderas gemelas: casi iguales, pero no. ¿Cuántas distingues de 8? El 90 % falla la última 👀';
+    texto0 = '👯 Banderas gemelas: casi iguales, pero no. ¿Cuántas distingues de 8? La última es la más perra 👀';
   } else if (variante === 'capitales') {
     n = 10; titulo = 'Capitales trampa';
     const lista = nuevoUso(hist, 'capitales', GEO.CAPITALES.map((x) => x[0]), n);
@@ -508,7 +508,7 @@ function memoriaVideo() {
 }
 
 // ---------- modo difícil (2026-11-29: «dijeron que estaban muy fáciles») ----------
-// A todos los retos: intro «subimos el nivel», menos tiempo, ningún nivel FÁCIL, la última «solo el 1 %», las
+// A todos los retos: intro «subimos el nivel», menos tiempo, ningún nivel FÁCIL, la última «nivel dios», las
 // respuestas NO salen en cada pregunta sino todas juntas al final (para que vean hasta el final) y un marcador al cierre.
 // RETOS_FACILES=1 lo apaga.
 const CON_NIVEL = new Set(['banderas', 'geo', 'retos', 'quiz', 'emojis', 'gtaquiz', 'memoria']);
@@ -556,7 +556,7 @@ function subirNivel(p, rapido = false) {
   c.forEach((e, i) => {
     e.resp = respuestaDe(e);
     if (e.etiqueta) { const [niv, ...resto] = e.etiqueta.split(' · '); e.etiqueta = [SUBE[niv] || niv, ...resto].join(' · '); }
-    if (i === c.length - 1) e.etiqueta = ['SOLO EL 1 % 💀', ...String(e.etiqueta || '').split(' · ').slice(1)].join(' · ');
+    if (i === c.length - 1) e.etiqueta = ['NIVEL DIOS 💀', ...String(e.etiqueta || '').split(' · ').slice(1)].join(' · ');
     if (e.tipo !== 'memoria' && !(e.tipo === 'nuevo' && (e.relojDesde || e.fijo))) { e.piensa = conReloj(e, factor); e.sonidos = cuenta(e.piensa, 'pop'); }
     e.dur = e.piensa + (e.finExtra ?? 0.8); e.ocultar = true; e.avisa = !p.sinRepaso && i < 2;
   });
@@ -684,7 +684,7 @@ function retosVideo() {
   const NOMBRE_TIPO = { duplicado: 'número repetido', diferente: 'letra escondida', color: 'círculo de otro tono', fraccion: 'fracción', operacion: 'operación', nombre: 'nombre' };
   const escenas = [
     { tipo: 'intro', dur: INTRO, tema: 'matematicas', portada: true, sonidos: introSonidos, iconos: ['👀', '🔎', '🧮', '✍️', '🎨'],
-      lineas: [{ texto: '5 RETOS', size: 150, color: TEMAS.matematicas.acento }, { texto: 'DE FÁCIL A GOD', size: 104 }, { texto: 'El 90 % no pasa del nivel 3', size: 58, color: 'rgba(255,255,255,0.85)' }] },
+      lineas: [{ texto: '5 RETOS', size: 150, color: TEMAS.matematicas.acento }, { texto: 'DE FÁCIL A GOD', size: 104 }, { texto: 'Del nivel 3 no pasa cualquiera', size: 58, color: 'rgba(255,255,255,0.85)' }] },
     // Los de buscar (número repetido, letra escondida, tono) tienen más tiempo
     ...vs.map((v, i) => { const piensa = ['duplicado', 'diferente', 'color'].includes(v.tipo) ? 9 : 7; return { tipo: 'visual', dur: piensa + 2.6, piensa, idx: i, total: vs.length, tema: 'matematicas', visual: v, sonidos: cuenta(piensa, 'bien') }; }),
     cierre('matematicas', '¿HASTA QUÉ NIVEL LLEGASTE?', 'Del 1 (fácil) al 5 (GOD)')
@@ -694,7 +694,7 @@ function retosVideo() {
 }
 
 // ---------- retos de debate (2026-11-06): «5 retos que dividen a internet» ----------
-// Los tres tipos de scripts/lib/debate.mjs mezclados (error a propósito, «el 90 % falla», «¿cuántos ves?»). La
+// Los tres tipos de scripts/lib/debate.mjs mezclados (error a propósito, «aquí se cae medio mundo», «¿cuántos ves?»). La
 // respuesta no sale en el video: el bot la publica en los comentarios unas horas después (clave «debate»)
 function debateVideo() {
   const tipos = mezclar(['error', 'divide', 'cuenta', 'error', azar(['divide', 'cuenta'])]), vistos = new Set(), ds = [];

@@ -2,7 +2,7 @@
 // respuesta correcta en internet es publicar la incorrecta). Sin IA, con estilo de cuaderno y pizarrón escrito a mano.
 //   error   «Mi profe me lo marcó mal y yo digo que está bien»: una tarea resuelta MAL con toda seguridad; la gente
 //           entra a corregir y a explicar por qué
-//   divide  «El 90 % falla»: operaciones y acertijos que parten a la gente en dos bandos (100 − 50 ÷ 2: ¿75 o 25?)
+//   divide  «Aquí se cae medio mundo»: operaciones y acertijos que parten a la gente en dos bandos (100 − 50 ÷ 2: ¿75 o 25?)
 //   cuenta  «¿Cuántos ves?»: cuadrados, triángulos o rectángulos; casi nadie da el mismo número
 // Cada operación tiene UNA sola lectura: nada de multiplicación escondida (2(1+2)) ni ÷ seguido de una fracción (debate.test.mjs lo revisa).
 // En Facebook e Instagram la respuesta NO se da en la publicación: scripts/comentarios.mjs la publica como comentario unas horas después
@@ -95,7 +95,7 @@ function error() {
   };
 }
 
-// ---------- «El 90 % falla» ----------
+// ---------- «Aquí se cae medio mundo» ----------
 export const DIVIDE = [
   ['100 − 50 ÷ 2 = ?', '75', '25', 'Primero la división: 50 ÷ 2 = 25. Después 100 − 25 = 75.'],
   ['Una camisa de $100 sube 20 % y después baja 20 %. ¿Cuánto cuesta ahora?', '$96', '$100', 'Sube a $120, y el 20 % de $120 es $24: queda en $96.'],
@@ -117,10 +117,10 @@ function divide() {
   const [pregunta, bien, malo, explica] = azar(DIVIDE), sello = rng(pregunta), opciones = Math.random() < 0.5 ? [bien, malo] : [malo, bien];
   const corta = pregunta.length < 40;
   return {
-    tipo: 'divide', gancho: [['El', false], ['90 %', true], ['falla esta.', false], ['¿Y tú?', true]],
-    voz: corta ? 'Casi todos fallan esta. ¿Cuánto te da?' : 'Casi todos fallan este acertijo. ¿Tú qué dices?',
+    tipo: 'divide', gancho: [['Aquí se cae', false], ['medio mundo.', true], ['¿Y tú?', true]],
+    voz: corta ? 'Aquí se cae medio mundo. ¿Cuánto te da?' : 'Con este se cae medio mundo. ¿Tú qué dices?',
     correcta: bien, comun: malo, explica, titular: `La respuesta: ${bien}`, pregunta,
-    texto: `🤯 El 90 % falla esta: ${pregunta}\n¿${opciones[0]} o ${opciones[1]}? 🤔${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #logica #acertijo`,
+    texto: `🤯 Aquí se cae medio mundo: ${pregunta}\n¿${opciones[0]} o ${opciones[1]}? 🤔${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #logica #acertijo`,
     revelar: `✅ La respuesta: ${bien}. ${explica}`,
     dibujar(ctx, b, p = 1) {
       pizarron(ctx, b, sello);
@@ -177,7 +177,7 @@ function cuenta() {
     tipo: 'cuenta', gancho: [['¿Cuántos', false], [que, true], ['ves?', false]],
     voz: `¿Cuántos ${que} ves? Casi nadie acierta.`,
     correcta: String(total), comun: String(comun), explica, titular: `Son ${total} ${que}`, pregunta: `¿Cuántos ${que} hay?`,
-    texto: `👀 ¿Cuántos ${que} ves? Solo 1 de cada 10 acierta a la primera 👀${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #observacion #cuantosves`,
+    texto: `👀 ¿Cuántos ${que} ves? Casi nadie los ve todos a la primera 👀${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #observacion #cuantosves`,
     revelar: `✅ Son ${total} ${que}. ${explica}`,
     dibujar(ctx, b, p = 1) {
       hoja(ctx, b, sello, { cuadricula: true });

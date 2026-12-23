@@ -49,8 +49,8 @@ export async function renderParte(g, n, { salida, cuadros, voz = true, musica = 
   const pasos = [];
   const audio = mezclar({ dur: C.dur, voces, efectos: [...C.efectos, ...pasos], ambientes: C.ambientes, intensidad: C.intensidad, semilla: hash(g.slug + n) % 100000, musica: musica && (g.estilo?.musica ?? true), comica: g.tipo === 'sketch' });
   const wav = path.join(dir, `${base}.wav`); fs.writeFileSync(wav, wav16(audio));
-  // Sketch: volumen medido y corregido a −14 LUFS. Las series y las historias siguen con el loudnorm de una pasada
-  const nivelado = path.join(dir, `${base}-nivelado.wav`), nivel = g.tipo === 'sketch' ? nivelar(ffmpegPath, wav, nivelado) : null;
+  // Volumen medido y corregido a −14 LUFS; si la medición falla, el loudnorm de una pasada
+  const nivelado = path.join(dir, `${base}-nivelado.wav`), nivel = nivelar(ffmpegPath, wav, nivelado);
   if (nivel) log(`Volumen: ${nivel.lufs} LUFS, pico ${nivel.pico} dBTP (+${nivel.ganancia} dB)\n`);
   const mp4 = path.join(dir, `${base}.mp4`), frames = Math.ceil(C.dur * FPS);
   const args = ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(FPS), '-i', 'pipe:0', '-i', nivel ? nivelado : wav,

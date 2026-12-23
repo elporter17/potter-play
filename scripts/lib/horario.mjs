@@ -42,7 +42,7 @@ const PIEZAS = {
   video3d2: { workflow: 'video3d.yml', que: 'Video 3D de datos (tarde, la hora de más vistas)', inputs: { modo: 'publicar', turno: 'tarde' } },
   imagen: { workflow: 'curiosidades-facebook.yml', que: 'Imagen informativa: 5 datos de un tema (sin retos)', inputs: { tipo: 'datos' } },
   debate: { workflow: R, que: 'Reel de debate: 5 retos que dividen a internet', inputs: { formato: 'debate' } },
-  debateimg: { workflow: 'curiosidades-facebook.yml', que: 'Imagen de debate: error a propósito, «el 90 % falla» o «¿cuántos ves?»', inputs: { tipo: 'debate' } },
+  debateimg: { workflow: 'curiosidades-facebook.yml', que: 'Imagen de debate: error a propósito, «aquí se cae medio mundo» o «¿cuántos ves?»', inputs: { tipo: 'debate' } },
   noticiasimg: { workflow: 'curiosidades-facebook.yml', que: 'Noticias en imágenes: carrusel con titular y resumen', inputs: { tipo: 'noticias' } },
   gta: { workflow: 'gta6.yml', que: 'Reel GTA VI «Faltan N días»' },
   // Semana del lanzamiento de GTA VI (2026-11-11): «¿Cuánto sabes de GTA?», 8 preguntas de data/gta6.json
