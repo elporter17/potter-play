@@ -281,13 +281,19 @@ export function escritorio(ctx, W, H) {
   for (let i = 0; i < 40; i++) { ctx.strokeStyle = `rgba(255,220,180,${0.02 + r() * 0.03})`; ctx.lineWidth = 2 + r() * 3; const y = r() * H; ctx.beginPath(); ctx.moveTo(0, y); ctx.bezierCurveTo(W * 0.3, y + (r() - 0.5) * 60, W * 0.7, y + (r() - 0.5) * 60, W, y + (r() - 0.5) * 40); ctx.stroke(); }
 }
 // El gancho arriba: palabras en blanco y las resaltadas en amarillo, el tamaño más grande que quepa en 2 líneas
-export function gancho(ctx, partes, { W = 1080, y = 90, max = 92, ancho = W - 120, base = '#ffffff', acento = AMARILLO, sombra = false } = {}) {
+export function gancho(ctx, partes, { W = 1080, y = 90, max = 92, ancho = W - 120, base = '#ffffff', acento = AMARILLO, sombra = false, parejo = false, fuente = BLACK } = {}) {
   const palabras = partes.flatMap(([t, r]) => t.split(' ').map((w) => ({ w, r })));
   let size = max, lineas;
   for (; size >= 48; size -= 4) {
-    ctx.font = `400 ${size}px ${BLACK}`; lineas = [[]]; let a = 0;
+    ctx.font = `400 ${size}px ${fuente}`; lineas = [[]]; let a = 0;
     for (const p of palabras) { const w = ctx.measureText(`${p.w} `).width; if (a + w > ancho && lineas.at(-1).length) { lineas.push([]); a = 0; } lineas.at(-1).push(p); a += w; }
     if (lineas.length <= 2) break;
+  }
+  // parejo: dos líneas de largo parecido (que no quede una palabra sola abajo)
+  if (parejo && lineas.length === 2) {
+    const mide = (l) => ctx.measureText(l.map((p) => p.w).join(' ')).width, todas = lineas.flat();
+    const cortes = todas.slice(1).map((_, i) => [todas.slice(0, i + 1), todas.slice(i + 1)]);
+    lineas = cortes.sort((a, b) => Math.max(...a.map(mide)) - Math.max(...b.map(mide)))[0];
   }
   ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
   lineas.forEach((l, i) => {

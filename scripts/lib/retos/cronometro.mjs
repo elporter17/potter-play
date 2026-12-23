@@ -39,7 +39,7 @@ export function crear(nivel, usados, h) {
   sonidos.push([piensa, 'zumbido', 0.4], [piensa + 0.5, 'pop']);
   const metaTxt = meta.toFixed(2);
   return {
-    piensa, sinReloj: true, fijo: true, finExtra: FIN, pisoDur: piensa + FIN,
+    piensa, sinReloj: true, fijo: true, yRemate: 1455, finExtra: FIN, pisoDur: piensa + FIN,
     etiqueta: `RONDA ${idx + 1} · ${R.titulo}`, datos: { meta, metaTxt, modo: R.modo, oculta: R.oculta, corre }, sonidos
   };
 }

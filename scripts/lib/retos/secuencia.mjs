@@ -6,7 +6,7 @@ export const conRespuesta = true;
 export const formato = {
   titulo: 'Completa la secuencia',
   tema: 'matematicas',
-  n: 8,
+  n: 8, nClasico: 7,
   lineas: [{ texto: 'COMPLETA', size: 130, color: 'acento' }, { texto: 'LA SECUENCIA', size: 100 }],
   iconos: ['🔢', '🧠', '❓', '➕', '✖️'],
   descripcion: '🔢 Completa la secuencia: ¿qué número sigue? Cada una con un patrón más escondido que la anterior.',

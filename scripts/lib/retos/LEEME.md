@@ -14,8 +14,7 @@ export const formato = {
   lineas: [{ texto: 'COMPLETA', size: 130, color: 'acento' }, { texto: 'LA SECUENCIA', size: 100 }], // portada
   iconos: ['🔢', '🧠', '❓'],              // emojis de la portada (opcional)
   descripcion: '🔢 Completa la secuencia: …',  // primera parte de la descripción del post
-  tags: ['retos', 'logica'],              // hashtags sin #
-  cta: 'Comenta tu puntaje 👇'
+  tags: ['retos', 'logica']               // hashtags sin # (sin cta: la petición de like y seguir la pone el tono, una sola vez)
 };
 // nivel: 0 (difícil) … 4 (GOD). usados: Set de ids ya usados (para no repetir de un banco de datos)
 // h: { azar, mezclar, entre } (azar(lista), mezclar(lista), entre(a, b) entero)
@@ -61,6 +60,18 @@ En lo que devuelve `crear()`:
 - `sinReloj: true`: ni reloj ni sello. `yReloj`: dónde va el reloj (1340 por defecto).
 - `voz` + `vozEn: [t…]`: varias frases, cada una empieza en su tiempo o al acabar la anterior; en `dibujar`, `e._vozIni` trae cuándo empezó cada una de verdad.
 - Sonidos con argumentos: `[t, 'nota', midi, dur]`, `[t, 'redoble', dur]`, `[t, 'zumbido', dur]`, `'tada'`, `'brillo'`, `'clic'`, `'boom'`.
+
+## Arranque y tono (2026-12-22)
+
+`--arranque auto|rapido|clasico` (por defecto `auto`, lógica en `scripts/lib/arranque.mjs`): si la corrida va a Instagram, `clasico`
+(portada y después el reto); si va solo a TikTok, a Facebook o al perfil, `rapido`: sin portada, el primer reto en pantalla desde el
+cuadro 0 y el título encima 1,3 a 2,2 s. El cuadro 0 es la portada en TikTok: revísalo con `--tiktok draft --instagram no --facebook no --youtube no --still 0`.
+
+- En `formato`, `rapido: [['SIGUE', true], ['LA BOLITA', false]]`: título del arranque rápido (true: en color de acento). Si falta, sale de `lineas`.
+- En `formato`, `nClasico`: rondas cuando hay portada (una menos que `n`), para que quepan el remate y el cierre hablados.
+- En `crear()`, `arranqueEn`: segundo de la animación en el que la primera ronda ya se entiende (por defecto 1.1; 0.6 si es `fijo` o usa `relojDesde`).
+- El tono (inicio, remate a la mitad y chiste final) es un solo hilo de `tono.mjs`. El remate entra al acabarse el reloj de la ronda
+  del medio, o después de la revelación si es `revelaEnRonda`; `yRemate` (en `crear()`) lo baja si ahí va un letrero propio. Si la voz no cabe en 59,5 s se quitan primero el chiste final y luego el remate.
 
 Efectos (`scripts/lib/efectos.mjs`, también en `A`): `suave`, `suave5`, `elastico`, `campana`, `tramo`, `lerp`, `azarDe(semilla)`,
 `ruido`, `bezier`, `arco(a, b, alto, u)`, `curva(puntos)`, `puntoEn(poly, u)`, `trazo(ctx, poly, u0, u1)`, `confeti`, `chispas`, `onda`,

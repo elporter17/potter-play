@@ -40,7 +40,8 @@ export function crear(nivel, usados, h) {
   const voz = ['Elige una carta y memorízala.', 'Ahora concéntrate en tu carta.', '¡Tu carta desapareció!'], vozEn = [T.reparte, T.junta, PIENSA + 0.2];
   if (ultima) { voz.push('El secreto: cambié todas las cartas.'); vozEn.push(PIENSA + VER + 0.2); sonidos.push([PIENSA + VER, 'brillo']); }
   return {
-    piensa: PIENSA, sinReloj: true, fijo: true, finExtra: VER + (ultima ? SECRETO : 0), pisoDur: PIENSA + VER + (ultima ? SECRETO : 0),
+    piensa: PIENSA, sinReloj: true, fijo: true, arranqueEn: 1.7, // arranque rápido: con las seis cartas ya repartidas
+    finExtra: VER + (ultima ? SECRETO : 0), pisoDur: PIENSA + VER + (ultima ? SECRETO : 0),
     etiqueta: `RONDA ${ronda} DE ${formato.n} 🃏`, voz, vozEn, datos: { seis, cinco, ultima }, sonidos
   };
 }

@@ -741,9 +741,9 @@ const ySello = (e) => e.tipo === 'nuevo' ? (e.yReloj ?? 1340) : { emoji: 1050, v
 // Arranque rápido: el primer reto está en pantalla desde el cuadro 0 (que es la portada) un poco más chico, con el gancho
 // encima; al terminar, el gancho sale por arriba y el reto ocupa su lugar. out: 0 mientras dura el gancho, 1 cuando ya se fue
 const salidaGancho = (e, lt) => clamp((lt - (e._arr.T - 0.12)) / 0.38);
-const FIN_CONTENIDO = { emoji: 1170, debate: 1455 }, TITULO = { y: 380, max: 112 };
+const FIN_CONTENIDO = { emoji: 1170, debate: 1455 }, INICIO_CONTENIDO = { visual: 165 }, TITULO = { y: 380, max: 112, parejo: true };
 function finTitulo(ctx, e) {
-  if (e._finTitulo == null) { ctx.save(); ctx.globalAlpha = 0; e._finTitulo = ganchoDebate(ctx, e.arranque.titulo, { W, ...TITULO, ancho: W - 90 }); ctx.restore(); }
+  if (e._finTitulo == null) { ctx.save(); ctx.globalAlpha = 0; e._finTitulo = ganchoDebate(ctx, e.arranque.titulo, { W, ...TITULO, ancho: W - 90, fuente: BLACK + EMOJI }); ctx.restore(); }
   return e._finTitulo;
 }
 function capaGancho(ctx, e, lt) {
@@ -764,14 +764,16 @@ function capaGancho(ctx, e, lt) {
     caja(ctx, x, 286, w, 78, 39, claro ? '#16130f' : 'rgba(0,0,0,0.55)');
     ctx.save(); ctx.beginPath(); ctx.roundRect(x, 286, w, 78, 39); ctx.clip(); ctx.fillStyle = acento; ctx.globalAlpha *= 0.55; ctx.fillRect(x, 286, w * clamp(0.12 + lt / Math.max(0.8, a.dice || 1.4)), 78); ctx.restore();
     ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(f.lines[0], W / 2, 328);
-    ganchoDebate(ctx, a.titulo, { W, ...TITULO, ancho: W - 90, base: tinta, acento, sombra: !claro });
+    ganchoDebate(ctx, a.titulo, { W, ...TITULO, ancho: W - 90, fuente: BLACK + EMOJI, base: tinta, acento, sombra: !claro });
   });
   ctx.restore();
 }
 // Remate de la mitad: la frase que dice el narrador, en una nota que entra torcida donde estaba el reloj
 function notaRemate(ctx, e, rt) {
   if (rt < 0) return;
-  const y = Math.min(1600, ySello(e)), s = back(rt / 0.28), f = fit(ctx, e.remate.texto, W - 260, 128, { from: 56, to: 34, peso: 400, fam: BLACK, lh: 1.12, parejo: true });
+  const s = back(rt / 0.28), f = fit(ctx, e.remate.texto, W - 260, 128, { from: 56, to: 34, peso: 400, fam: BLACK, lh: 1.12, parejo: true });
+  // Un poco más abajo si son dos líneas, para no pisar las opciones; yRemate: donde el reto deja su propio letrero
+  const y = Math.min(1600, (e.yRemate ?? (e.tipo === 'debate' ? 1375 : ySello(e))) + (f.lines.length - 1) * 22);
   ctx.font = font(400, f.size, BLACK); const w = Math.min(W - 110, Math.max(...f.lines.map((l) => ctx.measureText(l).width)) + 110), h = f.lines.length * f.lh + 44;
   FX.chispas(ctx, W / 2, y, rt, { r0: 120, r1: 460, color: e.tipo === 'visual' ? '#7b4bb7' : '#fff6c2' });
   ctx.save(); ctx.translate(W / 2, y); ctx.rotate(-0.025 * Math.min(1, s) + 0.008 * Math.sin(rt * 5)); ctx.scale(s, s);
@@ -949,9 +951,9 @@ export async function renderQuiz({ escenas, out, melodia, estilo = 'pop', semill
       // La última se acerca despacio mientras corre el tiempo
       if (e._ultima) { const z = 1 + 0.03 * clamp(lt / e.piensa); ctx.translate(W / 2, 800); ctx.scale(z, z); ctx.translate(-W / 2, -800); }
       if (arr && e.arranque.titulo) {
-        // Mientras dura el gancho, el reto (de y = 290 hasta su final) cabe entero debajo del título
-        const o = FX.suave(salidaGancho(e, real)), y0 = finTitulo(ctx, e) + 34, k0 = Math.min(1, (1470 - y0) / ((FIN_CONTENIDO[e.tipo] || 1430) - 290)) * (0.97 + 0.03 * clamp(real / arr.T)), k = FX.lerp(k0, 1, o);
-        ctx.translate(W / 2, FX.lerp(y0, 290, o)); ctx.scale(k, k); ctx.translate(-W / 2, -290);
+        // Mientras dura el gancho, el reto (de su inicio, casi siempre y = 290, hasta su final) cabe entero debajo del título
+        const o = FX.suave(salidaGancho(e, real)), ini = INICIO_CONTENIDO[e.tipo] || 290, y0 = finTitulo(ctx, e) + 34, k0 = Math.min(1, (1470 - y0) / ((FIN_CONTENIDO[e.tipo] || 1430) - ini)) * (0.97 + 0.03 * clamp(real / arr.T)), k = FX.lerp(k0, 1, o);
+        ctx.translate(W / 2, FX.lerp(y0, ini, o)); ctx.scale(k, k); ctx.translate(-W / 2, -ini);
       }
     }
     RELOJ_TOTAL = arr && e.piensa != null && !e.relojDesde && !e.escribe ? e.piensa - arr.desde : 0;

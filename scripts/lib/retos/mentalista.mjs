@@ -65,7 +65,7 @@ export function crear(nivel, usados, h) {
   const sonidos = [[0, 'whoosh'], ...t.map((x) => [x, 'pop']), [finPasos, 'redoble', SUSPENSO - 0.1], [piensa, 'tada'], [piensa, 'boom']];
   if (tr.tabla) sonidos.push([t.at(-1) + 0.3, 'brillo']);
   return {
-    piensa, sinReloj: true, fijo: true, finExtra: REVELA, pisoDur: piensa + REVELA,
+    piensa, sinReloj: true, fijo: true, yRemate: 1455, finExtra: REVELA, pisoDur: piensa + REVELA,
     etiqueta: `TRUCO ${['DEL DOBLE', 'DE LA TABLA', 'DEL 1089', 'DEL PAÍS'][ORDEN.indexOf(tipo)]} 🔮`,
     voz: [...tr.pasos.map((p, i) => tr.vozPasos?.[i] || `${p}.`), tr.voz], vozEn: [...t.map((x) => x + 0.1), piensa + 0.25],
     datos: { tipo, ...tr, t, finPasos }, sonidos
@@ -120,7 +120,7 @@ function tablaMagica(ctx, A, d, x0, y0, w, h, u) {
 
 export function dibujar(ctx, e, lt, A) {
   const { W, font, BLACK, caja, back, ease, clamp } = A, d = e.datos;
-  const ti = (i) => (e._vozIni ? e._vozIni[i] - 0.1 : d.t[i]);
+  const ti = (i) => (e._vozIni && i ? e._vozIni[i] - 0.1 : d.t[i]); // el primer paso se ve desde el principio, aunque hable el gancho
   const actual = d.pasos.reduce((k, _, i) => (lt >= ti(i) ? i : k), -1);
   const enTabla = d.tabla && actual === d.pasos.length - 1 && lt < d.finPasos;
   const revela = lt >= e.piensa, rt = lt - e.piensa, piensaK = clamp((lt - d.finPasos) / 0.4) * (revela ? Math.max(0, 1 - rt / 0.5) : 1);
