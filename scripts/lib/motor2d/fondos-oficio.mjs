@@ -1,4 +1,4 @@
-// Lugares de trabajo de día para los sketches: puesto de baleadas, puesto de frutas, gimnasio y salón de belleza, con sus
+// Lugares de trabajo de día para los sketches: puesto de baleadas, puesto de frutas, gimnasio, salón de belleza y obra, con sus
 // muebles; y tres objetos sueltos: perro, zapato_regalo y bola_cristal. Mismo formato que fondos-dia.mjs.
 // En los puestos, el que vende va detrás de la mesa (el mueble tiene «capa»). Rótulos inventados: nada de marcas.
 import { W, H, PI2, azar } from './util.mjs';
@@ -59,7 +59,19 @@ export const FONDOS_OFICIO = {
         const r = azar(x); for (let i = 0; i < 7; i++) { const h = 40 + r() * 34, col = ['#e8493f', '#23a6a6', '#f2b51d', '#8d5bc2', '#3aa66b'][Math.floor(r() * 5)]; rr(c, x + 14 + i * 56, 968 - h, 34, h, 7, col, 4); rr(c, x + 23 + i * 56, 954 - h, 16, 16, 3, '#fff', 4); } }
       // silla
       c.save(); c.translate(540, 1290); rr(c, -16, -90, 32, 110, 4, '#b9c4cc', 5); elipse(c, 0, 26, 92, 20, '#b9c4cc', 5); rr(c, -100, -150, 200, 66, 24, '#c2352c', 6); rr(c, -84, -390, 168, 236, 36, '#c2352c', 6); c.restore();
-      for (const [x, y, g] of [[250, 1560, 0.4], [430, 1690, -0.7], [720, 1600, 1.1], [880, 1760, 0.1]]) { c.save(); c.translate(x, y); c.rotate(g); c.strokeStyle = 'rgba(60,35,25,0.6)'; c.lineWidth = 6; c.beginPath(); c.moveTo(-26, 0); c.quadraticCurveTo(0, -22, 26, 2); c.stroke(); c.restore(); } } }
+      for (const [x, y, g] of [[250, 1560, 0.4], [430, 1690, -0.7], [720, 1600, 1.1], [880, 1760, 0.1]]) { c.save(); c.translate(x, y); c.rotate(g); c.strokeStyle = 'rgba(60,35,25,0.6)'; c.lineWidth = 6; c.beginPath(); c.moveTo(-26, 0); c.quadraticCurveTo(0, -22, 26, 2); c.stroke(); c.restore(); } } },
+  // Cuarto en obra, sin puerta: pared de bloque a medio repellar y torcida, enchufe pegado al techo, escalera y cemento
+  obra: { ...LOCAL, ambiente: 'calle',
+    pintar(c) { interior(c, { pared: '#c9b8a4', zocalo: '#b3a18c', piso: '#b9b2a8' });
+      c.fillStyle = '#efe6d6'; c.fillRect(0, 0, W, 300); c.save(); c.translate(0, 300); c.rotate(-0.03); c.fillStyle = '#8f7f6d'; c.fillRect(-30, 0, W + 60, 14); c.restore();
+      c.save(); c.beginPath(); c.moveTo(0, 330); c.lineTo(620, 330); c.quadraticCurveTo(700, 480, 600, 620); c.quadraticCurveTo(520, 780, 660, 900); c.quadraticCurveTo(720, 1040, 610, 1130); c.lineTo(0, 1130); c.closePath(); c.clip(); c.fillStyle = '#a9a39b'; c.fillRect(0, 300, W, 900);
+      c.rotate(-0.045); c.strokeStyle = '#d6d0c6'; c.lineWidth = 9; for (let i = 0, y = 340; y < 1260; y += 88, i++) { c.beginPath(); c.moveTo(-60, y); c.lineTo(760, y); c.stroke(); for (let x = -60 + (i % 2) * 85; x < 760; x += 170) { c.beginPath(); c.moveTo(x, y); c.lineTo(x, y + 88); c.stroke(); } } c.restore();
+      // enchufe junto al techo, con su cable
+      c.strokeStyle = '#3a3440'; c.lineWidth = 7; c.beginPath(); c.moveTo(860, 290); c.quadraticCurveTo(890, 330, 860, 356); c.stroke(); rr(c, 806, 352, 108, 84, 12, '#ffffff', 6); for (const x of [838, 882]) rr(c, x - 6, 376, 12, 32, 4, '#2a1a18', 0);
+      // escalera, sacos y cubeta
+      c.save(); c.translate(960, 1190); c.rotate(0.1); for (const x of [-62, 50]) rr(c, x, -640, 18, 640, 4, '#d98a3a', 5); for (let y = -580; y < -40; y += 92) rr(c, -50, y, 104, 16, 3, '#e8a55a', 5); c.restore();
+      for (const [x, y] of [[420, 1150], [560, 1158], [490, 1066]]) { rr(c, x - 76, y - 92, 152, 96, 24, '#d8d2c6', 6); texto(c, 'CEMENTO', x, y - 42, 26, '#5a6275'); }
+      c.beginPath(); c.moveTo(66, 1150); c.lineTo(196, 1150); c.lineTo(178, 1270); c.lineTo(84, 1270); c.closePath(); c.fillStyle = '#2f7fd1'; c.fill(); c.lineWidth = 6; c.strokeStyle = T; c.stroke(); elipse(c, 131, 1150, 65, 17, '#a9a39b', 6); } }
 };
 
 function mesa(c, tela, borde) { rr(c, -370, -370, 780, 510, 10, tela, 7); c.fillStyle = 'rgba(255,255,255,0.2)'; for (let i = 0; i < 6; i++) c.fillRect(-350 + i * 128, -330, 8, 440); rr(c, -400, -412, 840, 56, 10, borde, 7); c.fillStyle = 'rgba(255,255,255,0.3)'; c.fillRect(-390, -404, 820, 9); }

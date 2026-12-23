@@ -8,6 +8,8 @@
     "marvin": { "crear": { "genero": "m", "edad": "adulto", "nombre": "Marvin" }},
     "olga": { "crear": { "genero": "f", "edad": "adulto", "nombre": "Olga" }}
   },
+  "escenas": [{
+  "oscuridad": 0.45,
   "lineas": [
     "olga (reclamo): ¡Marvin, se fue la *luz*! ¿Pagaste el recibo?",
     "marvin (mentira): Claro, mi amor. Es en toda la *colonia*.",
@@ -25,4 +27,5 @@
     "olga (furia): ¿Y ese teléfono *nuevo*?",
     "marvin (descaro, remate, con telefono): ¿Cuál teléfono? Esta es la *linterna*."
   ]
+  }]
 }

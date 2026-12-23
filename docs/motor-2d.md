@@ -252,6 +252,7 @@ El validador rechaza un sketch si:
 | `puesto_frutas` | mostrador, cliente, centro | `mesa_frutas` |
 | `gimnasio` | centro, izq, der | ninguno |
 | `salon` (de belleza) | centro, izq, der | ninguno |
+| `obra` (cuarto sin terminar y sin puerta) | centro, izq, der | ninguno |
 
 En los puestos, quien vende va detrás de la mesa: el que tenga oficio vendedor, cocinero o pulpero, o el que lleve `"puesto": "casa"`. Objetos sueltos para la raíz del guion corto: `perro`, `zapato_regalo` y `bola_cristal`, p. ej. `"objetos": [{ "id": "perro", "x": 0.5, "y": 0.87, "delante": true }]`.
 

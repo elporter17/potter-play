@@ -3,7 +3,7 @@
   "titulo": "La obra de dos semanas",
   "gancho": "«En dos semanas se la entrego»",
   "descripcion": "Quedó preciosa. Solo le falta un detalle. Humor catracho con personajes inventados.",
-  "fondo": "sala_dia",
+  "fondo": "obra",
   "personajes": {
     "tavo": { "crear": { "genero": "m", "edad": "adulto", "oficio": "albañil", "nombre": "Tavo" }},
     "ingrid": { "crear": { "genero": "f", "edad": "adulto", "nombre": "Ingrid" }}
