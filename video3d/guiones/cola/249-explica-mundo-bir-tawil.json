@@ -1,0 +1,89 @@
+{
+  "id": "explica-mundo-bir-tawil",
+  "motor": "explica",
+  "titulo": "La tierra que nadie quiere",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "geografia", "fronteras", "desierto", "mapas", "curiosidades"],
+  "descripcion": "Bir Tawil, entre Egipto y Sudán, mide más de 2.000 km² y ninguno de los dos lo reclama. La razón está en dos mapas viejos.",
+  "musica": "pop",
+  "paleta": { "a": "#ffe3a8", "b": "#e0a14a" },
+  "gancho": "Nadie la quiere, nadie la pide. Y no, no hablo de tu ex.",
+  "picardia": "Como en todo pleito, cada quien trae su versión.",
+  "dibujos": {
+    "desierto_letrero": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 900 560\"><circle cx='720' cy='110' r='70' fill='#ffd860'/><circle cx='720' cy='110' r='52' fill='#ffe89a'/><path d='M0 300 Q160 200 330 270 Q520 180 700 260 Q820 220 900 260 V560 H0 Z' fill='#e9c07a'/><path d='M120 300 L210 170 L260 230 L320 160 L430 300 Z' fill='#b98a5a'/><path d='M320 160 L430 300 H330 L300 220 Z' fill='#a07449'/><path d='M0 390 Q220 300 460 380 Q700 450 900 350 V560 H0 Z' fill='#dba95d'/><path d='M0 470 Q260 410 520 470 Q740 510 900 450 V560 H0 Z' fill='#c98f45'/><path d='M80 440 Q160 420 240 440 M560 430 Q640 412 720 432 M300 510 Q380 494 460 512' fill='none' stroke='#f3d79a' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><rect x='440' y='300' width='20' height='190' fill='#7a4b2f' rx='4'/><path d='M330 190 H560 L600 236 L560 282 H330 Z' fill='#a86f38'/><path d='M330 190 H560 L574 206 H330 Z' fill='#c48a52'/><path d='M360 236 H520' fill='none' stroke='#f3e3bf' stroke-width='0' stroke-linecap='round' stroke-linejoin='round'/><path d='M430 222 Q432 200 450 202 Q470 206 464 226 Q460 236 448 242 V250' fill='none' stroke='#ffffff' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/><circle cx='448' cy='268' r='7' fill='#ffffff'/><g transform='translate(700 420)'><path d='M0 60 V-40 M0 10 Q-34 10 -34 -22 M0 -4 Q32 -4 32 -34' fill='none' stroke='#4f8a3f' stroke-width='20' stroke-linecap='round' stroke-linejoin='round'/></g></svg>",
+    "mapa_bir_tawil": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 840 640\"><rect x='0' y='0' width='840' height='640' fill='#f1dcae' rx='30'/><path d='M560 0 Q600 120 650 220 Q700 330 760 420 Q800 520 840 560 V0 Z' fill='#8ccbea'/><path d='M840 30 V0 H810 Q840 0 840 30 Z' fill='#8ccbea'/><path d='M560 0 Q600 120 650 220 Q700 330 760 420 Q800 520 840 560' fill='none' stroke='#ffffff' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M330 300 H680 Q712 356 752 412 L600 420 L470 360 Z' fill='#ffffff' opacity='0'/><path d='M360 300 L590 110 Q620 170 650 220 Q668 262 684 300 Z' fill='#f2a33a' stroke='#b56a12' stroke-width='6'/><path d='M140 300 H350 L300 372 H190 Z' fill='#d93427' stroke='#8f1d14' stroke-width='6'/><path d='M0 300 H684' fill='none' stroke='#5a4a3a' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='26 16'/><path d='M0 300 H140 L190 372 H300 L350 300 L590 110' fill='none' stroke='#2f6fd0' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='10 14'/><path d='M60 80 Q90 200 60 296 Q30 420 90 560 M60 560 V640' fill='none' stroke='#7fb8d8' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/><path d='M430 500 q30 -34 60 0 Z' fill='#dcbf82'/><path d='M520 560 q30 -34 60 0 Z' fill='#dcbf82'/><path d='M250 470 q30 -34 60 0 Z' fill='#dcbf82'/><path d='M330 560 q30 -34 60 0 Z' fill='#dcbf82'/></svg>",
+    "papa_con_bandera": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 520\"><ellipse cx='280' cy='486' rx='270' ry='28' fill='#dba95d'/><ellipse cx='180' cy='474' rx='80' ry='12' fill='#000000' opacity='0.15'/><rect x='312' y='60' width='14' height='420' fill='#6b5a4a' rx='6'/><path d='M326 66 H520 V190 H326 Z' fill='#2f6fd0'/><path d='M326 66 H520 V78 H326 Z' fill='#4a86de'/><path d='M372 156 L362 104 L392 128 L414 96 L436 128 L466 104 L456 156 Z' fill='#ffcf33'/><rect x='372' y='158' width='84' height='10' fill='#e0ab1c' rx='4'/><g transform='translate(70 30)'><rect x='70' y='270' width='34' height='140' fill='#8a7a55' rx='12'/><rect x='116' y='270' width='34' height='140' fill='#746645' rx='12'/><rect x='60' y='398' width='48' height='24' fill='#5a3a24' rx='10'/><rect x='112' y='398' width='48' height='24' fill='#5a3a24' rx='10'/><path d='M58 170 Q58 138 90 134 H130 Q162 138 162 170 V282 H58 Z' fill='#e9d9b0'/><path d='M130 134 Q162 138 162 170 V282 H132 Z' fill='#d3c08e'/><rect x='76' y='180' width='26' height='30' fill='#d3c08e' rx='4'/><rect x='120' y='180' width='26' height='30' fill='#bfa976' rx='4'/><path d='M50 172 V258' fill='none' stroke='#e9d9b0' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><path d='M162 170 L212 200 L246 160' fill='none' stroke='#d3c08e' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><circle cx='50' cy='270' r='15' fill='#f1c7a3'/><circle cx='250' cy='152' r='15' fill='#e6b48e'/><rect x='96' y='112' width='28' height='30' fill='#e6b48e' rx='8'/><circle cx='110' cy='84' r='44' fill='#f1c7a3'/><path d='M64 84 Q58 34 110 34 Q162 34 156 84 Q148 58 110 58 Q72 58 64 84 Z' fill='#4a2f20'/><circle cx='94' cy='90' r='5' fill='#2a1d18'/><circle cx='126' cy='90' r='5' fill='#2a1d18'/><path d='M92 106 Q110 126 128 106' fill='none' stroke='#2a1d18' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><path d='M40 72 Q110 48 180 72 Q170 84 110 78 Q50 84 40 72 Z' fill='#c9a46a'/><path d='M70 66 Q74 22 110 24 Q146 22 150 66 Z' fill='#d9b67c'/><rect x='70' y='54' width='80' height='12' fill='#7a5a33'/></g></svg>",
+    "nina_princesa": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 230 400\"><ellipse cx='115' cy='388' rx='76' ry='12' fill='#000000' opacity='0.15'/><g transform='translate(5 4) scale(0.88)'><path d='M62 80 Q58 36 110 34 Q162 36 158 80 L172 150 Q150 164 140 140 H80 Q70 164 48 150 Z' fill='#7a3f1d'/><rect x='70' y='270' width='34' height='140' fill='#f1c7a3' rx='12'/><rect x='116' y='270' width='34' height='140' fill='#e6b48e' rx='12'/><rect x='60' y='398' width='48' height='24' fill='#d93427' rx='10'/><rect x='112' y='398' width='48' height='24' fill='#d93427' rx='10'/><path d='M58 170 Q58 138 90 134 H130 Q162 138 162 170 V282 H58 Z' fill='#ff9ac6'/><path d='M130 134 Q162 138 162 170 V282 H132 Z' fill='#ef7fb0'/><path d='M60 220 L30 340 H190 L160 220 Z' fill='#ff9ac6'/><path d='M130 220 L146 340 H190 L160 220 Z' fill='#ef7fb0'/><path d='M60 170 L24 130 L22 90' fill='none' stroke='#ff9ac6' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><path d='M160 170 L196 130 L198 90' fill='none' stroke='#ef7fb0' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><circle cx='22' cy='82' r='15' fill='#f1c7a3'/><circle cx='198' cy='82' r='15' fill='#e6b48e'/><rect x='96' y='112' width='28' height='30' fill='#e6b48e' rx='8'/><circle cx='110' cy='84' r='44' fill='#f1c7a3'/><path d='M64 84 Q58 34 110 34 Q162 34 156 84 Q148 58 110 58 Q72 58 64 84 Z' fill='#7a3f1d'/><circle cx='94' cy='90' r='5' fill='#2a1d18'/><circle cx='126' cy='90' r='5' fill='#2a1d18'/><path d='M90 104 Q110 128 130 104' fill='none' stroke='#2a1d18' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><path d='M74 46 L68 6 L92 26 L110 0 L128 26 L152 6 L146 46 Z' fill='#ffcf33'/><circle cx='110' cy='34' r='6' fill='#e8483b'/><circle cx='88' cy='38' r='5' fill='#2f6fd0'/><circle cx='132' cy='38' r='5' fill='#2f6fd0'/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Entre Egipto y Sudán hay un pedazo de desierto que ninguno de los dos reclama: Bir Tawil.",
+      "clave": "ninguno de los dos",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "desierto_letrero", "x": 0.5, "y": 0.5, "ancho": 960, "anim": "pop", "sombra": false, "en": 0 },
+        { "numero": "Bir Tawil", "x": 0.5, "y": 0.71, "color": "#d93427", "tam": 86, "en": "Bir" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y no es un patiecito: mide unos 2.000 kilómetros cuadrados. Más que todo Londres.",
+      "voz": "Y no es un patiecito: mide unos dos mil kilómetros cuadrados. Más que todo Londres.",
+      "clave": "2.000 kilómetros cuadrados",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "desierto_letrero", "x": 0.5, "y": 0.46, "ancho": 860, "anim": "pop", "sombra": false, "en": 0 },
+        { "numero": "2.000 km²", "x": 0.5, "y": 0.645, "color": "#e07b1a", "tam": 100, "en": "2.000" },
+        { "etiqueta": "más que Londres", "x": 0.5, "y": 0.725, "color": "#2f6fd0", "en": "Londres" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "El lío viene de dos líneas viejas, una de 1899 y otra de 1902. Cada país defiende la que le conviene.",
+      "voz": "El lío viene de dos líneas viejas, una de mil ochocientos noventa y nueve y otra de mil novecientos dos. Cada país defiende la que le conviene.",
+      "clave": "dos líneas viejas",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "mapa_viejo", "x": 0.29, "y": 0.48, "ancho": 440, "anim": "pop", "en": 0 },
+        { "svg": "mapa_viejo", "x": 0.71, "y": 0.48, "ancho": 440, "anim": "pop", "en": "otra" },
+        { "numero": "1899", "x": 0.29, "y": 0.63, "color": "#6b4fe0", "tam": 84, "en": "1899" },
+        { "numero": "1902", "x": 0.71, "y": 0.63, "color": "#2f9e5a", "tam": 84, "en": "1902" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Si alguno acepta Bir Tawil, pierde lo de al lado: un triángulo diez veces más grande y con playa.",
+      "clave": "pierde lo de al lado",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "mapa_bir_tawil", "x": 0.5, "y": 0.49, "ancho": 900, "anim": "pop", "en": 0 },
+        { "etiqueta": "Bir Tawil", "x": 0.25, "y": 0.68, "color": "#d93427", "a": [0.29, 0.52], "en": "Bir" },
+        { "etiqueta": "este sí lo quieren", "x": 0.68, "y": 0.68, "color": "#e07b1a", "a": [0.62, 0.45], "en": "triángulo" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "En 2014 un papá de Estados Unidos plantó una bandera ahí para hacer princesa a su hija. Nadie se lo reconoció.",
+      "voz": "En dos mil catorce un papá de Estados Unidos plantó una bandera ahí para hacer princesa a su hija. Nadie se lo reconoció.",
+      "clave": "princesa",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "papa_con_bandera", "x": 0.4, "y": 0.5, "ancho": 620, "anim": "pop", "en": 0 },
+        { "svg": "nina_princesa", "x": 0.82, "y": 0.54, "ancho": 260, "anim": "pop", "en": "princesa" },
+        { "etiqueta": "reino sin papeles", "x": 0.45, "y": 0.7, "color": "#6b4fe0", "en": "reconoció" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Terreno grande y sin vecinos. Solo le faltan agua, luz, calle y país.",
+      "clave": "y país",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "Bir Tawil mide unos 2.060 km²; Egipto se apoya en la línea de 1899 y Sudán en la de 1902; reclamarlo debilitaría el reclamo sobre Halaib, mucho más valioso; ningún gobierno ha reconocido a quienes lo proclaman suyo", "fuente": "Wikipedia, «Bir Tawil» (https://en.wikipedia.org/wiki/Bir_Tawil); «Halaib Triangle» (https://en.wikipedia.org/wiki/Halaib_Triangle)" },
+    { "dato": "En 2014 Jeremiah Heaton, de Virginia, plantó ahí una bandera para que su hija fuera princesa; sin reconocimiento legal", "fuente": "CBS News (https://www.cbsnews.com/amp/news/virginia-man-claims-kingdom-so-his-daughter-can-be-a-princess); Time (https://time.com/2982905/jeremiah-heaton-bir-tawil-north-sudan)" }
+  ],
+  "nota": "No está vacío del todo: pasan pastores nómadas y hay campamentos de mineros de oro. El mapa es un esquema, sin escala. El triángulo de Halaib mide unos 20.580 km² y es una disputa vigente: el video no toma partido."
+}

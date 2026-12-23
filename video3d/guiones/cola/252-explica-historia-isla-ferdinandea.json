@@ -1,0 +1,90 @@
+{
+  "id": "explica-historia-isla-ferdinandea",
+  "motor": "explica",
+  "titulo": "La isla que se fue en pleno pleito",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "italia", "islas", "volcanes", "historia", "curiosidades"],
+  "descripcion": "En 1831 un volcán hizo una isla frente a Sicilia. Se la pelearon entre cuatro y a los seis meses ya no existía.",
+  "musica": "pop",
+  "paleta": { "a": "#bfe6fb", "b": "#4a9fd0" },
+  "gancho": "Cuatro países se la pelearon, y ella se fue sin avisar.",
+  "picardia": "Con cuatro encima, cualquiera se hunde.",
+  "dibujos": {
+    "isla_volcan_humo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 800 580\"><g transform='translate(0 20)'><ellipse cx='400' cy='470' rx='380' ry='60' fill='#2f8fc4'/><circle cx='400' cy='110' r='70' fill='#8d97a3'/><circle cx='340' cy='80' r='54' fill='#aab2bc'/><circle cx='464' cy='70' r='58' fill='#9aa3ae'/><circle cx='410' cy='40' r='46' fill='#b9c0c9'/><circle cx='500' cy='120' r='40' fill='#8d97a3'/><path d='M120 470 Q210 420 300 230 L340 210 L400 226 L460 206 L506 236 Q590 420 690 470 Q400 510 120 470 Z' fill='#4a4148'/><path d='M460 206 L506 236 Q590 420 690 470 Q560 490 440 492 Q500 340 460 206 Z' fill='#383036'/><path d='M300 230 L340 210 L400 226 L460 206 L506 236 Q400 262 300 230 Z' fill='#e8483b'/><path d='M330 238 Q400 252 476 236 Q400 226 330 238 Z' fill='#ffcf33'/><path d='M352 246 Q330 320 350 380' fill='none' stroke='#e8483b' stroke-width='13' stroke-linecap='round' stroke-linejoin='round'/><path d='M440 250 Q470 330 456 410' fill='none' stroke='#ff7a2f' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 480 H150 M650 496 H760 M300 512 H420' fill='none' stroke='#8fd0f0' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><circle cx='250' cy='170' r='9' fill='#ff7a2f'/><circle cx='560' cy='150' r='9' fill='#ff7a2f'/><circle cx='590' cy='220' r='9' fill='#ff7a2f'/><circle cx='220' cy='240' r='9' fill='#ff7a2f'/></g></svg>",
+    "bandera_reino_unido": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 320\"><rect x='0' y='20' width='14' height='300' fill='#6b5a4a' rx='7'/><rect x='14' y='20' width='420' height='230' fill='#012169'/><path d='M14 20 H56 L434 227 V250 H392 L14 43 Z M434 20 H392 L14 227 V250 H56 L434 43 Z' fill='#ffffff'/><path d='M14 20 H30 L434 241 V250 H418 L14 29 Z M434 20 H418 L14 241 V250 H30 L434 29 Z' fill='#c8102e'/><rect x='186' y='20' width='76' height='230' fill='#ffffff'/><rect x='14' y='97' width='420' height='76' fill='#ffffff'/><rect x='200' y='20' width='48' height='230' fill='#c8102e'/><rect x='14' y='111' width='420' height='48' fill='#c8102e'/></svg>",
+    "bandera_dos_sicilias": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 320\"><rect x='0' y='20' width='14' height='300' fill='#6b5a4a' rx='7'/><rect x='14' y='20' width='420' height='230' fill='#ffffff'/><rect x='14' y='20' width='420' height='230' fill='none' stroke='#d8dde3' stroke-width='4'/><path d='M184 84 H264 V150 Q264 190 224 206 Q184 190 184 150 Z' fill='#2f6fd0'/><path d='M224 84 H264 V150 Q264 190 224 206 Z' fill='#d93427'/><path d='M224 104 V180 M196 140 H252' fill='none' stroke='#f2c24f' stroke-width='9'/><path d='M190 80 L184 48 L206 62 L224 42 L242 62 L264 48 L258 80 Z' fill='#f2c24f'/></svg>",
+    "isla_deshecha": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 800 520\"><ellipse cx='400' cy='420' rx='390' ry='70' fill='#2f8fc4'/><path d='M260 420 Q320 380 370 310 L410 296 L450 316 Q490 384 550 420 Q400 446 260 420 Z' fill='#5a4f58'/><path d='M410 296 L450 316 Q490 384 550 420 Q500 430 440 434 Q470 360 410 296 Z' fill='#463d45'/><path d='M40 440 Q60 330 170 330 Q250 336 236 396 Q210 366 182 386 Q250 410 300 446 Z' fill='#4fb0e0'/><path d='M60 420 Q80 344 168 342 Q230 346 228 384' fill='none' stroke='#ffffff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/><path d='M760 440 Q740 340 640 336 Q560 340 574 398 Q600 370 626 390 Q560 414 510 448 Z' fill='#3f9fd0'/><path d='M742 420 Q724 352 642 348 Q584 352 584 388' fill='none' stroke='#ffffff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/><circle cx='320' cy='280' r='8' fill='#5a4f58'/><circle cx='350' cy='250' r='8' fill='#5a4f58'/><circle cx='470' cy='270' r='8' fill='#5a4f58'/><circle cx='500' cy='240' r='8' fill='#5a4f58'/><circle cx='420' cy='230' r='8' fill='#5a4f58'/><path d='M120 470 H240 M340 480 H470 M560 470 H680' fill='none' stroke='#8fd0f0' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "isla_hundida_placa": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 900 620\"><rect x='0' y='0' width='900' height='620' fill='#1f7fb8' rx='30'/><path d='M0 0 H900 V70 Q820 50 740 70 T580 70 T420 70 T260 70 T100 70 L0 64 Z' fill='#a9dcf5'/><path d='M0 68 Q80 52 160 70 T320 70 T480 70 T640 70 T800 70 L900 64' fill='none' stroke='#ffffff' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><path d='M0 310 H900 V620 H0 Z' fill='#176596' opacity='0.6'/><path d='M120 620 Q290 520 360 250 Q400 200 450 214 Q510 190 548 250 Q620 520 800 620 Z' fill='#5b5160'/><path d='M450 214 Q510 190 548 250 Q620 520 800 620 H520 Q560 380 450 214 Z' fill='#463e4b'/><path d='M120 620 Q290 520 330 380 Q360 460 400 420 Q440 520 520 450 Q580 520 620 460 Q690 570 800 620 Z' fill='#3f8a6a' opacity='0.55'/><path d='M456 84 V196' fill='none' stroke='#ffcf33' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='16 14'/><path d='M440 100 L456 76 L472 100 Z' fill='#ffcf33'/><path d='M440 184 L456 208 L472 184 Z' fill='#ffcf33'/><g transform='translate(392 232)'><rect x='-6' y='-6' width='132' height='74' fill='#aab2bc' rx='8'/><rect x='0' y='0' width='120' height='62' fill='#f4f1ea' rx='6'/><path d='M16 18 H104 M16 32 H90 M16 46 H100' fill='none' stroke='#8f98a4' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></g><circle cx='200' cy='200' r='9' fill='#cfeafa' opacity='0.8'/><circle cx='230' cy='240' r='9' fill='#cfeafa' opacity='0.8'/><circle cx='170' cy='260' r='9' fill='#cfeafa' opacity='0.8'/><circle cx='700' cy='180' r='9' fill='#cfeafa' opacity='0.8'/><circle cx='740' cy='230' r='9' fill='#cfeafa' opacity='0.8'/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "En 1831, frente a Sicilia, salió del mar una isla nueva. La hizo un volcán submarino.",
+      "voz": "En mil ochocientos treinta y uno, frente a Sicilia, salió del mar una isla nueva. La hizo un volcán submarino.",
+      "clave": "una isla nueva",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_volcan_humo", "x": 0.5, "y": 0.5, "ancho": 900, "anim": "slideIn", "desde": "abajo", "en": 0 },
+        { "numero": "recién nacida", "x": 0.5, "y": 0.705, "color": "#d93427", "tam": 80, "en": "nueva" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Todavía echaba humo y ya la querían cuatro: el reino local, el Reino Unido, Francia y España.",
+      "clave": "ya la querían cuatro",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_volcan_humo", "x": 0.5, "y": 0.585, "ancho": 620, "anim": "pop", "en": 0 },
+        { "svg": "bandera_dos_sicilias", "x": 0.19, "y": 0.33, "ancho": 250, "anim": "pop", "en": "local" },
+        { "svg": "bandera_reino_unido", "x": 0.81, "y": 0.33, "ancho": 250, "anim": "pop", "en": "Reino" },
+        { "svg": "bandera_francia", "x": 0.19, "y": 0.45, "ancho": 250, "anim": "pop", "en": "Francia" },
+        { "svg": "bandera_espana", "x": 0.81, "y": 0.45, "ancho": 250, "anim": "pop", "en": "España" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Cada quien le puso nombre: para unos era Ferdinandea, para otros Graham, para otros Julia.",
+      "clave": "le puso nombre",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_volcan_humo", "x": 0.5, "y": 0.46, "ancho": 680, "anim": "pop", "en": 0 },
+        { "etiqueta": "Ferdinandea", "x": 0.5, "y": 0.6, "color": "#2f9e5a", "en": "Ferdinandea" },
+        { "etiqueta": "Graham", "x": 0.27, "y": 0.68, "color": "#2f6fd0", "en": "Graham" },
+        { "etiqueta": "Julia", "x": 0.74, "y": 0.68, "color": "#6b4fe0", "en": "Julia" }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Pero era pura ceniza suelta, y el mar se la fue comiendo. A los seis meses ya no había isla.",
+      "clave": "ceniza suelta",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_deshecha", "x": 0.5, "y": 0.5, "ancho": 900, "anim": "pop", "en": 0 },
+        { "numero": "6 meses", "x": 0.5, "y": 0.69, "color": "#d93427", "tam": 100, "en": "seis" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Sigue ahí, a unos ocho metros bajo el agua. En 2000 le bajaron una placa de mármol, por si vuelve.",
+      "voz": "Sigue ahí, a unos ocho metros bajo el agua. En el año dos mil le bajaron una placa de mármol, por si vuelve.",
+      "clave": "por si vuelve",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_hundida_placa", "x": 0.5, "y": 0.49, "ancho": 920, "anim": "pop", "en": 0 },
+        { "etiqueta": "unos 8 metros", "x": 0.7, "y": 0.4, "color": "#b07d00", "en": "ocho" },
+        { "etiqueta": "placa de mármol", "x": 0.5, "y": 0.7, "color": "#2f9e5a", "a": [0.5, 0.51], "en": "placa" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Antes de pelearte por algo, fíjate que no se esté hundiendo.",
+      "clave": "hundiendo",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "La isla surgió en julio de 1831 y duró unos seis meses sobre el agua; la reclamaron las Dos Sicilias, el Reino Unido, Francia y España; nombres Ferdinandea, Graham y Julia; hoy está a unos 8 m; en noviembre de 2000 unos buzos le bajaron una placa de mármol", "fuente": "Wikipedia, «Graham Island (Mediterranean Sea)» (https://en.wikipedia.org/wiki/Graham_Island_(Mediterranean_Sea))" },
+    { "dato": "Cono submarino que entró en erupción el 7 de julio de 1831, llegó a unos 65 m sobre el mar y lo deshizo el oleaje porque era material suelto; su cima está hoy a menos de 9 m", "fuente": "INGV, Instituto Nacional de Geofísica y Vulcanología de Italia (https://www.ingv.it/en/Ferdinand-Island)" }
+  ],
+  "nota": "El INGV dice que el mar la deshizo en un par de meses; otras fuentes, que el rastro se perdió entre diciembre de 1831 y enero de 1832. España solo declaró interés. La placa de 2000 se rompió en pocos meses."
+}
