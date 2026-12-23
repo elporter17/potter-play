@@ -1,0 +1,89 @@
+{
+  "id": "explica-mundo-antartida-apendice",
+  "motor": "explica",
+  "titulo": "El pueblo que te pide el apéndice",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "antartida", "chile", "pueblosraros", "viajes", "curiosidades"],
+  "descripcion": "En Villa Las Estrellas, en la Antártida chilena, quien se queda una temporada larga se quita antes el apéndice. El hospital grande está muy lejos.",
+  "musica": "pop",
+  "paleta": { "a": "#dff1fb", "b": "#7cb6dc" },
+  "gancho": "Hay rentas caras, y luego está esta: te cobran un órgano.",
+  "picardia": "Si allá te duele la panza, más vale que sea de hambre.",
+  "dibujos": {
+    "apendice_feliz": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 320 420\"><ellipse cx='160' cy='404' rx='100' ry='12' fill='#000000' opacity='0.15'/><path d='M70 40 Q120 10 170 40 Q214 66 200 130 Q190 190 214 250 Q240 330 190 374 Q140 406 104 364 Q80 330 104 280 Q124 220 96 160 Q60 90 70 40 Z' fill='#ff9aa8'/><path d='M170 40 Q214 66 200 130 Q190 190 214 250 Q240 330 190 374 Q172 386 154 384 Q200 340 176 262 Q156 190 170 130 Q180 70 140 24 Q156 30 170 40 Z' fill='#ee7d8f'/><ellipse cx='120' cy='36' rx='46' ry='16' fill='#ffc4cc'/><circle cx='134' cy='250' r='8' fill='#2a1d18'/><circle cx='172' cy='250' r='8' fill='#2a1d18'/><path d='M136 276 Q154 294 172 276' fill='none' stroke='#2a1d18' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><circle cx='116' cy='270' r='9' fill='#ff6f86' opacity='0.6'/><circle cx='190' cy='270' r='9' fill='#ff6f86' opacity='0.6'/></svg>",
+    "apendice_inflamado": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 320 420\"><ellipse cx='160' cy='404' rx='100' ry='12' fill='#000000' opacity='0.15'/><path d='M70 40 Q120 10 170 40 Q214 66 200 130 Q190 190 214 250 Q240 330 190 374 Q140 406 104 364 Q80 330 104 280 Q124 220 96 160 Q60 90 70 40 Z' fill='#e8483b'/><path d='M170 40 Q214 66 200 130 Q190 190 214 250 Q240 330 190 374 Q172 386 154 384 Q200 340 176 262 Q156 190 170 130 Q180 70 140 24 Q156 30 170 40 Z' fill='#b5221d'/><ellipse cx='120' cy='36' rx='46' ry='16' fill='#f58a7e'/><path d='M118 236 L142 248 M186 236 L164 248' fill='none' stroke='#2a1d18' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><circle cx='134' cy='258' r='8' fill='#2a1d18'/><circle cx='172' cy='258' r='8' fill='#2a1d18'/><path d='M136 292 Q154 276 172 292' fill='none' stroke='#2a1d18' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M40 150 L70 164 M30 220 L66 220 M248 160 L278 144 M256 230 H292 M44 300 L74 286 M260 300 L288 314' fill='none' stroke='#ffcf33' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "pueblo_antartico": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 900 520\"><path d='M0 330 L140 130 L230 230 L360 70 L520 250 L640 140 L900 330 V520 H0 Z' fill='#c5dcec'/><path d='M360 70 L520 250 L640 140 L900 330 H440 Z' fill='#aecbdf'/><path d='M0 330 Q200 290 420 322 Q640 352 900 316 V520 H0 Z' fill='#ffffff'/><path d='M0 470 Q300 440 560 470 Q740 486 900 462 V520 H0 Z' fill='#3f9fd0'/><g transform='translate(70 270) scale(0.92)'><rect x='20' y='120' width='14' height='30' fill='#6d7682'/><rect x='146' y='120' width='14' height='30' fill='#6d7682'/><rect x='0' y='40' width='180' height='84' fill='#e8483b' rx='10'/><rect x='120' y='40' width='60' height='84' fill='#c43a2e' rx='10'/><path d='M-8 46 Q90 -6 188 46 Z' fill='#ffffff'/><rect x='24' y='62' width='34' height='30' fill='#fff3c4' rx='4'/><rect x='74' y='58' width='34' height='66' fill='#4a3c37' rx='4'/><rect x='130' y='62' width='34' height='30' fill='#fff3c4' rx='4'/></g><g transform='translate(290 250)'><rect x='20' y='120' width='14' height='30' fill='#6d7682'/><rect x='146' y='120' width='14' height='30' fill='#6d7682'/><rect x='0' y='40' width='180' height='84' fill='#f2b134' rx='10'/><rect x='120' y='40' width='60' height='84' fill='#d9951f' rx='10'/><path d='M-8 46 Q90 -6 188 46 Z' fill='#ffffff'/><rect x='24' y='62' width='34' height='30' fill='#fff3c4' rx='4'/><rect x='74' y='58' width='34' height='66' fill='#4a3c37' rx='4'/><rect x='130' y='62' width='34' height='30' fill='#fff3c4' rx='4'/></g><g transform='translate(530 268) scale(0.95)'><rect x='20' y='120' width='14' height='30' fill='#6d7682'/><rect x='146' y='120' width='14' height='30' fill='#6d7682'/><rect x='0' y='40' width='180' height='84' fill='#3f7fd0' rx='10'/><rect x='120' y='40' width='60' height='84' fill='#2f62a8' rx='10'/><path d='M-8 46 Q90 -6 188 46 Z' fill='#ffffff'/><rect x='24' y='62' width='34' height='30' fill='#fff3c4' rx='4'/><rect x='74' y='58' width='34' height='66' fill='#4a3c37' rx='4'/><rect x='130' y='62' width='34' height='30' fill='#fff3c4' rx='4'/></g><g transform='translate(720 300) scale(0.8)'><rect x='20' y='120' width='14' height='30' fill='#6d7682'/><rect x='146' y='120' width='14' height='30' fill='#6d7682'/><rect x='0' y='40' width='180' height='84' fill='#3f9a47' rx='10'/><rect x='120' y='40' width='60' height='84' fill='#2f7d3a' rx='10'/><path d='M-8 46 Q90 -6 188 46 Z' fill='#ffffff'/><rect x='24' y='62' width='34' height='30' fill='#fff3c4' rx='4'/><rect x='74' y='58' width='34' height='66' fill='#4a3c37' rx='4'/><rect x='130' y='62' width='34' height='30' fill='#fff3c4' rx='4'/></g><rect x='262' y='160' width='8' height='150' fill='#6b5a4a'/><rect x='270' y='162' width='70' height='24' fill='#ffffff'/><rect x='270' y='186' width='70' height='24' fill='#d52b1e'/><rect x='270' y='162' width='26' height='24' fill='#0039a6'/><circle cx='283' cy='174' r='5' fill='#ffffff'/><circle cx='60' cy='40' r='6' fill='#ffffff'/><circle cx='200' cy='107' r='6' fill='#ffffff'/><circle cx='330' cy='64' r='6' fill='#ffffff'/><circle cx='470' cy='131' r='6' fill='#ffffff'/><circle cx='620' cy='88' r='6' fill='#ffffff'/><circle cx='760' cy='45' r='6' fill='#ffffff'/><circle cx='850' cy='112' r='6' fill='#ffffff'/></svg>",
+    "maleta_viaje": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 400\"><ellipse cx='210' cy='384' rx='170' ry='12' fill='#000000' opacity='0.15'/><path d='M150 90 V44 Q150 24 170 24 H250 Q270 24 270 44 V90' fill='none' stroke='#5b4b45' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/><rect x='40' y='84' width='340' height='280' fill='#c9743f' rx='26'/><rect x='260' y='84' width='120' height='280' fill='#a85c2e' rx='26'/><rect x='90' y='84' width='26' height='280' fill='#7a4326'/><rect x='304' y='84' width='26' height='280' fill='#633418'/><rect x='82' y='200' width='42' height='30' fill='#f2c24f' rx='6'/><rect x='296' y='200' width='42' height='30' fill='#f2c24f' rx='6'/><g transform='translate(210 150)'><circle cx='0' cy='0' r='34' fill='#e9f4fb'/><path d='M-22 10 L-6 -14 L4 0 L12 -10 L24 10 Z' fill='#7cb6dc'/></g><g transform='translate(200 280)'><rect x='-34' y='-22' width='68' height='44' fill='#3f9a47' rx='8'/><path d='M-14 0 H14 M0 -14 V14' fill='none' stroke='#ffffff' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "Para vivir en Villa Las Estrellas, en la Antártida, primero te tienes que sacar el apéndice.",
+      "clave": "sacar el apéndice",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "pueblo_antartico", "x": 0.5, "y": 0.42, "ancho": 920, "anim": "pop", "sombra": false, "en": 0 },
+        { "svg": "apendice_feliz", "x": 0.5, "y": 0.62, "ancho": 240, "anim": "pop", "idle": "balanceo", "en": "apéndice" },
+        { "etiqueta": "esto no entra", "x": 0.77, "y": 0.66, "color": "#d93427", "a": [0.6, 0.63], "en": "apéndice" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Es un pueblito de Chile entre hielo y pingüinos, con casas, correo y hasta un banco.",
+      "clave": "pueblito de Chile",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "pueblo_antartico", "x": 0.5, "y": 0.47, "ancho": 940, "anim": "pop", "sombra": false, "en": 0 },
+        { "svg": "pinguino", "x": 0.22, "y": 0.64, "ancho": 190, "anim": "pop", "en": "pingüinos" },
+        { "svg": "sobre", "x": 0.55, "y": 0.67, "ancho": 230, "anim": "pop", "en": "correo" },
+        { "svg": "monedas", "x": 0.82, "y": 0.67, "ancho": 230, "anim": "pop", "en": "banco" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "El problema es otro: el hospital grande más cercano queda a unos 900 kilómetros.",
+      "voz": "El problema es otro: el hospital grande más cercano queda a unos novecientos kilómetros.",
+      "clave": "900 kilómetros",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "farmacia", "x": 0.76, "y": 0.44, "ancho": 300, "anim": "pop", "en": 0 },
+        { "svg": "pin", "x": 0.24, "y": 0.44, "ancho": 200, "anim": "caer", "en": "problema" },
+        { "svg": "flecha", "x": 0.48, "y": 0.46, "ancho": 280, "anim": "pop", "en": "cercano" },
+        { "numero": "900 km", "x": 0.5, "y": 0.64, "color": "#d93427", "tam": 104, "en": "900" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Un apéndice inflamado no espera, y ahí puede que no haya un cirujano para operarte.",
+      "clave": "no espera",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "apendice_inflamado", "x": 0.36, "y": 0.5, "ancho": 430, "anim": "pop", "idle": "sacudir", "en": 0 },
+        { "svg": "reloj", "x": 0.76, "y": 0.46, "ancho": 320, "anim": "pop", "en": "espera" },
+        { "etiqueta": "¡urgente!", "x": 0.76, "y": 0.61, "color": "#d93427", "en": "cirujano" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Así que se lo quitan por si acaso. Pero solo a quien va por una temporada larga, no a los turistas.",
+      "clave": "por si acaso",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "maleta_viaje", "x": 0.5, "y": 0.49, "ancho": 520, "anim": "pop", "en": 0 },
+        { "etiqueta": "si te quedas: fuera", "x": 0.5, "y": 0.67, "color": "#d93427", "en": "larga" },
+        { "etiqueta": "si vas de paseo: tranquilo", "x": 0.5, "y": 0.73, "color": "#2f9e5a", "en": "turistas" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Otros dejan el corazón en un viaje. Tú dejarías el apéndice, y antes de salir.",
+      "clave": "el apéndice",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "En la Antártica chilena se extirpan el apéndice de forma preventiva quienes viven una temporada larga; no se exige en visitas cortas; hay pocos médicos, no necesariamente cirujanos, y el hospital más cercano está a unos 900 km", "fuente": "BioBioChile (https://www.biobiochile.cl/noticias/servicios/explicado/2024/03/20/es-necesario-extirparse-el-apendice-antes-de-viajar-a-la-antartica.shtml)" },
+    { "dato": "Villa Las Estrellas, fundada en 1984, tiene correo, banco y un pequeño hospital; sus residentes debían quitarse el apéndice antes de mudarse", "fuente": "Wikipedia, «Villa Las Estrellas» (https://en.wikipedia.org/wiki/Villa_Las_Estrellas)" }
+  ],
+  "nota": "Otros medios dan más de 1.000 km hasta el hospital: por eso «unos 900». El pueblo tiene un hospital pequeño de la Fuerza Aérea, con un médico y dos camas. La escuela del pueblo cerró en 2018."
+}

@@ -1,0 +1,90 @@
+{
+  "id": "explica-ley-borracho-en-el-bar",
+  "motor": "explica",
+  "titulo": "Prohibido emborracharse en el bar",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "inglaterra", "leyesraras", "bares", "cerveza", "curiosidades"],
+  "descripcion": "En Inglaterra y Gales una ley de 1872 multa a quien esté borracho en un bar. Y prohíbe estar tomado a cargo de una vaca.",
+  "musica": "pop",
+  "paleta": { "a": "#d2efd9", "b": "#4f9f78" },
+  "gancho": "Es como prohibir mojarse en la piscina. Y es ley.",
+  "picardia": "La cuenta más cara de la noche, y sin propina.",
+  "dibujos": {
+    "pub_ingles": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 660 560\"><ellipse cx='320' cy='544' rx='290' ry='12' fill='#000000' opacity='0.15'/><rect x='50' y='120' width='540' height='420' fill='#f0e6d2'/><rect x='430' y='120' width='160' height='420' fill='#dccfb4'/><path d='M30 130 L110 30 H530 L610 130 Z' fill='#5a4a44'/><path d='M430 30 H530 L610 130 H470 Z' fill='#463935'/><path d='M50 200 H590 M180 120 V200 M320 120 V200 M460 120 V200 M60 200 L180 122 M460 122 L588 200' fill='none' stroke='#3a2c26' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/><rect x='50' y='250' width='540' height='290' fill='#1f5a43'/><rect x='430' y='250' width='160' height='290' fill='#17452f'/><rect x='50' y='250' width='540' height='18' fill='#f2c24f'/><rect x='84' y='300' width='150' height='140' fill='#ffe27a' rx='8'/><path d='M159 300 V440 M84 370 H234' fill='none' stroke='#17452f' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/><rect x='406' y='300' width='150' height='140' fill='#ffe27a' rx='8'/><path d='M481 300 V440 M406 370 H556' fill='none' stroke='#12381f' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/><rect x='262' y='300' width='116' height='240' fill='#7a3a22' rx='8'/><rect x='278' y='320' width='84' height='90' fill='#ffe27a' rx='6'/><circle cx='362' cy='440' r='8' fill='#f2c24f'/><rect x='560' y='190' width='70' height='8' fill='#2a2420'/><g transform='translate(596 198)'><rect x='-44' y='8' width='88' height='84' fill='#7a3a22' rx='8'/><rect x='-36' y='16' width='72' height='68' fill='#2f7d56' rx='6'/><rect x='-16' y='30' width='26' height='38' fill='#f2b134' rx='4'/><path d='M10 38 Q24 40 22 50 Q20 60 10 60' fill='none' stroke='#ffffff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><rect x='-18' y='24' width='30' height='11' fill='#ffffff' rx='5'/></g><rect x='20' y='512' width='40' height='30' fill='#8a5a33' rx='4'/><circle cx='40' cy='500' r='20' fill='#e8483b'/><circle cx='26' cy='508' r='14' fill='#ff8fb8'/><circle cx='56' cy='508' r='14' fill='#f2c24f'/></svg>",
+    "jarra_cerveza": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 320 400\"><ellipse cx='146' cy='384' rx='120' ry='12' fill='#000000' opacity='0.15'/><path d='M230 150 Q306 150 302 232 Q298 306 226 306' fill='none' stroke='#dfe9f1' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><rect x='40' y='90' width='200' height='280' fill='#f2b134' rx='18'/><rect x='170' y='90' width='70' height='280' fill='#d99a1f' rx='18'/><rect x='76' y='150' width='16' height='190' fill='#ffcf66' rx='8'/><rect x='132' y='150' width='16' height='190' fill='#ffcf66' rx='8'/><rect x='188' y='150' width='16' height='190' fill='#ffcf66' rx='8'/><circle cx='90' cy='300' r='7' fill='#fff3c4'/><circle cx='130' cy='240' r='6' fill='#fff3c4'/><circle cx='190' cy='320' r='8' fill='#fff3c4'/><circle cx='110' cy='200' r='6' fill='#fff3c4'/><path d='M26 110 Q16 60 66 60 Q80 16 130 34 Q170 4 200 44 Q256 40 254 96 Q258 130 226 126 Q220 170 200 150 Q186 122 160 130 Q130 146 110 126 Q80 140 70 124 Q34 140 26 110 Z' fill='#ffffff'/><path d='M200 44 Q256 40 254 96 Q258 130 226 126 Q220 170 200 150 Q230 100 200 44 Z' fill='#e6edf3'/></svg>",
+    "locomotora_vapor": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 760 470\"><ellipse cx='380' cy='452' rx='350' ry='12' fill='#000000' opacity='0.15'/><circle cx='150' cy='54' r='44' fill='#e6edf3'/><circle cx='214' cy='40' r='34' fill='#f5f8fb'/><circle cx='92' cy='30' r='28' fill='#f5f8fb'/><rect x='120' y='120' width='56' height='100' fill='#2b3038' rx='6'/><path d='M104 96 H192 L176 130 H120 Z' fill='#3a414c'/><rect x='80' y='190' width='380' height='150' fill='#2f7d56' rx='70'/><rect x='80' y='266' width='380' height='74' fill='#245f41' rx='30'/><rect x='190' y='190' width='14' height='150' fill='#f2c24f'/><rect x='290' y='190' width='14' height='150' fill='#f2c24f'/><rect x='390' y='190' width='14' height='150' fill='#f2c24f'/><path d='M250 196 Q250 150 290 150 Q330 150 330 196 Z' fill='#f2c24f'/><rect x='440' y='90' width='240' height='250' fill='#c43a2e' rx='10'/><rect x='600' y='90' width='80' height='250' fill='#9f2c22' rx='10'/><rect x='420' y='70' width='280' height='28' fill='#2b3038' rx='10'/><rect x='474' y='124' width='90' height='86' fill='#bfe6fb' rx='8'/><rect x='596' y='124' width='60' height='86' fill='#9fd2ee' rx='8'/><rect x='60' y='330' width='640' height='30' fill='#2b3038' rx='8'/><path d='M60 340 L10 430 H90 L100 340 Z' fill='#f2b134'/><path d='M34 424 L74 344 M58 426 L88 346' fill='none' stroke='#a8741a' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><circle cx='190' cy='382' r='58' fill='#1d2230'/><circle cx='190' cy='382' r='44' fill='#c43a2e'/><path d='M148.0 382.0 L232.0 382.0' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M160.3 352.3 L219.7 411.7' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M190.0 340.0 L190.0 424.0' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M219.7 352.3 L160.3 411.7' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><circle cx='190' cy='382' r='12' fill='#f2c24f'/><circle cx='330' cy='382' r='58' fill='#1d2230'/><circle cx='330' cy='382' r='44' fill='#c43a2e'/><path d='M288.0 382.0 L372.0 382.0' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M300.3 352.3 L359.7 411.7' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M330.0 340.0 L330.0 424.0' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M359.7 352.3 L300.3 411.7' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><circle cx='330' cy='382' r='12' fill='#f2c24f'/><circle cx='500' cy='390' r='50' fill='#1d2230'/><circle cx='500' cy='390' r='36' fill='#c43a2e'/><path d='M466.0 390.0 L534.0 390.0' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M476.0 366.0 L524.0 414.0' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M500.0 356.0 L500.0 424.0' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M524.0 366.0 L476.0 414.0' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><circle cx='500' cy='390' r='12' fill='#f2c24f'/><circle cx='620' cy='390' r='50' fill='#1d2230'/><circle cx='620' cy='390' r='36' fill='#c43a2e'/><path d='M586.0 390.0 L654.0 390.0' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M596.0 366.0 L644.0 414.0' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M620.0 356.0 L620.0 424.0' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M644.0 366.0 L596.0 414.0' fill='none' stroke='#f2c24f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><circle cx='620' cy='390' r='12' fill='#f2c24f'/><path d='M190 382 H330' fill='none' stroke='#aab2bc' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/><circle cx='80' cy='262' r='18' fill='#ffe27a'/></svg>",
+    "borracho_alegre": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 290 460\"><ellipse cx='130' cy='446' rx='84' ry='12' fill='#000000' opacity='0.15'/><g transform='translate(24 16) rotate(5)'><path d='M86 280 L70 340 L92 398' fill='none' stroke='#3a4a63' stroke-width='34' stroke-linecap='round' stroke-linejoin='round'/><path d='M134 280 L156 340 L128 398' fill='none' stroke='#2c394f' stroke-width='34' stroke-linecap='round' stroke-linejoin='round'/><rect x='66' y='392' width='48' height='24' fill='#2a2420' rx='10'/><rect x='108' y='398' width='48' height='24' fill='#2a2420' rx='10'/><path d='M58 170 Q58 138 90 134 H130 Q162 138 162 170 V282 H58 Z' fill='#f2a33a'/><path d='M130 134 Q162 138 162 170 V282 H132 Z' fill='#d98a24'/><path d='M60 172 L16 214 L44 252' fill='none' stroke='#f2a33a' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><path d='M160 172 L206 158 L214 108' fill='none' stroke='#d98a24' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><circle cx='50' cy='256' r='15' fill='#f1c7a3'/><circle cx='214' cy='98' r='15' fill='#e6b48e'/><rect x='96' y='112' width='28' height='30' fill='#e6b48e' rx='8'/><circle cx='110' cy='84' r='44' fill='#f1c7a3'/><path d='M64 84 Q58 34 110 34 Q162 34 156 84 Q148 58 110 58 Q72 58 64 84 Z' fill='#4a2f20'/><path d='M84 92 Q94 84 104 92 M116 92 Q126 84 136 92' fill='none' stroke='#2a1d18' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><path d='M90 112 Q100 104 110 112 Q120 120 130 110' fill='none' stroke='#2a1d18' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='110' cy='102' r='10' fill='#ef7f6f'/><circle cx='82' cy='108' r='10' fill='#f49a8a' opacity='0.8'/><circle cx='138' cy='108' r='10' fill='#f49a8a' opacity='0.8'/><circle cx='64' cy='30' r='6' fill='#ffe27a'/><circle cx='110' cy='10' r='7' fill='#ffe27a'/><circle cx='156' cy='30' r='6' fill='#ffe27a'/><path d='M58 44 Q110 0 162 44' fill='none' stroke='#ffe27a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='8 12'/><g transform='translate(196 52) scale(0.62)'><rect x='0' y='20' width='60' height='70' fill='#f2b134' rx='6'/><path d='M62 36 Q86 38 84 58 Q82 76 62 76' fill='none' stroke='#e8edf2' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><circle cx='10' cy='18' r='14' fill='#ffffff'/><circle cx='28' cy='18' r='14' fill='#ffffff'/><circle cx='46' cy='18' r='14' fill='#ffffff'/><rect x='2' y='14' width='56' height='16' fill='#ffffff' rx='8'/></g></g></svg>",
+    "cantinero_no": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 480\"><ellipse cx='210' cy='464' rx='190' ry='12' fill='#000000' opacity='0.15'/><g transform='translate(100 10)'><rect x='70' y='270' width='34' height='140' fill='#2b3038' rx='12'/><rect x='116' y='270' width='34' height='140' fill='#1f242b' rx='12'/><rect x='60' y='398' width='48' height='24' fill='#2a2420' rx='10'/><rect x='112' y='398' width='48' height='24' fill='#2a2420' rx='10'/><path d='M58 170 Q58 138 90 134 H130 Q162 138 162 170 V282 H58 Z' fill='#ffffff'/><path d='M130 134 Q162 138 162 170 V282 H132 Z' fill='#e3e8ee'/><path d='M58 170 L92 136 L110 200 L128 136 L162 170 V282 H58 Z' fill='#7a2f3f'/><path d='M96 136 H124 L110 150 Z' fill='#1d1d2b'/><path d='M58 172 L22 216 L70 236' fill='none' stroke='#ffffff' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><path d='M162 172 L206 160 L214 108' fill='none' stroke='#e3e8ee' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><circle cx='78' cy='238' r='15' fill='#f1c7a3'/><circle cx='214' cy='98' r='15' fill='#e6b48e'/><rect x='96' y='112' width='28' height='30' fill='#e6b48e' rx='8'/><circle cx='110' cy='84' r='44' fill='#f1c7a3'/><path d='M64 84 Q58 34 110 34 Q162 34 156 84 Q148 58 110 58 Q72 58 64 84 Z' fill='#2a1d18'/><circle cx='94' cy='90' r='5' fill='#2a1d18'/><circle cx='126' cy='90' r='5' fill='#2a1d18'/><path d='M98 116 H122' fill='none' stroke='#2a1d18' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><path d='M88 106 Q100 94 110 104 Q120 94 132 106 Q120 112 110 108 Q100 112 88 106 Z' fill='#2a1d18'/><rect x='202' y='56' width='10' height='40' fill='#e6b48e' rx='5'/><rect x='214' y='54' width='10' height='42' fill='#e6b48e' rx='5'/><rect x='190' y='70' width='9' height='30' fill='#e6b48e' rx='4'/></g><rect x='20' y='300' width='380' height='150' fill='#8a5a33' rx='10'/><rect x='270' y='300' width='130' height='150' fill='#6f4526' rx='10'/><rect x='6' y='284' width='408' height='28' fill='#b07a45' rx='10'/><rect x='60' y='340' width='90' height='80' fill='#a06c3c' rx='6'/><rect x='170' y='340' width='90' height='80' fill='#a06c3c' rx='6'/><g transform='translate(40 196)'><rect x='0' y='20' width='60' height='70' fill='#dfe9f1' rx='6'/><path d='M62 36 Q86 38 84 58 Q82 76 62 76' fill='none' stroke='#e8edf2' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "En Inglaterra es delito estar borracho dentro de un bar. Está escrito desde 1872.",
+      "voz": "En Inglaterra es delito estar borracho dentro de un bar. Está escrito desde mil ochocientos setenta y dos.",
+      "clave": "dentro de un bar",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "pub_ingles", "x": 0.46, "y": 0.5, "ancho": 760, "anim": "pop", "en": 0 },
+        { "svg": "borracho_alegre", "x": 0.8, "y": 0.57, "ancho": 240, "anim": "pop", "en": "borracho" },
+        { "numero": "ley de 1872", "x": 0.45, "y": 0.715, "color": "#d93427", "tam": 78, "en": "1872" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "La ley castiga al que esté borracho en la calle o en un local con permiso para vender alcohol.",
+      "clave": "permiso para vender alcohol",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "documento", "x": 0.32, "y": 0.5, "ancho": 440, "anim": "slideIn", "desde": "abajo", "en": 0 },
+        { "svg": "jarra_cerveza", "x": 0.74, "y": 0.5, "ancho": 350, "anim": "pop", "en": "alcohol" },
+        { "svg": "tache", "x": 0.74, "y": 0.51, "ancho": 220, "anim": "pop", "en": "vender" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "La multa puede llegar a 200 libras, aparte de lo que ya te tomaste.",
+      "voz": "La multa puede llegar a doscientas libras, aparte de lo que ya te tomaste.",
+      "clave": "200 libras",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "jarra_cerveza", "x": 0.3, "y": 0.49, "ancho": 360, "anim": "pop", "en": 0 },
+        { "svg": "monedas", "x": 0.72, "y": 0.53, "ancho": 430, "anim": "pop", "en": "multa" },
+        { "numero": "£ 200", "x": 0.5, "y": 0.7, "color": "#d93427", "tam": 110, "en": "200" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Y no termina ahí: tampoco puedes andar tomado a cargo de una vaca o de una máquina de vapor.",
+      "clave": "una vaca",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "vaca", "x": 0.33, "y": 0.38, "ancho": 460, "anim": "pop", "en": "vaca" },
+        { "svg": "locomotora_vapor", "x": 0.52, "y": 0.625, "ancho": 720, "anim": "slideIn", "desde": "derecha", "en": "máquina" },
+        { "svg": "borracho_alegre", "x": 0.79, "y": 0.385, "ancho": 230, "anim": "pop", "en": 0 }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y el cantinero comete otro delito si le vende un trago a alguien que ya está borracho.",
+      "clave": "le vende un trago",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "cantinero_no", "x": 0.4, "y": 0.51, "ancho": 540, "anim": "pop", "en": 0 },
+        { "svg": "borracho_alegre", "x": 0.8, "y": 0.54, "ancho": 250, "anim": "slideIn", "desde": "derecha", "en": "alguien" },
+        { "etiqueta": "para ti ya no hay", "x": 0.42, "y": 0.715, "color": "#d93427", "en": "trago" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Moraleja: si vas a tomar, deja la vaca en casa.",
+      "clave": "la vaca",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "Toda persona borracha en la vía pública o en un local con licencia se expone a una multa de nivel 1; sigue vigente en Inglaterra y Gales", "fuente": "Licensing Act 1872, artículo 12, legislation.gov.uk (https://www.legislation.gov.uk/ukpga/Vict/35-36/94/section/12)" },
+    { "dato": "El nivel 1 son 200 libras; también castiga estar borracho a cargo de un caballo, una vaca u otro ganado, o una máquina de vapor", "fuente": "Wikipedia, «Licensing Act 1872» (https://en.wikipedia.org/wiki/Licensing_Act_1872)" },
+    { "dato": "Vender alcohol a sabiendas a una persona borracha es delito", "fuente": "Licensing Act 2003, artículo 141, legislation.gov.uk (https://www.legislation.gov.uk/ukpga/2003/17/section/141)" }
+  ],
+  "nota": "Rige en Inglaterra y Gales. En la práctica la policía interviene cuando hay desorden; no es que multen a todo el que se toma unas de más. Lo de la vaca y la máquina de vapor se refiere a la vía pública."
+}

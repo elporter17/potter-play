@@ -1,0 +1,89 @@
+{
+  "id": "explica-ley-popo-pajaro-islas",
+  "motor": "explica",
+  "titulo": "La ley de las islas con popó",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "estadosunidos", "leyesraras", "islas", "aves", "curiosidades"],
+  "descripcion": "La Ley de Islas Guaneras de 1856 permite a Estados Unidos quedarse con islas llenas de excremento de ave. Sigue en sus códigos.",
+  "musica": "pop",
+  "paleta": { "a": "#c9ecff", "b": "#5fb0dc" },
+  "gancho": "¿Quieres una isla? Busca la que tenga más popó.",
+  "picardia": "Olía horrible, pero olía a dinero.",
+  "dibujos": {
+    "isla_guano": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 800 520\"><ellipse cx='400' cy='470' rx='390' ry='44' fill='#2f8fc4'/><path d='M40 470 H150 M640 484 H760 M300 500 H400' fill='none' stroke='#8fd0f0' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><path d='M90 466 L150 330 L230 350 L300 210 L420 170 L520 250 L600 236 L690 380 L720 466 Q400 500 90 466 Z' fill='#8a7f78'/><path d='M420 170 L520 250 L600 236 L690 380 L720 466 Q560 484 440 484 Z' fill='#6f655f'/><path d='M300 210 L420 170 L520 250 L600 236 L626 280 Q600 300 590 276 Q576 320 556 280 Q530 330 508 290 Q486 350 460 286 Q436 340 414 270 Q390 316 366 262 Q340 300 322 256 Q300 290 284 250 Z' fill='#f7f5ee'/><path d='M150 330 L230 350 L250 312 Q236 380 216 366 Q200 410 184 366 Q164 390 148 352 Z' fill='#f7f5ee'/><ellipse cx='330' cy='420' rx='26' ry='10' fill='#f7f5ee'/><ellipse cx='520' cy='410' rx='32' ry='12' fill='#f7f5ee'/><ellipse cx='620' cy='430' rx='20' ry='8' fill='#e8e3d6'/><ellipse cx='210' cy='432' rx='22' ry='8' fill='#f7f5ee'/><g transform='translate(336 60) scale(0.62)'><path d='M70 150 V186 M96 150 V186' fill='none' stroke='#e07b1a' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><path d='M70 186 H58 M70 186 H82 M96 186 H84 M96 186 H108' fill='none' stroke='#e07b1a' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='90' cy='110' rx='66' ry='44' fill='#ffffff'/><path d='M52 96 Q100 74 160 118 L176 142 Q120 146 74 128 Z' fill='#9fb0c0'/><path d='M140 118 L186 146 L150 142 Z' fill='#3a4654'/><circle cx='40' cy='70' r='30' fill='#ffffff'/><path d='M36 78 Q60 96 70 110 L40 100 Z' fill='#ffffff'/><path d='M14 66 L-22 78 L16 84 Z' fill='#f2b134'/><circle cx='30' cy='64' r='5' fill='#1d1d2b'/></g><g transform='translate(520 148) scale(0.5)'><path d='M70 150 V186 M96 150 V186' fill='none' stroke='#e07b1a' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><path d='M70 186 H58 M70 186 H82 M96 186 H84 M96 186 H108' fill='none' stroke='#e07b1a' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='90' cy='110' rx='66' ry='44' fill='#ffffff'/><path d='M52 96 Q100 74 160 118 L176 142 Q120 146 74 128 Z' fill='#9fb0c0'/><path d='M140 118 L186 146 L150 142 Z' fill='#3a4654'/><circle cx='40' cy='70' r='30' fill='#ffffff'/><path d='M36 78 Q60 96 70 110 L40 100 Z' fill='#ffffff'/><path d='M14 66 L-22 78 L16 84 Z' fill='#f2b134'/><circle cx='30' cy='64' r='5' fill='#1d1d2b'/></g><g transform='translate(150 250) scale(0.46)'><path d='M70 150 V186 M96 150 V186' fill='none' stroke='#e07b1a' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><path d='M70 186 H58 M70 186 H82 M96 186 H84 M96 186 H108' fill='none' stroke='#e07b1a' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='90' cy='110' rx='66' ry='44' fill='#ffffff'/><path d='M52 96 Q100 74 160 118 L176 142 Q120 146 74 128 Z' fill='#9fb0c0'/><path d='M140 118 L186 146 L150 142 Z' fill='#3a4654'/><circle cx='40' cy='70' r='30' fill='#ffffff'/><path d='M36 78 Q60 96 70 110 L40 100 Z' fill='#ffffff'/><path d='M14 66 L-22 78 L16 84 Z' fill='#f2b134'/><circle cx='30' cy='64' r='5' fill='#1d1d2b'/></g></svg>",
+    "bandera_estados_unidos": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 320\"><rect x='0' y='20' width='14' height='300' fill='#6b5a4a' rx='7'/><rect x='14' y='20' width='420' height='17.8' fill='#b22234'/><rect x='14' y='37.7' width='420' height='17.8' fill='#ffffff'/><rect x='14' y='55.4' width='420' height='17.8' fill='#b22234'/><rect x='14' y='73.1' width='420' height='17.8' fill='#ffffff'/><rect x='14' y='90.8' width='420' height='17.8' fill='#b22234'/><rect x='14' y='108.5' width='420' height='17.8' fill='#ffffff'/><rect x='14' y='126.2' width='420' height='17.8' fill='#b22234'/><rect x='14' y='143.9' width='420' height='17.8' fill='#ffffff'/><rect x='14' y='161.6' width='420' height='17.8' fill='#b22234'/><rect x='14' y='179.3' width='420' height='17.8' fill='#ffffff'/><rect x='14' y='197' width='420' height='17.8' fill='#b22234'/><rect x='14' y='214.7' width='420' height='17.8' fill='#ffffff'/><rect x='14' y='232.4' width='420' height='17.8' fill='#b22234'/><rect x='14' y='20' width='176' height='124' fill='#3c3b6e'/><circle cx='38' cy='38' r='6' fill='#ffffff'/><circle cx='70' cy='38' r='6' fill='#ffffff'/><circle cx='102' cy='38' r='6' fill='#ffffff'/><circle cx='134' cy='38' r='6' fill='#ffffff'/><circle cx='166' cy='38' r='6' fill='#ffffff'/><circle cx='38' cy='67' r='6' fill='#ffffff'/><circle cx='70' cy='67' r='6' fill='#ffffff'/><circle cx='102' cy='67' r='6' fill='#ffffff'/><circle cx='134' cy='67' r='6' fill='#ffffff'/><circle cx='166' cy='67' r='6' fill='#ffffff'/><circle cx='38' cy='96' r='6' fill='#ffffff'/><circle cx='70' cy='96' r='6' fill='#ffffff'/><circle cx='102' cy='96' r='6' fill='#ffffff'/><circle cx='134' cy='96' r='6' fill='#ffffff'/><circle cx='166' cy='96' r='6' fill='#ffffff'/><circle cx='38' cy='125' r='6' fill='#ffffff'/><circle cx='70' cy='125' r='6' fill='#ffffff'/><circle cx='102' cy='125' r='6' fill='#ffffff'/><circle cx='134' cy='125' r='6' fill='#ffffff'/><circle cx='166' cy='125' r='6' fill='#ffffff'/></svg>",
+    "saco_abono": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 520 480\"><ellipse cx='260' cy='464' rx='220' ry='12' fill='#000000' opacity='0.15'/><path d='M60 456 Q30 320 90 210 L70 160 Q160 120 250 160 L236 210 Q290 330 260 456 Z' fill='#c9a46a'/><path d='M170 140 Q220 142 250 160 L236 210 Q290 330 260 456 H190 Q220 300 170 140 Z' fill='#ad8750'/><path d='M86 212 Q160 236 238 210' fill='none' stroke='#7a5a33' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/><path d='M118 300 Q110 270 136 266 Q136 240 162 236 Q160 220 172 214 Q178 236 190 246 Q208 256 200 270 Q222 276 214 300 Q210 316 166 316 Q122 316 118 300 Z' fill='#ffffff'/><ellipse cx='156' cy='302' rx='24' ry='5' fill='#d9dee4'/><path d='M280 456 Q300 400 360 404 Q420 390 460 430 L480 456 Z' fill='#6b4a2f'/><path d='M376 404 V300' fill='none' stroke='#3f9a47' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/><path d='M376 340 Q320 330 310 280 Q366 280 376 340 Z' fill='#57b85f'/><path d='M376 316 Q430 300 440 250 Q384 256 376 316 Z' fill='#3f9a47'/><path d='M376 300 Q350 250 376 210 Q402 250 376 300 Z' fill='#6fcf73'/></svg>",
+    "trabajador_pala": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 480\"><ellipse cx='200' cy='464' rx='170' ry='12' fill='#000000' opacity='0.15'/><path d='M210 460 Q220 380 290 370 Q360 372 380 460 Z' fill='#f7f5ee'/><path d='M300 371 Q360 372 380 460 H320 Q330 400 300 371 Z' fill='#e3ddcd'/><g transform='translate(20 24)'><rect x='70' y='270' width='34' height='140' fill='#3f5f8a' rx='12'/><rect x='116' y='270' width='34' height='140' fill='#2f4a70' rx='12'/><rect x='60' y='398' width='48' height='24' fill='#2a2420' rx='10'/><rect x='112' y='398' width='48' height='24' fill='#2a2420' rx='10'/><path d='M58 170 Q58 138 90 134 H130 Q162 138 162 170 V282 H58 Z' fill='#e8483b'/><path d='M130 134 Q162 138 162 170 V282 H132 Z' fill='#c43a2e'/><path d='M60 172 L70 232 L120 240' fill='none' stroke='#e8483b' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><path d='M160 172 L190 214 L170 262' fill='none' stroke='#c43a2e' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><circle cx='126' cy='240' r='15' fill='#f1c7a3'/><circle cx='168' cy='268' r='15' fill='#e6b48e'/><rect x='96' y='112' width='28' height='30' fill='#e6b48e' rx='8'/><circle cx='110' cy='84' r='44' fill='#f1c7a3'/><path d='M64 84 Q58 34 110 34 Q162 34 156 84 Q148 58 110 58 Q72 58 64 84 Z' fill='#4a2f20'/><circle cx='94' cy='90' r='5' fill='#2a1d18'/><circle cx='126' cy='90' r='5' fill='#2a1d18'/><path d='M94 112 Q110 104 126 112' fill='none' stroke='#2a1d18' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><path d='M92 100 L128 100' fill='none' stroke='#7fc6ef' stroke-width='0' stroke-linecap='round' stroke-linejoin='round'/><path d='M44 66 Q110 40 176 66 Q170 80 110 74 Q50 80 44 66 Z' fill='#e6c25a'/><path d='M74 60 Q76 18 110 18 Q144 18 146 60 Z' fill='#f2d06a'/><rect x='74' y='48' width='72' height='12' fill='#b5822a'/><path d='M96 210 L230 320' fill='none' stroke='#8a5a33' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/><path d='M214 296 L262 318 Q262 360 226 356 L196 330 Z' fill='#aab2bc'/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "Estados Unidos tiene una ley para quedarse con islas llenas de popó de pájaro. Y sigue vigente.",
+      "clave": "popó de pájaro",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_guano", "x": 0.5, "y": 0.5, "ancho": 920, "anim": "pop", "en": 0 },
+        { "svg": "bandera_estados_unidos", "x": 0.83, "y": 0.32, "ancho": 220, "anim": "pop", "en": "Estados" },
+        { "numero": "sigue vigente", "x": 0.5, "y": 0.7, "color": "#d93427", "tam": 76, "en": "vigente" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Es de 1856. Si un ciudadano halla una isla así, sin dueño y sin gente, el país puede reclamarla.",
+      "voz": "Es de mil ochocientos cincuenta y seis. Si un ciudadano halla una isla así, sin dueño y sin gente, el país puede reclamarla.",
+      "clave": "sin dueño y sin gente",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "documento", "x": 0.28, "y": 0.5, "ancho": 400, "anim": "slideIn", "desde": "abajo", "en": 0 },
+        { "svg": "isla_guano", "x": 0.71, "y": 0.5, "ancho": 520, "anim": "pop", "en": "isla" },
+        { "numero": "1856", "x": 0.28, "y": 0.7, "color": "#6b4fe0", "tam": 92, "en": "1856" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "¿Y para qué la querían? Era tan buen abono que le decían oro blanco.",
+      "clave": "oro blanco",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "saco_abono", "x": 0.4, "y": 0.5, "ancho": 620, "anim": "pop", "en": 0 },
+        { "svg": "monedas", "x": 0.8, "y": 0.6, "ancho": 330, "anim": "pop", "en": "oro" },
+        { "etiqueta": "oro blanco", "x": 0.74, "y": 0.42, "color": "#e07b1a", "en": "blanco" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Así reclamaron más de cien islas. Con el tiempo soltaron casi todas.",
+      "clave": "más de cien islas",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "isla_roca", "x": 0.27, "y": 0.38, "ancho": 360, "anim": "pop", "en": 0 },
+        { "svg": "isla_guano", "x": 0.72, "y": 0.4, "ancho": 420, "anim": "pop", "en": "reclamaron" },
+        { "svg": "isla", "x": 0.27, "y": 0.56, "ancho": 360, "anim": "pop", "en": "cien" },
+        { "svg": "islote", "x": 0.72, "y": 0.57, "ancho": 360, "anim": "pop", "en": "islas" },
+        { "numero": "+100 islas", "x": 0.5, "y": 0.7, "color": "#2f6fd0", "tam": 88, "en": "cien" }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Eso sí: la isla no quedaba a nombre del que la hallaba. A él le tocaba sacar la popó.",
+      "clave": "sacar la popó",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "trabajador_pala", "x": 0.5, "y": 0.5, "ancho": 560, "anim": "pop", "en": 0 },
+        { "numero": "¿y mi isla?", "x": 0.5, "y": 0.725, "color": "#d93427", "tam": 76, "en": "nombre" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Moraleja: donde tú ves una cochinada, alguien ya vio un negocio.",
+      "clave": "un negocio",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "Si un ciudadano descubre guano en una isla sin gobierno ni ocupantes y toma posesión pacífica, el presidente puede considerarla de Estados Unidos; ley del 18 de agosto de 1856", "fuente": "48 U.S. Code § 1411, Cornell Law School (https://www.law.cornell.edu/uscode/text/48/1411)" },
+    { "dato": "Se reclamaron más de cien islas y casi todas se soltaron; la ley sigue vigente", "fuente": "Wikipedia, «Guano Islands Act» (https://en.wikipedia.org/wiki/Guano_Islands_Act)" },
+    { "dato": "Al guano le decían «oro blanco»; la ley solo da una licencia temporal para explotarlo", "fuente": "Mental Floss (https://www.mentalfloss.com/animals/birds/how-old-bird-poop-law-can-help-you-claim-island)" }
+  ],
+  "nota": "Hoy es letra muerta: el último intento conocido, en 1997, fracasó en los tribunales. La decisión siempre es del presidente. Algunas de las islas que conserva Estados Unidos las disputan otros países; el video no entra en eso."
+}

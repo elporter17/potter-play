@@ -1,0 +1,93 @@
+{
+  "id": "explica-deporte-portero-niebla",
+  "motor": "explica",
+  "titulo": "El portero que se quedó solo",
+  "categoria": "mundo",
+  "etiquetas": ["futbol", "deportes", "inglaterra", "historia", "portero", "curiosidades"],
+  "descripcion": "En la Navidad de 1937 la niebla suspendió un Chelsea contra Charlton. El portero Sam Bartram siguió cuidando su arco unos quince minutos.",
+  "musica": "pop",
+  "paleta": { "a": "#dfe8ef", "b": "#8fa9bd" },
+  "gancho": "Todos se fueron del partido, y nadie le avisó al portero.",
+  "picardia": "Así se siente cuando te dejan en visto.",
+  "dibujos": {
+    "portero_gorra": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 230 440\"><ellipse cx='114' cy='426' rx='80' ry='12' fill='#000000' opacity='0.15'/><g transform='translate(4 0)'><rect x='66' y='270' width='40' height='64' fill='#ffffff' rx='8'/><rect x='114' y='270' width='40' height='64' fill='#e3e8ee' rx='8'/><rect x='74' y='330' width='26' height='74' fill='#1d1d2b'/><rect x='120' y='330' width='26' height='74' fill='#1d1d2b'/><rect x='74' y='334' width='26' height='10' fill='#d93427'/><rect x='120' y='334' width='26' height='10' fill='#d93427'/><rect x='60' y='398' width='48' height='24' fill='#5a3a24' rx='10'/><rect x='112' y='398' width='48' height='24' fill='#5a3a24' rx='10'/><path d='M58 170 Q58 138 90 134 H130 Q162 138 162 170 V282 H58 Z' fill='#3f9a47'/><path d='M130 134 Q162 138 162 170 V282 H132 Z' fill='#2f7d3a'/><path d='M88 134 L110 162 L132 134 Z' fill='#ffffff'/><path d='M62 168 L20 206 L30 150' fill='none' stroke='#3f9a47' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><path d='M158 168 L200 206 L190 150' fill='none' stroke='#2f7d3a' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><circle cx='30' cy='140' r='15' fill='#f1c7a3'/><circle cx='190' cy='140' r='15' fill='#e6b48e'/><rect x='96' y='112' width='28' height='30' fill='#e6b48e' rx='8'/><circle cx='110' cy='84' r='44' fill='#f1c7a3'/><path d='M64 84 Q58 34 110 34 Q162 34 156 84 Q148 58 110 58 Q72 58 64 84 Z' fill='#b5562a'/><circle cx='94' cy='90' r='5' fill='#2a1d18'/><circle cx='126' cy='90' r='5' fill='#2a1d18'/><path d='M96 110 H124' fill='none' stroke='#2a1d18' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><path d='M66 74 Q64 34 110 32 Q156 34 154 74 Z' fill='#6b4a2f'/><path d='M110 32 Q156 34 154 74 H128 Q132 50 110 32 Z' fill='#573a24'/><path d='M58 78 Q84 62 156 72 L160 82 Q110 74 60 88 Z' fill='#4a2f1d'/><circle cx='110' cy='33' r='6' fill='#4a2f1d'/><g transform='translate(30 134)'><rect x='-18' y='-20' width='36' height='34' fill='#f2c24f' rx='12'/><rect x='-16' y='-34' width='8' height='20' fill='#f2c24f' rx='4'/><rect x='-5' y='-37' width='8' height='22' fill='#f2c24f' rx='4'/><rect x='6' y='-34' width='8' height='20' fill='#d9a52f' rx='4'/><rect x='-18' y='8' width='36' height='10' fill='#c9862a' rx='5'/></g><g transform='translate(190 134)'><rect x='-18' y='-20' width='36' height='34' fill='#f2c24f' rx='12'/><rect x='-16' y='-34' width='8' height='20' fill='#f2c24f' rx='4'/><rect x='-5' y='-37' width='8' height='22' fill='#f2c24f' rx='4'/><rect x='6' y='-34' width='8' height='20' fill='#d9a52f' rx='4'/><rect x='-18' y='8' width='36' height='10' fill='#c9862a' rx='5'/></g></g></svg>",
+    "arco_futbol": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 900 480\"><path d='M60 440 L120 120 M840 440 L780 120 M120 120 H780' fill='none' stroke='#b9c4cf' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M70 70 L122 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M128 70 L173 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M186 70 L224 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M244 70 L275 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M302 70 L326 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M360 70 L377 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M418 70 L428 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M476 70 L479 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M534 70 L530 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M592 70 L581 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M650 70 L632 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M708 70 L683 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M766 70 L734 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M824 70 L785 420' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 100 H840' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 142 H840' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 184 H840' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 226 H840' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 268 H840' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 310 H840' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 352 H840' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 394 H840' fill='none' stroke='#dfe7ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><rect x='40' y='46' width='24' height='410' fill='#ffffff' rx='8'/><rect x='836' y='46' width='24' height='410' fill='#dfe5eb' rx='8'/><rect x='40' y='46' width='820' height='24' fill='#ffffff' rx='8'/><ellipse cx='450' cy='456' rx='440' ry='16' fill='#3f8a45' opacity='0.55'/></svg>",
+    "marcador_uno_uno": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 620 320\"><rect x='90' y='250' width='22' height='70' fill='#5b4b45'/><rect x='508' y='250' width='22' height='70' fill='#4a3c37'/><rect x='20' y='20' width='580' height='240' fill='#22402f' rx='22'/><rect x='20' y='20' width='580' height='60' fill='#2f5a42' rx='22'/><rect x='20' y='60' width='580' height='20' fill='#2f5a42'/><rect x='70' y='104' width='170' height='130' fill='#15291e' rx='12'/><rect x='380' y='104' width='170' height='130' fill='#15291e' rx='12'/><rect x='174.1' y='123.9' width='11.9' height='43.9' fill='#ffe27a' rx='5.3999999999999995'/><rect x='174.1' y='170.2' width='11.9' height='43.9' fill='#ffe27a' rx='5.3999999999999995'/><rect x='484.1' y='123.9' width='11.9' height='43.9' fill='#ffe27a' rx='5.3999999999999995'/><rect x='484.1' y='170.2' width='11.9' height='43.9' fill='#ffe27a' rx='5.3999999999999995'/><rect x='282' y='142' width='56' height='14' fill='#ffffff' rx='6'/><rect x='120' y='42' width='70' height='16' fill='#ffffff' rx='8'/><rect x='430' y='42' width='70' height='16' fill='#ffffff' rx='8'/></svg>",
+    "niebla_espesa": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1000 460\"><ellipse cx='180' cy='120' rx='220' ry='60' fill='#dfe8ef' opacity='0.62'/><ellipse cx='520' cy='70' rx='260' ry='54' fill='#ffffff' opacity='0.55'/><ellipse cx='820' cy='150' rx='220' ry='62' fill='#dfe8ef' opacity='0.62'/><ellipse cx='330' cy='230' rx='300' ry='66' fill='#ffffff' opacity='0.55'/><ellipse cx='700' cy='280' rx='320' ry='70' fill='#dfe8ef' opacity='0.62'/><ellipse cx='160' cy='330' rx='240' ry='60' fill='#ffffff' opacity='0.55'/><ellipse cx='520' cy='390' rx='340' ry='58' fill='#dfe8ef' opacity='0.62'/><ellipse cx='880' cy='390' rx='200' ry='50' fill='#ffffff' opacity='0.55'/></svg>",
+    "siluetas_niebla": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 700 440\"><g transform='translate(40 20) scale(0.86)'><circle cx='110' cy='84' r='40' fill='#8a9bab'/><path d='M58 170 Q58 132 90 130 H130 Q162 132 162 170 V282 H58 Z' fill='#8a9bab'/><rect x='70' y='270' width='34' height='140' fill='#8a9bab' rx='12'/><rect x='116' y='270' width='34' height='140' fill='#8a9bab' rx='12'/><path d='M54 172 V260 M166 172 V260' fill='none' stroke='#8a9bab' stroke-width='26' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(200 34) scale(0.86)'><circle cx='110' cy='84' r='40' fill='#8a9bab'/><path d='M58 170 Q58 132 90 130 H130 Q162 132 162 170 V282 H58 Z' fill='#8a9bab'/><rect x='70' y='270' width='34' height='140' fill='#8a9bab' rx='12'/><rect x='116' y='270' width='34' height='140' fill='#8a9bab' rx='12'/><path d='M54 172 V260 M166 172 V260' fill='none' stroke='#8a9bab' stroke-width='26' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(360 20) scale(0.86)'><circle cx='110' cy='84' r='40' fill='#8a9bab'/><path d='M58 170 Q58 132 90 130 H130 Q162 132 162 170 V282 H58 Z' fill='#8a9bab'/><rect x='70' y='270' width='34' height='140' fill='#8a9bab' rx='12'/><rect x='116' y='270' width='34' height='140' fill='#8a9bab' rx='12'/><path d='M54 172 V260 M166 172 V260' fill='none' stroke='#8a9bab' stroke-width='26' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(520 34) scale(0.86)'><circle cx='110' cy='84' r='40' fill='#8a9bab'/><path d='M58 170 Q58 132 90 130 H130 Q162 132 162 170 V282 H58 Z' fill='#8a9bab'/><rect x='70' y='270' width='34' height='140' fill='#8a9bab' rx='12'/><rect x='116' y='270' width='34' height='140' fill='#8a9bab' rx='12'/><path d='M54 172 V260 M166 172 V260' fill='none' stroke='#8a9bab' stroke-width='26' stroke-linecap='round' stroke-linejoin='round'/></g></svg>",
+    "pensamiento_futbol": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 420\"><circle cx='110' cy='372' r='16' fill='#ffffff'/><circle cx='150' cy='326' r='26' fill='#ffffff'/><path d='M130 270 Q40 250 60 170 Q60 90 160 96 Q200 20 300 50 Q400 10 440 90 Q530 100 510 190 Q520 270 430 276 Q380 320 300 292 Q200 316 130 270 Z' fill='#ffffff'/><rect x='110' y='130' width='340' height='130' fill='#5cb85c' rx='14'/><rect x='272' y='130' width='10' height='130' fill='#ffffff'/><rect x='396' y='160' width='54' height='70' fill='none' stroke='#ffffff' stroke-width='6'/><circle cx='340' cy='170' r='12' fill='#d93427'/><circle cx='376' cy='214' r='12' fill='#d93427'/><circle cx='324' cy='226' r='12' fill='#d93427'/><circle cx='410' cy='150' r='12' fill='#d93427'/><circle cx='424' cy='240' r='12' fill='#2f6fd0'/><circle cx='392' cy='184' r='9' fill='#ffffff'/><circle cx='392' cy='184' r='4' fill='#1d1d2b'/><circle cx='150' cy='195' r='13' fill='#3f9a47'/></svg>",
+    "policia_ingles": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 250 480\"><ellipse cx='120' cy='464' rx='80' ry='12' fill='#000000' opacity='0.15'/><g transform='translate(10 38)'><rect x='70' y='270' width='34' height='140' fill='#1f2c4a' rx='12'/><rect x='116' y='270' width='34' height='140' fill='#17213a' rx='12'/><rect x='60' y='398' width='48' height='24' fill='#111521' rx='10'/><rect x='112' y='398' width='48' height='24' fill='#111521' rx='10'/><path d='M58 170 Q58 138 90 134 H130 Q162 138 162 170 V282 H58 Z' fill='#24365c'/><path d='M130 134 Q162 138 162 170 V282 H132 Z' fill='#1b2946'/><circle cx='110' cy='160' r='6' fill='#d5dce4'/><circle cx='110' cy='190' r='6' fill='#d5dce4'/><circle cx='110' cy='220' r='6' fill='#d5dce4'/><rect x='58' y='250' width='104' height='18' fill='#11182a'/><rect x='98' y='250' width='24' height='18' fill='#d5dce4'/><path d='M48 172 V262' fill='none' stroke='#24365c' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><path d='M156 170 L206 140 L196 92' fill='none' stroke='#1b2946' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><circle cx='48' cy='272' r='15' fill='#f1c7a3'/><circle cx='194' cy='84' r='15' fill='#e6b48e'/><rect x='96' y='112' width='28' height='30' fill='#e6b48e' rx='8'/><circle cx='110' cy='84' r='44' fill='#f1c7a3'/><path d='M64 84 Q58 34 110 34 Q162 34 156 84 Q148 58 110 58 Q72 58 64 84 Z' fill='#4a2f20'/><circle cx='94' cy='90' r='5' fill='#2a1d18'/><circle cx='126' cy='90' r='5' fill='#2a1d18'/><path d='M96 114 Q110 108 124 114' fill='none' stroke='#2a1d18' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><path d='M88 104 Q110 92 132 104 Q122 108 110 104 Q98 108 88 104 Z' fill='#5a3a24'/><path d='M66 66 Q66 -16 110 -16 Q154 -16 154 66 Z' fill='#24365c'/><path d='M110 -16 Q154 -16 154 66 H126 Q134 10 110 -16 Z' fill='#1b2946'/><rect x='56' y='58' width='108' height='16' fill='#11182a' rx='8'/><circle cx='110' cy='30' r='14' fill='#d5dce4'/><circle cx='110' cy='30' r='7' fill='#9aa7b5'/><circle cx='110' cy='-18' r='7' fill='#d5dce4'/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "plano",
+      "texto": "Este hombre cuidó su arco unos quince minutos más, solo, con el partido ya suspendido.",
+      "clave": "ya suspendido",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "arco_futbol", "x": 0.5, "y": 0.5, "ancho": 920, "anim": "pop", "sombra": false, "en": 0 },
+        { "svg": "portero_gorra", "x": 0.5, "y": 0.53, "ancho": 300, "anim": "pop", "idle": "balanceo", "en": 0 },
+        { "svg": "niebla_espesa", "x": 0.5, "y": 0.62, "ancho": 1240, "anim": "fade", "sombra": false, "en": "solo" },
+        { "numero": "15 minutos solo", "x": 0.5, "y": 0.735, "color": "#d93427", "tam": 72, "en": "quince" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Navidad de 1937, en Londres: Chelsea contra Charlton, uno a uno. Y empezó a caer la niebla.",
+      "voz": "Navidad de mil novecientos treinta y siete, en Londres: Chelsea contra Charlton, uno a uno. Y empezó a caer la niebla.",
+      "clave": "la niebla",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "marcador_uno_uno", "x": 0.5, "y": 0.45, "ancho": 720, "anim": "pop", "en": 0 },
+        { "svg": "niebla_espesa", "x": 0.5, "y": 0.64, "ancho": 1240, "anim": "fade", "sombra": false, "en": "niebla" },
+        { "etiqueta": "Navidad de 1937", "x": 0.5, "y": 0.72, "color": "#2f9e5a", "en": "Navidad" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En el minuto 61 el árbitro paró todo y los demás se fueron. A Sam Bartram nadie le dijo nada.",
+      "voz": "En el minuto sesenta y uno el árbitro paró todo y los demás se fueron. A Sam Bartram nadie le dijo nada.",
+      "clave": "nadie le dijo nada",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "siluetas_niebla", "x": 0.5, "y": 0.5, "ancho": 860, "anim": "pop", "sombra": false, "en": 0 },
+        { "svg": "niebla_espesa", "x": 0.5, "y": 0.5, "ancho": 1240, "anim": "fade", "sombra": false, "en": 0 },
+        { "numero": "minuto 61", "x": 0.5, "y": 0.7, "color": "#d93427", "tam": 84, "en": "61" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Él, tranquilo: creía que su equipo llevaba un buen rato atacando del otro lado.",
+      "clave": "atacando",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "portero_gorra", "x": 0.27, "y": 0.56, "ancho": 300, "anim": "pop", "en": 0 },
+        { "svg": "pensamiento_futbol", "x": 0.65, "y": 0.42, "ancho": 600, "anim": "pop", "en": "creía" },
+        { "etiqueta": "según él", "x": 0.68, "y": 0.6, "color": "#2f9e5a", "en": "equipo" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Hasta que un policía salió de la niebla: el juego se paró hace un cuarto de hora.",
+      "clave": "un policía",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "portero_gorra", "x": 0.28, "y": 0.53, "ancho": 300, "anim": "pop", "en": 0 },
+        { "svg": "niebla_espesa", "x": 0.5, "y": 0.6, "ancho": 1240, "anim": "fade", "sombra": false, "en": 0 },
+        { "svg": "policia_ingles", "x": 0.72, "y": 0.51, "ancho": 320, "anim": "slideIn", "desde": "derecha", "en": "policía" },
+        { "etiqueta": "¿y usted qué hace aquí?", "x": 0.55, "y": 0.735, "color": "#2f6fd0", "en": "juego" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Sus compañeros ya estaban bañados y muertos de risa. Con amigos así, ¿para qué rivales?",
+      "clave": "para qué rivales",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "El 25 de diciembre de 1937, en Stamford Bridge, la niebla detuvo el Chelsea-Charlton; Bartram siguió en su arco hasta que un policía le dijo que el juego se había parado hacía un cuarto de hora; sus compañeros ya estaban bañados y riéndose", "fuente": "Wikipedia, «Sam Bartram», que cita su autobiografía (https://en.wikipedia.org/wiki/Sam_Bartram)" },
+    { "dato": "Suspendido en el minuto 61 con 1-1; Bartram se quedó unos 15 minutos", "fuente": "Gulf News (https://gulfnews.com/sport/football/sam-bartram-the-goalkeeper-who-kept-playing-after-everyone-went-home-on-christmas-day-1.500390559); Charlton Athletic (https://www.cafc.co.uk/news/view/5e01ce42c5b77/history-a-look-at-charltons-christmas-day-clashes)" }
+  ],
+  "nota": "La anécdota viene de la autobiografía del propio Bartram. La foto que circula en internet no es prueba de ese partido: por eso aquí todo es dibujo. La frase del cartel de la última escena es una versión libre."
+}
