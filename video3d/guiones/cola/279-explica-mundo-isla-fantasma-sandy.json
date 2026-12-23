@@ -1,0 +1,89 @@
+{
+  "id": "explica-mundo-isla-fantasma-sandy",
+  "motor": "explica",
+  "titulo": "La isla que nunca existió",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "mapas", "islas", "misterio", "ciencia", "curiosidades"],
+  "descripcion": "La isla Sandy salió en mapas durante más de un siglo. En 2012 un barco fue a buscarla y solo encontró mar.",
+  "musica": "pop",
+  "paleta": { "a": "#d6f0fb", "b": "#4a9fc8" },
+  "gancho": "Estuvo más de cien años en los mapas, y no existía.",
+  "picardia": "Como cuando por fin conoces a alguien de internet.",
+  "dibujos": {
+    "mapa_sandy": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 900 620\"><rect x='0' y='0' width='900' height='620' fill='#8ccbea' rx='30'/><path d='M0 60 Q90 70 130 20 Q170 70 180 150 Q260 230 280 340 Q290 440 230 520 Q180 580 60 600 H30 Q0 600 0 570 Z' fill='#e9c98a' stroke='#ffffff' stroke-width='8'/><path d='M690 400 Q730 400 780 450 Q840 500 850 540 Q820 548 780 510 Q720 460 690 400 Z' fill='#8fbf7a' stroke='#ffffff' stroke-width='6'/><path d='M0 200 H900 M0 400 H900 M300 0 V620 M600 0 V620' fill='none' stroke='#ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.45'/><path d='M470 200 Q520 180 530 230 Q540 290 520 330 Q500 370 480 340 Q460 300 462 260 Q456 220 470 200 Z' fill='#e0b45c' stroke='#8a5a1c' stroke-width='6'/></svg>",
+    "mapa_sandy_borrada": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 900 620\"><rect x='0' y='0' width='900' height='620' fill='#8ccbea' rx='30'/><path d='M0 60 Q90 70 130 20 Q170 70 180 150 Q260 230 280 340 Q290 440 230 520 Q180 580 60 600 H30 Q0 600 0 570 Z' fill='#e9c98a' stroke='#ffffff' stroke-width='8'/><path d='M690 400 Q730 400 780 450 Q840 500 850 540 Q820 548 780 510 Q720 460 690 400 Z' fill='#8fbf7a' stroke='#ffffff' stroke-width='6'/><path d='M0 200 H900 M0 400 H900 M300 0 V620 M600 0 V620' fill='none' stroke='#ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.45'/><path d='M470 200 Q520 180 530 230 Q540 290 520 330 Q500 370 480 340 Q460 300 462 260 Q456 220 470 200 Z' fill='none' stroke='#ffffff' stroke-width='7' stroke-dasharray='14 12'/></svg>",
+    "velero_ballenero": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 720 620\"><ellipse cx='360' cy='560' rx='330' ry='34' fill='#2f8fc4'/><rect x='352' y='60' width='16' height='420' fill='#6b4a30' rx='5'/><rect x='202' y='120' width='12' height='350' fill='#6b4a30' rx='5'/><rect x='502' y='120' width='12' height='350' fill='#6b4a30' rx='5'/><path d='M268 90 H452 Q470 170 452 250 H268 Q290 170 268 90 Z' fill='#fff8ea'/><path d='M256 262 H464 Q484 350 464 430 H256 Q280 350 256 262 Z' fill='#f1e6cc'/><path d='M150 150 H268 Q282 220 268 290 H150 Q166 220 150 150 Z' fill='#f1e6cc'/><path d='M144 300 H272 Q286 360 272 420 H144 Q160 360 144 300 Z' fill='#fff8ea'/><path d='M450 150 H568 Q582 220 568 290 H450 Q466 220 450 150 Z' fill='#f1e6cc'/><path d='M446 300 H574 Q588 360 574 420 H446 Q462 360 446 300 Z' fill='#fff8ea'/><path d='M360 60 L420 44 L360 28 Z' fill='#d93427'/><path d='M60 450 H660 Q640 560 560 570 H160 Q90 560 60 450 Z' fill='#7a4b2f'/><path d='M460 450 H660 Q640 560 560 570 H440 Z' fill='#64391f'/><rect x='70' y='450' width='584' height='18' fill='#c48a52'/><path d='M650 456 L712 410' fill='none' stroke='#6b4a30' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/><circle cx='170' cy='506' r='12' fill='#2b3038'/><circle cx='170' cy='506' r='6' fill='#ffd860'/><circle cx='250' cy='506' r='12' fill='#2b3038'/><circle cx='250' cy='506' r='6' fill='#ffd860'/><circle cx='330' cy='506' r='12' fill='#2b3038'/><circle cx='330' cy='506' r='6' fill='#ffd860'/><circle cx='410' cy='506' r='12' fill='#2b3038'/><circle cx='410' cy='506' r='6' fill='#ffd860'/><circle cx='490' cy='506' r='12' fill='#2b3038'/><circle cx='490' cy='506' r='6' fill='#ffd860'/><path d='M60 566 Q100 548 140 566 T220 566 M480 572 Q520 554 560 572 T640 572' fill='none' stroke='#8fd0f0' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "barco_cientifico": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 820 520\"><ellipse cx='410' cy='470' rx='390' ry='40' fill='#2f8fc4'/><path d='M40 330 H760 L720 440 Q700 470 660 470 H130 Q90 470 76 440 Z' fill='#2f6fd0'/><path d='M560 330 H760 L720 440 Q700 470 660 470 H520 Z' fill='#24508c'/><rect x='40' y='322' width='724' height='18' fill='#ffffff' rx='6'/><rect x='200' y='220' width='300' height='104' fill='#ffffff' rx='10'/><rect x='400' y='220' width='100' height='104' fill='#e3e8ee' rx='10'/><rect x='260' y='140' width='170' height='86' fill='#ffffff' rx='10'/><rect x='276' y='158' width='140' height='34' fill='#8fcbea' rx='6'/><circle cx='230' cy='276' r='16' fill='#8fcbea'/><circle cx='290' cy='276' r='16' fill='#8fcbea'/><circle cx='350' cy='276' r='16' fill='#8fcbea'/><circle cx='410' cy='276' r='16' fill='#8fcbea'/><circle cx='460' cy='276' r='16' fill='#8fcbea'/><rect x='336' y='60' width='10' height='84' fill='#6b7684'/><circle cx='341' cy='56' r='12' fill='#d93427'/><path d='M300 70 Q341 110 382 70' fill='none' stroke='#6b7684' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/><path d='M600 322 L690 180 L740 250' fill='none' stroke='#e0ab1c' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/><path d='M740 250 V330' fill='none' stroke='#4a5563' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><rect x='560' y='280' width='60' height='46' fill='#e0ab1c' rx='6'/><g transform='translate(110 240) scale(0.32)'><rect x='70' y='270' width='34' height='140' fill='#3a4a63' rx='12'/><rect x='116' y='270' width='34' height='140' fill='#2c394f' rx='12'/><rect x='60' y='398' width='48' height='24' fill='#2a2420' rx='10'/><rect x='112' y='398' width='48' height='24' fill='#2a2420' rx='10'/><path d='M58 170 Q58 138 90 134 H130 Q162 138 162 170 V282 H58 Z' fill='#ff9f2e'/><path d='M130 134 Q162 138 162 170 V282 H132 Z' fill='#e07b1a'/><path d='M54 172 L50 110 L84 86' fill='none' stroke='#ff9f2e' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><path d='M166 172 L172 110 L136 86' fill='none' stroke='#e07b1a' stroke-width='28' stroke-linecap='round' stroke-linejoin='round'/><circle cx='88' cy='86' r='15' fill='#f1c7a3'/><circle cx='132' cy='86' r='15' fill='#e6b48e'/><rect x='96' y='112' width='28' height='30' fill='#e6b48e' rx='8'/><circle cx='110' cy='84' r='44' fill='#f1c7a3'/><path d='M64 84 Q58 34 110 34 Q162 34 156 84 Q148 58 110 58 Q72 58 64 84 Z' fill='#4a2f20'/><circle cx='94' cy='90' r='5' fill='#2a1d18'/><circle cx='126' cy='90' r='5' fill='#2a1d18'/><path d='M104 114 H118' fill='none' stroke='#2a1d18' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><rect x='76' y='72' width='30' height='34' fill='#1d2230' rx='6'/><rect x='114' y='72' width='30' height='34' fill='#1d2230' rx='6'/></g><path d='M60 474 Q110 456 160 474 T260 474 M500 482 Q550 464 600 482 T700 482' fill='none' stroke='#8fd0f0' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "mar_hondo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 860 680\"><rect x='0' y='0' width='860' height='680' fill='#1f7fb8' rx='30'/><path d='M0 0 H860 V96 H0 Z' fill='#cfeafa'/><path d='M0 96 Q80 80 160 96 T320 96 T480 96 T640 96 T860 96 V130 H0 Z' fill='#4fb0e0'/><path d='M0 300 H860 V650 Q860 680 830 680 H30 Q0 680 0 650 Z' fill='#176596'/><path d='M0 480 H860 V650 Q860 680 830 680 H30 Q0 680 0 650 Z' fill='#0f4a72'/><path d='M0 620 Q140 590 280 616 T560 606 T860 616 V650 Q860 680 830 680 H30 Q0 680 0 650 Z' fill='#6b5a4a'/><g transform='translate(300 30) scale(0.32)'><path d='M40 100 H520 L480 210 H90 Z' fill='#d93427'/><rect x='180' y='20' width='200' height='84' fill='#ffffff' rx='8'/><rect x='204' y='40' width='150' height='30' fill='#8fcbea' rx='6'/><rect x='260' y='-40' width='10' height='64' fill='#6b7684'/></g><path d='M560 130 V588' fill='none' stroke='#ffd23f' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='22 16'/><path d='M536 570 L560 610 L584 570 Z' fill='#ffd23f'/><path d='M536 150 L560 110 L584 150 Z' fill='#ffd23f'/><g transform='translate(200 440)'><ellipse cx='0' cy='0' rx='60' ry='30' fill='#7fb8d8'/><path d='M50 0 L92 -26 V26 Z' fill='#5f9cc0'/><circle cx='-30' cy='-6' r='6' fill='#0c1822'/><path d='M-52 10 q14 8 26 0' fill='none' stroke='#0c1822' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><path d='M-10 -30 Q-20 -70 -60 -60' fill='none' stroke='#7fb8d8' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-62' cy='-58' r='10' fill='#ffe89a'/></g><circle cx='120' cy='230' r='8' fill='#8fd0f0' opacity='0.6'/><circle cx='150' cy='270' r='8' fill='#8fd0f0' opacity='0.6'/><circle cx='720' cy='360' r='8' fill='#8fd0f0' opacity='0.6'/><circle cx='690' cy='400' r='8' fill='#8fd0f0' opacity='0.6'/><circle cx='740' cy='440' r='8' fill='#8fd0f0' opacity='0.6'/></svg>",
+    "piedra_pomez_mar": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 820 480\"><path d='M0 200 H820 V450 Q820 480 790 480 H30 Q0 480 0 450 Z' fill='#2f8fc4'/><path d='M0 200 Q70 184 140 200 T280 200 T420 200 T560 200 T700 200 T820 200 V230 H0 Z' fill='#4fb0e0'/><path d='M122 231 Q122 180 168.4 180 Q220.6 176.6 238 227.6 Q180 248 122 231 Z' fill='#c3cad2'/><circle cx='162.6' cy='203.8' r='6' fill='#7d8691'/><circle cx='191.6' cy='214' r='8' fill='#7d8691'/><circle cx='203.2' cy='197' r='5' fill='#7d8691'/><path d='M216 218 Q216 152 275.2 152 Q341.8 147.6 364 213.6 Q290 240 216 218 Z' fill='#aab2bc'/><circle cx='267.8' cy='182.8' r='6' fill='#7d8691'/><circle cx='304.8' cy='196' r='8' fill='#7d8691'/><circle cx='319.6' cy='174' r='5' fill='#7d8691'/><path d='M344 226 Q344 166 396.8 166 Q456.2 162 476 222 Q410 246 344 226 Z' fill='#c3cad2'/><circle cx='390.2' cy='194' r='6' fill='#7d8691'/><circle cx='423.2' cy='206' r='8' fill='#7d8691'/><circle cx='436.4' cy='186' r='5' fill='#7d8691'/><path d='M440 214 Q440 142 504 142 Q576 137.2 600 209.2 Q520 238 440 214 Z' fill='#aab2bc'/><circle cx='496' cy='175.6' r='6' fill='#7d8691'/><circle cx='536' cy='190' r='8' fill='#7d8691'/><circle cx='552' cy='166' r='5' fill='#7d8691'/><path d='M584 229 Q584 178 628.8 178 Q679.2 174.6 696 225.6 Q640 246 584 229 Z' fill='#c3cad2'/><circle cx='623.2' cy='201.8' r='6' fill='#7d8691'/><circle cx='651.2' cy='212' r='8' fill='#7d8691'/><circle cx='662.4' cy='195' r='5' fill='#7d8691'/><path d='M300 254 Q300 212 340 212 Q385 209.2 400 251.2 Q350 268 300 254 Z' fill='#aab2bc'/><circle cx='335' cy='231.6' r='6' fill='#7d8691'/><circle cx='360' cy='240' r='8' fill='#7d8691'/><circle cx='370' cy='226' r='5' fill='#7d8691'/><path d='M414 261 Q414 216 458.8 216 Q509.2 213 526 258 Q470 276 414 261 Z' fill='#c3cad2'/><circle cx='453.2' cy='237' r='6' fill='#7d8691'/><circle cx='481.2' cy='246' r='8' fill='#7d8691'/><circle cx='492.4' cy='231' r='5' fill='#7d8691'/><path d='M534 257 Q534 218 570.8 218 Q612.2 215.4 626 254.4 Q580 270 534 257 Z' fill='#aab2bc'/><circle cx='566.2' cy='236.2' r='6' fill='#7d8691'/><circle cx='589.2' cy='244' r='8' fill='#7d8691'/><circle cx='598.4' cy='231' r='5' fill='#7d8691'/><g transform='translate(560 -10)'><path d='M-10 80 q20 -40 60 -30 q20 -40 70 -20 q50 -10 50 40 q0 20 -30 20 H10 q-24 0 -20 -10 Z' fill='#ffffff' opacity='0'/></g><path d='M60 330 H200 M320 380 H480 M600 340 H760 M140 430 H260' fill='none' stroke='#8fd0f0' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "plano",
+      "texto": "Se llamaba isla Sandy, y salía en los mapas entre Australia y Nueva Caledonia.",
+      "clave": "isla Sandy",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "mapa_sandy", "x": 0.5, "y": 0.5, "ancho": 920, "anim": "pop", "sombra": false, "en": 0 },
+        { "etiqueta": "Sandy", "x": 0.545, "y": 0.395, "color": "#d93427", "a": [0.55, 0.45], "en": "Sandy" },
+        { "etiqueta": "Australia", "x": 0.2, "y": 0.52, "color": "#b07d00", "en": "Australia" },
+        { "etiqueta": "Nueva Caledonia", "x": 0.72, "y": 0.68, "color": "#2f9e5a", "a": [0.83, 0.61], "en": "Caledonia" }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Del tamaño de Manhattan. La reportó un barco ballenero en 1876, y de ahí todos la copiaron.",
+      "voz": "Del tamaño de Manhattan. La reportó un barco ballenero en mil ochocientos setenta y seis, y de ahí todos la copiaron.",
+      "clave": "todos la copiaron",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "velero_ballenero", "x": 0.5, "y": 0.48, "ancho": 740, "anim": "slideIn", "desde": "izquierda", "en": 0 },
+        { "numero": "1876", "x": 0.5, "y": 0.71, "color": "#d93427", "tam": 100, "en": "1876" }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "En 2012 unos científicos fueron a buscarla en barco. Llegaron al punto exacto, y solo había agua.",
+      "voz": "En dos mil doce unos científicos fueron a buscarla en barco. Llegaron al punto exacto, y solo había agua.",
+      "clave": "solo había agua",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "barco_cientifico", "x": 0.5, "y": 0.5, "ancho": 860, "anim": "slideIn", "desde": "izquierda", "en": 0 },
+        { "etiqueta": "¿y la isla?", "x": 0.5, "y": 0.7, "color": "#e07b1a", "en": "exacto" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y no es que se haya hundido: ahí el mar tiene más de 1.300 metros de profundidad.",
+      "voz": "Y no es que se haya hundido: ahí el mar tiene más de mil trescientos metros de profundidad.",
+      "clave": "más de 1.300 metros",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "mar_hondo", "x": 0.5, "y": 0.49, "ancho": 840, "anim": "pop", "sombra": false, "en": 0 },
+        { "numero": "1.300 m", "x": 0.5, "y": 0.715, "color": "#2f6fd0", "tam": 96, "en": "1.300" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Quizá los balleneros vieron piedra volcánica flotando. A los cuatro días, Google la borró del mapa.",
+      "clave": "piedra volcánica flotando",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "piedra_pomez_mar", "x": 0.5, "y": 0.385, "ancho": 620, "anim": "pop", "sombra": false, "en": 0 },
+        { "svg": "mapa_sandy_borrada", "x": 0.5, "y": 0.605, "ancho": 520, "anim": "pop", "sombra": false, "en": "Google" },
+        { "etiqueta": "borrada", "x": 0.55, "y": 0.735, "color": "#d93427", "a": [0.526, 0.62], "en": "borró" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "A la isla la sacaron en cuatro días. A ti del grupo de la familia, jamás.",
+      "clave": "en cuatro días",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "La reportó el ballenero Velocity en 1876; el barco Southern Surveyor no la encontró el 22 de noviembre de 2012; nunca midieron menos de 1.300 m de profundidad; Google Maps la quitó el 26 de noviembre; hipótesis de la piedra pómez a la deriva", "fuente": "Wikipedia, «Sandy Island, New Caledonia» (https://en.wikipedia.org/wiki/Sandy_Island,_New_Caledonia)" },
+    { "dato": "Tamaño como el de Manhattan (unas 15 por 3 millas), entre Australia y Nueva Caledonia; más de un siglo en publicaciones; expedición de Maria Seton", "fuente": "ABC News (https://abcnews.com/news/story/sandy-island-undiscovered-appearing-maps-17791097)" }
+  ],
+  "nota": "Lo de la piedra pómez es la hipótesis más aceptada, no un hecho probado. No todos la copiaron siempre: Francia la quitó de sus cartas en 1974. El mapa del dibujo es un esquema sin escala."
+}
