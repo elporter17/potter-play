@@ -50,7 +50,7 @@ export const FONDOS_DIA = {
     luces: () => [],
     pintar(c) {
       paredDia(c, { color: '#86d3c5', piso: '#f0d3a2', luz: [0.2, 0.2] });
-      ventanaDia(c, 90, 250, 300, 340, { cortina: '#f6c445' });
+      ventanaDia(c, 90, 215, 290, 290, { cortina: '#f6c445' });
       // afiche inventado y foto
       rr(c, 500, 300, 190, 260, 4, '#e8493f', 5); c.fillStyle = '#fff'; c.beginPath(); c.arc(595, 400, 56, 0, PI2); c.fill(); c.strokeStyle = T; c.lineWidth = 4; c.stroke(); c.fillStyle = '#2a1a18'; for (let i = 0; i < 5; i++) { const a = i * PI2 / 5 - 1.57; c.beginPath(); c.arc(595 + Math.cos(a) * 40, 400 + Math.sin(a) * 40, 12, 0, PI2); c.fill(); } c.beginPath(); c.arc(595, 400, 15, 0, PI2); c.fill(); texto(c, 'EL ONCE', 595, 505, 32, '#fff'); texto(c, 'DEL BARRIO', 595, 536, 24, '#ffe08a');
       // puerta abierta hacia el pasillo iluminado
@@ -70,16 +70,17 @@ export const FONDOS_DIA = {
     pintar(c) {
       paredDia(c, { color: '#ffd166', piso: '#d8b48a', luz: [0.15, 0.3] });
       // puerta a la calle, a la izquierda
-      cieloDia(c, 0, 420, 190, 760); c.fillStyle = '#cfa777'; c.fillRect(0, 1010, 190, 170); c.fillStyle = '#e86a4a'; c.fillRect(0, 760, 130, 260); c.fillStyle = '#fff'; c.fillRect(36, 820, 60, 80); c.strokeStyle = T; c.lineWidth = 5; c.strokeRect(-6, 760, 136, 260); c.fillStyle = '#2f8f83'; c.fillRect(190, 400, 26, 780); c.fillRect(0, 396, 216, 26);
-      // repisas
-      c.fillStyle = '#c98f55'; c.fillRect(300, 470, 780, 710); c.strokeStyle = T; c.lineWidth = 5; c.strokeRect(300, 470, 790, 712);
-      [640, 810, 980, 1150].forEach((y, i) => { c.fillStyle = 'rgba(90,45,20,0.28)'; c.fillRect(303, y - 150, 777, 150); repisa(c, 306, y, 780, 128, 31 + i * 7); });
+      cieloDia(c, 0, 420, 110, 760); c.fillStyle = '#cfa777'; c.fillRect(0, 1010, 110, 170); c.fillStyle = '#e86a4a'; c.fillRect(0, 760, 80, 260); c.fillStyle = '#fff'; c.fillRect(16, 820, 44, 80); c.strokeStyle = T; c.lineWidth = 5; c.strokeRect(-6, 760, 86, 260); c.fillStyle = '#2f8f83'; c.fillRect(110, 400, 26, 780); c.fillRect(0, 396, 136, 26);
+      // repisas: empiezan pasada la cabeza del cliente (x≈270), que así queda contra la pared lisa
+      c.fillStyle = '#c98f55'; c.fillRect(400, 470, 680, 710); c.strokeStyle = T; c.lineWidth = 5; c.strokeRect(400, 470, 690, 712);
+      [640, 810, 980, 1150].forEach((y, i) => { c.fillStyle = 'rgba(90,45,20,0.28)'; c.fillRect(403, y - 150, 677, 150); repisa(c, 406, y, 680, 128, 31 + i * 7); });
       // rótulo pintado a mano
       rr(c, 480, 462, 470, 132, 14, '#1f8a7a', 7); texto(c, 'HOY NO FÍO,', 715, 502, 50, '#fff7e0'); texto(c, 'MAÑANA SÍ', 715, 556, 50, '#ffd84a');
       // churros colgando
-      c.strokeStyle = '#6b4a34'; c.lineWidth = 5; c.beginPath(); c.moveTo(290, 336); c.lineTo(1080, 336); c.stroke(); for (let i = 0; i < 9; i++) { const x = 330 + i * 88, col = COLORES[(i * 2 + 1) % 6]; c.save(); c.translate(x, 336); c.rotate((i % 3 - 1) * 0.07); rr(c, -30, 6, 60, 84, 6, col, 4); c.fillStyle = 'rgba(255,255,255,0.85)'; c.beginPath(); c.ellipse(0, 46, 20, 15, 0, 0, PI2); c.fill(); c.fillStyle = tono(col, -0.3); c.fillRect(-28, 10, 56, 7); c.restore(); }
-      // guineos
-      c.strokeStyle = '#6b4a34'; c.lineWidth = 6; c.beginPath(); c.moveTo(250, 400); c.lineTo(250, 560); c.stroke(); c.lineCap = 'round'; for (let f = 0; f < 3; f++) for (let i = -2; i <= 2; i++) { c.strokeStyle = T; c.lineWidth = 27; c.beginPath(); c.moveTo(250 + i * 9, 565 + f * 50); c.quadraticCurveTo(250 + i * 30, 590 + f * 50, 250 + i * 26, 630 + f * 50); c.stroke(); c.strokeStyle = f + i & 1 ? '#f7cf2d' : '#ffdf55'; c.lineWidth = 19; c.stroke(); } c.lineCap = 'butt';
+      c.strokeStyle = '#6b4a34'; c.lineWidth = 5; c.beginPath(); c.moveTo(400, 336); c.lineTo(1080, 336); c.stroke(); for (let i = 0; i < 6; i++) { const x = 440 + i * 88, col = COLORES[(i * 2 + 1) % 6]; c.save(); c.translate(x, 336); c.rotate((i % 3 - 1) * 0.07); rr(c, -30, 6, 60, 84, 6, col, 4); c.fillStyle = 'rgba(255,255,255,0.85)'; c.beginPath(); c.ellipse(0, 46, 20, 15, 0, 0, PI2); c.fill(); c.fillStyle = tono(col, -0.3); c.fillRect(-28, 10, 56, 7); c.restore(); }
+      // guineos: cuelgan a la derecha, lejos de las cabezas
+      c.save(); c.translate(765, -70);
+      c.strokeStyle = '#6b4a34'; c.lineWidth = 6; c.beginPath(); c.moveTo(250, 400); c.lineTo(250, 560); c.stroke(); c.lineCap = 'round'; for (let f = 0; f < 3; f++) for (let i = -2; i <= 2; i++) { c.strokeStyle = T; c.lineWidth = 27; c.beginPath(); c.moveTo(250 + i * 9, 565 + f * 50); c.quadraticCurveTo(250 + i * 30, 590 + f * 50, 250 + i * 26, 630 + f * 50); c.stroke(); c.strokeStyle = f + i & 1 ? '#f7cf2d' : '#ffdf55'; c.lineWidth = 19; c.stroke(); } c.lineCap = 'butt'; c.restore();
       // saco de frijoles en el suelo
       c.fillStyle = '#e6d3ab'; c.beginPath(); c.moveTo(30, 1420); c.quadraticCurveTo(0, 1260, 50, 1230); c.lineTo(200, 1230); c.quadraticCurveTo(250, 1270, 225, 1420); c.closePath(); c.fill(); c.strokeStyle = T; c.lineWidth = 6; c.stroke(); c.fillStyle = '#7a2e22'; c.beginPath(); c.ellipse(125, 1232, 76, 22, 0, 0, PI2); c.fill(); c.stroke(); texto(c, 'FRIJOLES', 122, 1335, 32, '#8a3c24');
     }
