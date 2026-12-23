@@ -1,0 +1,22 @@
+{
+  "tipo": "sketch",
+  "titulo": "Aquí somos familia",
+  "gancho": "Cuando pedís aumento y te dicen «somos familia»",
+  "descripcion": "Le dijeron que era como un hijo. Y él se lo creyó. Humor catracho con personajes inventados.",
+  "fondo": "oficina_dia",
+  "personajes": ["nelson", "jefe"],
+  "lineas": [
+    "nelson (suplica): Licenciado, vengo por el aumento. Tres años llevo *esperándolo*.",
+    "jefe (explica): Nelson, Nelson… Aquí no somos una empresa. ¡Aquí somos *familia*!",
+    "nelson (duda): ¿Familia? ¿De verdad, licenciado?",
+    "jefe (orgullo): ¡Claro! Si yo a usted lo veo como un *hijo*.",
+    "nelson (picaro, giro): Ah, bueno. ¿Y a qué hora almorzamos, *papi*?",
+    "jefe (susto): ¿Cómo que papi?",
+    "nelson (cuenta, con papel): Aquí traigo la lista: zapatos, dentista, y la mesada que me debe desde los *quince*.",
+    "jefe (reclamo): ¡Qué mesada ni qué nada! ¡Vaya a *trabajar*!",
+    "nelson (descaro): No me grite, papi, que le cuento a mi *mami*.",
+    "nelson (pedir): Denle like y sígannos, hermanitos, que la herencia se reparte.",
+    "jefe (sospecha): A ver. ¿Y quién es su mami?",
+    "nelson (descaro, remate): La de contabilidad. La que usted también ve como familia… todos los *jueves*."
+  ]
+}

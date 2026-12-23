@@ -1,0 +1,30 @@
+{
+  "tipo": "sketch",
+  "titulo": "La adivina",
+  "gancho": "Ir donde la adivina a escondidas",
+  "descripcion": "Vio a una mujer brava. No fue en la bola. Humor catracho con personajes inventados.",
+  "fondo": "sala_dia",
+  "objetos": [{ "id": "bola_cristal", "x": 0.5, "y": 0.88, "delante": true }],
+  "personajes": {
+    "zoila": { "crear": { "genero": "f", "edad": "mayor", "nombre": "Zoila" }, "accesorios": ["panuelo", "aretes"] },
+    "quique": { "crear": { "genero": "m", "edad": "adulto", "nombre": "Quique" }}
+  },
+  "lineas": [
+    "zoila (secreto): Veo… que usted tiene *problemas*.",
+    "quique (sorpresa): ¡Increíble! ¿Y cómo *supo*?",
+    "zoila (seco): Porque vino aquí y *pagó*.",
+    "quique (suplica): ¿Y en el amor? ¿Qué *ve*?",
+    "zoila (sospecha): Una mujer alta, brava, con una *chancla* en la mano.",
+    "quique (susto): ¡Esa es mi *esposa*!",
+    "zoila (explica): Va pasando por la *esquina*. Viene rápido.",
+    "quique (duda): ¿Y todo eso lo ve en la *bola*?",
+    "zoila (seco, giro): No. En la *ventana*.",
+    "quique (susto): ¡Escóndame, doña *Zoila*!",
+    "zoila (cuenta): Esconderse vale doscientos. La puerta de atrás, *trescientos*.",
+    "quique (reclamo): ¡Eso no me lo *adivinó*!",
+    "zoila (descaro): Es que no me lo *preguntó*.",
+    "quique (pedir): Denle like y sígannos, y no le digan que me vieron.",
+    "quique (suplica): ¿Y no puede hacer que me *perdone*?",
+    "zoila (picaro, remate): Yo adivino, mijo. Los milagros son en la *iglesia*."
+  ]
+}

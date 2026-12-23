@@ -1,0 +1,25 @@
+{
+  "tipo": "sketch",
+  "titulo": "Yo no soy chismosa",
+  "gancho": "«Yo no soy chismosa, pero…»",
+  "descripcion": "Lo vio todo por casualidad, desde el techo. Humor catracho con personajes inventados.",
+  "fondo": "calle_barrio",
+  "personajes": ["rosa", "lupe"],
+  "lineas": [
+    "rosa (secreto): Lupe, yo no soy chismosa, pero… se fue el marido de la *Dunia*.",
+    "lupe (sorpresa): ¡No! ¿Y cuándo?",
+    "rosa (cuenta): Ayer, a las cinco y doce, con dos maletas y un *ventilador*.",
+    "lupe (sospecha): ¿Y cómo sabe la *hora*?",
+    "rosa (excusa): Casualidad. Andaba barriendo el *techo*.",
+    "lupe (pregunta): ¿El techo?",
+    "rosa (descaro): Es que desde ahí se ve mejor el *polvo*.",
+    "lupe (seco, giro): Doña Rosa, el señor no se fue. Anda *trabajando*.",
+    "rosa (susto): ¡Ay! ¡Y yo que ya le conté a toda la *cuadra*!",
+    "lupe (sospecha): ¿A toda?",
+    "rosa (pena): Hasta a él. Se puso a *llorar*.",
+    "rosa (pedir): Denle like y sígannos, pero yo no les dije nada.",
+    "lupe (seco): No, si con usted ya no hace falta la *radio*.",
+    "lupe (duda): Pero… ¿y entonces para qué era el *ventilador*?",
+    "rosa (picaro, remate): Eso sí no lo sé. Présteme la *escalera*."
+  ]
+}

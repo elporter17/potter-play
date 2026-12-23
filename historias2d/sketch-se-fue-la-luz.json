@@ -1,0 +1,31 @@
+{
+  "tipo": "sketch",
+  "titulo": "Se fue la luz",
+  "gancho": "«Se fue la luz en toda la colonia»",
+  "descripcion": "En toda la colonia, menos en las otras casas. Humor catracho con personajes inventados.",
+  "fondo": "sala_dia",
+  "personajes": {
+    "marvin": { "crear": { "genero": "m", "edad": "adulto", "nombre": "Marvin" }},
+    "olga": { "crear": { "genero": "f", "edad": "adulto", "nombre": "Olga" }}
+  },
+  "escenas": [{
+  "oscuridad": 0.45,
+  "lineas": [
+    "olga (reclamo): ¡Marvin, se fue la *luz*! ¿Pagaste el recibo?",
+    "marvin (mentira): Claro, mi amor. Es en toda la *colonia*.",
+    "olga (sospecha): El vecino tiene la música a todo *volumen*.",
+    "marvin (excusa): Es que ese señor canta muy *fuerte*.",
+    "olga (seco): ¿Y la tele del vecino?",
+    "marvin (culpa): Tiene muy buena *imaginación*.",
+    "olga (cuenta, con papel): Aquí dice: tres meses. Último *aviso*.",
+    "marvin (picaro, giro): Lo guardé para darte una *sorpresa*.",
+    "olga (furia): ¡Se está descongelando el *pollo*!",
+    "marvin (picaro): Vos, yo, a oscuras… Eso es *romántico*.",
+    "olga (pedir): Denle like y sígannos, los que sí pagaron el recibo.",
+    "olga (sospecha): ¿Y en qué se te fue la plata del *recibo*?",
+    "marvin (mentira): En cosas de la *casa*, mi amor.",
+    "olga (furia): ¿Y ese teléfono *nuevo*?",
+    "marvin (descaro, remate, con telefono): ¿Cuál teléfono? Esta es la *linterna*."
+  ]
+  }]
+}

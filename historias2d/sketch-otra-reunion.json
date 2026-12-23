@@ -1,0 +1,28 @@
+{
+  "tipo": "sketch",
+  "titulo": "La reunión de las reuniones",
+  "gancho": "¡Otra reunión!",
+  "descripcion": "Una reunión para ver por qué hay tantas reuniones. Humor catracho con personajes inventados.",
+  "fondo": "oficina_dia",
+  "personajes": {
+    "jefe": { "elenco": "jefe" },
+    "nelson": { "elenco": "nelson" },
+    "iris": { "crear": { "genero": "f", "edad": "joven", "oficio": "oficinista", "nombre": "Iris" }}
+  },
+  "lineas": [
+    "jefe (orden): Equipo, reunión urgente. ¿Por qué no *avanzamos*?",
+    "nelson (seco, a jefe): Porque llevamos cinco reuniones *hoy*.",
+    "jefe (idea): ¡Buen punto! Hagamos una reunión sobre *eso*.",
+    "iris (duda, a jefe): ¿Y a qué hora trabajamos?",
+    "jefe (explica, a iris): Eso lo vemos en la reunión del *jueves*.",
+    "nelson (cuenta, con papel, a jefe): El jueves ya hay tres. Y una para *prepararlas*.",
+    "jefe (reclamo, a nelson): ¿Y quién puso todas esas?",
+    "iris (seco, giro, a jefe): Usted, licenciado. En la reunión donde se *durmió*.",
+    "jefe (culpa, a iris): Estaba *pensando*.",
+    "nelson (burla, a jefe): Pensaba tan fuerte que *roncaba*.",
+    "iris (pedir): Denle like y sígannos, y así nos ahorramos otra reunión.",
+    "jefe (reclamo, a nelson): ¡Ya! ¿Alguien tiene una *solución*?",
+    "nelson (idea, a jefe): Sí. Que ya no haya *reuniones*.",
+    "jefe (orgullo, remate, a nelson): ¡Excelente! Mañana a las ocho nos reunimos para *aprobarlo*."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "tipo": "sketch",
+  "titulo": "El internet del vecino",
+  "gancho": "Cuando el vecino se queja de TU internet",
+  "descripcion": "Le cambió la clave y dejó una pista. Humor catracho con personajes inventados.",
+  "fondo": "calle_barrio",
+  "personajes": ["chepe", "tulio"],
+  "lineas": [
+    "chepe (reclamo): ¡Don Tulio! Su internet está lentísimo. ¡Así no se *puede*!",
+    "tulio (sospecha): ¿Y usted cómo sabe de mi *internet*?",
+    "chepe (excusa): Se oye, don Tulio. Se oye *lento*.",
+    "tulio (cuenta, con telefono): Con razón. Hay catorce aparatos *conectados*.",
+    "chepe (descaro): Quince. Es que mi tía trajo la *tele*.",
+    "tulio (furia): ¡Si la clave la cambié *ayer*!",
+    "chepe (pena): Sí. Y qué feo que le puso «Chepe *ladrón*».",
+    "tulio (picaro, giro): Pues ahorita mismo se la cambio. Y esta no la *adivina*.",
+    "chepe (suplica): Deme una pista.",
+    "tulio (seco): Es algo que usted nunca ha hecho en su *vida*.",
+    "chepe (cuenta, con telefono): «Madrugar»… no. «Barrer»… no. ¡*Entró*!",
+    "chepe (pedir): Denle like y sígannos, antes de que la cambie otra vez.",
+    "tulio (sorpresa): ¿Y con cuál *entró*?",
+    "chepe (descaro, remate): Con «pagar». Qué palabra más rara, don Tulio. ¿Es en *inglés*?"
+  ]
+}

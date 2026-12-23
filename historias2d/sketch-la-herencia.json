@@ -1,0 +1,27 @@
+{
+  "tipo": "sketch",
+  "titulo": "La herencia",
+  "gancho": "El sobrino que visita a la tía rica",
+  "descripcion": "Llegó con mucho cariño y una cinta de medir. Humor catracho con personajes inventados.",
+  "fondo": "sala_dia",
+  "personajes": {
+    "abuela": { "elenco": "abuela" },
+    "rudy": { "crear": { "genero": "m", "edad": "joven", "nombre": "Rudy" }}
+  },
+  "lineas": [
+    "rudy (saludo): ¡Tía! ¿Cómo amaneció? ¿*Todavía* bien?",
+    "abuela (sospecha): ¿Cómo que *todavía*?",
+    "rudy (mentira): Es que la quiero mucho. Vine por puro *cariño*.",
+    "abuela (pregunta): ¿Y esa cinta de *medir*?",
+    "rudy (culpa): Es para ver si cabe mi *cama*.",
+    "abuela (seco, giro): Ya hice el testamento. Le dejo todo al que me *cuide*.",
+    "rudy (sorpresa): ¡Tiíta linda! ¿Le barro? ¿Le *cocino*?",
+    "abuela (cuenta): Los platos, el patio, el techo y el *perro*.",
+    "rudy (pena): Ya lavé, ya barrí y ya pinté toda la *casa*.",
+    "abuela (pedir): Denle like y sígannos, que a los sobrinos hay que ejercitarlos.",
+    "rudy (suplica): ¿Entonces la casa va a ser *mía*?",
+    "abuela (duda): ¿Cuál casa? Si esta es *alquilada*.",
+    "rudy (susto): ¿Alquilada? ¿Y qué me va a *dejar*?",
+    "abuela (picaro, remate): Cansado, mijo. Te voy a dejar bien *cansado*."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "tipo": "sketch",
+  "titulo": "El regateo",
+  "gancho": "Cuando doña Rosa sale a comprar",
+  "descripcion": "Llegó por unas naranjas y se fue con todo. Humor catracho con personajes inventados.",
+  "fondo": "puesto_frutas",
+  "personajes": {
+    "rosa": { "elenco": "rosa" },
+    "lupe": { "elenco": "lupe", "puesto": "casa" }
+  },
+  "lineas": [
+    "rosa (pregunta): Lupe, ¿a cómo las *naranjas*?",
+    "lupe (explica): A veinte la bolsa, doña Rosa.",
+    "rosa (reclamo): ¿Veinte? ¿Vienen *exprimidas*?",
+    "lupe (pena): Deme quince, pues.",
+    "rosa (descaro): Cinco. Y me regala un *banano*.",
+    "lupe (seco): Por cinco le vendo la *cáscara*.",
+    "rosa (picaro): ¿Y con la cáscara viene la *naranja*?",
+    "lupe (furia, giro): ¡Mire, lléveselas *gratis*!",
+    "rosa (sospecha): ¿Gratis? ¿Y qué tienen de *malo*?",
+    "lupe (seco): Nada. Es para que se *vaya*.",
+    "rosa (idea): Ah, bueno. Entonces deme *dos* bolsas.",
+    "rosa (pedir): Denle like y sígannos, que eso no se regatea.",
+    "lupe (sorpresa): ¡Si se las estoy *regalando*!",
+    "rosa (descaro): Por eso. Regaladas, rinden más de a dos.",
+    "lupe (suplica): Doña Rosa, me va a dejar en la *calle*.",
+    "rosa (descaro, remate): Si ya está en la calle, mija. ¿Y el puesto, a cómo lo *da*?"
+  ]
+}

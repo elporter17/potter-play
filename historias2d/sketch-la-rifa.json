@@ -1,0 +1,29 @@
+{
+  "tipo": "sketch",
+  "titulo": "La rifa del pollo",
+  "gancho": "La rifa que siempre gana la misma",
+  "descripcion": "La rifa es el domingo, pero ya hay ganadora. Humor catracho con personajes inventados.",
+  "fondo": "calle_barrio",
+  "personajes": {
+    "chepe": { "elenco": "chepe" },
+    "tencha": { "crear": { "genero": "f", "edad": "mayor", "oficio": "vendedora", "nombre": "Doña Tencha" }}
+  },
+  "lineas": [
+    "tencha (saludo): ¡Cómpreme un número, Chepe! Es la rifa de un *pollo*.",
+    "chepe (pregunta): ¿Vivo o asado?",
+    "tencha (picaro): Depende de cuánto se tarde en *recogerlo*.",
+    "chepe (sospecha): ¿Y quién ganó el año pasado?",
+    "tencha (explica): Mi *hermana*.",
+    "chepe (seco): ¿Y el antepasado?",
+    "tencha (culpa): También. Es que tiene una *suerte*…",
+    "chepe (idea, giro): Entonces véndame el número de su *hermana*.",
+    "tencha (susto): ¡Ese no! Ese ya *salió*.",
+    "chepe (sorpresa): ¿Cómo que ya salió? ¡Si la rifa es el *domingo*!",
+    "tencha (mentira): Es que somos muy *adelantados*.",
+    "chepe (sospecha): ¿Y el pollo dónde *está*?",
+    "tencha (culpa): En la barriga de mi *hermana*.",
+    "chepe (pedir): Denle like y sígannos, que aquí sí ganan todos.",
+    "chepe (reclamo): ¡Devuélvame mis veinte *lempiras*!",
+    "tencha (descaro, remate): No puedo, mijo. Ya se los *rifé*."
+  ]
+}

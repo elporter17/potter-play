@@ -1,0 +1,30 @@
+{
+  "tipo": "sketch",
+  "titulo": "Solo las puntas",
+  "gancho": "«Solo las puntas, por favor»",
+  "descripcion": "Pidió las puntas y le dejaron las puntas. Humor catracho con personajes inventados.",
+  "fondo": "salon",
+  "personajes": {
+    "gina": { "crear": { "genero": "f", "edad": "adulto", "oficio": "estilista", "nombre": "Gina" }},
+    "paola": { "crear": { "genero": "f", "edad": "joven", "nombre": "Paola" }, "pelo": { "estilo": "corto" }}
+  },
+  "lineas": [
+    "paola (furia): ¡Yo le dije solo las *puntas*!",
+    "gina (descaro): Y eso le dejé: las *puntas*.",
+    "paola (reclamo): ¡Me parezco a mi *hermano*!",
+    "gina (explica): Con todo respeto, su hermano es muy *guapo*.",
+    "paola (suplica): ¿Y esto crece?",
+    "gina (seco): Sí. Como en dos *mundiales*.",
+    "paola (pena): ¿Y para la boda, que es *mañana*?",
+    "gina (sorpresa, giro): ¿Mañana? ¿Y quién se *casa*?",
+    "paola (furia): ¡*Yo*!",
+    "gina (idea): Tranquila. Le ponemos un velo bien *grueso*.",
+    "paola (pregunta): ¿Y cuando él me lo quite?",
+    "gina (picaro): Para entonces ya *firmó*.",
+    "paola (pregunta): ¿Y si sale *corriendo*?",
+    "gina (seco): Con ese peinado, usted lo *alcanza*. Ya no le estorba nada.",
+    "gina (pedir): Denle like y sígannos, que aquí el pelo es lo de menos.",
+    "paola (sospecha): ¿Y cuánto le debo?",
+    "gina (descaro, remate): El doble, mi amor. Es que le quité *bastante*."
+  ]
+}

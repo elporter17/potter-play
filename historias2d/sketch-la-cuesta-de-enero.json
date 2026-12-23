@@ -1,0 +1,27 @@
+{
+  "tipo": "sketch",
+  "titulo": "La cuesta de enero",
+  "gancho": "Así se almuerza en enero",
+  "descripcion": "El aguinaldo descansa en paz desde el veintiséis. Humor catracho con personajes inventados.",
+  "fondo": "oficina_dia",
+  "personajes": {
+    "nelson": { "elenco": "nelson" },
+    "yesenia": { "crear": { "genero": "f", "edad": "adulto", "oficio": "oficinista", "nombre": "Yesenia" }}
+  },
+  "lineas": [
+    "yesenia (sospecha): Nelson, ¿ese es su almuerzo? ¡Es una *galleta*!",
+    "nelson (orgullo): Es una galleta con vista. Vista al almuerzo *suyo*.",
+    "yesenia (pregunta): ¿Y el aguinaldo?",
+    "nelson (pena): Descansa en paz. Murió el *veintiséis*.",
+    "yesenia (pregunta): ¿En qué se lo gastó?",
+    "nelson (cuenta): En tres estrenos, una hielera y un *karaoke*.",
+    "yesenia (reclamo): ¿Un karaoke? ¡Si usted ni *canta*!",
+    "nelson (seco, giro): Ya lo empeñé. Ahí sí *lloré* afinado.",
+    "yesenia (explica): Haga como yo: guarde un poquito cada *mes*.",
+    "nelson (sorpresa): ¿Usted tiene *ahorros*?",
+    "yesenia (orgullo): Claro. Tres mil *lempiras*.",
+    "nelson (pedir): Denle like y sígannos, que a enero le faltan como noventa días.",
+    "yesenia (sospecha): ¿Y por qué me mira *así*?",
+    "nelson (picaro, remate): Compañera… ¿a usted no le gustaría *cantar*?"
+  ]
+}

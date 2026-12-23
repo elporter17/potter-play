@@ -1,0 +1,25 @@
+{
+  "tipo": "sketch",
+  "titulo": "La entrevista de trabajo",
+  "gancho": "La entrevista de trabajo más sincera",
+  "descripcion": "Diez años de experiencia… buscando. Humor catracho con personajes inventados.",
+  "fondo": "oficina_dia",
+  "personajes": ["wilmer", "jefe"],
+  "lineas": [
+    "jefe (cuenta, con papel): Aquí dice que habla tres *idiomas*.",
+    "wilmer (orgullo): Español, señas y *paja*.",
+    "jefe (pregunta): ¿Y qué experiencia tiene?",
+    "wilmer (orgullo): Diez años. Buscando *trabajo*.",
+    "jefe (sospecha): ¿Y por qué dejó el último?",
+    "wilmer (excusa): Un malentendido. Ellos querían que yo *llegara*.",
+    "jefe (seco, giro): Está contratado. Empieza *mañana*.",
+    "wilmer (susto): ¿Cómo? ¡Si yo solo vine por el *aire*!",
+    "jefe (explica): Es que fue el único que vino.",
+    "wilmer (pregunta): ¿Y hay que venir todos los *días*?",
+    "jefe (seco): De lunes a sábado.",
+    "wilmer (pedir): Denle like y sígannos, y recen por mí.",
+    "wilmer (suplica): ¿Y no tendrá un puesto más *suave*?",
+    "jefe (duda): ¿Como cuál?",
+    "wilmer (descaro, remate): Como el suyo, licenciado. Llevo rato viéndolo y no ha hecho *nada*."
+  ]
+}

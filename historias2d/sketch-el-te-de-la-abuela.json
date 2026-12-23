@@ -1,0 +1,29 @@
+{
+  "tipo": "sketch",
+  "titulo": "El té de la abuela",
+  "gancho": "Tu abuela te cura hasta el corazón",
+  "descripcion": "Sirve para el susto, la gripe y la novia. Humor catracho con personajes inventados.",
+  "fondo": "sala_dia",
+  "personajes": {
+    "abuela": { "elenco": "abuela" },
+    "danilo": { "crear": { "genero": "m", "edad": "joven", "nombre": "Danilo" }}
+  },
+  "lineas": [
+    "danilo (pena): Abuela, me dejó la *novia*.",
+    "abuela (seco): Eso es empacho. Tómese este *té*.",
+    "danilo (duda): ¿Un té para el *corazón*?",
+    "abuela (cuenta): Sirve para el susto, para la gripe y para la *novia*.",
+    "danilo (sospecha): ¿Y qué lleva?",
+    "abuela (secreto): Manzanilla, ruda… y un *calcetín* de su abuelo.",
+    "danilo (susto): ¿Un *calcetín*?",
+    "abuela (seco, giro): El izquierdo. El derecho es para casos *graves*.",
+    "danilo (susto): ¡Sabe a *zapato*!",
+    "abuela (orgullo): Entonces quedó en su *punto*.",
+    "danilo (sorpresa): ¡Abuela! ¡Ya no me duele *nada*!",
+    "abuela (orgullo): ¿Ya ve? Ya ni se acuerda de esa *muchacha*.",
+    "danilo (duda): ¿De quién?",
+    "abuela (pedir): Denle like y sígannos, o les mando un tecito.",
+    "danilo (pregunta): ¿Y al abuelo también lo *curó* así?",
+    "abuela (picaro, remate): No, mijo. Al abuelo así lo *enamoré*."
+  ]
+}

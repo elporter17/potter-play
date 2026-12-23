@@ -1,0 +1,27 @@
+{
+  "tipo": "sketch",
+  "titulo": "El gimnasio en enero",
+  "gancho": "El gimnasio en enero",
+  "descripcion": "Se inscribe todos los años. Ir, ya es otra cosa. Humor catracho con personajes inventados.",
+  "fondo": "gimnasio",
+  "personajes": {
+    "mauro": { "crear": { "genero": "m", "edad": "mayor", "nombre": "Don Mauro" }},
+    "katy": { "crear": { "genero": "f", "edad": "joven", "nombre": "Katy" }}
+  },
+  "lineas": [
+    "mauro (orgullo): ¡Este año sí! Vengo a inscribirme en el *gimnasio*.",
+    "katy (cuenta, con papel): Don Mauro, usted ya se inscribió los últimos cuatro *eneros*.",
+    "mauro (sorpresa): ¿Y cuántas veces he *venido*?",
+    "katy (seco): Con esta, *cinco*.",
+    "mauro (orgullo): ¿Ya ve? Nunca *falto*.",
+    "katy (explica): Empecemos con la *caminadora*.",
+    "mauro (duda): ¿Y esa hasta dónde *llega*?",
+    "katy (seco): A ningún *lado*.",
+    "mauro (descaro): Igual que mi *cuñado*.",
+    "katy (reclamo, giro): Don Mauro, lleva una hora aquí y solo ha levantado el *teléfono*.",
+    "mauro (excusa): Es que estoy *calentando*.",
+    "mauro (pedir): Denle like y sígannos, que eso también quema calorías.",
+    "katy (pregunta): ¿Entonces le cobro el año *completo*?",
+    "mauro (picaro, remate): Cóbreme solo enero, mija. A febrero nunca he *llegado*."
+  ]
+}

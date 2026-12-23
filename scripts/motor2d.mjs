@@ -3,6 +3,7 @@
 // dibujados en código, fondos paramétricos, luz y lluvia, cámara, voz Kokoro local por personaje, música y efectos
 // sintetizados. Formato del guion: docs/motor-2d.md · guiones en historias2d/<slug>.json
 //   node scripts/motor2d.mjs historias2d/<slug>.json --validar            (solo revisa el guion)
+//   node scripts/motor2d.mjs historias2d/<slug>.json --detallado          (imprime el guion completo que arma el formato corto)
 //   node scripts/motor2d.mjs historias2d/<slug>.json --parte 1 --cuadros 0,4.5,20   (PNG de esos segundos)
 //   node scripts/motor2d.mjs historias2d/<slug>.json --parte 1|all        (MP4 en out/motor2d/<slug>/)
 //   node scripts/motor2d.mjs historias2d/<slug>.json --hoja                 (PNG de personajes en poses/expresiones y de fondos, para aprobar)
@@ -79,11 +80,13 @@ export async function renderParte(g, n, { salida, cuadros, voz = true, musica = 
 }
 
 async function main() {
-  const o = parseCli({ parte: { type: 'string', default: '1' }, validar: { type: 'boolean', default: false }, cuadros: { type: 'string' }, 'sin-voz': { type: 'boolean', default: false },
+  const o = parseCli({ parte: { type: 'string', default: '1' }, validar: { type: 'boolean', default: false }, detallado: { type: 'boolean', default: false }, cuadros: { type: 'string' }, 'sin-voz': { type: 'boolean', default: false },
     'sin-musica': { type: 'boolean', default: false }, crf: { type: 'string', default: '20' }, forzar: { type: 'boolean', default: false }, guion: { type: 'string' }, salida: { type: 'string' }, escenas: { type: 'string' }, hoja: { type: 'boolean', default: false } });
   const archivo = o.guion || process.argv.slice(2).find((a) => a.endsWith('.json'));
   if (!archivo) throw new Error('Uso: node scripts/motor2d.mjs --guion historias2d/<slug>.json [--validar] [--parte 1|all] [--cuadros 0,5,12]');
-  const g = cargar(path.resolve(archivo)), { errores, avisos } = validar(g);
+  const g = cargar(path.resolve(archivo));
+  if (o.detallado) { const { _errores, _avisos, episodios, ...limpio } = g; console.log(JSON.stringify(g.escenas ? limpio : { ...limpio, episodios }, null, 2)); if (_errores?.length) { log(`ERROR: ${_errores.join('\nERROR: ')}\n`); process.exit(1); } return; }
+  const { errores, avisos } = validar(g);
   for (const a of avisos) log(`aviso: ${a}\n`);
   g.episodios.forEach((e) => log(`Parte ${e.parte}: ~${e._estimado?.toFixed(0)} s estimados\n`));
   if (errores.length) { for (const e of errores) log(`ERROR: ${e}\n`); if (!o.forzar) process.exit(1); }

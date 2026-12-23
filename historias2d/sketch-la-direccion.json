@@ -1,0 +1,28 @@
+{
+  "tipo": "sketch",
+  "titulo": "La dirección",
+  "gancho": "Pedir una dirección en Honduras",
+  "descripcion": "Dos cuadras arriba de donde estaba el palo de mango. Humor catracho con personajes inventados.",
+  "fondo": "calle_barrio",
+  "personajes": {
+    "neto": { "crear": { "genero": "m", "edad": "joven", "oficio": "repartidor", "nombre": "Neto" } },
+    "tulio": { "elenco": "tulio" }
+  },
+  "actores": [{ "id": "neto", "x": 0.17 }, { "id": "tulio", "x": 0.55 }],
+  "lineas": [
+    "neto (suplica, entra): ¡Don! ¿Dónde queda la *clínica* de muelas?",
+    "tulio (explica): Facilito. ¿Ve aquel palo de *mango*?",
+    "neto (duda): No veo ningún palo de mango.",
+    "tulio (seco): Claro que no. Lo cortaron en el *noventa*.",
+    "neto (reclamo): ¿Y entonces cómo me *guío*?",
+    "tulio (explica): De donde estaba el palo, dos cuadras arriba, donde *vivía* doña Chon.",
+    "neto (furia): ¡Don, me duele la *muela*! ¿Por dónde es?",
+    "tulio (seco, giro): Hubiera empezado por ahí. La clínica es *esa*.",
+    "neto (sorpresa, general): ¿Esa? ¡Pero si dice *Panadería*!",
+    "tulio (orgullo): Es que la clínica cerró. Pero el panadero tiene buen *pulso*.",
+    "neto (pedir): Denle like y sígannos, si es que nos encuentran.",
+    "tulio (pregunta): ¿Y usted de dónde viene, pues?",
+    "neto (reclamo): ¡De donde usted me mandó *ayer*!",
+    "tulio (descaro, remate): Con razón. Es que ayer yo tampoco *sabía*."
+  ]
+}

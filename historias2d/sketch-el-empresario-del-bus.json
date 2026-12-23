@@ -1,0 +1,31 @@
+{
+  "tipo": "sketch",
+  "titulo": "El empresario del bus",
+  "gancho": "El que hace negocios a gritos en el bus",
+  "descripcion": "Compra edificios, pero no tiene para el pasaje. Humor catracho con personajes inventados.",
+  "fondo": "bus",
+  "personajes": {
+    "elias": { "crear": { "genero": "m", "edad": "adulto", "oficio": "oficinista", "nombre": "Elías" }},
+    "cobrador": { "elenco": "cobrador" },
+    "rosa": { "elenco": "rosa" }
+  },
+  "actores": [{ "id": "elias", "x": 0.2 }, { "id": "rosa", "x": 0.52 }, { "id": "cobrador", "x": 0.82 }],
+  "lineas": [
+    { "linea": "elias (orgullo): ¡Vendé las tres casas y comprá el *edificio*!", "pose": "al_oido", "objeto": "telefono" },
+    "rosa (secreto, a cobrador): Qué señor más *importante*.",
+    { "linea": "elias (orgullo): ¡Que me esperen! Voy en mi *camioneta*.", "pose": "al_oido", "objeto": "telefono" },
+    "cobrador (seco, a elias): Su pasaje, caballero. Son *trece*.",
+    "elias (duda, a cobrador): ¿Trece mil?",
+    "cobrador (seco, a elias): Trece *pelados*.",
+    "elias (culpa, a cobrador): ¿Acepta *dólares*?",
+    "cobrador (seco, a elias): Acepto trece *lempiras*.",
+    "elias (excusa, a cobrador): Ahorita no puedo. Estoy cerrando un *negocio*.",
+    "cobrador (burla, giro, a elias): Le está sonando el teléfono… y usted *hablando*.",
+    "elias (susto, a cobrador): Es la otra *línea*.",
+    "rosa (burla, a elias): Conteste, pues. Ahí dice «*Mami*».",
+    "rosa (pedir): Denle like y sígannos, que el señor invita.",
+    { "linea": "elias (pena): ¿Aló, mami? Sí, ya llevo las *tortillas*.", "pose": "al_oido", "objeto": "telefono" },
+    "cobrador (reclamo, a elias): ¿Y mis trece *lempiras*?",
+    "elias (descaro, remate, a cobrador): Cárguelos a la cuenta del *edificio*."
+  ]
+}

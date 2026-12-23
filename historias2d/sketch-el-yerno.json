@@ -1,0 +1,28 @@
+{
+  "tipo": "sketch",
+  "titulo": "El nuevo yerno",
+  "gancho": "Conocer al papá de tu novia",
+  "descripcion": "Doce mil seguidores contra seis gallinas. Humor catracho con personajes inventados.",
+  "fondo": "sala_dia",
+  "personajes": {
+    "tulio": { "elenco": "tulio" },
+    "brayan": { "crear": { "genero": "m", "edad": "joven", "nombre": "Brayan" }}
+  },
+  "lineas": [
+    "tulio (sospecha): ¿Y qué intenciones tiene con mi hija, la *licenciada*?",
+    "brayan (orgullo): Las mejores, don Tulio. *Casarme*.",
+    "tulio (pregunta): ¿Y en qué trabaja?",
+    "brayan (orgullo): Hago videos. Tengo doce mil *seguidores*.",
+    "tulio (seco): Yo tengo seis gallinas. Y ponen *huevos*.",
+    "brayan (suplica): Deme una oportunidad, don Tulio.",
+    "tulio (alivio, giro): Está bien, muchacho. Es toda *suya*.",
+    "brayan (sorpresa): ¿Así de *fácil*?",
+    "tulio (cuenta): Con los tres perros, la tía Chon y la *deuda*.",
+    "brayan (susto): ¿Cuál *deuda*?",
+    "tulio (pedir): Denle like y sígannos, a ver si el yerno come de eso.",
+    "brayan (culpa): Don Tulio… como que me está llamando mi *mamá*.",
+    "tulio (seco): Corra, pues. Con usted ya van *once*.",
+    "brayan (duda): ¿Once *yernos*?",
+    "tulio (picaro, remate): Once que corren, mijo. Ya completé el *equipo*."
+  ]
+}

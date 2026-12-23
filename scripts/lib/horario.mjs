@@ -60,6 +60,9 @@ const PIEZAS = {
   // 2026-12-15: series de suspenso del motor 2D (scripts/serie2d.mjs): UNA parte por día en orden (historias2d/cola.json),
   // la misma en las 4 redes; un renglón de «programacion» por red, cada uno a su hora. Sin horas aquí: las pone el dueño
   serie2d: { workflow: 'serie2d.yml', que: 'Serie 2D de suspenso: la parte del día', inputs: { modo: 'publicar' } },
+  // 2026-12-22: sketches de comedia del motor 2D (scripts/serie2d.mjs --tipo sketch): uno por día de cola-sketches.json,
+  // con un renglón por red. Las horas también las pone el dueño en «programacion»
+  sketch2d: { workflow: 'sketch2d.yml', que: 'Sketch de comedia: el del día', inputs: { modo: 'publicar' } },
   // Reenvío de un video ya generado (bot: «🎬 Videos» → 🔁): lleva en inputs el video, su corrida y su archivo
   reenvio: { workflow: 'republicar.yml', que: 'Reenvío de un video ya publicado' }
 };
@@ -130,10 +133,13 @@ export const EXTRAS = {
   // Render de la parte del día de las series 2D (~25-40 min en GitHub); un segundo renglón sirve de respaldo (si ya
   // está lista, termina en 2-3 min)
   renderserie2d: { workflow: 'serie2d.yml', que: 'Serie 2D: render de la parte del día', inputs: { modo: 'render' } },
+  rendersketch2d: { workflow: 'sketch2d.yml', que: 'Sketch de comedia: render del de hoy', inputs: { modo: 'render' } },
+  // Tanda para TikTok: los próximos 7 por Telegram, para programarlos de una sentada (un renglón por semana)
+  telegramsketch2d: { workflow: 'sketch2d.yml', que: 'Sketches: los próximos 7 por Telegram para TikTok', inputs: { modo: 'telegram', cuantos: '7' } },
   vistas: { workflow: 'vistas.yml', que: 'Vistas de lo publicado → Supabase (para reenviar lo que tuvo pocas)' }
 };
 // La clave (pieza o extra) de un slot del horario
-export const claveDe = (s) => s.pieza || (s.workflow === 'video3d.yml' && s.inputs?.modo === 'render' ? ({ tarde: 'render3d2', noche: 'render3d3', dos1: 'render2d1', dos2: 'render2d2', dos3: 'render2d3' }[s.inputs.turno] || 'render3d1') : Object.keys(EXTRAS).find((k) => EXTRAS[k].workflow === s.workflow));
+export const claveDe = (s) => s.pieza || (s.workflow === 'sketch2d.yml' && s.inputs?.modo === 'telegram' ? 'telegramsketch2d' : null) || (s.workflow === 'video3d.yml' && s.inputs?.modo === 'render' ? ({ tarde: 'render3d2', noche: 'render3d3', dos1: 'render2d1', dos2: 'render2d2', dos3: 'render2d3' }[s.inputs.turno] || 'render3d1') : Object.keys(EXTRAS).find((k) => EXTRAS[k].workflow === s.workflow));
 
 export const HORARIO = [
   // Los dos videos 3D del día se renderizan de madrugada (~40-55 min cada uno en GitHub)
@@ -160,16 +166,16 @@ export const HASTA = { 'gta6.yml': '2026-11-19' };
 export const NOMBRES = {
   [R]: 'Reels de quiz y curiosidades', 'curiosidades-facebook.yml': 'Imágenes a Facebook e Instagram', 'curiosidades-tiktok.yml': 'Carruseles a TikTok',
   'nombres.yml': 'Nombres a TikTok', 'famosos.yml': 'Futbolistas a TikTok', 'gta6.yml': 'Especial GTA VI', 'gta6-guias.yml': 'Guías GTA VI', 'noticias.yml': 'Noticias del día',
-  'comentarios.yml': 'Respuestas a comentarios', 'metas.yml': 'Metas semanales de Facebook', 'como-se-hace.yml': 'Cómo se hace', 'youtube-largo.yml': 'Video largo de YouTube', 'video3d.yml': 'Video 3D de datos', 'estadisticas.yml': 'Estadísticas', 'republicar.yml': 'Reenvío de un video', 'vistas.yml': 'Vistas de lo publicado', 'serie2d.yml': 'Series 2D de suspenso'
+  'comentarios.yml': 'Respuestas a comentarios', 'metas.yml': 'Metas semanales de Facebook', 'como-se-hace.yml': 'Cómo se hace', 'youtube-largo.yml': 'Video largo de YouTube', 'video3d.yml': 'Video 3D de datos', 'estadisticas.yml': 'Estadísticas', 'republicar.yml': 'Reenvío de un video', 'vistas.yml': 'Vistas de lo publicado', 'serie2d.yml': 'Series 2D de suspenso', 'sketch2d.yml': 'Sketches de comedia'
 };
 
 // Dónde sale cada cosa (fb = Facebook, ig = Instagram, tt = TikTok). Los Reels con «tiktok: si» también van a TikTok.
 const REDES_WF = {
   [R]: ['fb', 'ig', 'yt'], 'youtube-largo.yml': ['yt'], 'video3d.yml': ['fb', 'ig', 'tt', 'yt'], 'curiosidades-facebook.yml': ['fb', 'ig'], 'curiosidades-tiktok.yml': ['tt'], 'nombres.yml': ['tt'], 'famosos.yml': ['tt'],
-  'gta6.yml': ['fb', 'ig', 'tt'], 'gta6-guias.yml': ['fb', 'ig', 'tt', 'yt'], 'comentarios.yml': ['fb', 'ig'], 'metas.yml': ['fb'], 'como-se-hace.yml': ['fb', 'ig', 'yt'], 'noticias.yml': [], 'estadisticas.yml': [], 'vistas.yml': [], 'serie2d.yml': ['fb', 'ig', 'tt', 'yt'], 'republicar.yml': ['fb', 'ig']
+  'gta6.yml': ['fb', 'ig', 'tt'], 'gta6-guias.yml': ['fb', 'ig', 'tt', 'yt'], 'comentarios.yml': ['fb', 'ig'], 'metas.yml': ['fb'], 'como-se-hace.yml': ['fb', 'ig', 'yt'], 'noticias.yml': [], 'estadisticas.yml': [], 'vistas.yml': [], 'serie2d.yml': ['fb', 'ig', 'tt', 'yt'], 'sketch2d.yml': ['fb', 'ig', 'tt', 'yt'], 'republicar.yml': ['fb', 'ig']
 };
 // Con «redes» (el plan de cada red) manda eso; si no, lo de siempre del workflow
-export const redesDe = (workflow, inputs = {}) => inputs.modo === 'render' ? [] : inputs.redes ? inputs.redes.split(',').filter(Boolean) : [...(REDES_WF[workflow] || []), ...(inputs.tiktok === 'si' ? ['tt'] : [])];
+export const redesDe = (workflow, inputs = {}) => ['render', 'telegram'].includes(inputs.modo) ? [] : inputs.redes ? inputs.redes.split(',').filter(Boolean) : [...(REDES_WF[workflow] || []), ...(inputs.tiktok === 'si' ? ['tt'] : [])];
 export { PLAN, PIEZAS };
 
 export const OFFSET_HN = -6;
@@ -194,7 +200,7 @@ export const delDia = (fecha, ops = []) => aplicarCambios(BASE.filter((s) => vaE
 // ---------- cambios por Telegram ----------
 // Lo que no se toca con «quitar/mover»: las respuestas a comentarios (cada hora) y lo que no publica nada
 const FIJO = new Set(['comentarios.yml', 'noticias.yml', 'estadisticas.yml', 'vistas.yml']);
-export const editable = (s) => !FIJO.has(s.workflow) && s.inputs?.modo !== 'render';
+export const editable = (s) => !FIJO.has(s.workflow) && !['render', 'telegram'].includes(s.inputs?.modo);
 // Las corridas de una hora (o de la pieza) que se pueden cambiar
 export const slotsEn = (slots, hora) => slots.filter((s) => s.hora === hora && editable(s));
 const conInputs = (s, inputs) => inputs ? { ...s, inputs: { ...(s.inputs || {}), ...inputs } } : s;
@@ -249,9 +255,10 @@ export const ALIAS = Object.entries({
   nombres: ['nombres', 'nombre', 'parejas', 'pareja'],
   famosos: ['futbolistas', 'futbolista', 'jugadores', 'jugador', 'famosos', 'futbol'],
   largo: ['video largo', 'largo de youtube'],
-  serie2d: ['series de suspenso', 'serie de suspenso', 'serie 2d', 'series 2d', 'suspenso']
+  serie2d: ['series de suspenso', 'serie de suspenso', 'serie 2d', 'series 2d', 'suspenso'],
+  sketch2d: ['sketch de comedia', 'sketches', 'sketch', 'comedia']
 }).flatMap(([p, xs]) => xs.map((x) => [x, p])).sort((a, b) => b[0].length - a[0].length);
-export const NOMBRE_PIEZA = { noticiashn: 'Noticias Honduras', comosehace: 'Cómo se hace', banderas: 'Banderas', retos: 'Retos', estrella: 'Retos/Geografía', geo: 'Geografía difícil', prefieres: '¿Qué prefieres?', emojis: 'Emojis', quiz: 'Quiz', noticias: 'Noticias (video)', noticiasimg: 'Noticias (imagen)', debate: 'Debate (video)', debateimg: 'Debate (imagen)', video3d1: '3D mediodía', video3d2: '3D tarde', video3d3: '3D 15:30', video2d1: '2D mañana', video2d2: '2D noche', video2d3: '2D 18:00', imagen: 'Imagen', gta: 'GTA VI', gtaquiz: 'Quiz GTA', memoria: 'Memoria', variado: 'Reto variado', dilemas: 'Dilemas', recuerdas: '¿Lo recuerdas?', nombres: 'Nombres', famosos: 'Futbolista', largo: 'Video largo YT', metas: 'Metas FB', reenvio: 'Reenvío', datos: '5 datos (video)', serie2d: 'Serie 2D (suspenso)' };
+export const NOMBRE_PIEZA = { noticiashn: 'Noticias Honduras', comosehace: 'Cómo se hace', banderas: 'Banderas', retos: 'Retos', estrella: 'Retos/Geografía', geo: 'Geografía difícil', prefieres: '¿Qué prefieres?', emojis: 'Emojis', quiz: 'Quiz', noticias: 'Noticias (video)', noticiasimg: 'Noticias (imagen)', debate: 'Debate (video)', debateimg: 'Debate (imagen)', video3d1: '3D mediodía', video3d2: '3D tarde', video3d3: '3D 15:30', video2d1: '2D mañana', video2d2: '2D noche', video2d3: '2D 18:00', imagen: 'Imagen', gta: 'GTA VI', gtaquiz: 'Quiz GTA', memoria: 'Memoria', variado: 'Reto variado', dilemas: 'Dilemas', recuerdas: '¿Lo recuerdas?', nombres: 'Nombres', famosos: 'Futbolista', largo: 'Video largo YT', metas: 'Metas FB', reenvio: 'Reenvío', datos: '5 datos (video)', serie2d: 'Serie 2D (suspenso)', sketch2d: 'Sketch (comedia)' };
 export const nombreSlot = (s) => NOMBRE_PIEZA[s.pieza] || (s.workflow === 'metas.yml' ? 'Metas FB' : NOMBRES[s.workflow] || s.workflow);
 
 // Tabla para Telegram (va dentro de <pre>): hora, pieza y redes; con estado si viene de diaConEstado

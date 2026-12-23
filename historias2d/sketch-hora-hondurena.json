@@ -1,0 +1,27 @@
+{
+  "tipo": "sketch",
+  "titulo": "Hora hondureña",
+  "gancho": "El que llega puntual a la fiesta",
+  "descripcion": "Dijeron a las cuatro, pero no dijeron de qué hora. Humor catracho con personajes inventados.",
+  "fondo": "sala_dia",
+  "personajes": {
+    "oscar": { "elenco": "oscar" },
+    "nubia": { "crear": { "genero": "f", "edad": "adulto", "nombre": "Nubia" }}
+  },
+  "lineas": [
+    "oscar (reclamo): ¡Nubia, la invitación dice a las *cuatro*! ¿Y la gente?",
+    "nubia (susto): ¿Y usted qué hace aquí? ¡Si son las *cuatro*!",
+    "oscar (explica): Por eso. La fiesta es a las cuatro.",
+    "nubia (seco): A las cuatro hora hondureña. O sea, a las *siete*.",
+    "oscar (pregunta): ¿Y la comida?",
+    "nubia (descaro): A las nueve. Si llega el *pollo*.",
+    "oscar (duda): ¿Y entonces quién viene a las cuatro?",
+    "nubia (picaro, giro): Los que *ayudan*. Agarre esa escoba.",
+    "oscar (reclamo): ¡Pero si yo soy *invitado*!",
+    "nubia (seco): Los invitados no llegan *temprano*.",
+    "oscar (pena): Ya barrí, ya inflé y ya moví la *refri*.",
+    "nubia (pedir): Denle like y sígannos, y lleguen tarde como la gente decente.",
+    "oscar (suplica): ¿Y ahora sí puedo comer?",
+    "nubia (descaro, remate): Primero vaya a bañarse, don Óscar. Y no se tarde, que aquí somos *puntuales*."
+  ]
+}

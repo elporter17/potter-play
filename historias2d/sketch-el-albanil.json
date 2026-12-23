@@ -1,0 +1,26 @@
+{
+  "tipo": "sketch",
+  "titulo": "La obra de dos semanas",
+  "gancho": "«En dos semanas se la entrego»",
+  "descripcion": "Quedó preciosa. Solo le falta un detalle. Humor catracho con personajes inventados.",
+  "fondo": "obra",
+  "personajes": {
+    "tavo": { "crear": { "genero": "m", "edad": "adulto", "oficio": "albañil", "nombre": "Tavo" }},
+    "ingrid": { "crear": { "genero": "f", "edad": "adulto", "nombre": "Ingrid" }}
+  },
+  "lineas": [
+    "ingrid (reclamo): ¡Usted dijo dos semanas! ¡Y ya va un *año*!",
+    "tavo (excusa): Es que el cemento no quería *pegar*.",
+    "ingrid (furia): ¡Y esa pared está *torcida*!",
+    "tavo (descaro): No, doña. La pared está recta. Torcida está la *casa*.",
+    "ingrid (sospecha): ¿Y por qué hay un enchufe en el *techo*?",
+    "tavo (orgullo): Para cuando limpie las *telarañas*.",
+    "ingrid (seco, giro): Tavo… ¿y dónde está la *puerta*?",
+    "tavo (susto): ¿Cuál *puerta*?",
+    "ingrid (sorpresa): ¡No dejó puerta! ¿Y nosotros por dónde *entramos*?",
+    "tavo (culpa): Es que todavía no había puesto esa *pared*.",
+    "tavo (pedir): Denle like y sígannos, y si pueden, traigan un martillo.",
+    "ingrid (furia): ¡Pues no le pago ni un *lempira*!",
+    "tavo (picaro, remate): Está bien, doña. Pero de aquí no me *voy*… porque no hay por dónde."
+  ]
+}

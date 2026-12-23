@@ -1,0 +1,28 @@
+{
+  "tipo": "sketch",
+  "titulo": "El zapato de Reyes",
+  "gancho": "Cuando tu esposa también quiere regalo de Reyes",
+  "descripcion": "Dejó el zapato en la puerta y le dejaron una sorpresa. Humor catracho con personajes inventados.",
+  "fondo": "sala_dia",
+  "objetos": [{ "id": "zapato_regalo", "x": 0.5, "y": 0.86, "delante": true }],
+  "personajes": {
+    "nando": { "crear": { "genero": "m", "edad": "mayor", "nombre": "Nando" }},
+    "chayo": { "crear": { "genero": "f", "edad": "mayor", "nombre": "Chayo" }}
+  },
+  "lineas": [
+    "nando (sorpresa): ¡Chayo! ¿Quién dejó un *zapato* en la puerta?",
+    "chayo (orgullo): Yo. Es noche de Reyes y quiero *regalo*.",
+    "nando (burla): Chayo, eso es para *cipotes*.",
+    "chayo (descaro): Pues en esta casa el único que hace berrinche es *usted*.",
+    "nando (duda): ¿Y qué les pidió a los Reyes?",
+    "chayo (cuenta, con papel): Un marido que lave, que cocine y que no *ronque*.",
+    "nando (orgullo): Ese ya lo *tiene*.",
+    "chayo (sospecha): ¿Ah, sí? ¿Y dónde lo *escondieron*?",
+    "nando (picaro, giro): Revise el zapato, pues. Ahí le dejé una *sorpresa*.",
+    "chayo (sorpresa): ¡Un sobre! ¿Es *dinero*?",
+    "nando (culpa): Es el recibo del *agua*. Vence mañana.",
+    "chayo (pedir): Denle like y sígannos, a ver si a mí me siguen los Reyes.",
+    "chayo (furia): ¡Nando! ¿Y dónde está el *regalo*?",
+    "nando (descaro, remate): Ahí, Chayo. Este mes solo le toca pagar la *mitad*."
+  ]
+}

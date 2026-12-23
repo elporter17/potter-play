@@ -1,0 +1,44 @@
+# Sketches de comedia del motor 2D (scripts/serie2d.mjs --tipo sketch; sin IA, voz Kokoro), UNO por día en el orden de
+# historias2d/cola-sketches.json, el mismo en las 4 redes. Funciona igual que serie2d.yml: el relojero (tabla
+# «programacion») lanza «render» de madrugada (pieza rendersketch2d) y «publicar» una vez por red, cada una a su hora
+# (pieza sketch2d con «redes»): Reel en Facebook e Instagram, y Short en YouTube. El estado vive en
+# Supabase (kv «sketch2d:estado»). TikTok no acepta publicación directa: el render del día manda por Telegram el video con
+# su texto para subirlo a mano, y «telegram» manda de una vez los próximos «cuantos» para programar la semana. Lo que ya
+# se publicó a mano se marca en «publicados» de la cola y no se repite.
+# «prueba» renderiza el sketch del día en seco: no guarda estado ni publica; el MP4 queda en los artefactos.
+name: Sketches 2D
+
+on:
+  workflow_dispatch:
+    inputs:
+      redes:
+        description: Solo en modo publicar, las redes (fb,ig,tt,yt). Lo pone el renglón de «programacion» de cada red
+        type: string
+        default: ''
+      modo:
+        description: render (madrugada) · publicar (a la hora de cada red) · telegram (manda los próximos para subirlos a TikTok) · prueba (solo renderizar, sin publicar)
+        type: choice
+        options: ['render', 'publicar', 'telegram', 'prueba']
+        default: 'prueba'
+      cuantos:
+        description: Solo en modo telegram, cuántos sketches mandar (1 a 10)
+        type: string
+        default: '7'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  sketch2d:
+    uses: ./.github/workflows/daily.yml
+    with:
+      cats: ${{ inputs.modo == 'publicar' && 'sketch2d-publicar' || inputs.modo == 'telegram' && 'sketch2d-telegram' || 'sketch2d-render' }}
+      publish: draft
+      facebook: si
+      aviso: false
+      historia: false
+      prueba: ${{ inputs.modo == 'prueba' }}
+      redes: ${{ inputs.redes }}
+      figura: ${{ inputs.modo == 'telegram' && inputs.cuantos || '' }}
+    secrets: inherit
