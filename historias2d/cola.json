@@ -1,4 +1,4 @@
 {
   "nota": "Orden en que salen las series del motor 2D (una parte por día, todas sus partes antes de pasar a la siguiente). Para agregar una serie: su JSON en historias2d/<slug>.json y su slug al final de esta lista. scripts/serie2d.mjs --cola dice cuántos días quedan.",
-  "series": ["llamada-317", "ventana-de-enfrente", "radio-de-las-doce"]
+  "series": ["llamada-317", "ventana-de-enfrente", "radio-de-las-doce", "la-tercera-taza"]
 }
