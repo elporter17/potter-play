@@ -773,7 +773,7 @@ function notaRemate(ctx, e, rt) {
   if (rt < 0) return;
   const s = back(rt / 0.28), f = fit(ctx, e.remate.texto, W - 260, 128, { from: 56, to: 34, peso: 400, fam: BLACK, lh: 1.12, parejo: true });
   // Un poco más abajo si son dos líneas, para no pisar las opciones; yRemate: donde el reto deja su propio letrero
-  const y = Math.min(1600, (e.yRemate ?? (e.tipo === 'debate' ? 1375 : ySello(e))) + (f.lines.length - 1) * 22);
+  const y = Math.min(1600, (e.yRemate ?? (e.tipo === 'debate' ? 1480 : ySello(e))) + (f.lines.length - 1) * 22);
   ctx.font = font(400, f.size, BLACK); const w = Math.min(W - 110, Math.max(...f.lines.map((l) => ctx.measureText(l).width)) + 110), h = f.lines.length * f.lh + 44;
   FX.chispas(ctx, W / 2, y, rt, { r0: 120, r1: 460, color: e.tipo === 'visual' ? '#7b4bb7' : '#fff6c2' });
   ctx.save(); ctx.translate(W / 2, y); ctx.rotate(-0.025 * Math.min(1, s) + 0.008 * Math.sin(rt * 5)); ctx.scale(s, s);
