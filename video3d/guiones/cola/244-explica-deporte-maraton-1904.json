@@ -25,7 +25,7 @@
       "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
       "capas": [
         { "svg": "colinas", "x": 0.5, "y": 0.76, "ancho": 2000, "anim": "fade", "sombra": false, "en": 0 },
-        { "svg": "corredor_1904", "x": 0.27, "y": 0.52, "ancho": 360, "anim": "slideIn", "desde": "izquierda", "en": 0 },
+        { "svg": "corredor_1904", "heroe": true, "x": 0.27, "y": 0.52, "ancho": 360, "anim": "slideIn", "desde": "izquierda", "en": 0 },
         { "svg": "corredor_1904", "x": 0.7, "y": 0.52, "ancho": 360, "anim": "slideIn", "desde": "izquierda", "colores": { "#24365c": "#2f7d3a", "#1b2946": "#245f2c" }, "en": "32" },
         { "numero": "14 de 32", "x": 0.5, "y": 0.725, "color": "#d93427", "tam": 90, "en": "14" }
       ]

@@ -38,9 +38,10 @@ function cuando(en, palabras, vozEn, desde) {
 const audios = narrar(g.escenas.map((e) => e.voz || e.texto), { SR, velocidad: VELOCIDAD })?.map((a) => recortar(a, SR));
 if (!audios) throw new Error('No hay voz instalada (ver scripts/lib/voz.mjs)');
 fs.rmSync(path.join(PUB, 'voz'), { recursive: true, force: true }); fs.mkdirSync(path.join(PUB, 'voz'), { recursive: true });
-// El dibujo más grande de la escena 1 es el protagonista: abre en la portada, pasa volando a su sitio y vuelve en el cierre
+// El dibujo más grande de la escena 1 es el protagonista: abre en la portada, pasa volando a su sitio y vuelve en el cierre.
+// Si el más grande es solo el escenario (la selva, unas colinas), el guion marca al protagonista con «heroe: true» en su capa
 const ancho = (c) => c.ancho || 500, dibujosDe = (e) => (e.capas || []).filter((c) => c.svg && dibujos[c.svg]);
-const heroe = [...dibujosDe(g.escenas[0])].sort((a, b) => ancho(b) - ancho(a))[0] || g.escenas.flatMap(dibujosDe)[0];
+const heroe = dibujosDe(g.escenas[0]).find((c) => c.heroe) || [...dibujosDe(g.escenas[0])].sort((a, b) => ancho(b) - ancho(a))[0] || g.escenas.flatMap(dibujosDe)[0];
 let t = 0;
 const escenas = g.escenas.map((e, i) => {
   const voz = audios[i].length / SR, archivo = `voz/${String(i).padStart(2, '0')}.wav`, vozEn = i ? VOZ_EN : VOZ_EN_PRIMERA;

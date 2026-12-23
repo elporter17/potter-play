@@ -24,7 +24,7 @@
       "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
       "capas": [
         { "svg": "colinas", "x": 0.5, "y": 0.76, "ancho": 2000, "anim": "fade", "sombra": false, "en": 0 },
-        { "svg": "carga_esposa", "x": 0.46, "y": 0.51, "ancho": 640, "anim": "pop", "idle": "balanceo", "en": 0 },
+        { "svg": "carga_esposa", "heroe": true, "x": 0.46, "y": 0.51, "ancho": 640, "anim": "pop", "idle": "balanceo", "en": 0 },
         { "svg": "bandera_finlandia", "x": 0.83, "y": 0.33, "ancho": 240, "anim": "pop", "en": "Finlandia" },
         { "etiqueta": "mundial en serio", "x": 0.5, "y": 0.735, "color": "#d93427", "en": "mundial" }
       ]
