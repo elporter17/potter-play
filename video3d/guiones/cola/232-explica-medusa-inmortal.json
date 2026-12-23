@@ -1,0 +1,88 @@
+{
+  "id": "explica-medusa-inmortal",
+  "motor": "explica",
+  "titulo": "La medusa que vuelve a ser bebé",
+  "categoria": "curiosidad",
+  "etiquetas": ["medusa", "oceano", "animales", "ciencia", "datosrandom", "curiosidades"],
+  "descripcion": "La Turritopsis dohrnii, si se lastima o pasa hambre, vuelve a su etapa de pólipo y empieza de nuevo.",
+  "musica": "lofi",
+  "paleta": { "a": "#ffe0ea", "b": "#e8394d" },
+  "gancho": "Este bicho encontró el botón de reiniciar la vida.",
+  "picardia": "O sea, lo mismo que tú cada domingo por la noche.",
+  "dibujos": {
+    "medusa_inmortal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 600\"><circle cx=\"240\" cy=\"210\" r=\"205\" fill=\"#ffd9d0\" opacity=\"0.14\"/><g stroke=\"#ffe4dc\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M84 300 q-30 90 6 150 q26 50 -4 110\"/><path d=\"M132 318 q-20 90 10 160 q18 50 -4 100\"/><path d=\"M186 326 q-12 90 8 160 q10 50 -4 96\"/><path d=\"M240 328 q10 90 -2 170 q-6 40 4 90\"/><path d=\"M294 326 q12 90 -8 160 q-10 50 4 96\"/><path d=\"M348 318 q20 90 -10 160 q-18 50 4 100\"/><path d=\"M396 300 q30 90 -6 150 q-26 50 4 110\"/></g><path d=\"M70 300 C50 130 130 30 240 30 C350 30 430 130 410 300 C380 330 340 316 326 330 C300 316 270 316 240 334 C210 316 180 316 154 330 C140 316 100 330 70 300 Z\" fill=\"#fbe9f2\" opacity=\"0.88\"/><path d=\"M240 30 C350 30 430 130 410 300 C380 330 340 316 326 330 C350 220 330 90 240 30 Z\" fill=\"#e6c6dc\" opacity=\"0.9\"/><path d=\"M240 100 C290 100 306 150 292 196 C284 240 262 268 240 268 C218 268 196 240 188 196 C174 150 190 100 240 100 Z\" fill=\"#e8394d\"/><path d=\"M240 100 C290 100 306 150 292 196 C284 240 262 268 240 268 C262 220 266 150 240 100 Z\" fill=\"#b8263a\"/><circle cx=\"196\" cy=\"290\" r=\"11\" fill=\"#2a1d18\"/><circle cx=\"284\" cy=\"290\" r=\"11\" fill=\"#2a1d18\"/><path d=\"M224 300 q16 13 32 0\" stroke=\"#2a1d18\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M112 180 C122 110 160 74 200 62\" stroke=\"#fff\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/></svg>",
+    "medusa_polipo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 600\"><ellipse cx=\"230\" cy=\"570\" rx=\"200\" ry=\"26\" fill=\"#8d95a3\"/><ellipse cx=\"230\" cy=\"562\" rx=\"170\" ry=\"16\" fill=\"#b3bac6\"/><path d=\"M230 560 C222 470 238 420 230 330\" stroke=\"#f0a8a0\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M230 460 C280 450 320 420 330 380\" stroke=\"#f0a8a0\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\"/><g stroke=\"#ffd0c4\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M196 230 q-60 -30 -84 -90\"/><path d=\"M200 200 q-30 -50 -24 -120\"/><path d=\"M230 190 V60\"/><path d=\"M260 200 q30 -50 24 -120\"/><path d=\"M264 230 q60 -30 84 -90\"/></g><path d=\"M230 170 C286 170 306 220 296 270 C286 320 260 344 230 344 C200 344 174 320 164 270 C154 220 174 170 230 170 Z\" fill=\"#ff8f7e\"/><path d=\"M230 170 C286 170 306 220 296 270 C286 320 260 344 230 344 C262 300 264 220 230 170 Z\" fill=\"#d9665a\"/><circle cx=\"206\" cy=\"252\" r=\"11\" fill=\"#2a1d18\"/><circle cx=\"254\" cy=\"252\" r=\"11\" fill=\"#2a1d18\"/><path d=\"M214 284 q16 14 32 0\" stroke=\"#2a1d18\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"338\" cy=\"352\" r=\"44\" fill=\"#fbe9f2\"/><path d=\"M338 308 A44 44 0 0 1 338 396 A32 44 0 0 0 338 308 Z\" fill=\"#e6c6dc\"/><circle cx=\"334\" cy=\"350\" r=\"16\" fill=\"#e8394d\"/></svg>",
+    "medusa_bolita": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 340\"><ellipse cx=\"210\" cy=\"306\" rx=\"190\" ry=\"26\" fill=\"#c9a76a\"/><ellipse cx=\"210\" cy=\"298\" rx=\"160\" ry=\"14\" fill=\"#e2c48a\"/><path d=\"M80 220 C70 130 140 80 214 84 C296 86 350 140 340 220 C334 280 280 300 210 300 C140 300 88 280 80 220 Z\" fill=\"#fbe0ea\"/><path d=\"M214 84 C296 86 350 140 340 220 C334 280 280 300 210 300 C290 250 290 140 214 84 Z\" fill=\"#e6bcd2\"/><circle cx=\"204\" cy=\"180\" r=\"44\" fill=\"#e8394d\" opacity=\"0.75\"/><path d=\"M140 224 q16 12 32 0 M232 224 q16 12 32 0\" stroke=\"#2a1d18\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M190 262 q14 -10 28 0\" stroke=\"#2a1d18\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M116 170 q14 -44 56 -58\" stroke=\"#fff\" stroke-width=\"11\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/><g stroke=\"#fbe0ea\" stroke-width=\"11\" stroke-linecap=\"round\"><path d=\"M110 268 l-22 14\"/><path d=\"M314 268 l22 14\"/><path d=\"M160 292 l-8 14\"/><path d=\"M262 292 l8 14\"/></g></svg>",
+    "dedo_menique": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 620\"><path d=\"M110 620 V200 C110 90 150 30 214 30 C280 30 320 90 320 200 V620 Z\" fill=\"#f2c39b\"/><path d=\"M250 38 C296 60 320 110 320 200 V620 H262 C290 420 290 180 250 38 Z\" fill=\"#e3a982\"/><path d=\"M146 180 C146 100 170 62 214 62 C260 62 284 100 284 180 C284 226 260 240 214 240 C170 240 146 226 146 180 Z\" fill=\"#ffe3dc\"/><path d=\"M160 210 C166 230 186 240 214 240 C244 240 264 230 270 210 C250 220 180 220 160 210 Z\" fill=\"#fff\"/><path d=\"M140 380 q74 24 150 0 M146 406 q70 20 138 0\" stroke=\"#c98a64\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "Cuando esta medusa la pasa mal, vuelve a ser bebé. Y crece otra vez desde cero.",
+      "clave": "vuelve a ser bebé",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"medusa_inmortal","x":0.34,"y":0.53,"ancho":500,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"flecha","x":0.62,"y":0.5,"ancho":140,"anim":"pop","en":"vuelve"},
+        {"svg":"medusa_polipo","x":0.82,"y":0.53,"ancho":290,"anim":"pop","en":"bebé"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Es chiquitita: mide unos 4,5 milímetros, menos que la uña de tu meñique.",
+      "voz": "Es chiquitita: mide unos cuatro milímetros y medio, menos que la uña de tu meñique.",
+      "clave": "4,5 milímetros",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"dedo_menique","x":0.45,"y":0.54,"ancho":460,"anim":"pop","en":0},
+        {"svg":"medusa_inmortal","x":0.45,"y":0.445,"ancho":80,"anim":"pop","en":"chiquitita"},
+        {"numero":"4,5 mm","x":0.77,"y":0.42,"color":"#d93427","tam":74,"en":"4,5"}
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Si se lastima o pasa hambre, se encoge, se traga sus tentáculos y se hace bolita en el fondo.",
+      "clave": "se hace bolita",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"medusa_bolita","x":0.5,"y":0.56,"ancho":680,"anim":"pop","en":0},
+        {"etiqueta":"modo bolita","x":0.5,"y":0.725,"color":"#b8263a","tam":56,"en":"bolita"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En un día o día y medio ya es un pólipo, su etapa de bebé. Y de ahí le brotan medusas nuevas.",
+      "clave": "un pólipo",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"medusa_polipo","x":0.4,"y":0.52,"ancho":520,"anim":"pop","en":0},
+        {"svg":"medusa_inmortal","x":0.8,"y":0.42,"ancho":200,"anim":"pop","idle":"flotar","en":"medusas"},
+        {"etiqueta":"pólipo","x":0.38,"y":0.745,"color":"#d9665a","tam":54,"en":"pólipo"},
+        {"numero":"24 a 36 horas","x":0.75,"y":0.6,"color":"#6b4fe0","tam":46,"en":"día"}
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "En un laboratorio lo hicieron hasta 10 veces en dos años. Pero ojo: si se la come un pez, no hay repetición.",
+      "voz": "En un laboratorio lo hicieron hasta diez veces en dos años. Pero ojo: si se la come un pez, no hay repetición.",
+      "clave": "10 veces",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"medusa_inmortal","x":0.78,"y":0.5,"ancho":290,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"pez_rojo","x":0.32,"y":0.52,"ancho":480,"anim":"pop","en":"pez"},
+        {"numero":"10 veces","x":0.5,"y":0.715,"color":"#6b4fe0","tam":88,"en":"10"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Volver a ser bebé: sin deudas, sin jefe y con siesta. Qué envidia.",
+      "clave": "sin deudas",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"Mide unos 4,5 mm; ante daño o hambre reabsorbe los tentáculos, baja al fondo como un quiste y en 24 a 36 horas se vuelve pólipo; en cautiverio, hasta 10 veces en dos años; peces y tortugas se la comen","fuente":"Natural History Museum, Londres (https://nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html)"},
+    {"dato":"Mismo ciclo y cifras de Shin Kubota; puede morir por depredadores","fuente":"Discover Magazine (https://www.discovermagazine.com/the-immortal-jellyfish-cheats-death-by-reverting-to-a-polyp-when-injured-or-stressed-49845)"}
+  ],
+  "nota": "Le dicen «inmortal», pero sí muere: se la comen o se enferma. Por eso el video no dice que viva para siempre."
+}

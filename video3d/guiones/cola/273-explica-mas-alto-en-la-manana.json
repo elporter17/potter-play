@@ -1,0 +1,94 @@
+{
+  "id": "explica-mas-alto-en-la-manana",
+  "motor": "explica",
+  "titulo": "Eres más alto en la mañana",
+  "categoria": "curiosidad",
+  "etiquetas": ["cuerpohumano", "estatura", "gravedad", "nasa", "datosrandom", "curiosidades"],
+  "descripcion": "Cada día la gravedad te quita como un centímetro, y cada noche te lo devuelve.",
+  "musica": "pop",
+  "paleta": { "a": "#ffe7a0", "b": "#2c5f9e" },
+  "gancho": "En la mañana amaneces más largo. De estatura, malpensado.",
+  "picardia": "Acostado rindes más. Ya tienes excusa.",
+  "dibujos": {
+    "columna_apretada": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 522\"><path d=\"M150 26 L70 16 V54 L150 70 Z M290 26 L370 16 V54 L290 70 Z\" fill=\"#d6c49c\"/><rect x=\"130\" y=\"20\" width=\"180\" height=\"62\" rx=\"16\" fill=\"#fff6e4\"/><path d=\"M250 20 h44 q16 0 16 16 v30 q0 16 -16 16 h-44 q20 -30 0 -62 Z\" fill=\"#e2d2b0\"/><rect x=\"118\" y=\"82\" width=\"204\" height=\"22\" rx=\"11\" fill=\"#5ab4ee\"/><rect x=\"118\" y=\"94.1\" width=\"204\" height=\"9.9\" rx=\"5\" fill=\"#2f86c4\"/><path d=\"M150 110 L70 100 V138 L150 154 Z M290 110 L370 100 V138 L290 154 Z\" fill=\"#d6c49c\"/><rect x=\"130\" y=\"104\" width=\"180\" height=\"62\" rx=\"16\" fill=\"#fff6e4\"/><path d=\"M250 104 h44 q16 0 16 16 v30 q0 16 -16 16 h-44 q20 -30 0 -62 Z\" fill=\"#e2d2b0\"/><rect x=\"118\" y=\"166\" width=\"204\" height=\"22\" rx=\"11\" fill=\"#5ab4ee\"/><rect x=\"118\" y=\"178.1\" width=\"204\" height=\"9.9\" rx=\"5\" fill=\"#2f86c4\"/><path d=\"M150 194 L70 184 V222 L150 238 Z M290 194 L370 184 V222 L290 238 Z\" fill=\"#d6c49c\"/><rect x=\"130\" y=\"188\" width=\"180\" height=\"62\" rx=\"16\" fill=\"#fff6e4\"/><path d=\"M250 188 h44 q16 0 16 16 v30 q0 16 -16 16 h-44 q20 -30 0 -62 Z\" fill=\"#e2d2b0\"/><rect x=\"118\" y=\"250\" width=\"204\" height=\"22\" rx=\"11\" fill=\"#5ab4ee\"/><rect x=\"118\" y=\"262.1\" width=\"204\" height=\"9.9\" rx=\"5\" fill=\"#2f86c4\"/><path d=\"M150 278 L70 268 V306 L150 322 Z M290 278 L370 268 V306 L290 322 Z\" fill=\"#d6c49c\"/><rect x=\"130\" y=\"272\" width=\"180\" height=\"62\" rx=\"16\" fill=\"#fff6e4\"/><path d=\"M250 272 h44 q16 0 16 16 v30 q0 16 -16 16 h-44 q20 -30 0 -62 Z\" fill=\"#e2d2b0\"/><rect x=\"118\" y=\"334\" width=\"204\" height=\"22\" rx=\"11\" fill=\"#5ab4ee\"/><rect x=\"118\" y=\"346.1\" width=\"204\" height=\"9.9\" rx=\"5\" fill=\"#2f86c4\"/><path d=\"M150 362 L70 352 V390 L150 406 Z M290 362 L370 352 V390 L290 406 Z\" fill=\"#d6c49c\"/><rect x=\"130\" y=\"356\" width=\"180\" height=\"62\" rx=\"16\" fill=\"#fff6e4\"/><path d=\"M250 356 h44 q16 0 16 16 v30 q0 16 -16 16 h-44 q20 -30 0 -62 Z\" fill=\"#e2d2b0\"/><rect x=\"118\" y=\"418\" width=\"204\" height=\"22\" rx=\"11\" fill=\"#5ab4ee\"/><rect x=\"118\" y=\"430.1\" width=\"204\" height=\"9.9\" rx=\"5\" fill=\"#2f86c4\"/><path d=\"M150 446 L70 436 V474 L150 490 Z M290 446 L370 436 V474 L290 490 Z\" fill=\"#d6c49c\"/><rect x=\"130\" y=\"440\" width=\"180\" height=\"62\" rx=\"16\" fill=\"#fff6e4\"/><path d=\"M250 440 h44 q16 0 16 16 v30 q0 16 -16 16 h-44 q20 -30 0 -62 Z\" fill=\"#e2d2b0\"/></svg>",
+    "columna_estirada": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 642\"><path d=\"M150 26 L70 16 V54 L150 70 Z M290 26 L370 16 V54 L290 70 Z\" fill=\"#d6c49c\"/><rect x=\"130\" y=\"20\" width=\"180\" height=\"62\" rx=\"16\" fill=\"#fff6e4\"/><path d=\"M250 20 h44 q16 0 16 16 v30 q0 16 -16 16 h-44 q20 -30 0 -62 Z\" fill=\"#e2d2b0\"/><rect x=\"136\" y=\"82\" width=\"168\" height=\"46\" rx=\"18\" fill=\"#5ab4ee\"/><rect x=\"136\" y=\"107.3\" width=\"168\" height=\"20.7\" rx=\"9\" fill=\"#2f86c4\"/><path d=\"M150 134 L70 124 V162 L150 178 Z M290 134 L370 124 V162 L290 178 Z\" fill=\"#d6c49c\"/><rect x=\"130\" y=\"128\" width=\"180\" height=\"62\" rx=\"16\" fill=\"#fff6e4\"/><path d=\"M250 128 h44 q16 0 16 16 v30 q0 16 -16 16 h-44 q20 -30 0 -62 Z\" fill=\"#e2d2b0\"/><rect x=\"136\" y=\"190\" width=\"168\" height=\"46\" rx=\"18\" fill=\"#5ab4ee\"/><rect x=\"136\" y=\"215.3\" width=\"168\" height=\"20.7\" rx=\"9\" fill=\"#2f86c4\"/><path d=\"M150 242 L70 232 V270 L150 286 Z M290 242 L370 232 V270 L290 286 Z\" fill=\"#d6c49c\"/><rect x=\"130\" y=\"236\" width=\"180\" height=\"62\" rx=\"16\" fill=\"#fff6e4\"/><path d=\"M250 236 h44 q16 0 16 16 v30 q0 16 -16 16 h-44 q20 -30 0 -62 Z\" fill=\"#e2d2b0\"/><rect x=\"136\" y=\"298\" width=\"168\" height=\"46\" rx=\"18\" fill=\"#5ab4ee\"/><rect x=\"136\" y=\"323.3\" width=\"168\" height=\"20.7\" rx=\"9\" fill=\"#2f86c4\"/><path d=\"M150 350 L70 340 V378 L150 394 Z M290 350 L370 340 V378 L290 394 Z\" fill=\"#d6c49c\"/><rect x=\"130\" y=\"344\" width=\"180\" height=\"62\" rx=\"16\" fill=\"#fff6e4\"/><path d=\"M250 344 h44 q16 0 16 16 v30 q0 16 -16 16 h-44 q20 -30 0 -62 Z\" fill=\"#e2d2b0\"/><rect x=\"136\" y=\"406\" width=\"168\" height=\"46\" rx=\"18\" fill=\"#5ab4ee\"/><rect x=\"136\" y=\"431.3\" width=\"168\" height=\"20.7\" rx=\"9\" fill=\"#2f86c4\"/><path d=\"M150 458 L70 448 V486 L150 502 Z M290 458 L370 448 V486 L290 502 Z\" fill=\"#d6c49c\"/><rect x=\"130\" y=\"452\" width=\"180\" height=\"62\" rx=\"16\" fill=\"#fff6e4\"/><path d=\"M250 452 h44 q16 0 16 16 v30 q0 16 -16 16 h-44 q20 -30 0 -62 Z\" fill=\"#e2d2b0\"/><rect x=\"136\" y=\"514\" width=\"168\" height=\"46\" rx=\"18\" fill=\"#5ab4ee\"/><rect x=\"136\" y=\"539.3\" width=\"168\" height=\"20.7\" rx=\"9\" fill=\"#2f86c4\"/><path d=\"M150 566 L70 556 V594 L150 610 Z M290 566 L370 556 V594 L290 610 Z\" fill=\"#d6c49c\"/><rect x=\"130\" y=\"560\" width=\"180\" height=\"62\" rx=\"16\" fill=\"#fff6e4\"/><path d=\"M250 560 h44 q16 0 16 16 v30 q0 16 -16 16 h-44 q20 -30 0 -62 Z\" fill=\"#e2d2b0\"/></svg>",
+    "regla_estatura": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 900\"><rect x=\"10\" y=\"10\" width=\"100\" height=\"880\" rx=\"14\" fill=\"#ffd23f\"/><path d=\"M80 10 H96 Q110 10 110 24 V876 Q110 890 96 890 H80 Z\" fill=\"#d9a520\"/><g stroke=\"#5a4210\" stroke-width=\"8\" stroke-linecap=\"round\"><path d=\"M14 40 h60\"/><path d=\"M14 81 h32\"/><path d=\"M14 122 h32\"/><path d=\"M14 163 h32\"/><path d=\"M14 204 h32\"/><path d=\"M14 245 h60\"/><path d=\"M14 286 h32\"/><path d=\"M14 327 h32\"/><path d=\"M14 368 h32\"/><path d=\"M14 409 h32\"/><path d=\"M14 450 h60\"/><path d=\"M14 491 h32\"/><path d=\"M14 532 h32\"/><path d=\"M14 573 h32\"/><path d=\"M14 614 h32\"/><path d=\"M14 655 h60\"/><path d=\"M14 696 h32\"/><path d=\"M14 737 h32\"/><path d=\"M14 778 h32\"/><path d=\"M14 819 h32\"/><path d=\"M14 860 h60\"/></g></svg>",
+    "astronauta_largo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 640\"><rect x=\"82\" y=\"150\" width=\"136\" height=\"230\" rx=\"24\" fill=\"#8d95a3\"/><path d=\"M96 200 L34 300\" stroke=\"#e3e8f0\" stroke-width=\"44\" stroke-linecap=\"round\"/><path d=\"M204 200 L266 110\" stroke=\"#c5ccd8\" stroke-width=\"44\" stroke-linecap=\"round\"/><rect x=\"96\" y=\"390\" width=\"48\" height=\"220\" rx=\"22\" fill=\"#e3e8f0\"/><rect x=\"156\" y=\"390\" width=\"48\" height=\"220\" rx=\"22\" fill=\"#c5ccd8\"/><rect x=\"90\" y=\"590\" width=\"58\" height=\"34\" rx=\"14\" fill=\"#5a6478\"/><rect x=\"152\" y=\"590\" width=\"58\" height=\"34\" rx=\"14\" fill=\"#5a6478\"/><rect x=\"84\" y=\"160\" width=\"132\" height=\"260\" rx=\"34\" fill=\"#f4f6f8\"/><path d=\"M176 160 h6 q34 0 34 34 v192 q0 34 -34 34 h-6 Z\" fill=\"#cfd6e0\"/><rect x=\"112\" y=\"232\" width=\"76\" height=\"46\" rx=\"10\" fill=\"#4d5b73\"/><circle cx=\"130\" cy=\"255\" r=\"8\" fill=\"#e8394d\"/><circle cx=\"154\" cy=\"255\" r=\"8\" fill=\"#6be08a\"/><circle cx=\"150\" cy=\"96\" r=\"84\" fill=\"#f4f6f8\"/><path d=\"M150 12 A84 84 0 0 1 150 180 A60 84 0 0 0 150 12 Z\" fill=\"#cfd6e0\"/><rect x=\"88\" y=\"54\" width=\"124\" height=\"88\" rx=\"40\" fill=\"#1d2a4a\"/><circle cx=\"126\" cy=\"92\" r=\"13\" fill=\"#fff\"/><circle cx=\"174\" cy=\"92\" r=\"13\" fill=\"#fff\"/><circle cx=\"127\" cy=\"94\" r=\"6\" fill=\"#1d1d2b\"/><circle cx=\"173\" cy=\"94\" r=\"6\" fill=\"#1d1d2b\"/><path d=\"M130 118 Q150 134 170 118\" stroke=\"#fff\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"304\" r=\"24\" fill=\"#ff7a3c\"/><circle cx=\"266\" cy=\"106\" r=\"24\" fill=\"#ff7a3c\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Cuando te levantas mides como un centímetro más que cuando te acuestas.",
+      "clave": "un centímetro más",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"sol","x":0.8,"y":0.34,"ancho":220,"anim":"pop","idle":"balanceo","en":0},
+        {"svg":"regla_estatura","x":0.24,"y":0.54,"ancho":145,"anim":"pop","en":0},
+        {"svg":"persona","x":0.5,"y":0.55,"ancho":400,"anim":"pop","en":0},
+        {"etiqueta":"+ 1 cm","x":0.78,"y":0.55,"color":"#2f9e5a","tam":66,"en":"centímetro"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Durante el día la gravedad te va aplastando: la columna, las rodillas y los tobillos.",
+      "clave": "te va aplastando",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"columna_apretada","x":0.5,"y":0.55,"ancho":520,"anim":"pop","en":0},
+        {"svg":"flecha_peso","x":0.2,"y":0.42,"ancho":120,"anim":"caer","en":"gravedad"},
+        {"svg":"flecha_peso","x":0.8,"y":0.42,"ancho":120,"anim":"caer","en":"gravedad"},
+        {"etiqueta":"apachurrada","x":0.5,"y":0.755,"color":"#d93427","tam":50,"en":"columna"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Pero de noche te acuestas, deja de apretarte de arriba abajo, y te vuelves a estirar.",
+      "clave": "te vuelves a estirar",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"columna_estirada","x":0.78,"y":0.4,"ancho":200,"anim":"pop","en":"estirar"},
+        {"svg":"cama","x":0.5,"y":0.62,"ancho":900,"anim":"pop","en":0},
+        {"svg":"luna","x":0.2,"y":0.37,"ancho":190,"anim":"pop","en":0},
+        {"svg":"zzz","x":0.42,"y":0.42,"ancho":170,"anim":"pop","idle":"flotar","en":0},
+        {"etiqueta":"cargando estatura","x":0.5,"y":0.75,"color":"#2f9e5a","tam":46,"en":"estirar"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "En el espacio se nota más: los astronautas crecen cerca del 3 por ciento en pocos días.",
+      "voz": "En el espacio se nota más: los astronautas crecen cerca del tres por ciento en pocos días.",
+      "clave": "crecen cerca del 3 por ciento",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"astronauta_largo","x":0.36,"y":0.53,"ancho":330,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"regla_estatura","x":0.68,"y":0.53,"ancho":125,"anim":"pop","en":"crecen"},
+        {"numero":"+ 3 %","x":0.68,"y":0.735,"color":"#2f9e5a","tam":110,"en":"3"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Kate Rubins pasó de 171 centímetros a 174. Pero al volver a la Tierra, la gravedad te cobra todo.",
+      "voz": "Kate Rubins pasó de ciento setenta y un centímetros a ciento setenta y cuatro. Pero al volver a la Tierra, la gravedad te cobra todo.",
+      "clave": "la gravedad te cobra todo",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"astronauta_largo","x":0.3,"y":0.52,"ancho":330,"anim":"pop","idle":"flotar","en":0},
+        {"numero":"171 cm","x":0.7,"y":0.36,"color":"#2f6fd0","tam":96,"en":"171"},
+        {"numero":"174 cm","x":0.7,"y":0.45,"color":"#2f9e5a","tam":116,"en":"174"},
+        {"svg":"tierra","x":0.7,"y":0.63,"ancho":340,"anim":"pop","en":"Tierra"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Consejo: si mentiste con tu estatura, pon la cita tempranito.",
+      "clave": "pon la cita tempranito",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"La estatura baja durante el día porque la gravedad nos comprime y se recupera acostados; en el espacio aumenta cerca de 3 % en los primeros 3 o 4 días y al volver se pierde; Kate Rubins pasó de 171 a 174,4 cm","fuente":"NASA, What's Your Space Height? (https://www.nasa.gov/wp-content/uploads/2018/05/whatisyourspaceheight.pdf)"},
+    {"dato":"Columna, rodillas y tobillos se comprimen cerca de 1 cm en total durante el día; al dormir se recupera","fuente":"Universidad de Illinois (https://mechse.illinois.edu/news/blogs/how-get-taller-any-age)"},
+    {"dato":"Sin el peso de la gravedad, la columna se estira","fuente":"Agencia Espacial Canadiense (https://www.asc-csa.gc.ca/eng/youth-educators/activities/fun-experiments/astronauts-taller-in-space.asp)"}
+  ],
+  "nota": "El centímetro es un promedio y cambia de persona a persona. No es una forma de crecer: se pierde igual cada día. El 3 % también es un promedio."
+}

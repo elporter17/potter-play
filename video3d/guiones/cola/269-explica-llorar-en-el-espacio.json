@@ -1,0 +1,87 @@
+{
+  "id": "explica-llorar-en-el-espacio",
+  "motor": "explica",
+  "titulo": "¿Y si lloras en el espacio?",
+  "categoria": "curiosidad",
+  "etiquetas": ["quepasaria", "espacio", "astronauta", "estacionespacial", "datosrandom", "curiosidades"],
+  "descripcion": "Las lágrimas no caen: se te quedan pegadas en una bola que crece. Mejor supéralo en tierra.",
+  "musica": "lofi",
+  "paleta": { "a": "#bfe6ff", "b": "#1c1645" },
+  "gancho": "En el espacio nadie te seca las lágrimas. Ni la gravedad.",
+  "picardia": "Eso ya no es despecho: es una pecera.",
+  "dibujos": {
+    "cara_llora": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 620\"><path d=\"M60 620 C60 500 150 470 280 470 C410 470 500 500 500 620 Z\" fill=\"#ff7a3c\"/><path d=\"M360 476 C450 490 500 520 500 620 H390 C400 560 390 510 360 476 Z\" fill=\"#d95a20\"/><path d=\"M190 470 Q280 540 370 470 V440 H190 Z\" fill=\"#e3a982\"/><path d=\"M170 476 Q280 560 390 476\" stroke=\"#f4f6f8\" stroke-width=\"26\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M110 250 C110 110 180 50 280 50 C380 50 450 110 450 250 V300 C450 410 380 470 280 470 C180 470 110 410 110 300 Z\" fill=\"#f2c39b\"/><path d=\"M340 58 C410 84 450 140 450 250 V300 C450 410 380 470 280 470 C370 430 400 350 390 250 C384 160 370 100 340 58 Z\" fill=\"#e3a982\"/><ellipse cx=\"100\" cy=\"280\" rx=\"26\" ry=\"42\" fill=\"#e3a982\"/><ellipse cx=\"460\" cy=\"280\" rx=\"26\" ry=\"42\" fill=\"#d39874\"/><path d=\"M100 220 C90 120 130 60 180 50 C170 20 220 4 250 26 C280 -6 340 6 346 40 C420 44 474 120 456 222 C430 160 390 130 320 130 C230 130 140 140 100 220 Z\" fill=\"#4a3426\"/><g stroke=\"#4a3426\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M160 226 Q196 196 236 206\"/><path d=\"M400 226 Q364 196 324 206\"/></g><circle cx=\"204\" cy=\"270\" r=\"36\" fill=\"#fff\"/><circle cx=\"356\" cy=\"270\" r=\"36\" fill=\"#fff\"/><circle cx=\"208\" cy=\"276\" r=\"17\" fill=\"#3a2a22\"/><circle cx=\"352\" cy=\"276\" r=\"17\" fill=\"#3a2a22\"/><circle cx=\"214\" cy=\"269\" r=\"6\" fill=\"#fff\"/><circle cx=\"358\" cy=\"269\" r=\"6\" fill=\"#fff\"/><path d=\"M280 290 Q262 338 280 346 Q296 350 302 340\" stroke=\"#c98a64\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M230 412 Q280 376 330 412\" stroke=\"#9a4a3a\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><g fill=\"#ff9a8a\" opacity=\"0.55\"><ellipse cx=\"164\" cy=\"348\" rx=\"32\" ry=\"20\"/><ellipse cx=\"396\" cy=\"348\" rx=\"32\" ry=\"20\"/></g></svg>",
+    "cara_bola": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 620\"><path d=\"M60 620 C60 500 150 470 280 470 C410 470 500 500 500 620 Z\" fill=\"#ff7a3c\"/><path d=\"M360 476 C450 490 500 520 500 620 H390 C400 560 390 510 360 476 Z\" fill=\"#d95a20\"/><path d=\"M190 470 Q280 540 370 470 V440 H190 Z\" fill=\"#e3a982\"/><path d=\"M170 476 Q280 560 390 476\" stroke=\"#f4f6f8\" stroke-width=\"26\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M110 250 C110 110 180 50 280 50 C380 50 450 110 450 250 V300 C450 410 380 470 280 470 C180 470 110 410 110 300 Z\" fill=\"#f2c39b\"/><path d=\"M340 58 C410 84 450 140 450 250 V300 C450 410 380 470 280 470 C370 430 400 350 390 250 C384 160 370 100 340 58 Z\" fill=\"#e3a982\"/><ellipse cx=\"100\" cy=\"280\" rx=\"26\" ry=\"42\" fill=\"#e3a982\"/><ellipse cx=\"460\" cy=\"280\" rx=\"26\" ry=\"42\" fill=\"#d39874\"/><path d=\"M100 220 C90 120 130 60 180 50 C170 20 220 4 250 26 C280 -6 340 6 346 40 C420 44 474 120 456 222 C430 160 390 130 320 130 C230 130 140 140 100 220 Z\" fill=\"#4a3426\"/><g stroke=\"#4a3426\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M160 226 Q196 196 236 206\"/><path d=\"M400 226 Q364 196 324 206\"/></g><circle cx=\"204\" cy=\"270\" r=\"36\" fill=\"#fff\"/><circle cx=\"356\" cy=\"270\" r=\"36\" fill=\"#fff\"/><circle cx=\"208\" cy=\"276\" r=\"17\" fill=\"#3a2a22\"/><circle cx=\"352\" cy=\"276\" r=\"17\" fill=\"#3a2a22\"/><circle cx=\"214\" cy=\"269\" r=\"6\" fill=\"#fff\"/><circle cx=\"358\" cy=\"269\" r=\"6\" fill=\"#fff\"/><path d=\"M280 290 Q262 338 280 346 Q296 350 302 340\" stroke=\"#c98a64\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M230 412 Q280 376 330 412\" stroke=\"#9a4a3a\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><g fill=\"#ff9a8a\" opacity=\"0.55\"><ellipse cx=\"164\" cy=\"348\" rx=\"32\" ry=\"20\"/><ellipse cx=\"396\" cy=\"348\" rx=\"32\" ry=\"20\"/></g><path d=\"M136 276 C130 220 170 196 210 200 C256 202 280 232 274 280 C270 330 236 350 200 346 C164 344 140 322 136 276 Z\" fill=\"#6cc4f5\" opacity=\"0.72\"/><path d=\"M136 276 C130 220 170 196 210 200 C256 202 280 232 274 280 C270 330 236 350 200 346 C164 344 140 322 136 276 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\" opacity=\"0.95\"/><path d=\"M166 246 Q180 224 204 222\" stroke=\"#fff\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "cara_bola_grande": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 620\"><path d=\"M60 620 C60 500 150 470 280 470 C410 470 500 500 500 620 Z\" fill=\"#ff7a3c\"/><path d=\"M360 476 C450 490 500 520 500 620 H390 C400 560 390 510 360 476 Z\" fill=\"#d95a20\"/><path d=\"M190 470 Q280 540 370 470 V440 H190 Z\" fill=\"#e3a982\"/><path d=\"M170 476 Q280 560 390 476\" stroke=\"#f4f6f8\" stroke-width=\"26\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M110 250 C110 110 180 50 280 50 C380 50 450 110 450 250 V300 C450 410 380 470 280 470 C180 470 110 410 110 300 Z\" fill=\"#f2c39b\"/><path d=\"M340 58 C410 84 450 140 450 250 V300 C450 410 380 470 280 470 C370 430 400 350 390 250 C384 160 370 100 340 58 Z\" fill=\"#e3a982\"/><ellipse cx=\"100\" cy=\"280\" rx=\"26\" ry=\"42\" fill=\"#e3a982\"/><ellipse cx=\"460\" cy=\"280\" rx=\"26\" ry=\"42\" fill=\"#d39874\"/><path d=\"M100 220 C90 120 130 60 180 50 C170 20 220 4 250 26 C280 -6 340 6 346 40 C420 44 474 120 456 222 C430 160 390 130 320 130 C230 130 140 140 100 220 Z\" fill=\"#4a3426\"/><g stroke=\"#4a3426\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M160 226 Q196 196 236 206\"/><path d=\"M400 226 Q364 196 324 206\"/></g><circle cx=\"204\" cy=\"270\" r=\"36\" fill=\"#fff\"/><circle cx=\"356\" cy=\"270\" r=\"36\" fill=\"#fff\"/><circle cx=\"208\" cy=\"276\" r=\"17\" fill=\"#3a2a22\"/><circle cx=\"352\" cy=\"276\" r=\"17\" fill=\"#3a2a22\"/><circle cx=\"214\" cy=\"269\" r=\"6\" fill=\"#fff\"/><circle cx=\"358\" cy=\"269\" r=\"6\" fill=\"#fff\"/><path d=\"M280 290 Q262 338 280 346 Q296 350 302 340\" stroke=\"#c98a64\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M230 412 Q280 376 330 412\" stroke=\"#9a4a3a\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><g fill=\"#ff9a8a\" opacity=\"0.55\"><ellipse cx=\"164\" cy=\"348\" rx=\"32\" ry=\"20\"/><ellipse cx=\"396\" cy=\"348\" rx=\"32\" ry=\"20\"/></g><path d=\"M126 280 C116 210 170 180 226 196 C262 206 296 208 330 196 C396 180 446 210 436 280 C430 340 390 364 344 348 C304 336 262 336 222 350 C174 364 132 342 126 280 Z\" fill=\"#6cc4f5\" opacity=\"0.72\"/><path d=\"M126 280 C116 210 170 180 226 196 C262 206 296 208 330 196 C396 180 446 210 436 280 C430 340 390 364 344 348 C304 336 262 336 222 350 C174 364 132 342 126 280 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\" opacity=\"0.95\"/><path d=\"M158 244 Q176 214 212 214 M350 214 Q388 212 404 240\" stroke=\"#fff\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "toalla_rosa": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 460\"><rect x=\"20\" y=\"30\" width=\"380\" height=\"24\" rx=\"12\" fill=\"#8d95a3\"/><path d=\"M80 40 H340 V400 H80 Z\" fill=\"#ff8fb0\"/><path d=\"M270 40 H340 V400 H270 Z\" fill=\"#e0688e\"/><path d=\"M80 300 H340 V326 H80 Z M80 344 H340 V356 H80 Z\" fill=\"#fff\"/><path d=\"M92 400 v36 M120 400 v36 M150 400 v36 M180 400 v36 M210 400 v36 M240 400 v36 M270 400 v36 M300 400 v36 M330 400 v36\" stroke=\"#fff\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M110 70 V270\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\" opacity=\"0.6\"/></svg>",
+    "ojo_con_bola": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 460\"><path d=\"M40 230 Q280 40 520 230 Q280 420 40 230 Z\" fill=\"#ffd9d9\" stroke=\"#f4f6f8\" stroke-width=\"12\" stroke-linejoin=\"round\"/><g stroke=\"#e0483d\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M74 230 l40 -10 l24 16 M96 256 l36 4 l20 20\"/><path d=\"M486 230 l-40 -10 l-24 16 M464 256 l-36 4 l-20 20\"/></g><circle cx=\"280\" cy=\"230\" r=\"92\" fill=\"#8a5a34\"/><circle cx=\"280\" cy=\"230\" r=\"44\" fill=\"#1d1d2b\"/><path d=\"M130 210 C130 100 230 40 310 50 C420 60 470 160 440 270 C420 370 340 430 250 410 C170 396 130 310 130 210 Z\" fill=\"#6cc4f5\" opacity=\"0.6\"/><path d=\"M130 210 C130 100 230 40 310 50 C420 60 470 160 440 270 C420 370 340 430 250 410 C170 396 130 310 130 210 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"11\"/><path d=\"M176 180 Q196 110 260 90\" stroke=\"#fff\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "¿Se puede llorar en el espacio? Llorar, sí. Lo que no pasa es que las lágrimas caigan.",
+      "clave": "las lágrimas caigan",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"estacion","x":0.5,"y":0.35,"ancho":560,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"cara_llora","x":0.5,"y":0.6,"ancho":520,"anim":"pop","en":"Llorar"},
+        {"svg":"gota","x":0.17,"y":0.55,"ancho":110,"anim":"pop","idle":"flotar","en":"lágrimas"},
+        {"svg":"tache","x":0.17,"y":0.55,"ancho":130,"anim":"pop","en":"caigan"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Allá todo flota, así que se te quedan pegadas al ojo y forman una bola de agua.",
+      "clave": "una bola de agua",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"cara_bola","x":0.5,"y":0.52,"ancho":760,"anim":"pop","en":0},
+        {"etiqueta":"no se va","x":0.25,"y":0.31,"color":"#2f6fd0","tam":50,"a":[0.36,0.46],"en":"bola"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Si sigues llorando, la bola crece, te cruza la nariz y se pasa al otro ojo.",
+      "clave": "se pasa al otro ojo",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"cara_bola_grande","x":0.5,"y":0.52,"ancho":760,"anim":"pop","en":0},
+        {"etiqueta":"dos ojos por uno","x":0.5,"y":0.74,"color":"#d93427","tam":52,"en":"otro"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y encima arde: esa bola salada irrita el ojo y te deja viendo borroso.",
+      "clave": "arde",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"ojo_con_bola","x":0.5,"y":0.55,"ancho":820,"anim":"pop","en":0},
+        {"svg":"fuego","x":0.5,"y":0.355,"ancho":190,"anim":"pop","idle":"latido","en":"arde"},
+        {"etiqueta":"borroso","x":0.5,"y":0.735,"color":"#6b4fe0","tam":56,"en":"borroso"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "El astronauta Chris Hadfield lo mostró en la estación echándose agua en un ojo. ¿La solución? Una toalla.",
+      "clave": "Una toalla",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"cara_bola","x":0.38,"y":0.5,"ancho":560,"anim":"pop","en":0},
+        {"svg":"botella_agua","x":0.82,"y":0.42,"ancho":130,"anim":"pop","idle":"balanceo","en":"agua"},
+        {"svg":"toalla_rosa","x":0.76,"y":0.63,"ancho":340,"anim":"pop","en":"toalla"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que si te van a dejar, que sea en tierra firme.",
+      "clave": "en tierra firme",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"En la estación las lágrimas no caen: el agua forma una bola en el ojo que crece, cruza la nariz hasta el otro ojo o se quita con una toalla; Hadfield usó agua de beber para mostrarlo","fuente":"Agencia Espacial Canadiense (https://www.asc-csa.gc.ca/eng/multimedia/search/video/17848)"},
+    {"dato":"Las lágrimas se juntan en una gota salada que irrita los ojos y nubla la vista","fuente":"Gizmodo (https://gizmodo.com/in-space-no-one-can-hear-you-cry-5976224)"},
+    {"dato":"«Tus ojos sí lloran en el espacio, pero las lágrimas no caen»","fuente":"NBC News (https://www.nbcnews.com/science/cosmic-log/why-you-better-not-cry-space-flna1c9304803)"}
+  ],
+  "nota": "Habla de llorar dentro de la estación, sin casco. Hadfield no lloró de verdad: usó agua de beber para la demostración. Es canadiense, de la Agencia Espacial Canadiense."
+}

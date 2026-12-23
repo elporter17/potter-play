@@ -1,0 +1,87 @@
+{
+  "id": "explica-oro-choque-de-estrellas",
+  "motor": "explica",
+  "titulo": "Tu anillo viene de un choque",
+  "categoria": "curiosidad",
+  "etiquetas": ["oro", "espacio", "estrellas", "ciencia", "datosrandom", "curiosidades"],
+  "descripcion": "El oro de tu anillo muy probablemente se formó cuando chocaron dos estrellas de neutrones.",
+  "musica": "lofi",
+  "paleta": { "a": "#ffe9a0", "b": "#d99a1e" },
+  "gancho": "Ese oro que traes puesto es chatarra de un choque.",
+  "picardia": "Se juntan dos, saltan chispas y sale un anillo. Pasa mucho.",
+  "dibujos": {
+    "anillo_oro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 480\"><ellipse cx=\"210\" cy=\"456\" rx=\"140\" ry=\"14\" fill=\"#000\" opacity=\"0.16\"/><circle cx=\"210\" cy=\"300\" r=\"136\" fill=\"none\" stroke=\"#e8b01e\" stroke-width=\"44\"/><path d=\"M210 142 A158 158 0 0 1 210 458 A138 158 0 0 0 304 300 A114 114 0 0 0 210 186 Z\" fill=\"#b8830f\" opacity=\"0.8\"/><path d=\"M96 250 A124 124 0 0 1 150 192\" stroke=\"#fff3b8\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M160 150 L176 178 H244 L260 150 Z\" fill=\"#c9930f\"/><path d=\"M130 70 L170 24 H250 L290 70 L210 164 Z\" fill=\"#8fe3ff\"/><path d=\"M130 70 H290 L210 164 Z\" fill=\"#5fc4f0\"/><path d=\"M170 24 L186 70 L210 164 L234 70 L250 24 Z\" fill=\"#d6f6ff\"/><path d=\"M186 70 H234 L210 164 Z\" fill=\"#a8ecff\"/><g fill=\"#fff\"><path d=\"M330 30 l8 24 l24 8 l-24 8 l-8 24 l-8 -24 l-24 -8 l24 -8 Z\"/><path d=\"M80 110 l6 16 l16 6 l-16 6 l-6 16 l-6 -16 l-16 -6 l16 -6 Z\"/></g></svg>",
+    "estrellas_neutrones": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 560\"><g fill=\"none\" stroke=\"#7fb4ff\" stroke-width=\"11\" stroke-linecap=\"round\" opacity=\"0.75\"><path d=\"M200 210 C230 60 470 20 620 130\"/><path d=\"M600 350 C570 500 330 540 180 430\"/></g><path d=\"M640 146 l-44 -8 l20 -34 Z\" fill=\"#7fb4ff\"/><path d=\"M160 414 l44 8 l-20 34 Z\" fill=\"#7fb4ff\"/><circle cx=\"210\" cy=\"290\" r=\"135\" fill=\"#9fd0ff\" opacity=\"0.25\"/><circle cx=\"210\" cy=\"290\" r=\"100\" fill=\"#cfe8ff\"/><path d=\"M210 190 A100 100 0 0 1 210 390 A70 100 0 0 0 210 190 Z\" fill=\"#7fb4ff\"/><ellipse cx=\"170\" cy=\"245\" rx=\"28.000000000000004\" ry=\"16\" fill=\"#fff\" transform=\"rotate(-35 170 245)\"/><circle cx=\"590\" cy=\"270\" r=\"135\" fill=\"#9fd0ff\" opacity=\"0.25\"/><circle cx=\"590\" cy=\"270\" r=\"100\" fill=\"#cfe8ff\"/><path d=\"M590 170 A100 100 0 0 1 590 370 A70 100 0 0 0 590 170 Z\" fill=\"#7fb4ff\"/><ellipse cx=\"550\" cy=\"225\" rx=\"28.000000000000004\" ry=\"16\" fill=\"#fff\" transform=\"rotate(-35 550 225)\"/></svg>",
+    "choque_estrellas": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 640\"><defs><radialGradient id=\"z\" cx=\".5\" cy=\".5\" r=\".5\"><stop offset=\"0\" stop-color=\"#fff\"/><stop offset=\".35\" stop-color=\"#ffe98a\"/><stop offset=\".7\" stop-color=\"#ff9a3a\" stop-opacity=\".75\"/><stop offset=\"1\" stop-color=\"#ff5a3a\" stop-opacity=\"0\"/></radialGradient></defs><path d=\"M400 0 L440 210 L600 60 L520 240 L790 200 L560 320 L790 440 L520 400 L600 580 L440 430 L400 640 L360 430 L200 580 L280 400 L10 440 L240 320 L10 200 L280 240 L200 60 L360 210 Z\" fill=\"#ff7a2a\"/><circle cx=\"400\" cy=\"320\" r=\"230\" fill=\"url(#z)\"/><g fill=\"#ffd23f\" stroke=\"#c98f10\" stroke-width=\"5\"><circle cx=\"150\" cy=\"130\" r=\"17\"/><circle cx=\"660\" cy=\"130\" r=\"20\"/><circle cx=\"700\" cy=\"330\" r=\"15\"/><circle cx=\"120\" cy=\"330\" r=\"18\"/><circle cx=\"250\" cy=\"560\" r=\"16\"/><circle cx=\"560\" cy=\"570\" r=\"19\"/><circle cx=\"500\" cy=\"70\" r=\"13\"/><circle cx=\"300\" cy=\"90\" r=\"14\"/><circle cx=\"690\" cy=\"500\" r=\"13\"/></g></svg>",
+    "tierra_oro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><circle cx=\"200\" cy=\"200\" r=\"176\" fill=\"#f2b81e\"/><path d=\"M200 24 A176 176 0 0 1 200 376 A140 176 0 0 0 200 24 Z\" fill=\"#c08a0f\"/><g fill=\"#ffdc6b\"><path d=\"M90 130 C110 80 170 70 190 100 C200 140 160 150 150 190 C130 220 90 200 84 170 Z\"/><path d=\"M230 90 L300 110 L320 160 L270 150 Z\"/><path d=\"M220 220 C260 200 300 220 296 260 C290 310 260 330 244 300 C240 270 216 250 220 220 Z\"/></g><path d=\"M80 130 A140 140 0 0 1 130 78\" stroke=\"#fff6cf\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M340 30 l9 26 l26 9 l-26 9 l-9 26 l-9 -26 l-26 -9 l26 -9 Z\" fill=\"#fff\"/></svg>",
+    "magnetar_enojado": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 560\"><g fill=\"none\" stroke=\"#c89aff\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M300 190 C160 20 20 140 60 280 C90 400 220 420 290 370\"/><path d=\"M300 190 C440 20 580 140 540 280 C510 400 380 420 310 370\"/><path d=\"M300 190 C220 90 130 170 150 280 C164 350 230 370 290 370\"/><path d=\"M300 190 C380 90 470 170 450 280 C436 350 370 370 310 370\"/></g><path d=\"M286 184 L300 10 L314 184 Z\" fill=\"#fff1c0\"/><path d=\"M286 376 L300 550 L314 376 Z\" fill=\"#fff1c0\"/><circle cx=\"300\" cy=\"280\" r=\"124.2\" fill=\"#9fd0ff\" opacity=\"0.25\"/><circle cx=\"300\" cy=\"280\" r=\"92\" fill=\"#cfe8ff\"/><path d=\"M300 188 A92 92 0 0 1 300 372 A64.39999999999999 92 0 0 0 300 188 Z\" fill=\"#7fb4ff\"/><ellipse cx=\"263.2\" cy=\"238.6\" rx=\"25.76\" ry=\"14.72\" fill=\"#fff\" transform=\"rotate(-35 263.2 238.6)\"/><path d=\"M250 262 l36 14 M350 262 l-36 14\" stroke=\"#1d1d2b\" stroke-width=\"11\" stroke-linecap=\"round\"/><circle cx=\"274\" cy=\"292\" r=\"10\" fill=\"#1d1d2b\"/><circle cx=\"326\" cy=\"292\" r=\"10\" fill=\"#1d1d2b\"/><path d=\"M276 332 q24 -18 48 0\" stroke=\"#1d1d2b\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "El oro de tu anillo no nació en la Tierra: lo más seguro es que salió de dos estrellas que chocaron.",
+      "clave": "dos estrellas",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"anillo_oro","x":0.5,"y":0.4,"ancho":360,"anim":"pop","en":0},
+        {"svg":"estrellas_neutrones","x":0.5,"y":0.64,"ancho":560,"anim":"pop","en":"estrellas"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Eran estrellas de neutrones: tanta masa como el Sol, o más, apretada en una bola de unos 16 kilómetros.",
+      "voz": "Eran estrellas de neutrones: tanta masa como el Sol, o más, apretada en una bola de unos dieciséis kilómetros.",
+      "clave": "estrellas de neutrones",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"estrellas_neutrones","x":0.5,"y":0.51,"ancho":900,"anim":"pop","idle":"flotar","en":0},
+        {"numero":"16 km de ancho","x":0.5,"y":0.7,"color":"#2f6fd0","tam":74,"en":"16"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Al chocar, sale volando material y ahí se forman los metales pesados: oro, platino y compañía.",
+      "clave": "Al chocar",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"choque_estrellas","x":0.5,"y":0.5,"ancho":900,"anim":"pop","idle":"latido","en":0},
+        {"etiqueta":"oro","x":0.24,"y":0.72,"color":"#b87a14","tam":62,"en":"oro"},
+        {"etiqueta":"platino","x":0.7,"y":0.72,"color":"#5a6478","tam":62,"en":"platino"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "En 2017 vimos un choque así. Los cálculos van desde una Tierra entera de puro oro hasta 200.",
+      "voz": "En dos mil diecisiete vimos un choque así. Los cálculos van desde una Tierra entera de puro oro hasta doscientas.",
+      "clave": "una Tierra entera",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"tierra_oro","x":0.5,"y":0.5,"ancho":580,"anim":"pop","idle":"flotar","en":0},
+        {"numero":"2017","x":0.24,"y":0.335,"color":"#6b4fe0","tam":72,"en":"2017"},
+        {"numero":"de 1 a 200 Tierras","x":0.5,"y":0.7,"color":"#d93427","tam":68,"en":"200"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Y otra parte pudo salir de los magnetares: estrellas de neutrones que a veces explotan en berrinches.",
+      "clave": "los magnetares",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"magnetar_enojado","x":0.5,"y":0.5,"ancho":740,"anim":"pop","idle":"sacudir","en":0},
+        {"etiqueta":"berrinche","x":0.5,"y":0.71,"color":"#8a4fd9","tam":56,"en":"berrinches"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Ese anillo aguantó un choque de estrellas. Ojalá el matrimonio también.",
+      "clave": "un choque de estrellas",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"El oro o platino de un anillo «con toda probabilidad» se forjó al unirse dos estrellas de neutrones; pesan de 1 a 2 soles y miden unos 16 km (10 millas); se calcularon unas 200 Tierras de oro","fuente":"UC Berkeley, 2017 (https://news.berkeley.edu/2017/10/16/astronomers-strike-cosmic-gold/)"},
+    {"dato":"El choque del 17 de agosto de 2017 (GW170817) pudo hacer tanto oro como la masa de la Tierra; la cantidad exacta no está clara","fuente":"NASA HEASARC (https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/transients/gw170817_gold.html)"},
+    {"dato":"Las llamaradas de los magnetares pudieron formar del 1 al 10 % de estos elementos en la galaxia","fuente":"Simons Foundation, 2025 (https://www.simonsfoundation.org/news/flares-from-magnetized-stars-can-forge-planets-worth-of-gold-other-heavy-elements/)"}
+  ],
+  "nota": "La cantidad de oro es un cálculo y varía muchísimo según el estudio; por eso se da el rango completo. El de tu anillo salió de choques mucho más viejos que el de 2017."
+}

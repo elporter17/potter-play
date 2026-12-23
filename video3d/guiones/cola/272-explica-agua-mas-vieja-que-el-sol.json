@@ -1,0 +1,87 @@
+{
+  "id": "explica-agua-mas-vieja-que-el-sol",
+  "motor": "explica",
+  "titulo": "Bebes agua más vieja que el Sol",
+  "categoria": "curiosidad",
+  "etiquetas": ["agua", "espacio", "sistemasolar", "ciencia", "datosrandom", "curiosidades"],
+  "descripcion": "Hasta la mitad del agua del mar se habría formado antes que el Sol. Y tú pidiéndola fresca.",
+  "musica": "lofi",
+  "paleta": { "a": "#bfe6ff", "b": "#2a1c5a" },
+  "gancho": "Te gustan mayores: eso que bebes le gana en edad al Sol.",
+  "picardia": "Le dicen pesada y ni se ofende. Aprende.",
+  "dibujos": {
+    "gota_vieja": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 600\"><ellipse cx=\"220\" cy=\"582\" rx=\"150\" ry=\"13\" fill=\"#000\" opacity=\"0.16\"/><path d=\"M400 330 q0 -50 -40 -50 q-34 0 -34 34\" stroke=\"#8d5a33\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M400 326 V576\" stroke=\"#8d5a33\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M220 20 C290 150 380 240 380 380 C380 490 310 560 220 560 C130 560 60 490 60 380 C60 240 150 150 220 20 Z\" fill=\"#3aa0f0\"/><path d=\"M220 20 C290 150 380 240 380 380 C380 490 310 560 220 560 C300 500 330 420 310 320 C296 220 250 120 220 20 Z\" fill=\"#1f7ad0\"/><path d=\"M110 390 C108 320 140 270 170 220\" stroke=\"#c9ecff\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"166\" cy=\"372\" r=\"46\" fill=\"#fff\" stroke=\"#2b2b3d\" stroke-width=\"10\"/><circle cx=\"278\" cy=\"372\" r=\"46\" fill=\"#fff\" stroke=\"#2b2b3d\" stroke-width=\"10\"/><path d=\"M212 372 h20\" stroke=\"#2b2b3d\" stroke-width=\"10\"/><circle cx=\"170\" cy=\"376\" r=\"17\" fill=\"#1d1d2b\"/><circle cx=\"274\" cy=\"376\" r=\"17\" fill=\"#1d1d2b\"/><path d=\"M124 310 Q160 284 196 304 M248 304 Q284 284 320 310\" stroke=\"#fff\" stroke-width=\"17\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M222 432 C190 412 140 424 120 466 C160 474 200 470 222 450 C244 470 284 474 324 466 C304 424 254 412 222 432 Z\" fill=\"#fff\"/><path d=\"M196 490 Q222 506 248 490\" stroke=\"#123a66\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M380 390 L396 350\" stroke=\"#1f7ad0\" stroke-width=\"24\" stroke-linecap=\"round\"/></svg>",
+    "nube_espacial": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 620\"><path d=\"M120 420 C20 400 10 270 120 250 C110 130 270 70 360 140 C430 30 620 40 660 150 C780 90 910 170 880 290 C990 320 990 460 860 470 C820 580 650 600 580 530 C490 610 330 600 290 510 C220 540 130 500 120 420 Z\" fill=\"#5a3f9a\"/><path d=\"M190 400 C130 370 160 280 240 290 C260 200 390 180 440 250 C520 180 660 210 670 300 C760 290 810 370 750 420 C700 490 580 490 540 440 C460 500 330 500 300 430 C260 450 210 440 190 400 Z\" fill=\"#7d5cc8\"/><path d=\"M300 380 C290 320 380 290 430 330 C490 280 600 310 590 370 C570 420 470 430 440 400 C400 430 320 430 300 380 Z\" fill=\"#a888ec\"/><g fill=\"#d6f4ff\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M200 250 l40 -20 l30 30 l-14 40 l-46 -4 Z\"/><path d=\"M700 220 l44 -10 l26 36 l-24 36 l-44 -14 Z\"/><path d=\"M420 190 l36 -16 l26 26 l-12 34 l-40 -4 Z\"/><path d=\"M640 440 l40 -14 l26 30 l-18 34 l-42 -8 Z\"/><path d=\"M330 470 l38 -14 l26 28 l-16 32 l-40 -6 Z\"/><path d=\"M500 350 l40 -16 l28 30 l-16 36 l-42 -8 Z\"/></g><g fill=\"#fff\"><circle cx=\"60\" cy=\"140\" r=\"7\"/><circle cx=\"930\" cy=\"120\" r=\"8\"/><circle cx=\"520\" cy=\"30\" r=\"6\"/><circle cx=\"60\" cy=\"540\" r=\"6\"/><circle cx=\"950\" cy=\"550\" r=\"7\"/></g></svg>",
+    "gota_pesada": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 600\"><ellipse cx=\"310\" cy=\"582\" rx=\"220\" ry=\"13\" fill=\"#000\" opacity=\"0.16\"/><path d=\"M70 150 H550\" stroke=\"#5a6478\" stroke-width=\"20\" stroke-linecap=\"round\"/><g fill=\"#2f3340\"><rect x=\"46\" y=\"60\" width=\"48\" height=\"180\" rx=\"16\"/><rect x=\"100\" y=\"86\" width=\"34\" height=\"128\" rx=\"12\"/><rect x=\"526\" y=\"60\" width=\"48\" height=\"180\" rx=\"16\"/><rect x=\"486\" y=\"86\" width=\"34\" height=\"128\" rx=\"12\"/></g><path d=\"M200 400 C130 360 140 240 176 170 M420 400 C490 360 480 240 444 170\" stroke=\"#1f7ad0\" stroke-width=\"34\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M310 190 C360 280 440 340 440 430 C440 520 380 574 310 574 C240 574 180 520 180 430 C180 340 260 280 310 190 Z\" fill=\"#3aa0f0\"/><path d=\"M310 190 C360 280 440 340 440 430 C440 520 380 574 310 574 C370 520 390 460 376 390 C366 320 330 260 310 190 Z\" fill=\"#1f7ad0\"/><circle cx=\"268\" cy=\"420\" r=\"26\" fill=\"#fff\"/><circle cx=\"352\" cy=\"420\" r=\"26\" fill=\"#fff\"/><circle cx=\"272\" cy=\"424\" r=\"13\" fill=\"#1d1d2b\"/><circle cx=\"348\" cy=\"424\" r=\"13\" fill=\"#1d1d2b\"/><path d=\"M236 384 L290 398 M384 384 L330 398\" stroke=\"#123a66\" stroke-width=\"10\" stroke-linecap=\"round\"/><rect x=\"272\" y=\"474\" width=\"76\" height=\"32\" rx=\"12\" fill=\"#fff\" stroke=\"#123a66\" stroke-width=\"8\"/><path d=\"M297 476 v28 M323 476 v28\" stroke=\"#123a66\" stroke-width=\"5\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "El Sol tiene unos 4.600 millones de años. Y parte del agua de la Tierra parece ser todavía más vieja.",
+      "voz": "El Sol tiene unos cuatro mil seiscientos millones de años. Y parte del agua de la Tierra parece ser todavía más vieja.",
+      "clave": "todavía más vieja",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"sol","x":0.27,"y":0.42,"ancho":400,"anim":"pop","idle":"balanceo","en":0},
+        {"svg":"gota_vieja","x":0.68,"y":0.57,"ancho":440,"anim":"pop","en":"agua"},
+        {"etiqueta":"chamaco","x":0.27,"y":0.55,"color":"#d9782f","tam":50,"en":"vieja"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Nació como hielo en una nube helada del espacio. La misma nube de donde después salió el Sol.",
+      "clave": "hielo",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"nube_espacial","x":0.5,"y":0.57,"ancho":960,"anim":"pop","en":0},
+        {"svg":"sol","x":0.5,"y":0.37,"ancho":230,"anim":"pop","idle":"latido","en":"Sol"},
+        {"etiqueta":"aquí nació","x":0.5,"y":0.735,"color":"#2f6fd0","tam":50,"en":"Nació"}
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "¿Cómo se sabe? Por el agua pesada, una versión rara del agua. En el mar hay más de la que el Sol joven pudo hacer.",
+      "clave": "el agua pesada",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"gota_pesada","x":0.5,"y":0.53,"ancho":660,"anim":"pop","en":"pesada"},
+        {"etiqueta":"agua pesada","x":0.5,"y":0.72,"color":"#6b4fe0","tam":54,"en":"pesada"}
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "El cálculo dice que entre el 30 y el 50 por ciento del agua del mar vendría de antes del Sol.",
+      "voz": "El cálculo dice que entre el treinta y el cincuenta por ciento del agua del mar vendría de antes del Sol.",
+      "clave": "entre el 30 y el 50 por ciento",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"tierra","x":0.5,"y":0.57,"ancho":600,"anim":"pop","en":0},
+        {"numero":"30 a 50 %","x":0.5,"y":0.36,"color":"#ffb03a","tam":150,"en":"30"},
+        {"svg":"gota_vieja","x":0.83,"y":0.68,"ancho":240,"anim":"pop","en":"antes"}
+      ]
+    },
+    {
+      "fondo": "cocina",
+      "texto": "Y como el agua no para de dar vueltas por el planeta, algo de eso anda en tu vaso.",
+      "clave": "en tu vaso",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"vaso","x":0.5,"y":0.56,"ancho":440,"anim":"pop","en":0},
+        {"svg":"gota_vieja","x":0.5,"y":0.59,"ancho":210,"anim":"pop","idle":"flotar","en":"vaso"},
+        {"etiqueta":"salud, abuelo","x":0.5,"y":0.755,"color":"#d93427","tam":50,"en":"vaso"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que cuando te vendan agua fresca, no les creas.",
+      "clave": "no les creas",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"Entre el 30 y el 50 % del agua de los océanos puede ser anterior al Sol, que se formó hace unos 4.600 millones de años; se calculó con un modelo y el agua pesada (deuterio); expertos lo ven bien razonado, pero teórico","fuente":"Scientific American (https://www.scientificamerican.com/article/earth-has-water-older-than-the-sun/)"},
+    {"dato":"Entre 30 y 50 % vendría de la nube molecular, alrededor de un millón de años más vieja que el sistema solar; estudio de Cleeves en Science, 2014","fuente":"EarthSky (https://earthsky.org/space/the-water-in-your-bottle-might-be-older-than-the-sun/)"},
+    {"dato":"El hielo entre las estrellas trae mucho deuterio, y el modelo sin ese hielo no llega a lo que se mide en la Tierra","fuente":"Astronomy (https://www.astronomy.com/science/earths-water-is-older-than-the-sun/)"}
+  ],
+  "nota": "Es un cálculo con modelos, por eso «parece», «vendría» y «el cálculo dice». Lo del vaso es una deducción del ciclo del agua, no una medición. El agua pesada del mar es poquísima y es natural."
+}

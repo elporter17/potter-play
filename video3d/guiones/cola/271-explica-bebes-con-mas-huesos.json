@@ -1,0 +1,88 @@
+{
+  "id": "explica-bebes-con-mas-huesos",
+  "motor": "explica",
+  "titulo": "¿Por qué naciste con más huesos?",
+  "categoria": "curiosidad",
+  "etiquetas": ["cuerpohumano", "huesos", "bebe", "ciencia", "datosrandom", "curiosidades"],
+  "descripcion": "Un bebé trae casi 300 huesos y tú andas con 206. No se te cayeron: se fueron pegando.",
+  "musica": "pop",
+  "paleta": { "a": "#ffd9c0", "b": "#6a4a8a" },
+  "gancho": "Has perdido decenas de huesos, y ni cuenta te diste.",
+  "picardia": "Blandito para salir y duro para la vida.",
+  "dibujos": {
+    "craneo_bebe": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 560\"><path d=\"M280 30 C440 30 530 130 520 270 C514 350 480 390 440 410 V470 Q440 520 390 520 H200 Q150 520 150 470 V410 C90 390 44 350 40 270 C30 130 120 30 280 30 Z\" fill=\"#ff9bb0\"/><g fill=\"#fff6e4\"><path d=\"M262 44 C150 48 58 130 58 250 C120 262 210 250 252 210 Z\"/><path d=\"M298 44 C410 48 502 130 502 250 C440 262 350 250 308 210 Z\"/><path d=\"M280 236 C220 270 130 282 60 276 C66 340 100 380 164 396 V466 Q164 506 204 506 H356 Q396 506 396 466 V396 C460 380 494 340 500 276 C430 282 340 270 280 236 Z\"/></g><path d=\"M308 210 C350 250 440 262 502 250 C502 150 440 76 360 52 C420 110 420 190 308 210 Z\" fill=\"#e2d2b0\"/><path d=\"M430 280 C470 282 490 280 500 276 C494 340 460 380 396 396 V466 Q396 506 356 506 H330 C400 440 440 380 430 280 Z\" fill=\"#e2d2b0\"/><ellipse cx=\"200\" cy=\"340\" rx=\"48\" ry=\"52\" fill=\"#3a2a35\"/><ellipse cx=\"360\" cy=\"340\" rx=\"48\" ry=\"52\" fill=\"#3a2a35\"/><circle cx=\"212\" cy=\"326\" r=\"13\" fill=\"#fff\"/><circle cx=\"372\" cy=\"326\" r=\"13\" fill=\"#fff\"/><path d=\"M280 392 l-18 34 h36 Z\" fill=\"#3a2a35\"/><path d=\"M236 462 Q280 484 324 462\" stroke=\"#3a2a35\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "hueso_partes": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 240\"><ellipse cx=\"380\" cy=\"222\" rx=\"340\" ry=\"12\" fill=\"#000\" opacity=\"0.14\"/><path d=\"M130 60 C60 10 10 60 40 116 C0 150 40 214 120 176 Q150 160 176 156 V80 Q150 76 130 60 Z\" fill=\"#8fd0ff\"/><path d=\"M40 116 C0 150 40 214 120 176 Q150 160 176 156 V126 Q100 140 40 116 Z\" fill=\"#5fa8e0\"/><rect x=\"206\" y=\"78\" width=\"348\" height=\"80\" rx=\"10\" fill=\"#fff6e4\"/><rect x=\"206\" y=\"126\" width=\"348\" height=\"32\" rx=\"10\" fill=\"#e2d2b0\"/><path d=\"M630 60 C700 10 750 60 720 116 C760 150 720 214 640 176 Q610 160 584 156 V80 Q610 76 630 60 Z\" fill=\"#8fd0ff\"/><path d=\"M720 116 C760 150 720 214 640 176 Q610 160 584 156 V126 Q660 140 720 116 Z\" fill=\"#5fa8e0\"/></svg>",
+    "hueso_entero": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 240\"><ellipse cx=\"380\" cy=\"222\" rx=\"340\" ry=\"12\" fill=\"#000\" opacity=\"0.14\"/><path d=\"M130 60 C60 10 10 60 40 116 C0 150 40 214 120 176 Q170 156 240 156 H520 Q590 156 640 176 C720 214 760 150 720 116 C750 60 700 10 630 60 Q590 80 520 80 H240 Q170 80 130 60 Z\" fill=\"#fff6e4\"/><path d=\"M40 116 C0 150 40 214 120 176 Q170 156 240 156 H520 Q590 156 640 176 C720 214 760 150 720 116 Q640 140 520 130 H240 Q120 140 40 116 Z\" fill=\"#e2d2b0\"/><path d=\"M76 74 Q100 60 124 82\" stroke=\"#fff\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "torso_clavicula": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 560\"><path d=\"M250 20 H370 V110 C450 130 560 140 590 220 V560 H30 V220 C60 140 170 130 250 110 Z\" fill=\"#f2c39b\"/><path d=\"M340 20 H370 V110 C450 130 560 140 590 220 V560 H480 C520 360 480 180 340 120 Z\" fill=\"#e3a982\"/><g stroke=\"#fff6e4\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.55\"><path d=\"M310 230 V480\"/><path d=\"M296 270 C220 260 150 290 130 350\"/><path d=\"M324 270 C400 260 470 290 490 350\"/><path d=\"M296 340 C230 336 180 360 160 420\"/><path d=\"M324 340 C390 336 440 360 460 420\"/></g><g stroke-linecap=\"round\" fill=\"none\"><path d=\"M284 196 C220 160 160 210 80 186\" stroke=\"#d93427\" stroke-width=\"50\"/><path d=\"M336 196 C400 160 460 210 540 186\" stroke=\"#d93427\" stroke-width=\"50\"/><path d=\"M284 196 C220 160 160 210 80 186\" stroke=\"#fff6e4\" stroke-width=\"32\"/><path d=\"M336 196 C400 160 460 210 540 186\" stroke=\"#fff6e4\" stroke-width=\"32\"/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Un bebé nace con unos 275 a 300 huesos. Tú, adulto y con deudas, tienes 206.",
+      "voz": "Un bebé nace con unos doscientos setenta y cinco a trescientos huesos. Tú, adulto y con deudas, tienes doscientos seis.",
+      "clave": "Tú",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"bebe","x":0.29,"y":0.53,"ancho":400,"anim":"pop","en":0},
+        {"numero":"275 a 300","x":0.29,"y":0.7,"color":"#2f9e5a","tam":88,"en":"275"},
+        {"svg":"persona","x":0.74,"y":0.48,"ancho":280,"anim":"pop","en":"adulto"},
+        {"numero":"206","x":0.74,"y":0.7,"color":"#d93427","tam":130,"en":"206"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "¿Y los que faltan? Nadie te los robó: se fueron pegando entre ellos hasta quedar en uno solo.",
+      "clave": "se fueron pegando",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"hueso_partes","x":0.5,"y":0.42,"ancho":820,"anim":"pop","en":0},
+        {"svg":"flecha_peso","x":0.5,"y":0.54,"ancho":90,"anim":"pop","en":"pegando"},
+        {"svg":"hueso_entero","x":0.5,"y":0.66,"ancho":820,"anim":"pop","en":"solo"},
+        {"etiqueta":"tres","x":0.5,"y":0.325,"color":"#2f6fd0","tam":46,"en":"robó"},
+        {"etiqueta":"uno","x":0.5,"y":0.755,"color":"#d93427","tam":46,"en":"uno"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Muchos empiezan como cartílago, que es blandito. Así el bebé cabe doblado en la panza y puede salir.",
+      "clave": "cartílago",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"bebe","x":0.5,"y":0.42,"ancho":420,"anim":"pop","en":0},
+        {"svg":"hueso_partes","x":0.5,"y":0.64,"ancho":760,"anim":"pop","en":"cartílago"},
+        {"etiqueta":"lo azul es blandito","x":0.5,"y":0.735,"color":"#2f6fd0","tam":46,"en":"blandito"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Hasta el cráneo viene en piezas. Los huecos entre ellas son la famosa mollera, y se cierran en uno o dos años.",
+      "clave": "la famosa mollera",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"craneo_bebe","x":0.5,"y":0.55,"ancho":680,"anim":"pop","en":0},
+        {"etiqueta":"mollera","x":0.5,"y":0.33,"color":"#d93427","tam":52,"a":[0.5,0.47],"en":"mollera"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y la clavícula es de las últimas en terminar: ya pasaste los veinte y ella sigue en obra.",
+      "clave": "la clavícula",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"torso_clavicula","x":0.5,"y":0.55,"ancho":760,"anim":"pop","en":0},
+        {"etiqueta":"en construcción","x":0.5,"y":0.74,"color":"#d9782f","tam":52,"en":"obra"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "De bebé tenías más huesos y menos problemas. Mal negocio crecer.",
+      "clave": "Mal negocio crecer",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"Los recién nacidos tienen de 275 a 300 huesos y la mayoría de los adultos, 206; muchos empiezan como cartílago y se unen al crecer; el cráneo viene en cinco huesos principales y la fontanela se cierra en uno o dos años","fuente":"Cleveland Clinic (https://health.clevelandclinic.org/how-many-bones-does-a-baby-have)"},
+    {"dato":"Los huesos de más no desaparecen, se fusionan; el húmero empieza en tres o cuatro piezas; la clavícula termina de formarse entre los veinte y los veinticinco, más o menos","fuente":"Popular Science (https://www.popsci.com/story/health/bones-human-skeleton/)"}
+  ],
+  "nota": "El número exacto cambia según cómo se cuenten las piezas, y algunos adultos tienen uno más o uno menos. «Perdiste huesos» es forma de decirlo: se unieron."
+}
