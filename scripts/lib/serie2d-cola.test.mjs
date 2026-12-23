@@ -1,7 +1,7 @@
 // node --test (npm test): la cola de series 2D, una parte por día, la misma en las 4 redes
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas, leerCola, textoPost, tituloYouTube, HASHTAGS } from './serie2d-cola.mjs';
+import { partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas, leerCola, textoPost, tituloYouTube, etiquetas, HASHTAGS } from './serie2d-cola.mjs';
 
 const serie = (slug, n, titulo = slug) => ({ slug, titulo, episodios: Array.from({ length: n }, (_, i) => ({ parte: i + 1, gancho: `Gancho ${i + 1}` })) });
 const PARTES = partesDeCola([serie('a', 2), serie('b', 3)]);
@@ -90,4 +90,19 @@ test('textos: gancho, parte y los 4 hashtags; sin pedir comentarios', () => {
   const yt = tituloYouTube({ ...PARTES[4], titulo: 'La radio de las doce' });
   assert.equal(yt, 'La radio de las doce · Parte 3 (final) #Shorts');
   assert.ok(tituloYouTube({ ...PARTES[0], titulo: 'x'.repeat(150) }).length <= 100);
+});
+
+test('hashtags: los del episodio si los trae; si no, los de siempre (también en días guardados antes)', () => {
+  const g = serie('c', 2); g.episodios[0].hashtags = ['humornegro', 'enredos', 'honduras', 'parte1'];
+  const [con, sin] = partesDeCola([g]);
+  assert.deepEqual(etiquetas(con), ['humornegro', 'enredos', 'honduras', 'parte1']);
+  assert.match(textoPost(con), /\n\n#humornegro #enredos #honduras #parte1$/); assert.doesNotMatch(textoPost(con), /terror/);
+  assert.equal('hashtags' in sin, false); assert.deepEqual(etiquetas(sin), HASHTAGS(2)); assert.match(textoPost(sin), /#suspenso #misterio #historiasdeterror #parte2$/);
+  assert.deepEqual(etiquetas({ parte: 3, hashtags: [] }), HASHTAGS(3));
+});
+
+test('las 4 series que ya estaban publican el mismo texto de antes', () => {
+  const suyas = partesDeCola(leerCola()).filter((p) => ['llamada-317', 'ventana-de-enfrente', 'radio-de-las-doce', 'la-tercera-taza'].includes(p.slug));
+  assert.equal(suyas.length, 15);
+  for (const p of suyas) { const { hashtags, ...antes } = p; assert.equal(textoPost(p), textoPost(antes), p.clave); }
 });

@@ -239,8 +239,8 @@
    "subtitulo": "#FFB59E",
    "nota": "cuida la cuartería y cobra la renta"
   },
-  "selvin": {
-   "nombre": "Selvin",
+  "rigoberto": {
+   "nombre": "Rigoberto",
    "genero": "m",
    "edad": "joven",
    "piel": "media",
@@ -542,6 +542,7 @@
        "fuerza": 0.6
       }
      ],
+     "transicion": "corte",
      "musica": 0.3,
      "actores": [
       {
@@ -658,6 +659,7 @@
        "fuerza": 0.6
       }
      ],
+     "transicion": "corte",
      "musica": 0.3,
      "actores": [
       {
@@ -743,10 +745,11 @@
        "fuerza": 0.6
       }
      ],
+     "transicion": "corte",
      "musica": 0.3,
      "actores": [
       {
-       "id": "selvin",
+       "id": "rigoberto",
        "x": 0.17,
        "z": 0.25,
        "pose": "leer",
@@ -774,7 +777,7 @@
      "cola": 0.35,
      "lineas": [
       {
-       "quien": "selvin",
+       "quien": "rigoberto",
        "texto": "Mi pésame, señora. Vengo por la tele. Su marido debe catorce cuotas.",
        "antes": 0.1,
        "acciones": [
@@ -782,7 +785,7 @@
          "en": 0,
          "camara": {
           "plano": "medio",
-          "a": "selvin",
+          "a": "rigoberto",
           "acercar": 0.05,
           "dur": 0
          }
@@ -820,13 +823,13 @@
         },
         {
          "en": "fin",
-         "quien": "selvin",
+         "quien": "rigoberto",
          "expresion": "confundido"
         }
        ]
       },
       {
-       "quien": "selvin",
+       "quien": "rigoberto",
        "texto": "¿Y por qué la caja está cerrada?",
        "antes": 0.1,
        "acciones": [
@@ -834,7 +837,7 @@
          "en": 0,
          "camara": {
           "plano": "medio",
-          "a": "selvin",
+          "a": "rigoberto",
           "acercar": 0.05,
           "dur": 0
          }
@@ -868,7 +871,7 @@
     {
      "fondo": "calle_barrio",
      "dia": true,
-     "transicion": "negro",
+     "transicion": "fundido",
      "musica": 0.35,
      "objetos": [
       {
@@ -989,7 +992,7 @@
        "fuerza": 0.6
       }
      ],
-     "transicion": "negro",
+     "transicion": "fundido",
      "musica": "silencio",
      "actores": [
       {
@@ -1407,7 +1410,7 @@
        "fuerza": 0.75
       }
      ],
-     "transicion": "negro",
+     "transicion": "corte",
      "musica": 0.3,
      "actores": [
       {
@@ -1521,7 +1524,7 @@
        "fuerza": 0.75
       }
      ],
-     "transicion": "negro",
+     "transicion": "fundido",
      "musica": 0.35,
      "objetos": [
       {
@@ -1644,7 +1647,7 @@
        "fuerza": 0.75
       }
      ],
-     "transicion": "negro",
+     "transicion": "fundido",
      "musica": 0.3,
      "actores": [
       {
@@ -1888,11 +1891,11 @@
        "fuerza": 0.6
       }
      ],
-     "transicion": "negro",
+     "transicion": "corte",
      "musica": 0.3,
      "actores": [
       {
-       "id": "selvin",
+       "id": "rigoberto",
        "x": 0.11,
        "z": 0.25,
        "pose": "pensar",
@@ -1935,7 +1938,7 @@
      "cola": 0.35,
      "lineas": [
       {
-       "quien": "selvin",
+       "quien": "rigoberto",
        "texto": "Un momento. Si don Evaristo está aquí… ¿a quién estamos velando?",
        "antes": 0.2,
        "pausa": 0.3,
@@ -1944,7 +1947,7 @@
          "en": 0,
          "camara": {
           "plano": "medio",
-          "a": "selvin",
+          "a": "rigoberto",
           "acercar": 0.05,
           "dur": 0
          }
@@ -2024,7 +2027,7 @@
        ]
       },
       {
-       "quien": "selvin",
+       "quien": "rigoberto",
        "texto": "¿Y cómo se llamaba?",
        "antes": 0.1,
        "acciones": [
@@ -2032,14 +2035,14 @@
          "en": 0,
          "camara": {
           "plano": "medio",
-          "a": "selvin",
+          "a": "rigoberto",
           "acercar": 0.05,
           "dur": 0
          }
         },
         {
          "en": 0,
-         "quien": "selvin",
+         "quien": "rigoberto",
          "pose": "pensar"
         }
        ]
@@ -2328,11 +2331,11 @@
        "fuerza": 0.6
       }
      ],
-     "transicion": "negro",
+     "transicion": "corte",
      "musica": 0.3,
      "actores": [
       {
-       "id": "selvin",
+       "id": "rigoberto",
        "x": 0.17,
        "z": 0.25,
        "pose": "leer",
@@ -2360,7 +2363,7 @@
      "cola": 0.4,
      "lineas": [
       {
-       "quien": "selvin",
+       "quien": "rigoberto",
        "texto": "Ya que está vivo, don Evaristo, aquí le cobro: la tele, la refri, la estufa… y la caja.",
        "antes": 0.1,
        "acciones": [
@@ -2368,7 +2371,7 @@
          "en": "@la",
          "camara": {
           "plano": "medio",
-          "a": "selvin",
+          "a": "rigoberto",
           "acercar": 0.05,
           "dur": 0
          }
@@ -2397,7 +2400,7 @@
        ]
       },
       {
-       "quien": "selvin",
+       "quien": "rigoberto",
        "texto": "En doce cuotas. Hasta hoy, nadie la ha devuelto.",
        "antes": 0.1,
        "pausa": 0.45,
@@ -2406,14 +2409,14 @@
          "en": 0,
          "camara": {
           "plano": "medio",
-          "a": "selvin",
+          "a": "rigoberto",
           "acercar": 0.05,
           "dur": 0
          }
         },
         {
          "en": 0,
-         "quien": "selvin",
+         "quien": "rigoberto",
          "pose": "mostrar",
          "expresion": "sonrisa"
         },
@@ -2450,13 +2453,13 @@
         },
         {
          "en": "@pagó.",
-         "quien": "selvin",
+         "quien": "rigoberto",
          "expresion": "sorpresa"
         }
        ]
       },
       {
-       "quien": "selvin",
+       "quien": "rigoberto",
        "texto": "¡Así da gusto que se mueran!",
        "antes": 0.1,
        "pausa": 0.4,
@@ -2465,14 +2468,14 @@
          "en": 0,
          "camara": {
           "plano": "medio",
-          "a": "selvin",
+          "a": "rigoberto",
           "acercar": 0.05,
           "dur": 0
          }
         },
         {
          "en": 0,
-         "quien": "selvin",
+         "quien": "rigoberto",
          "pose": "sostener",
          "expresion": "sonrisa"
         },
@@ -2484,7 +2487,7 @@
        ]
       },
       {
-       "quien": "selvin",
+       "quien": "rigoberto",
        "texto": "¿Y usted en qué trabajaba?",
        "antes": 0.1,
        "acciones": [
@@ -2492,7 +2495,7 @@
          "en": 0,
          "camara": {
           "plano": "medio",
-          "a": "selvin",
+          "a": "rigoberto",
           "acercar": 0.05,
           "dur": 0
          }
@@ -2538,7 +2541,7 @@
        "fuerza": 0.75
       }
      ],
-     "transicion": "negro",
+     "transicion": "corte",
      "musica": 0.25,
      "objetos": [
       {
@@ -2804,7 +2807,7 @@
        "fuerza": 0.75
       }
      ],
-     "transicion": "negro",
+     "transicion": "corte",
      "musica": 0.25,
      "actores": [
       {
@@ -3359,7 +3362,7 @@
        "fuerza": 0.6
       }
      ],
-     "transicion": "negro",
+     "transicion": "corte",
      "musica": 0.35,
      "objetos": [
       {
@@ -3382,7 +3385,7 @@
        "mira": "der"
       },
       {
-       "id": "selvin",
+       "id": "rigoberto",
        "x": 0.86,
        "z": 0.42,
        "pose": "de_pie",
@@ -3483,7 +3486,7 @@
         },
         {
          "en": "fin",
-         "quien": "selvin",
+         "quien": "rigoberto",
          "visible": true,
          "pose": "manos_cara",
          "expresion": "sorpresa"
@@ -3523,7 +3526,7 @@
        ]
       },
       {
-       "quien": "selvin",
+       "quien": "rigoberto",
        "texto": "¡Y yo la cargué llorando!",
        "antes": 0.2,
        "pausa": 0.4,
@@ -3532,7 +3535,7 @@
          "en": 0,
          "camara": {
           "plano": "medio",
-          "a": "selvin",
+          "a": "rigoberto",
           "acercar": 0.05,
           "dur": 0
          }
@@ -3804,7 +3807,7 @@
     "humornegro",
     "intriga",
     "honduras",
-    "final"
+    "parte5"
    ],
    "escenas": [
     {
@@ -3997,7 +4000,7 @@
        "fuerza": 0.6
       }
      ],
-     "transicion": "negro",
+     "transicion": "corte",
      "musica": 0.25,
      "objetos": [
       {
@@ -4174,7 +4177,7 @@
     {
      "fondo": "calle_barrio",
      "dia": true,
-     "transicion": "negro",
+     "transicion": "fundido",
      "musica": 0.2,
      "actores": [
       {
@@ -4267,7 +4270,7 @@
        "fuerza": 0.6
       }
      ],
-     "transicion": "negro",
+     "transicion": "fundido",
      "musica": 0.25,
      "objetos": [
       {
@@ -4468,7 +4471,7 @@
        "mira": "izq"
       },
       {
-       "id": "selvin",
+       "id": "rigoberto",
        "x": 0.92,
        "z": 0.25,
        "pose": "leer",
@@ -4543,7 +4546,7 @@
        ]
       },
       {
-       "quien": "selvin",
+       "quien": "rigoberto",
        "texto": "Son seis años de renta. ¿Se lo pongo en cuotas?",
        "antes": 0.1,
        "pausa": 0.4,
@@ -4552,14 +4555,14 @@
          "en": 0,
          "camara": {
           "plano": "medio",
-          "a": "selvin",
+          "a": "rigoberto",
           "acercar": 0.05,
           "dur": 0
          }
         },
         {
          "en": "@Se",
-         "quien": "selvin",
+         "quien": "rigoberto",
          "expresion": "sonrisa"
         },
         {
@@ -4699,7 +4702,7 @@
        "fuerza": 0.75
       }
      ],
-     "transicion": "negro",
+     "transicion": "corte",
      "musica": 0.2,
      "objetos": [
       {

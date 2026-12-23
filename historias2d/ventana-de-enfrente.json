@@ -315,12 +315,7 @@
     "numero": "7"
    },
    "descripcion": "Todas las noches, a las once, una mujer escribe un número en la ventana de enfrente. Ese apartamento está vacío.",
-   "hashtags": [
-    "suspenso",
-    "thriller",
-    "misterio",
-    "parte1"
-   ],
+   "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte1"],
    "escenas": [
     {
      "fondo": "ventana_cerca",
@@ -998,12 +993,7 @@
     "numero": "3"
    },
    "descripcion": "Fue a ver el apartamento vacío de enfrente. Desde ahí tomó una foto de su propia casa.",
-   "hashtags": [
-    "suspenso",
-    "thriller",
-    "misterio",
-    "parte2"
-   ],
+   "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte2"],
    "escenas": [
     {
      "repaso": [
@@ -1656,12 +1646,7 @@
     "numero": "2"
    },
    "descripcion": "Echó harina en el piso, debajo de la trampilla. En la mañana había huellas.",
-   "hashtags": [
-    "suspenso",
-    "thriller",
-    "misterio",
-    "parte3"
-   ],
+   "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte3"],
    "escenas": [
     {
      "repaso": [
@@ -2323,12 +2308,7 @@
    "sello": "PARTE 4 · FINAL",
    "cierre": "¿Cuándo fue la última vez que miraste tu techo?",
    "descripcion": "La mujer de enfrente contó hacia atrás durante días. Esta noche escribió un uno.",
-   "hashtags": [
-    "suspenso",
-    "thriller",
-    "misterio",
-    "parte4"
-   ],
+   "hashtags": ["suspenso", "misterio", "historiasdeterror", "parte4"],
    "escenas": [
     {
      "repaso": [
