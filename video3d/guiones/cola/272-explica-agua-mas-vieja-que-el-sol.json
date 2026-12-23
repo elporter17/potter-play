@@ -17,7 +17,7 @@
   "escenas": [
     {
       "fondo": "oscuro",
-      "texto": "El Sol tiene unos 4,600 millones de años. Y parte del agua de la Tierra parece ser todavía más vieja.",
+      "texto": "El Sol tiene unos 4.600 millones de años. Y parte del agua de la Tierra parece ser todavía más vieja.",
       "voz": "El Sol tiene unos cuatro mil seiscientos millones de años. Y parte del agua de la Tierra parece ser todavía más vieja.",
       "clave": "todavía más vieja",
       "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
