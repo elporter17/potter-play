@@ -221,3 +221,11 @@ export function guionConTono(g) {
   for (const e of escenas) if (e.tipo === 'cierre') { e.voz = t.cierre; if (!e.texto) e.texto = t.cierre; }
   return { ...g, escenas };
 }
+
+// Los tres momentos de tono de un video (plan del 2026-12-22): gancho al inicio, remate a la mitad, cierre y una sola petición de
+// like + seguir. Es el contrato que usan los motores (retos, explicadores y 2D). Mismo «op» que tonoDe
+const PEDIR = ['Si te gustó, deja tu like y síguenos.', 'Un like y nos sigues, que mañana hay más.'];
+export function momentosDe(clave, op) {
+  const t = tonoDe(clave, op), h = hash(`${clave}|momentos`);
+  return { inicio: t.frase, medio: t.medio, final: t.cierre, pedir: de(PEDIR, h >>> 3), emoji: t.emoji, registro: t.registro };
+}
