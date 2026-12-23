@@ -73,7 +73,7 @@ function error() {
       escribir(ctx, 'Tarea:', x, y, { size: Math.round(paso * 0.62), color: '#6b7fae', p: clamp(p * 4) });
       const fp = ajustar(ctx, pregunta, ancho, mate ? 120 : 74, 46, MANO, 700);
       y += Math.max(paso * 1.15, fp.size * 0.95 + 24); // que una operación grande no pise «Tarea:»
-      fp.lineas.forEach((l, i) => escribir(ctx, l, x, y + i * fp.size * 1.25, { size: fp.size, color: TINTA, p: clamp((p - 0.1) * 3 - i * 0.6) }));
+      fp.lineas.forEach((l, i) => escribir(ctx, l, x, y + i * fp.size * 1.25, { size: fp.size, color: TINTA, p: clamp((p - 0.1) * Math.max(3, (1 + 0.6 * (fp.lineas.length - 1)) / 0.9) - i * 0.6) }));
       y += fp.lineas.length * fp.size * 1.25 + paso * 0.5;
       const fr = ajustar(ctx, mate ? malo : `R: ${malo}`, ancho - 220, mate ? 150 : 96, 40, MANO, 700, 1);
       const anchoR = escribir(ctx, fr.lineas[0], x + (mate ? 40 : 0), y + fr.size * 0.4, { size: fr.size, color: TINTA, p: clamp((p - 0.45) * 4) });
@@ -125,7 +125,7 @@ function divide() {
       const x = b.x + 70, ancho = b.w - 140;
       const f = ajustar(ctx, pregunta, ancho, corta ? 112 : 64, corta ? 56 : 42, MANO, 700);
       const alto = f.lineas.length * f.size * 1.25, y0 = b.y + (corta ? b.h * 0.3 : b.h * 0.12) + f.size * 0.6;
-      f.lineas.forEach((l, i) => escribir(ctx, l, b.x + b.w / 2, y0 + i * f.size * 1.25, { size: f.size, color: TIZA, p: clamp(p * 2.4 - i * 0.5), align: 'center', tiza: true }));
+      f.lineas.forEach((l, i) => escribir(ctx, l, b.x + b.w / 2, y0 + i * f.size * 1.25, { size: f.size, color: TIZA, p: clamp(p * Math.max(2.4, 1 + 0.5 * (f.lineas.length - 1)) - i * 0.5), align: 'center', tiza: true }));
       // Los dos bandos
       const q = clamp((p - 0.6) / 0.35), yo = Math.max(y0 + alto + 90, b.y + b.h * 0.68);
       if (q > 0) {
