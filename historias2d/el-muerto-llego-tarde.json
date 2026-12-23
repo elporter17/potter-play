@@ -467,7 +467,7 @@
       }
      ],
      "transicion": "negro",
-     "rotulo": "Una hora antes",
+     "rotulo": "Antes",
      "musica": 0.3,
      "actores": [
       {
@@ -488,12 +488,12 @@
       }
      ],
      "camara": {
-      "plano": "general",
+      "plano": "completo",
       "a": [
        0.5,
-       0.5
+       0.45
       ],
-      "acercar": 0.1
+      "acercar": 0.06
      },
      "lineas": [
       {
@@ -1414,7 +1414,7 @@
        "id": "delmy",
        "x": 0.2,
        "z": 0.25,
-       "pose": "brazos_abiertos",
+       "pose": "reclamar",
        "expresion": "sorpresa",
        "mira": "der"
       },
@@ -1540,7 +1540,8 @@
        "z": 0.25,
        "pose": "puntillas",
        "expresion": "picaro",
-       "mira": "izq"
+       "mira": "izq",
+       "visible": false
       }
      ],
      "camara": {
@@ -1584,6 +1585,7 @@
         {
          "en": "@don",
          "quien": "fermin",
+         "visible": true,
          "pose": "asustado",
          "expresion": "terror"
         },
@@ -3036,9 +3038,8 @@
        "fuerza": 0.75
       }
      ],
-     "dia": true,
      "transicion": "negro",
-     "rotulo": "Al amanecer",
+     "rotulo": "4:10 AM",
      "musica": 0.3,
      "actores": [
       {
@@ -3112,6 +3113,37 @@
          "sonido": "plop"
         }
        ]
+      },
+      {
+       "quien": "delmy",
+       "texto": "¿Más bonito que usted?",
+       "antes": 0.2
+      },
+      {
+       "quien": "tila",
+       "texto": "Yo nunca me puse «mi cielo». Me daba pena conmigo misma.",
+       "antes": 0.15,
+       "pausa": 0.45,
+       "acciones": [
+        {
+         "en": 0,
+         "camara": {
+          "plano": "medio",
+          "a": "tila",
+          "acercar": 0.05,
+          "dur": 0
+         }
+        },
+        {
+         "en": "@Me",
+         "quien": "tila",
+         "expresion": "triste"
+        },
+        {
+         "en": "fin",
+         "sonido": "plop"
+        }
+       ]
       }
      ]
     },
@@ -3133,7 +3165,7 @@
      "objetos": [
       {
        "id": "reloj_pared",
-       "hora": "6:10"
+       "hora": "4:10"
       },
       {
        "id": "sobre",
@@ -3237,7 +3269,6 @@
        "fuerza": 0.75
       }
      ],
-     "dia": true,
      "musica": 0.25,
      "transicion": "corte",
      "actores": [
@@ -3475,6 +3506,11 @@
          }
         },
         {
+         "en": -0.1,
+         "quien": "fermin",
+         "pose": "manos_cintura"
+        },
+        {
          "en": 0,
          "quien": "tila",
          "expresion": "triste"
@@ -3690,7 +3726,7 @@
      "lineas": [
       {
        "quien": "evaristo",
-       "texto": "Qué raro.",
+       "texto": "Qué raro. ¿Y las cartas del abogado quién las firma?",
        "antes": 0.2,
        "pausa": 0.2,
        "acciones": [
@@ -3702,7 +3738,7 @@
       },
       {
        "quien": "fermin",
-       "texto": "¿Raro por qué?",
+       "texto": "Yo. En esta casa yo firmo todo.",
        "antes": 0.2,
        "acciones": [
         {
@@ -3723,7 +3759,7 @@
       },
       {
        "quien": "evaristo",
-       "texto": "Porque en esta casa sí hay un muerto, don Fermín. Pero no soy yo.",
+       "texto": "Entonces ya sabe que en esta casa sí hay un muerto. Y no soy yo.",
        "antes": 0.3,
        "pausa": 0.2,
        "velocidad": 0.94,
@@ -3738,7 +3774,7 @@
          }
         },
         {
-         "en": "@Pero",
+         "en": "@Y",
          "camara": {
           "plano": "primer",
           "a": "evaristo",
@@ -4012,7 +4048,7 @@
      "lineas": [
       {
        "quien": "fermin",
-       "texto": "¿Cuál muerto? ¿Y usted quién es?",
+       "texto": "¿Y usted quién es?",
        "antes": 0.1,
        "acciones": [
         {
@@ -4091,7 +4127,7 @@
       },
       {
        "quien": "fermin",
-       "texto": "¡Yo sabía! ¡Está igualito!",
+       "texto": "¡Está igualito!",
        "antes": 0.15,
        "pausa": 0.4,
        "acciones": [
@@ -4145,7 +4181,7 @@
        "id": "tila",
        "x": 0.74,
        "z": 0.35,
-       "pose": "mirar_ventana",
+       "pose": "abrazarse",
        "expresion": "triste",
        "mira": "izq"
       },
@@ -4302,7 +4338,7 @@
       },
       {
        "quien": "hilario",
-       "texto": "El abogado de la dueña también escribió. Siempre firmaba don Fermín. Esta última se la entrego a usted.",
+       "texto": "El abogado de la dueña también escribió. Siempre firmaba don Fermín. La última se la entrego a usted.",
        "antes": 0.1,
        "acciones": [
         {
@@ -4312,13 +4348,13 @@
          "expresion": "serio"
         },
         {
-         "en": "@Esta",
+         "en": "@última",
          "quien": "hilario",
          "pose": "mostrar",
          "objeto": "carta"
         },
         {
-         "en": "@Esta",
+         "en": "@última",
          "camara": {
           "plano": "completo",
           "a": [
@@ -4417,15 +4453,15 @@
      "actores": [
       {
        "id": "tila",
-       "x": 0.17,
+       "x": 0.15,
        "z": 0.28,
-       "pose": "señalar",
+       "pose": "reclamar",
        "expresion": "enojo",
        "mira": "der"
       },
       {
        "id": "fermin",
-       "x": 0.6,
+       "x": 0.64,
        "z": 0.35,
        "pose": "encogido",
        "expresion": "culpa",
@@ -4433,7 +4469,7 @@
       },
       {
        "id": "selvin",
-       "x": 0.88,
+       "x": 0.92,
        "z": 0.25,
        "pose": "leer",
        "expresion": "serio",
@@ -4453,7 +4489,7 @@
      "lineas": [
       {
        "quien": "tila",
-       "texto": "Yo inventé a un vivo, don Fermín. ¡Pero usted escondió a una muerta! ¡Y le siguió cobrando la renta a medio mundo!",
+       "texto": "Yo inventé a un vivo, don Fermín. ¡Pero usted escondió a una muerta! ¡Y nos cobraba la renta!",
        "antes": 0.1,
        "acciones": [
         {
@@ -4493,6 +4529,11 @@
           "acercar": 0.05,
           "dur": 0
          }
+        },
+        {
+         "en": 0,
+         "quien": "tila",
+         "pose": "manos_cintura"
         },
         {
          "en": "fin",
@@ -4544,7 +4585,7 @@
       {
        "id": "televisor",
        "x": 0.5,
-       "y": 0.61,
+       "y": 0.5,
        "z": 0.4,
        "nuevo": true,
        "encendida": true
