@@ -79,7 +79,7 @@
   { "id": "patas", "nivel": 1, "p": "🐶🐶 🐔🐔🐔 🦆 ¿Cuántas patas hay en total?", "ok": "16", "malas": ["14", "18"], "explica": "8 + 6 + 2" },
   { "id": "pelicula", "nivel": 1, "p": "🎬 Una película empieza a las 7:50 y dura 1 hora y 25 minutos. ¿A qué hora termina?", "ok": "9:15", "malas": ["9:25", "9:05"], "explica": "7:50 + 1:25" },
   { "id": "potencias", "nivel": 2, "p": "¿Cuál es mayor: 2 × 2 × 2 × 2 × 2 o 5 × 5?", "ok": "2 × 2 × 2 × 2 × 2", "malas": ["5 × 5", "Son iguales"], "explica": "32 contra 25" },
-  { "id": "mitad-mitad", "nivel": 0, "p": "¿Cuánto es la mitad de la mitad de 100?", "ok": "25", "malas": ["50", "20"], "explica": "100 → 50 → 25" },
+  { "id": "mitad-mitad", "nivel": 0, "p": "¿Cuánto es la mitad de la mitad de 100?", "ok": "25", "malas": ["50", "20"], "explica": "la mitad es 50 y luego 25" },
   { "id": "pizza-pedazos", "nivel": 0, "p": "🍕 Una pizza tiene 8 pedazos. 3 amigos comen 2 cada uno. ¿Cuántos pedazos quedan?", "ok": "2", "malas": ["5", "3"], "explica": "8 − 6" },
   { "id": "doble-pisto", "nivel": 1, "p": "Si tuviera L 10 más, tendría el doble de lo que tengo. ¿Cuánto tengo?", "ok": "L 10", "malas": ["L 20", "L 5"], "explica": "10 + 10 = 2 × 10" },
   { "id": "romano-xl", "nivel": 1, "p": "¿Qué número es XL en números romanos?", "ok": "40", "malas": ["60", "90"], "explica": "50 − 10" },
