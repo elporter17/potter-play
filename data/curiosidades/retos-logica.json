@@ -1,7 +1,7 @@
 [
   {
     "id": "retos-logica-001",
-    "familia": "ovejas",
+    "familia": "diecisiete-ovejas",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🐑",
@@ -16,7 +16,7 @@
   },
   {
     "id": "retos-logica-002",
-    "familia": "carrera-segundo",
+    "familia": "adelantar-segundo",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🏃",
@@ -61,7 +61,7 @@
   },
   {
     "id": "retos-logica-005",
-    "familia": "agujas-cruzan",
+    "familia": "agujas-reloj",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🕐",
@@ -104,7 +104,7 @@
   },
   {
     "id": "retos-logica-008",
-    "familia": "hermanas-hermano",
+    "familia": "un-solo-hermano",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "👨‍👧",
@@ -133,7 +133,7 @@
   },
   {
     "id": "retos-logica-010",
-    "familia": "cuadrados-3x3",
+    "familia": "cuadrados-tablero",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🟦",
@@ -302,7 +302,7 @@
   },
   {
     "id": "retos-logica-022",
-    "familia": "calcetines",
+    "familia": "calcetines-cajon",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🧦",
@@ -472,7 +472,7 @@
   },
   {
     "id": "retos-logica-034",
-    "familia": "tren-humo",
+    "familia": "tren-electrico-humo",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🚆",

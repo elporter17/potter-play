@@ -316,7 +316,7 @@
   },
   {
     "id": "matematicas-034",
-    "familia": "edad-hermana",
+    "familia": "edad-mitad-hermana",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "👧",
@@ -331,7 +331,7 @@
   },
   {
     "id": "matematicas-035",
-    "familia": "sube-y-baja",
+    "familia": "sube-baja-porcentaje",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🛒",
@@ -346,7 +346,7 @@
   },
   {
     "id": "matematicas-036",
-    "familia": "nenufar",
+    "familia": "nenufar-duplica",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🐸",
@@ -361,7 +361,7 @@
   },
   {
     "id": "matematicas-037",
-    "familia": "tres-orden",
+    "familia": "tres-por-tres",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🧠",
@@ -376,7 +376,7 @@
   },
   {
     "id": "matematicas-038",
-    "familia": "entre-medio",
+    "familia": "dividir-entre-medio",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "➗",
@@ -406,7 +406,7 @@
   },
   {
     "id": "matematicas-040",
-    "familia": "maquinas",
+    "familia": "cinco-maquinas",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🔩",
@@ -421,6 +421,7 @@
   },
   {
     "id": "matematicas-041",
+    "familia": "tren-ochenta-km",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🚆",
@@ -435,7 +436,7 @@
   },
   {
     "id": "matematicas-042",
-    "familia": "lunes-100",
+    "familia": "lunes-cien-dias",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "📆",
@@ -450,7 +451,7 @@
   },
   {
     "id": "matematicas-043",
-    "familia": "cuadrados-2x2",
+    "familia": "cuadrados-tablero",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🟦",
@@ -607,7 +608,7 @@
   },
   {
     "id": "matematicas-054",
-    "familia": "nueves",
+    "familia": "nueves-hasta-cien",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "📒",
@@ -622,7 +623,7 @@
   },
   {
     "id": "matematicas-055",
-    "familia": "angulo-330",
+    "familia": "angulo-tres-y-media",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🕞",
@@ -665,7 +666,7 @@
   },
   {
     "id": "matematicas-058",
-    "familia": "ladrillo",
+    "familia": "ladrillo-medio",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🧱",
@@ -751,7 +752,7 @@
   },
   {
     "id": "matematicas-064",
-    "familia": "fila-5",
+    "familia": "fila-adelante-atras",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🚶",
@@ -766,7 +767,7 @@
   },
   {
     "id": "matematicas-065",
-    "familia": "edad-papa-doble",
+    "familia": "padre-doble-edad",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "👨",

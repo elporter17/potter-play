@@ -62,13 +62,13 @@ test('todas las figuras de «¿cuántos ves?»: la respuesta es la que se cuenta
 });
 
 // El mismo acertijo en varios bancos lleva la misma familia (si no, vuelve a salir con otras palabras a los pocos días)
-const CLASICOS = [/bate y una pelota/i, /17 ovejas/i, /caracol.*pozo/i, /m[aá]quinas hacen/i, /(nen[uú]fares|algas).*(duplica)/i, /adelantas a.*segundo/i, /gatos cazan/i, /campanadas/i,
+const CLASICOS = [/bate y una pelota/i, /17 ovejas/i, /caracol.*pozo/i, /m[aá]quinas hacen/i, /(nen[uú]fares|algas).*(duplica)/i, /adelantas a.*segundo/i, /gatos cazan/i, /reloj da .*campanadas/i,
   /3:30.*agujas|agujas.*3:30/i, /28 días/i, /kilo de plumas/i, /capital de Australia/i, /capital de Canadá/i, /ladrillo pesa/i, /tren eléctrico/i, /anteayer fue jueves/i, /hoy es lunes.*100 días/i];
 test('los clásicos repetidos en varios bancos comparten familia', () => {
   const bancos = { debate: [...banco.datos, ...banco.divide], acertijos: leer('data/retos/acertijos.json') };
   for (const f of ['matematicas', 'retos-logica', 'retos-numeros', 'historia']) bancos[f] = leer(`data/curiosidades/${f}.json`);
   for (const re of CLASICOS) {
-    const g = Object.entries(bancos).flatMap(([b, l]) => l.filter((x) => re.test(x.pregunta || x.p || x.dato || '')).map((x) => ({ b, id: x.id, familia: x.familia }))).filter((x) => x.familia);
+    const g = Object.entries(bancos).flatMap(([b, l]) => l.filter((x) => re.test(x.pregunta || x.p || x.dato || '')).map((x) => ({ b, id: x.id, familia: x.familia || x.id })));
     assert.ok(new Set(g.map((x) => x.familia)).size <= 1, `el mismo acertijo con dos familias: ${g.map((x) => `${x.b}/${x.id} → ${x.familia}`).join(', ')}`);
   }
 });

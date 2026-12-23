@@ -242,6 +242,7 @@
   },
   {
     "id": "retos-numeros-018",
+    "familia": "tren-tunel",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🌉",
@@ -368,6 +369,7 @@
   },
   {
     "id": "retos-numeros-027",
+    "familia": "docena-huevos",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🥚",
@@ -382,7 +384,7 @@
   },
   {
     "id": "retos-numeros-028",
-    "familia": "reloj-atrasa",
+    "familia": "reloj-se-atrasa",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "⏰",

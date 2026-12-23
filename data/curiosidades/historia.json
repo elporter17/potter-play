@@ -55,7 +55,7 @@
   },
   {
     "id": "historia-007",
-    "familia": "pais-mas-grande",
+    "familia": "pais-grande",
     "tema": "historia",
     "icono": "🕰️",
     "dato": "Rusia, el país más grande del mundo, abarca 11 husos horarios.",
@@ -625,7 +625,7 @@
   },
   {
     "id": "historia-072",
-    "familia": "oceano-mas-grande",
+    "familia": "oceano-grande",
     "tema": "historia",
     "icono": "🌊",
     "dato": "El océano Pacífico es el océano más grande del planeta.",

@@ -10,7 +10,7 @@
   },
   {
     "id": "animales-002",
-    "familia": "pulpo-corazones",
+    "familia": "corazones-pulpo",
     "tema": "animales",
     "icono": "🐙",
     "dato": "El pulpo tiene tres corazones: dos bombean sangre a las branquias y uno al resto del cuerpo.",
@@ -74,7 +74,7 @@
   },
   {
     "id": "animales-009",
-    "familia": "guepardo-mas-rapido",
+    "familia": "animal-rapido",
     "tema": "animales",
     "icono": "🐆",
     "dato": "El guepardo es el animal terrestre más rápido: en carreras cortas puede acercarse a los 100 km/h.",
@@ -300,7 +300,7 @@
   },
   {
     "id": "animales-035",
-    "familia": "camello-joroba",
+    "familia": "joroba-camello",
     "tema": "animales",
     "icono": "🐫",
     "dato": "La joroba del camello no guarda agua: almacena grasa que le sirve de reserva de energía.",
