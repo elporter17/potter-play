@@ -1,0 +1,91 @@
+{
+  "id": "explica-pajaro-que-no-aterriza",
+  "motor": "explica",
+  "titulo": "El pájaro que no aterriza",
+  "categoria": "curiosidad",
+  "etiquetas": ["aves", "animalesraros", "vencejo", "naturaleza", "datosrandom", "curiosidades"],
+  "descripcion": "Come, junta plumas y hasta se enamora volando. El vencejo pasa diez meses casi sin tocar nada.",
+  "musica": "pop",
+  "paleta": { "a": "#bfe8ff", "b": "#3a5f8a" },
+  "gancho": "Diez meses en el aire, y sin que le cobren la maleta.",
+  "picardia": "El club de las alturas, pero con membresía completa.",
+  "dibujos": {
+    "vencejo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 520\"><path d=\"M420 230 C330 130 180 60 20 60 C150 110 250 200 330 310 Z\" fill=\"#3a332f\"/><path d=\"M420 230 C330 130 180 60 20 60 C160 90 290 160 372 268 Z\" fill=\"#574c45\"/><path d=\"M470 230 C560 130 720 60 880 60 C750 110 650 200 560 310 Z\" fill=\"#2c2623\"/><path d=\"M470 230 C560 130 720 60 880 60 C740 90 610 160 526 268 Z\" fill=\"#453b36\"/><path d=\"M400 420 L360 510 L444 450 L528 510 L490 420 Z\" fill=\"#2c2623\"/><path d=\"M444 120 C520 120 552 190 540 280 C530 370 490 440 444 456 C400 440 360 370 350 280 C338 190 370 120 444 120 Z\" fill=\"#574c45\"/><path d=\"M470 124 C530 136 550 200 540 280 C530 370 490 440 444 456 C500 390 520 240 470 124 Z\" fill=\"#3a332f\"/><circle cx=\"444\" cy=\"130\" r=\"80\" fill=\"#574c45\"/><path d=\"M470 54 A80 80 0 0 1 444 210 A90 80 0 0 0 470 54 Z\" fill=\"#3a332f\"/><path d=\"M400 180 Q444 212 488 180 Q480 214 444 216 Q408 214 400 180 Z\" fill=\"#f4efe6\"/><circle cx=\"412\" cy=\"124\" r=\"21\" fill=\"#fff\"/><circle cx=\"476\" cy=\"124\" r=\"21\" fill=\"#fff\"/><circle cx=\"415\" cy=\"127\" r=\"11\" fill=\"#1d1d2b\"/><circle cx=\"473\" cy=\"127\" r=\"11\" fill=\"#1d1d2b\"/><path d=\"M424 152 H466 L445 180 Z\" fill=\"#ffb03a\"/></svg>",
+    "vencejo_dormido": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 520\"><path d=\"M420 230 C330 130 180 60 20 60 C150 110 250 200 330 310 Z\" fill=\"#3a332f\"/><path d=\"M420 230 C330 130 180 60 20 60 C160 90 290 160 372 268 Z\" fill=\"#574c45\"/><path d=\"M470 230 C560 130 720 60 880 60 C750 110 650 200 560 310 Z\" fill=\"#2c2623\"/><path d=\"M470 230 C560 130 720 60 880 60 C740 90 610 160 526 268 Z\" fill=\"#453b36\"/><path d=\"M400 420 L360 510 L444 450 L528 510 L490 420 Z\" fill=\"#2c2623\"/><path d=\"M444 120 C520 120 552 190 540 280 C530 370 490 440 444 456 C400 440 360 370 350 280 C338 190 370 120 444 120 Z\" fill=\"#574c45\"/><path d=\"M470 124 C530 136 550 200 540 280 C530 370 490 440 444 456 C500 390 520 240 470 124 Z\" fill=\"#3a332f\"/><circle cx=\"444\" cy=\"130\" r=\"80\" fill=\"#574c45\"/><path d=\"M470 54 A80 80 0 0 1 444 210 A90 80 0 0 0 470 54 Z\" fill=\"#3a332f\"/><path d=\"M400 180 Q444 212 488 180 Q480 214 444 216 Q408 214 400 180 Z\" fill=\"#f4efe6\"/><g stroke=\"#f4efe6\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M394 124 q18 16 36 0\"/><path d=\"M458 124 q18 16 36 0\"/></g><path d=\"M424 152 H466 L445 180 Z\" fill=\"#ffb03a\"/></svg>",
+    "vencejo_aparato": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 520\"><path d=\"M420 230 C330 130 180 60 20 60 C150 110 250 200 330 310 Z\" fill=\"#3a332f\"/><path d=\"M420 230 C330 130 180 60 20 60 C160 90 290 160 372 268 Z\" fill=\"#574c45\"/><path d=\"M470 230 C560 130 720 60 880 60 C750 110 650 200 560 310 Z\" fill=\"#2c2623\"/><path d=\"M470 230 C560 130 720 60 880 60 C740 90 610 160 526 268 Z\" fill=\"#453b36\"/><path d=\"M400 420 L360 510 L444 450 L528 510 L490 420 Z\" fill=\"#2c2623\"/><path d=\"M444 120 C520 120 552 190 540 280 C530 370 490 440 444 456 C400 440 360 370 350 280 C338 190 370 120 444 120 Z\" fill=\"#574c45\"/><path d=\"M470 124 C530 136 550 200 540 280 C530 370 490 440 444 456 C500 390 520 240 470 124 Z\" fill=\"#3a332f\"/><path d=\"M372 250 Q444 220 516 250 M380 350 Q444 376 508 350\" stroke=\"#1d1d2b\" stroke-width=\"9\" fill=\"none\"/><rect x=\"396\" y=\"246\" width=\"96\" height=\"108\" rx=\"16\" fill=\"#ff5a4d\"/><path d=\"M462 246 h14 q16 0 16 16 v76 q0 16 -16 16 h-14 Z\" fill=\"#c93a30\"/><circle cx=\"430\" cy=\"286\" r=\"14\" fill=\"#6be08a\"/><path d=\"M414 326 h48\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"444\" cy=\"130\" r=\"80\" fill=\"#574c45\"/><path d=\"M470 54 A80 80 0 0 1 444 210 A90 80 0 0 0 470 54 Z\" fill=\"#3a332f\"/><path d=\"M400 180 Q444 212 488 180 Q480 214 444 216 Q408 214 400 180 Z\" fill=\"#f4efe6\"/><circle cx=\"412\" cy=\"124\" r=\"21\" fill=\"#fff\"/><circle cx=\"476\" cy=\"124\" r=\"21\" fill=\"#fff\"/><circle cx=\"415\" cy=\"127\" r=\"11\" fill=\"#1d1d2b\"/><circle cx=\"473\" cy=\"127\" r=\"11\" fill=\"#1d1d2b\"/><path d=\"M424 152 H466 L445 180 Z\" fill=\"#ffb03a\"/></svg>",
+    "mosquito": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\"><g fill=\"#fff\" opacity=\"0.85\"><ellipse cx=\"120\" cy=\"70\" rx=\"34\" ry=\"64\" transform=\"rotate(-24 120 70)\"/><ellipse cx=\"184\" cy=\"70\" rx=\"34\" ry=\"64\" transform=\"rotate(24 184 70)\"/></g><ellipse cx=\"146\" cy=\"146\" rx=\"78\" ry=\"34\" fill=\"#4a4260\"/><path d=\"M160 113 C210 118 224 136 224 146 C224 164 190 180 146 180 C190 170 200 140 160 113 Z\" fill=\"#332d46\"/><circle cx=\"232\" cy=\"136\" r=\"30\" fill=\"#4a4260\"/><circle cx=\"242\" cy=\"130\" r=\"10\" fill=\"#fff\"/><circle cx=\"244\" cy=\"131\" r=\"5\" fill=\"#1d1d2b\"/><g stroke=\"#332d46\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M110 176 L96 220\"/><path d=\"M146 180 L146 226\"/><path d=\"M182 174 L198 218\"/><path d=\"M258 146 L290 166\"/></g></svg>",
+    "pluma_blanca": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 420\"><path d=\"M100 410 C96 300 90 200 110 40\" stroke=\"#c9d1dc\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M108 20 C190 90 190 230 104 330 C20 240 30 100 108 20 Z\" fill=\"#fff\"/><path d=\"M108 20 C190 90 190 230 104 330 C120 220 124 120 108 20 Z\" fill=\"#d9e2ee\"/><path d=\"M104 330 C96 220 100 120 108 40\" stroke=\"#a9b4c4\" stroke-width=\"6\" fill=\"none\"/><path d=\"M50 170 L98 200 M44 220 L98 244 M168 160 L110 196 M166 210 L108 240\" stroke=\"#a9b4c4\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+    "vencejo_parado": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 470\"><ellipse cx=\"310\" cy=\"452\" rx=\"260\" ry=\"14\" fill=\"#000\" opacity=\"0.18\"/><path d=\"M80 330 L10 400 L130 392 Z\" fill=\"#2c2623\"/><g stroke=\"#ffb03a\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M300 400 V438 M284 440 H322\"/><path d=\"M370 400 V438 M354 440 H392\"/></g><path d=\"M70 360 C130 230 270 170 400 190 C500 206 530 290 500 350 C460 420 200 430 70 360 Z\" fill=\"#574c45\"/><path d=\"M70 360 C200 430 460 420 500 350 C520 310 516 270 500 240 C480 340 260 390 70 360 Z\" fill=\"#3a332f\"/><path d=\"M380 260 C260 230 120 290 20 370 C160 380 330 380 380 260 Z\" fill=\"#2c2623\"/><circle cx=\"470\" cy=\"170\" r=\"92\" fill=\"#574c45\"/><path d=\"M500 84 A92 92 0 0 1 470 262 A100 92 0 0 0 500 84 Z\" fill=\"#3a332f\"/><path d=\"M430 226 Q490 250 540 210 Q530 256 470 262 Q436 258 430 226 Z\" fill=\"#f4efe6\"/><circle cx=\"496\" cy=\"156\" r=\"27\" fill=\"#fff\"/><circle cx=\"504\" cy=\"160\" r=\"14\" fill=\"#1d1d2b\"/><path d=\"M466 124 L516 116\" stroke=\"#2c2623\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M548 160 L604 184 L546 200 Z\" fill=\"#ffb03a\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "El vencejo común puede pasar diez meses volando, casi sin tocar nada.",
+      "clave": "diez meses volando",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"nube","x":0.2,"y":0.38,"ancho":260,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"nube","x":0.82,"y":0.68,"ancho":300,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"vencejo","x":0.5,"y":0.53,"ancho":860,"anim":"pop","idle":"balanceo","en":0},
+        {"etiqueta":"10 meses","x":0.5,"y":0.72,"color":"#d93427","tam":62,"en":"diez"}
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Unos científicos les pusieron un aparatito a 19. Resultado: más del 99 por ciento del viaje, en el aire.",
+      "voz": "Unos científicos les pusieron un aparatito a diecinueve. Resultado: más del noventa y nueve por ciento del viaje, en el aire.",
+      "clave": "99 por ciento",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"vencejo_aparato","x":0.5,"y":0.57,"ancho":860,"anim":"pop","idle":"balanceo","en":0},
+        {"numero":"99 %","x":0.5,"y":0.36,"color":"#d93427","tam":170,"en":"99"}
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Allá arriba come insectos, junta plumas para el nido y hasta se aparea. Todo volando.",
+      "clave": "hasta se aparea",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"mosquito","x":0.2,"y":0.36,"ancho":210,"anim":"pop","idle":"sacudir","en":"insectos"},
+        {"svg":"pluma_blanca","x":0.8,"y":0.38,"ancho":120,"anim":"pop","idle":"balanceo","en":"plumas"},
+        {"svg":"vencejo","x":0.36,"y":0.57,"ancho":560,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"vencejo","x":0.68,"y":0.67,"ancho":500,"anim":"pop","idle":"flotar","en":"aparea"},
+        {"svg":"corazon_rojo","x":0.52,"y":0.44,"ancho":130,"anim":"pop","idle":"latido","en":"aparea"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "¿Y dormir? Se cree que echa siestas mientras planea, pero nadie se las ha medido.",
+      "clave": "siestas mientras planea",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"luna","x":0.2,"y":0.37,"ancho":210,"anim":"pop","en":0},
+        {"svg":"vencejo_dormido","x":0.5,"y":0.57,"ancho":840,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"zzz","x":0.75,"y":0.38,"ancho":190,"anim":"pop","idle":"flotar","en":"siestas"},
+        {"etiqueta":"modo avión","x":0.5,"y":0.73,"color":"#6b4fe0","tam":54,"en":"planea"}
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Es que en el suelo no es nadie: tiene las patas tan cortas que le cuesta despegar de lo plano.",
+      "clave": "las patas tan cortas",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"vencejo_parado","x":0.5,"y":0.55,"ancho":760,"anim":"pop","en":0},
+        {"etiqueta":"esto es todo","x":0.5,"y":0.75,"color":"#d93427","tam":48,"a":[0.53,0.66],"en":"cortas"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Diez meses sin sentarse. Y tú subes las gradas y pides oxígeno.",
+      "clave": "pides oxígeno",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"Investigadores de Lund siguieron a 19 vencejos comunes con registradores: unos diez meses casi seguidos en el aire, como máximo 0,64 % del tiempo en reposo; comen, se aparean y juntan material para el nido volando; que duerman en vuelo se sospecha, no se ha medido; patas cortas que no les dejan despegar bien de lo plano","fuente":"National Geographic (https://www.nationalgeographic.com/animals/article/swift-bird-10-month-migration)"},
+    {"dato":"Diez meses sin aterrizar; los que pararon pasaron igual más del 99,5 % del tiempo en el aire; quizá duermen planeando, pero no es seguro","fuente":"Universidad de Lund (https://www.lunduniversity.lu.se/node/2797)"}
+  ],
+  "nota": "Vuelan sin parar fuera de la época de cría; los otros dos meses anidan. Algunos descansaron unas noches, por eso «casi sin parar». «Modo avión» es broma."
+}
