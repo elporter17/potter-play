@@ -1,0 +1,78 @@
+{
+  "id": "explica-hoyitos-pelota-golf",
+  "motor": "explica",
+  "titulo": "Los hoyitos de la pelota de golf",
+  "categoria": "curiosidad",
+  "etiquetas": ["comofunciona", "golf", "deportes", "fisica", "objetos", "curiosidades"],
+  "descripcion": "Los hoyitos bajan a la mitad el freno del aire. Una pelota lisa llegaría más o menos a la mitad de distancia.",
+  "musica": "pop",
+  "paleta": { "a": "#d6f5c8", "b": "#74b864" },
+  "gancho": "Esta pelota vuela mejor justo porque está llena de defectos.",
+  "picardia": "Bien pegaditos se llega más lejos. Lo dice la física.",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Sin sus hoyitos, la pelota de golf llegaría apenas a la mitad de lejos.",
+      "clave": "la mitad",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "pelota_golf", "x": 0.5, "y": 0.49, "ancho": 600, "anim": "pop", "idle": "balanceo", "en": 0 },
+        { "numero": "½ de distancia", "x": 0.5, "y": 0.71, "color": "#d93427", "tam": 78, "en": "mitad" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Una pelota lisa deja detrás un montón de remolinos de aire que la jalan y la frenan.",
+      "clave": "remolinos",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "aire_pelota_lisa", "x": 0.5, "y": 0.5, "ancho": 1000, "anim": "pop", "sombra": false, "en": 0 },
+        { "etiqueta": "remolinos", "x": 0.72, "y": 0.67, "color": "#d93427", "a": [0.75, 0.52], "en": "remolinos" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Con hoyitos, el aire se le pega más. Hay menos remolinos y el freno baja a la mitad.",
+      "clave": "el freno",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "aire_pelota_golf", "x": 0.5, "y": 0.5, "ancho": 1000, "anim": "pop", "sombra": false, "en": 0 },
+        { "etiqueta": "casi nada", "x": 0.72, "y": 0.67, "color": "#2f9e5a", "a": [0.61, 0.505], "en": "menos" },
+        { "numero": "freno: ½", "x": 0.28, "y": 0.67, "color": "#2f6fd0", "tam": 70, "en": "freno" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Lo descubrieron de pura suerte: las pelotas viejas y raspadas volaban más que las nuevas.",
+      "clave": "viejas y raspadas",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "golfista", "x": 0.42, "y": 0.52, "ancho": 540, "anim": "pop", "en": 0 },
+        { "svg": "pelota_golf", "x": 0.8, "y": 0.4, "ancho": 150, "anim": "pop", "colores": { "#f7f9fb": "#d8cdb4", "#e0e7ed": "#b8a98a" }, "en": "raspadas" },
+        { "etiqueta": "vieja, pero rápida", "x": 0.68, "y": 0.71, "color": "#e07b1a", "en": "viejas" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Hoy una pelota de golf lleva entre 300 y 500 hoyitos.",
+      "voz": "Hoy una pelota de golf lleva entre trescientos y quinientos hoyitos.",
+      "clave": "300 y 500",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "pelota_golf", "x": 0.5, "y": 0.49, "ancho": 620, "anim": "pop", "en": 0 },
+        { "numero": "300 a 500", "x": 0.5, "y": 0.71, "color": "#6b4fe0", "tam": 92, "en": "300" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Moraleja: los golpes de la vida te hacen llegar más lejos.",
+      "clave": "golpes",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "Una pelota lisa golpeada por un profesional llegaría más o menos a la mitad que una con hoyuelos, que tiene cerca de la mitad de resistencia; llevan entre 300 y 500", "fuente": "Scientific American (https://www.scientificamerican.com/article/how-do-dimples-in-golf-ba/); Penn State (https://www.psu.edu/news/research/story/probing-question-how-do-dimples-make-golf-balls-travel-farther)" },
+    { "dato": "Los primeros golfistas escoceses notaron que las pelotas gastadas y raspadas volaban más lejos que las nuevas y lisas", "fuente": "Penn State; Scientific American" }
+  ],
+  "nota": "Los remolinos están simplificados: lo que se achica es la estela de baja presión que queda detrás de la pelota."
+}

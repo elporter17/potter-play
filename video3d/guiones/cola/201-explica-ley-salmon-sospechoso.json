@@ -1,0 +1,82 @@
+{
+  "id": "explica-ley-salmon-sospechoso",
+  "motor": "explica",
+  "titulo": "La ley del salmón sospechoso",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "inglaterra", "leyesraras", "pesca", "curiosidades"],
+  "descripcion": "Una ley británica de 1986 castiga manejar salmón «en circunstancias sospechosas». Suena a chiste, pero persigue la pesca ilegal.",
+  "musica": "pop",
+  "paleta": { "a": "#ffd9c9", "b": "#f0967e" },
+  "gancho": "Ojo con lo que llevas bajo el brazo: puede ser delito.",
+  "picardia": "Algo aquí huele mal, y esta vez sí es el pescado.",
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "En Inglaterra es delito andar con un salmón en circunstancias sospechosas. Así, tal cual.",
+      "clave": "circunstancias sospechosas",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "salmon_espia", "x": 0.5, "y": 0.5, "ancho": 800, "anim": "pop", "idle": "flotar", "en": 0 },
+        { "numero": "muy sospechoso", "x": 0.5, "y": 0.7, "color": "#d93427", "tam": 74, "en": "sospechosas" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Está en la Ley del Salmón de 1986, artículo 32. Ese era el título oficial.",
+      "voz": "Está en la Ley del Salmón de mil novecientos ochenta y seis, artículo treinta y dos. Ese era el título oficial.",
+      "clave": "artículo 32",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "documento", "x": 0.5, "y": 0.51, "ancho": 520, "anim": "slideIn", "desde": "abajo", "en": 0 },
+        { "svg": "salmon", "x": 0.5, "y": 0.51, "ancho": 360, "anim": "pop", "en": "Salmón" },
+        { "numero": "Artículo 32", "x": 0.5, "y": 0.72, "color": "#6b4fe0", "tam": 80, "en": "artículo" }
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "La idea es seria: castigar a quien recibe o mueve pescado que parece de pesca ilegal.",
+      "clave": "pesca ilegal",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "salmon", "x": 0.5, "y": 0.52, "ancho": 640, "anim": "pop", "en": 0 },
+        { "svg": "lupa", "x": 0.68, "y": 0.47, "ancho": 330, "anim": "pop", "en": "recibe" },
+        { "svg": "tache", "x": 0.24, "y": 0.62, "ancho": 170, "anim": "pop", "en": "ilegal" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Hoy ya no protege solo al salmón: también a la trucha, la anguila y otros peces.",
+      "clave": "otros peces",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "salmon", "x": 0.4, "y": 0.4, "ancho": 480, "anim": "slideIn", "desde": "izquierda", "en": 0 },
+        { "svg": "pez", "x": 0.64, "y": 0.53, "ancho": 440, "anim": "slideIn", "desde": "derecha", "en": "trucha" },
+        { "svg": "pez_rojo", "x": 0.34, "y": 0.64, "ancho": 320, "anim": "slideIn", "desde": "izquierda", "en": "peces" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Y hay una más vieja: desde 1313 no puedes ir al Parlamento con armadura.",
+      "voz": "Y hay una más vieja: desde mil trescientos trece no puedes ir al Parlamento con armadura.",
+      "clave": "con armadura",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "parlamento", "x": 0.6, "y": 0.53, "ancho": 700, "anim": "pop", "en": 0 },
+        { "svg": "armadura", "x": 0.2, "y": 0.54, "ancho": 280, "anim": "slideIn", "desde": "izquierda", "en": "armadura" },
+        { "numero": "1313", "x": 0.62, "y": 0.725, "color": "#d93427", "tam": 96, "en": "1313" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "O sea: ir con armadura y un salmón bajo el brazo es mala idea dos veces.",
+      "clave": "dos veces",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "El artículo 32 de la Salmon Act 1986 castiga recibir, retener o deshacerse de pescado cuando es razonable sospechar que salió de un delito; su título original era «Handling salmon in suspicious circumstances»", "fuente": "legislation.gov.uk (https://www.legislation.gov.uk/ukpga/1986/62/section/32); Wikipedia, «Salmon Act 1986» (https://en.wikipedia.org/wiki/Salmon_Act_1986)" },
+    { "dato": "Desde 2009 (Marine and Coastal Access Act, art. 229) cubre también trucha, anguila y otros peces", "fuente": "legislation.gov.uk, artículo 32 vigente; Wikipedia, «Salmon Act 1986»" },
+    { "dato": "El estatuto de 1313 pide acudir al Parlamento «sin fuerza ni armadura» y sigue vigente", "fuente": "legislation.gov.uk (https://www.legislation.gov.uk/aep/Edw2/7/0); Wikipedia, «Statute forbidding Bearing of Armour» (https://en.wikipedia.org/wiki/Statute_forbidding_Bearing_of_Armour)" }
+  ],
+  "nota": "Rige en Inglaterra y Gales. La pena es multa. Desde 2009 el título dice «fish» en vez de «salmon»; por eso «ese era el título oficial»."
+}

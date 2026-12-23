@@ -1,0 +1,81 @@
+{
+  "id": "explica-hoyito-ventana-avion",
+  "motor": "explica",
+  "titulo": "El hoyito de la ventana del avión",
+  "categoria": "curiosidad",
+  "etiquetas": ["comofunciona", "aviones", "viajes", "objetos", "ciencia", "curiosidades"],
+  "descripcion": "El agujerito de la ventana del avión equilibra la presión entre las capas y evita que el vidrio se empañe.",
+  "musica": "lofi",
+  "paleta": { "a": "#cfe9ff", "b": "#6fa9dc" },
+  "gancho": "Tu avión trae un hoyo, y más vale que siga ahí.",
+  "picardia": "Uno aguanta toda la presión y los demás miran. Típica oficina.",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "¿Ves ese hoyito en la ventana del avión? No está rota: el hoyo está trabajando.",
+      "clave": "hoyito",
+      "camara": { "de": [0.5, 0.56, 1], "a": [0.5, 0.6, 1.12] },
+      "capas": [
+        { "svg": "ventanilla", "x": 0.5, "y": 0.51, "ancho": 500, "anim": "pop", "en": 0 },
+        { "marca": true, "x": 0.5, "y": 0.606, "radio": 62, "en": "hoyito" },
+        { "etiqueta": "este", "x": 0.8, "y": 0.7, "color": "#d93427", "a": [0.56, 0.62], "en": "rota" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "La ventana tiene tres capas: una afuera, una en medio y la de adentro, que es la que tú tocas.",
+      "clave": "tres capas",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "ventanilla_capas", "x": 0.5, "y": 0.5, "ancho": 820, "anim": "pop", "en": 0 },
+        { "etiqueta": "afuera", "x": 0.23, "y": 0.68, "color": "#2f6fd0", "a": [0.324, 0.56], "en": "afuera" },
+        { "etiqueta": "en medio", "x": 0.5, "y": 0.73, "color": "#d93427", "a": [0.486, 0.61], "en": "medio" },
+        { "etiqueta": "la que tocas", "x": 0.8, "y": 0.68, "color": "#2f9e5a", "a": [0.655, 0.56], "en": "tocas" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "El hoyito va en la de en medio. Deja pasar el aire, y así la presión la aguanta solo la de afuera.",
+      "clave": "la presión",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "ventanilla_capas", "x": 0.5, "y": 0.5, "ancho": 820, "anim": "pop", "en": 0 },
+        { "marca": true, "x": 0.486, "y": 0.584, "radio": 58, "en": "hoyito" },
+        { "etiqueta": "aire", "x": 0.62, "y": 0.62, "color": "#e07b1a", "en": "aire" },
+        { "etiqueta": "aguanta la presión", "x": 0.28, "y": 0.7, "color": "#2f6fd0", "a": [0.315, 0.56], "en": "aguanta" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "¿Y si la de afuera falla? Para eso está la de en medio: es el repuesto.",
+      "clave": "el repuesto",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "avion", "x": 0.5, "y": 0.45, "ancho": 780, "anim": "pop", "idle": "flotar", "en": 0 },
+        { "numero": "plan B", "x": 0.5, "y": 0.65, "color": "#2f9e5a", "tam": 96, "en": "repuesto" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "De paso, saca la humedad para que el vidrio no se empañe y puedas ver las nubes.",
+      "clave": "no se empañe",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "ventanilla", "x": 0.5, "y": 0.51, "ancho": 480, "anim": "pop", "en": 0 },
+        { "svg": "gota", "x": 0.16, "y": 0.47, "ancho": 110, "anim": "pop", "en": "humedad" },
+        { "svg": "gota", "x": 0.85, "y": 0.55, "ancho": 90, "anim": "pop", "en": "humedad" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Y no, no lo puedes tapar con el dedo: ya pensaron en ti.",
+      "clave": "con el dedo",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "La ventana de un avión de pasajeros tiene tres capas; el agujero de la capa intermedia iguala la presión para que la carga caiga en la exterior y evita que se empañe", "fuente": "AFAR (https://www.afar.com/magazine/why-airplane-windows-have-tiny-holes); Mental Floss (https://www.mentalfloss.com/transportation/planes-airports/why-airplane-windows-have-tiny-holes)" },
+    { "dato": "Si la capa exterior falla, la intermedia sirve de respaldo", "fuente": "AFAR; Fortune (https://fortune.com/2015/06/01/airplane-window-holes/)" }
+  ],
+  "nota": "Las capas son de acrílico, no de vidrio; «vidrio» se usa como en el habla común. El corte está exagerado."
+}
