@@ -1,0 +1,88 @@
+{
+  "id": "explica-baldosas-amarillas",
+  "motor": "explica",
+  "titulo": "Las baldosas amarillas te hablan",
+  "categoria": "porque",
+  "etiquetas": ["calle", "inventos", "japon", "porque", "accesibilidad", "curiosidades"],
+  "descripcion": "Las baldosas amarillas con relieve son una guía para personas ciegas: los puntos avisan peligro y las líneas dicen por dónde seguir.",
+  "musica": "lofi",
+  "paleta": { "a": "#fff0b0", "b": "#f7bd24" },
+  "gancho": "Esas bolitas amarillas del piso te están diciendo: ¡frena!",
+  "picardia": "Tú tienes amigos que ni te devuelven veinte pesos.",
+  "escenas": [
+    {
+      "fondo": "plano",
+      "texto": "¿Has visto esas baldosas amarillas con relieve en la acera? No son adorno. Son un mapa que se lee con los pies.",
+      "clave": "se lee con los pies",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "camino_acera", "x": 0.5, "y": 0.5, "ancho": 820, "anim": "pop", "en": 0 }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Los puntos quieren decir: ¡alto! Viene la calle, una grada o el andén. Las líneas largas dicen: sigue, vas bien.",
+      "clave": "¡alto!",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "baldosa_puntos", "x": 0.28, "y": 0.45, "ancho": 400, "anim": "pop", "en": "puntos" },
+        { "etiqueta": "¡alto!", "x": 0.28, "y": 0.615, "color": "#d93427", "en": "alto" },
+        { "svg": "baldosa_lineas", "x": 0.72, "y": 0.45, "ancho": 400, "anim": "pop", "en": "líneas" },
+        { "etiqueta": "sigue", "x": 0.72, "y": 0.615, "color": "#2f9e5a", "en": "sigue" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Las inventó el japonés Seiichi Miyake en 1965, y puso el dinero de su bolsa. ¿Por qué? Un amigo suyo estaba perdiendo la vista.",
+      "voz": "Las inventó el japonés Seichi Miyake en mil novecientos sesenta y cinco, y puso el dinero de su bolsa. ¿Por qué? Un amigo suyo estaba perdiendo la vista.",
+      "clave": "Un amigo suyo",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "persona", "x": 0.28, "y": 0.46, "ancho": 240, "anim": "pop", "en": 0 },
+        { "svg": "baldosa_puntos", "x": 0.51, "y": 0.65, "ancho": 190, "anim": "pop", "en": "dinero" },
+        { "svg": "persona_baston", "x": 0.73, "y": 0.47, "ancho": 320, "anim": "pop", "en": "amigo" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Las primeras se pusieron en 1967, junto a una escuela para ciegos en Okayama. Unos diez años después ya eran obligatorias en los trenes.",
+      "voz": "Las primeras se pusieron en mil novecientos sesenta y siete, junto a una escuela para ciegos en Okayama. Unos diez años después ya eran obligatorias en los trenes.",
+      "clave": "una escuela para ciegos",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "numero": "1967", "x": 0.5, "y": 0.32, "color": "#2f6fd0", "tam": 110, "en": "1967" },
+        { "svg": "edificio", "x": 0.28, "y": 0.5, "ancho": 230, "anim": "pop", "en": "escuela" },
+        { "svg": "tren_metro", "x": 0.68, "y": 0.45, "ancho": 480, "anim": "pop", "en": "trenes" },
+        { "svg": "baldosa_puntos", "x": 0.68, "y": 0.62, "ancho": 200, "anim": "pop", "en": "obligatorias" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "¿Y por qué amarillas? Porque hay gente que ve muy poquito, y ese color resalta contra el gris del piso.",
+      "clave": "ese color resalta",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "contraste", "x": 0.5, "y": 0.48, "ancho": 800, "anim": "pop", "en": 0 }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que no estacionaste la moto en una baldosa. Le borraste el mapa a alguien.",
+      "clave": "Le borraste el mapa",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "baldosa_puntos": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 420\"><rect x='10' y='16' width='400' height='396' rx='22' fill='#b67f0c'/><rect x='10' y='8' width='400' height='390' rx='22' fill='#f7bd24'/><circle cx='69' cy='67' r='24' fill='#c98f10'/><circle cx='66' cy='62' r='24' fill='#ffe27a'/><circle cx='141' cy='67' r='24' fill='#c98f10'/><circle cx='138' cy='62' r='24' fill='#ffe27a'/><circle cx='213' cy='67' r='24' fill='#c98f10'/><circle cx='210' cy='62' r='24' fill='#ffe27a'/><circle cx='285' cy='67' r='24' fill='#c98f10'/><circle cx='282' cy='62' r='24' fill='#ffe27a'/><circle cx='357' cy='67' r='24' fill='#c98f10'/><circle cx='354' cy='62' r='24' fill='#ffe27a'/><circle cx='69' cy='139' r='24' fill='#c98f10'/><circle cx='66' cy='134' r='24' fill='#ffe27a'/><circle cx='141' cy='139' r='24' fill='#c98f10'/><circle cx='138' cy='134' r='24' fill='#ffe27a'/><circle cx='213' cy='139' r='24' fill='#c98f10'/><circle cx='210' cy='134' r='24' fill='#ffe27a'/><circle cx='285' cy='139' r='24' fill='#c98f10'/><circle cx='282' cy='134' r='24' fill='#ffe27a'/><circle cx='357' cy='139' r='24' fill='#c98f10'/><circle cx='354' cy='134' r='24' fill='#ffe27a'/><circle cx='69' cy='211' r='24' fill='#c98f10'/><circle cx='66' cy='206' r='24' fill='#ffe27a'/><circle cx='141' cy='211' r='24' fill='#c98f10'/><circle cx='138' cy='206' r='24' fill='#ffe27a'/><circle cx='213' cy='211' r='24' fill='#c98f10'/><circle cx='210' cy='206' r='24' fill='#ffe27a'/><circle cx='285' cy='211' r='24' fill='#c98f10'/><circle cx='282' cy='206' r='24' fill='#ffe27a'/><circle cx='357' cy='211' r='24' fill='#c98f10'/><circle cx='354' cy='206' r='24' fill='#ffe27a'/><circle cx='69' cy='283' r='24' fill='#c98f10'/><circle cx='66' cy='278' r='24' fill='#ffe27a'/><circle cx='141' cy='283' r='24' fill='#c98f10'/><circle cx='138' cy='278' r='24' fill='#ffe27a'/><circle cx='213' cy='283' r='24' fill='#c98f10'/><circle cx='210' cy='278' r='24' fill='#ffe27a'/><circle cx='285' cy='283' r='24' fill='#c98f10'/><circle cx='282' cy='278' r='24' fill='#ffe27a'/><circle cx='357' cy='283' r='24' fill='#c98f10'/><circle cx='354' cy='278' r='24' fill='#ffe27a'/><circle cx='69' cy='355' r='24' fill='#c98f10'/><circle cx='66' cy='350' r='24' fill='#ffe27a'/><circle cx='141' cy='355' r='24' fill='#c98f10'/><circle cx='138' cy='350' r='24' fill='#ffe27a'/><circle cx='213' cy='355' r='24' fill='#c98f10'/><circle cx='210' cy='350' r='24' fill='#ffe27a'/><circle cx='285' cy='355' r='24' fill='#c98f10'/><circle cx='282' cy='350' r='24' fill='#ffe27a'/><circle cx='357' cy='355' r='24' fill='#c98f10'/><circle cx='354' cy='350' r='24' fill='#ffe27a'/></svg>",
+    "baldosa_lineas": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 420\"><rect x='10' y='16' width='400' height='396' rx='22' fill='#b67f0c'/><rect x='10' y='8' width='400' height='390' rx='22' fill='#f7bd24'/><rect x='64' y='46' width='56' height='322' rx='28' fill='#c98f10'/><rect x='58' y='40' width='56' height='322' rx='28' fill='#ffe27a'/><rect x='144' y='46' width='56' height='322' rx='28' fill='#c98f10'/><rect x='138' y='40' width='56' height='322' rx='28' fill='#ffe27a'/><rect x='224' y='46' width='56' height='322' rx='28' fill='#c98f10'/><rect x='218' y='40' width='56' height='322' rx='28' fill='#ffe27a'/><rect x='304' y='46' width='56' height='322' rx='28' fill='#c98f10'/><rect x='298' y='40' width='56' height='322' rx='28' fill='#ffe27a'/></svg>",
+    "camino_acera": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 760 620\"><rect x='6' y='6' width='748' height='608' rx='36' fill='#aeb7c1'/><path d='M6 200 H754 M6 400 H754 M190 6 V614 M570 6 V614' stroke='#939daa' stroke-width='7'/><path d='M6 6 H754 V120 H6 Z' fill='#434c58'/><path d='M40 62 H150 M220 62 H330 M400 62 H510 M580 62 H690' stroke='#ffffff' stroke-width='14'/><rect x='6' y='116' width='748' height='20' fill='#d9dfe5'/><rect x='300' y='260' width='160' height='354' fill='#f7bd24'/><rect x='312' y='270' width='20' height='336' rx='10' fill='#ffe27a'/><rect x='348' y='270' width='20' height='336' rx='10' fill='#ffe27a'/><rect x='384' y='270' width='20' height='336' rx='10' fill='#ffe27a'/><rect x='420' y='270' width='20' height='336' rx='10' fill='#ffe27a'/><path d='M300 437 H460 M300 350 H460 M300 524 H460' stroke='#b67f0c' stroke-width='6'/><rect x='190' y='146' width='380' height='114' fill='#f7bd24'/><path d='M317 146 V260 M443 146 V260' stroke='#b67f0c' stroke-width='6'/><circle cx='212' cy='166' r='11' fill='#ffe27a'/><circle cx='249.5' cy='166' r='11' fill='#ffe27a'/><circle cx='287' cy='166' r='11' fill='#ffe27a'/><circle cx='324.5' cy='166' r='11' fill='#ffe27a'/><circle cx='362' cy='166' r='11' fill='#ffe27a'/><circle cx='399.5' cy='166' r='11' fill='#ffe27a'/><circle cx='437' cy='166' r='11' fill='#ffe27a'/><circle cx='474.5' cy='166' r='11' fill='#ffe27a'/><circle cx='512' cy='166' r='11' fill='#ffe27a'/><circle cx='549.5' cy='166' r='11' fill='#ffe27a'/><circle cx='212' cy='203' r='11' fill='#ffe27a'/><circle cx='249.5' cy='203' r='11' fill='#ffe27a'/><circle cx='287' cy='203' r='11' fill='#ffe27a'/><circle cx='324.5' cy='203' r='11' fill='#ffe27a'/><circle cx='362' cy='203' r='11' fill='#ffe27a'/><circle cx='399.5' cy='203' r='11' fill='#ffe27a'/><circle cx='437' cy='203' r='11' fill='#ffe27a'/><circle cx='474.5' cy='203' r='11' fill='#ffe27a'/><circle cx='512' cy='203' r='11' fill='#ffe27a'/><circle cx='549.5' cy='203' r='11' fill='#ffe27a'/><circle cx='212' cy='240' r='11' fill='#ffe27a'/><circle cx='249.5' cy='240' r='11' fill='#ffe27a'/><circle cx='287' cy='240' r='11' fill='#ffe27a'/><circle cx='324.5' cy='240' r='11' fill='#ffe27a'/><circle cx='362' cy='240' r='11' fill='#ffe27a'/><circle cx='399.5' cy='240' r='11' fill='#ffe27a'/><circle cx='437' cy='240' r='11' fill='#ffe27a'/><circle cx='474.5' cy='240' r='11' fill='#ffe27a'/><circle cx='512' cy='240' r='11' fill='#ffe27a'/><circle cx='549.5' cy='240' r='11' fill='#ffe27a'/></svg>",
+    "persona_baston": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 340 560\"><ellipse cx='150' cy='546' rx='110' ry='10' fill='#000000' opacity='0.18'/><rect x='104' y='380' width='44' height='150' rx='12' fill='#39404d'/><rect x='160' y='380' width='44' height='150' rx='12' fill='#2a2f39'/><rect x='92' y='514' width='64' height='30' rx='13' fill='#1d1d2b'/><rect x='156' y='514' width='64' height='30' rx='13' fill='#1d1d2b'/><rect x='54' y='220' width='42' height='160' rx='21' fill='#2f6fd0'/><circle cx='75' cy='386' r='20' fill='#e0a87c'/><path d='M90 236 Q90 200 126 200 H184 Q220 200 220 236 V400 H90 Z' fill='#3b82e0'/><path d='M180 200 H184 Q220 200 220 236 V400 H180 Z' fill='#2f6fd0'/><path d='M200 226 L262 320' stroke='#2f6fd0' stroke-width='42' stroke-linecap='round'/><path d='M264 316 L322 536' stroke='#ffffff' stroke-width='14' stroke-linecap='round'/><path d='M312 498 L322 536' stroke='#e8483b' stroke-width='14' stroke-linecap='round'/><circle cx='264' cy='324' r='21' fill='#e0a87c'/><rect x='136' y='168' width='38' height='44' fill='#c98f66'/><circle cx='155' cy='110' r='74' fill='#e0a87c'/><path d='M80 106 Q76 26 155 26 Q234 26 230 106 Q206 60 155 62 Q104 60 80 106 Z' fill='#3a2a22'/><path d='M96 102 H146 Q146 134 121 134 Q96 134 96 102 Z M164 102 H214 Q214 134 189 134 Q164 134 164 102 Z' fill='#1d1d2b'/><path d='M140 106 H170' stroke='#1d1d2b' stroke-width='8'/><path d='M130 154 Q155 172 180 154' fill='none' stroke='#a8553a' stroke-width='7' stroke-linecap='round'/></svg>",
+    "contraste": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 620 300\"><rect x='6' y='6' width='608' height='288' rx='30' fill='#8b949f'/><path d='M6 100 H614 M6 200 H614 M160 6 V294 M460 6 V294' stroke='#79828d' stroke-width='6'/><rect x='220' y='6' width='180' height='288' fill='#f7bd24'/><rect x='237' y='22' width='22' height='256' rx='11' fill='#ffe27a'/><rect x='279' y='22' width='22' height='256' rx='11' fill='#ffe27a'/><rect x='321' y='22' width='22' height='256' rx='11' fill='#ffe27a'/><rect x='363' y='22' width='22' height='256' rx='11' fill='#ffe27a'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Desarrolladas en 1965; primera calle en Okayama en 1967; los puntos avisan y las barras guían; se extendieron a muchos países", "fuente": "Wikipedia, «Tactile paving» (https://en.wikipedia.org/wiki/Tactile_paving)" },
+    { "dato": "Pagó el desarrollo de su dinero por un amigo que perdía la vista; 18 de marzo de 1967, junto a una escuela para ciegos; unos diez años después, obligatorias en los trenes nacionales de Japón", "fuente": "Wikipedia, «Seiichi Miyake» (https://en.wikipedia.org/wiki/Seiichi_Miyake)" },
+    { "dato": "El amarillo ayuda a las personas con visión parcial; el nombre del amigo nunca se hizo público", "fuente": "Upworthy (https://www.upworthy.com/pn-seiichi-miyake-yellow-tactile-tiles-okayama-japan-blind-friend/)" }
+  ],
+  "nota": "El significado de puntos y líneas es el general; hay variantes por país (en el Reino Unido cambian el color y el sentido de las barras). La broma es sobre los amigos y las motos mal estacionadas, nunca sobre las personas ciegas."
+}
