@@ -1,4 +1,4 @@
-// Fondos de día con color para comedia (tipo «sketch»): cuarto, pulpería, banco, oficina y bus, con sus muebles.
+// Fondos de día con color para comedia (tipo «sketch»): cuarto, pulpería, banco, oficina, bus, sala y velorio, con sus muebles.
 // Mismo formato que fondos.mjs: mundo de 1080×1920, piso desde y ≈ 1180, «puntos» con nombre y objetos «fijos».
 // Los rótulos y productos son inventados: nada de marcas.
 import { W, H, PI2, azar, tono } from './util.mjs';
@@ -94,7 +94,7 @@ export const FONDOS_DIA = {
       paredDia(c, { color: '#bfe0f5', piso: '#eef0ea', junta: 'rgba(80,110,130,0.2)', zocalo: '#2f6f9f', luz: [0.5, 0.05] });
       c.fillStyle = '#fff'; for (const x of [120, 460, 800]) { c.fillRect(x, 120, 200, 34); c.strokeStyle = T; c.lineWidth = 4; c.strokeRect(x, 120, 200, 34); }
       rr(c, 500, 250, 520, 120, 14, '#f2b51d', 6); texto(c, 'ATENCIÓN RÁPIDA', 760, 312, 48, '#2a1a18');
-      rr(c, 70, 560, 250, 300, 6, '#fff', 6); texto(c, 'SU TIEMPO', 195, 620, 36, '#2f6f9f'); texto(c, 'VALE', 195, 672, 54, '#e8493f'); c.strokeStyle = '#2f6f9f'; c.lineWidth = 9; c.beginPath(); c.arc(195, 776, 48, 0, PI2); c.stroke(); c.beginPath(); c.moveTo(195, 776); c.lineTo(195, 744); c.moveTo(195, 776); c.lineTo(218, 788); c.stroke();
+      rr(c, 500, 392, 330, 62, 8, '#fff', 5); texto(c, 'SU TIEMPO', 612, 425, 32, '#2f6f9f'); texto(c, 'VALE', 768, 425, 36, '#e8493f'); // arriba, para que no asome detrás de las cabezas
       planta(c, 60, 1300, 1.05);
     }
   },
@@ -118,11 +118,50 @@ export const FONDOS_DIA = {
     fijos: [{ id: 'paisaje_bus', x: 0, y: 0 }, { id: 'asientos_bus', x: 0, y: 0 }, { id: 'barra_bus', x: 0, y: 0, capa: 0.05 }],
     luces: () => [],
     pintar(c) { c.fillStyle = '#7cc7ea'; c.fillRect(0, 0, W, H); }
+  },
+  // Sala de casa: puerta abierta a la calle a la izquierda, sofá con su tapetito y cuadro de familia sin caras
+  sala_dia: {
+    puntos: { puerta: [0.16, 0.3], centro: [0.5, 0.2], izq: [0.3, 0.2], der: [0.74, 0.25], sofa: [0.7, 0.5] }, ventanas: [], oscuridad: 0, ambiente: 'calle', claro: true,
+    fijos: [],
+    luces: () => [],
+    pintar(c) {
+      paredDia(c, { color: '#f7b98b', piso: '#d9c3a0', luz: [0.2, 0.3] });
+      cieloDia(c, 30, 450, 210, 730); c.fillStyle = '#cfa777'; c.fillRect(30, 1060, 210, 120); c.strokeStyle = '#7a4a2c'; c.lineWidth = 26; c.strokeRect(30, 450, 210, 740); c.strokeStyle = T; c.lineWidth = 5; c.strokeRect(16, 436, 238, 760);
+      // cuadros altos, por encima de las cabezas
+      rr(c, 560, 330, 210, 160, 6, '#8a5a34', 6); c.fillStyle = '#bfe6f5'; c.fillRect(578, 348, 174, 124); c.fillStyle = '#5fae6b'; c.beginPath(); c.moveTo(578, 472); c.lineTo(578, 430); c.quadraticCurveTo(630, 380, 680, 428); c.quadraticCurveTo(720, 400, 752, 436); c.lineTo(752, 472); c.fill(); c.fillStyle = '#ffd84a'; c.beginPath(); c.arc(716, 378, 15, 0, PI2); c.fill();
+      rr(c, 830, 300, 200, 110, 6, '#fff7e0', 5); texto(c, 'HOGAR', 930, 338, 36, '#e8493f'); texto(c, 'DULCE HOGAR', 930, 376, 23, '#2f6f9f');
+      // sofá
+      rr(c, 470, 960, 570, 190, 50, '#3f8f7d', 7); rr(c, 440, 1040, 90, 190, 40, '#357a6b', 7); rr(c, 980, 1040, 90, 190, 40, '#357a6b', 7); rr(c, 510, 1110, 490, 110, 26, '#4fa893', 7); c.fillStyle = '#fff'; c.beginPath(); c.moveTo(690, 958); c.lineTo(830, 958); c.lineTo(812, 1030); for (let i = 0; i < 5; i++) c.quadraticCurveTo(798 - i * 21, 1050, 790 - i * 21, 1030); c.closePath(); c.fill(); c.strokeStyle = T; c.lineWidth = 3; c.stroke();
+    }
+  },
+  // Velorio en la casa: ataúd cerrado, flores, velas y la corona con su cinta, que cuelga más arriba que las cabezas
+  velorio: {
+    puntos: { izq: [0.26, 0.2], centro: [0.5, 0.2], der: [0.74, 0.25], fondo: [0.5, 0.6] }, ventanas: [], oscuridad: 0, ambiente: 'murmullo', claro: true,
+    fijos: [],
+    luces: () => [],
+    pintar(c) {
+      paredDia(c, { color: '#cdbfe0', piso: '#cbb79a', luz: [0.5, 0.3] });
+      for (const s of [-1, 1]) { c.fillStyle = '#7d5a9e'; c.strokeStyle = T; c.lineWidth = 5; c.beginPath(); c.moveTo(540 + s * 560, 230); c.lineTo(540 + s * 250, 230); c.quadraticCurveTo(540 + s * 330, 520, 540 + s * 500, 640); c.lineTo(540 + s * 560, 640); c.closePath(); c.fill(); c.stroke(); } rr(c, -20, 206, 1120, 34, 10, '#5f4280', 5);
+      // corona de flores y su cinta
+      const r = azar(11); for (let i = 0; i < 26; i++) { const a = i * PI2 / 26; c.fillStyle = i % 2 ? '#3c9a56' : '#2f7f47'; c.beginPath(); c.ellipse(540 + Math.cos(a) * 112, 400 + Math.sin(a) * 112, 40, 20, a, 0, PI2); c.fill(); } for (let i = 0; i < 16; i++) { const a = i * PI2 / 16 + 0.1, col = ['#ffffff', '#f7cf2d', '#e86aa0'][Math.floor(r() * 3)]; for (let k = 0; k < 5; k++) { c.fillStyle = col; c.beginPath(); c.arc(540 + Math.cos(a) * 110 + Math.cos(k * PI2 / 5) * 13, 400 + Math.sin(a) * 110 + Math.sin(k * PI2 / 5) * 13, 11, 0, PI2); c.fill(); } c.fillStyle = '#f2951d'; c.beginPath(); c.arc(540 + Math.cos(a) * 110, 400 + Math.sin(a) * 110, 8, 0, PI2); c.fill(); }
+      rr(c, 322, 372, 436, 74, 8, '#fff7e0', 5); texto(c, 'DESCANSE EN PAZ', 540, 411, 39, '#6b3f8f');
+      // ataúd sobre su mesa, con flores encima
+      c.fillStyle = '#f4f0fa'; c.strokeStyle = T; c.lineWidth = 6; c.beginPath(); c.moveTo(210, 1080); c.lineTo(870, 1080); c.lineTo(850, 1240); c.lineTo(230, 1240); c.closePath(); c.fill(); c.stroke(); rr(c, 200, 960, 680, 126, 22, '#8a5230', 7); rr(c, 214, 934, 652, 46, 20, '#a8673c', 7); for (const x of [300, 540, 780]) { c.strokeStyle = '#f2c230'; c.lineWidth = 10; c.beginPath(); c.moveTo(x - 34, 1030); c.lineTo(x + 34, 1030); c.stroke(); }
+      for (let i = 0; i < 7; i++) { c.fillStyle = ['#ffffff', '#e86aa0', '#f7cf2d'][i % 3]; c.beginPath(); c.arc(470 + i * 24, 926 - (i % 2) * 14, 17, 0, PI2); c.fill(); c.strokeStyle = T; c.lineWidth = 3; c.stroke(); }
+      // velas a los lados
+      for (const x of [60, 1010]) { c.fillStyle = '#b98a3c'; c.fillRect(x - 6, 960, 12, 260); rr(c, x - 34, 1210, 68, 16, 6, '#b98a3c', 4); rr(c, x - 26, 944, 52, 18, 6, '#b98a3c', 4); rr(c, x - 15, 850, 30, 96, 5, '#fffbe8', 4); c.fillStyle = 'rgba(255,200,80,0.35)'; c.beginPath(); c.arc(x, 826, 44, 0, PI2); c.fill(); c.fillStyle = '#ffb52e'; c.beginPath(); c.moveTo(x, 796); c.quadraticCurveTo(x + 15, 832, x, 848); c.quadraticCurveTo(x - 15, 832, x, 796); c.fill(); }
+    }
   }
 };
 
 /* ---------- objetos ---------- */
 export const OBJETOS_DIA = {
+  // Equipaje de la suegra: valijas, colchón enrollado y la gallina en su canasto, que cabecea
+  equipaje(c, x, y, s, t) {
+    c.save(); c.translate(x, y); c.scale(s, s); rr(c, -130, -130, 260, 130, 16, '#c0473f', 7); rr(c, -26, -152, 52, 24, 10, '#7a2e22', 5); c.fillStyle = '#f2c230'; c.fillRect(-90, -130, 16, 130); c.fillRect(74, -130, 16, 130); rr(c, -112, -226, 214, 96, 14, '#2f7fd1', 7); c.strokeStyle = 'rgba(255,255,255,0.6)'; c.lineWidth = 6; c.beginPath(); c.moveTo(-100, -178); c.lineTo(90, -178); c.stroke();
+    const p = Math.sin(t * 5) > 0.55 ? 7 : 0; c.fillStyle = '#fff'; c.strokeStyle = T; c.lineWidth = 5; c.beginPath(); c.moveTo(-66, -262); c.quadraticCurveTo(-92, -322, -52, -318); c.quadraticCurveTo(-20, -288, 14, -300); c.quadraticCurveTo(22, -344, 46, -342 + p); c.quadraticCurveTo(72, -338 + p, 66, -300); c.quadraticCurveTo(66, -256, 30, -250); c.closePath(); c.fill(); c.stroke(); c.fillStyle = '#e8493f'; for (const d of [-9, 1, 11]) { c.beginPath(); c.arc(46 + d, -346 + p, 7, 0, PI2); c.fill(); } c.fillStyle = '#f2951d'; c.beginPath(); c.moveTo(66, -326 + p); c.lineTo(86, -318 + p); c.lineTo(66, -311 + p); c.closePath(); c.fill(); c.lineWidth = 3; c.stroke(); c.fillStyle = '#2a1512'; c.beginPath(); c.arc(54, -325 + p, 4.5, 0, PI2); c.fill();
+    c.fillStyle = '#c99a54'; c.lineWidth = 6; c.beginPath(); c.moveTo(-88, -272); c.lineTo(80, -272); c.lineTo(62, -224); c.lineTo(-70, -224); c.closePath(); c.fill(); c.stroke(); c.lineWidth = 3; for (let i = 0; i < 6; i++) { c.beginPath(); c.moveTo(-68 + i * 26, -268); c.lineTo(-58 + i * 22, -228); c.stroke(); } c.restore(); return null;
+  },
   // Colchón, base de madera y cobija de tigre (tapa las piernas de quien esté recostado). o.tapado 0–1 sube la cobija
   cama_tigre(c, x, y, s, t, o = {}) {
     c.save(); c.translate(x, y); c.scale(s, s); const k = o.tapado ?? 0, r = 3 * Math.sin(t * 2.2);
