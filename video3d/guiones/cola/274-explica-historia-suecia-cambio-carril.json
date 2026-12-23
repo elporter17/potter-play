@@ -1,0 +1,93 @@
+{
+  "id": "explica-historia-suecia-cambio-carril",
+  "motor": "explica",
+  "titulo": "El país que cambió de carril",
+  "categoria": "mundo",
+  "etiquetas": ["mundo", "suecia", "autos", "historia", "carretera", "curiosidades"],
+  "descripcion": "El 3 de septiembre de 1967 Suecia dejó de manejar por la izquierda. Todos frenaron a las 4:50 y a las 5:00 ya iban por la derecha.",
+  "musica": "pop",
+  "paleta": { "a": "#ffe9a8", "b": "#5a9fd8" },
+  "gancho": "Un domingo, un país entero empezó a manejar al revés.",
+  "picardia": "Diez minutos. Tú tardas más en salir de la cochera.",
+  "dibujos": {
+    "calle_cruce": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 900 700\"><rect x='0' y='0' width='900' height='700' fill='#6cbf6a' rx='30'/><rect x='190' y='0' width='520' height='700' fill='#4b5260'/><rect x='204' y='0' width='10' height='700' fill='#ffffff'/><rect x='686' y='0' width='10' height='700' fill='#ffffff'/><rect x='443' y='20' width='14' height='70' fill='#ffd23f' rx='4'/><rect x='443' y='130' width='14' height='70' fill='#ffd23f' rx='4'/><rect x='443' y='240' width='14' height='70' fill='#ffd23f' rx='4'/><rect x='443' y='350' width='14' height='70' fill='#ffd23f' rx='4'/><rect x='443' y='460' width='14' height='70' fill='#ffd23f' rx='4'/><rect x='443' y='570' width='14' height='70' fill='#ffd23f' rx='4'/><circle cx='96' cy='128' r='46' fill='#000000' opacity='0.12'/><circle cx='90' cy='120' r='46' fill='#3f9a4a'/><circle cx='78' cy='108' r='22' fill='#5cb556'/><circle cx='76' cy='428' r='46' fill='#000000' opacity='0.12'/><circle cx='70' cy='420' r='46' fill='#3f9a4a'/><circle cx='58' cy='408' r='22' fill='#5cb556'/><circle cx='116' cy='618' r='46' fill='#000000' opacity='0.12'/><circle cx='110' cy='610' r='46' fill='#3f9a4a'/><circle cx='98' cy='598' r='22' fill='#5cb556'/><circle cx='816' cy='98' r='46' fill='#000000' opacity='0.12'/><circle cx='810' cy='90' r='46' fill='#3f9a4a'/><circle cx='798' cy='78' r='22' fill='#5cb556'/><circle cx='836' cy='338' r='46' fill='#000000' opacity='0.12'/><circle cx='830' cy='330' r='46' fill='#3f9a4a'/><circle cx='818' cy='318' r='22' fill='#5cb556'/><circle cx='796' cy='568' r='46' fill='#000000' opacity='0.12'/><circle cx='790' cy='560' r='46' fill='#3f9a4a'/><circle cx='778' cy='548' r='22' fill='#5cb556'/><g transform='translate(320 560)'><ellipse cx='6' cy='8' rx='62' ry='108' fill='#000000' opacity='0.18'/><rect x='-62' y='-62' width='16' height='40' fill='#1d2230' rx='6'/><rect x='46' y='-62' width='16' height='40' fill='#1d2230' rx='6'/><rect x='-62' y='40' width='16' height='40' fill='#1d2230' rx='6'/><rect x='46' y='40' width='16' height='40' fill='#1d2230' rx='6'/><rect x='-54' y='-104' width='108' height='208' fill='#e8483b' rx='34'/><path d='M20 -104 Q54 -104 54 -70 V70 Q54 104 20 104 Z' fill='#b5221d'/><path d='M-40 -46 Q0 -66 40 -46 L34 -14 H-34 Z' fill='#bfe6fb'/><path d='M-34 56 H34 L40 78 Q0 92 -40 78 Z' fill='#8fcbea'/><rect x='-34' y='-10' width='68' height='62' fill='#b5221d' rx='10'/><rect x='-44' y='-100' width='24' height='12' fill='#fff3c4' rx='5'/><rect x='20' y='-100' width='24' height='12' fill='#fff3c4' rx='5'/></g><g transform='translate(580 150) rotate(180)'><ellipse cx='6' cy='8' rx='62' ry='108' fill='#000000' opacity='0.18'/><rect x='-62' y='-62' width='16' height='40' fill='#1d2230' rx='6'/><rect x='46' y='-62' width='16' height='40' fill='#1d2230' rx='6'/><rect x='-62' y='40' width='16' height='40' fill='#1d2230' rx='6'/><rect x='46' y='40' width='16' height='40' fill='#1d2230' rx='6'/><rect x='-54' y='-104' width='108' height='208' fill='#3f7fd0' rx='34'/><path d='M20 -104 Q54 -104 54 -70 V70 Q54 104 20 104 Z' fill='#2f62a8'/><path d='M-40 -46 Q0 -66 40 -46 L34 -14 H-34 Z' fill='#bfe6fb'/><path d='M-34 56 H34 L40 78 Q0 92 -40 78 Z' fill='#8fcbea'/><rect x='-34' y='-10' width='68' height='62' fill='#2f62a8' rx='10'/><rect x='-44' y='-100' width='24' height='12' fill='#fff3c4' rx='5'/><rect x='20' y='-100' width='24' height='12' fill='#fff3c4' rx='5'/></g><path d='M320 420 C320 330 560 420 580 350' fill='none' stroke='#ffffff' stroke-width='18' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='30 26'/><path d='M548 356 L584 292 L614 360 Z' fill='#ffffff'/></svg>",
+    "bandera_suecia": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 320\"><rect x='0' y='20' width='14' height='300' fill='#6b5a4a' rx='7'/><rect x='14' y='20' width='420' height='230' fill='#1c6db0'/><rect x='134' y='20' width='52' height='230' fill='#ffcd2e'/><rect x='14' y='110' width='420' height='50' fill='#ffcd2e'/></svg>",
+    "urna_no": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 700 520\"><ellipse cx='350' cy='500' rx='300' ry='12' fill='#000000' opacity='0.15'/><rect x='110' y='210' width='480' height='280' fill='#7a4b2f' rx='18'/><rect x='110' y='210' width='480' height='60' fill='#96613f' rx='18'/><path d='M420 210 H572 Q590 210 590 228 V472 Q590 490 572 490 H420 Z' fill='#64391f' opacity='0.6'/><rect x='230' y='226' width='240' height='18' fill='#2a1a10' rx='9'/><g transform='translate(350 130) rotate(-6)'><rect x='-90' y='-110' width='180' height='210' fill='#ffffff' rx='10'/><rect x='-90' y='-110' width='180' height='24' fill='#dfe6ee' rx='10'/><path d='M-44 -40 L44 48 M44 -40 L-44 48' fill='none' stroke='#d93427' stroke-width='24' stroke-linecap='round' stroke-linejoin='round'/></g><rect x='110' y='240' width='480' height='30' fill='#8a5636'/><rect x='230' y='226' width='240' height='14' fill='#2a1a10' rx='7'/><g transform='translate(350 385)'><circle cx='0' cy='0' r='62' fill='#f3e3bf'/><path d='M-24 -24 L24 24 M24 -24 L-24 24' fill='none' stroke='#d93427' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/></g></svg>",
+    "reloj_450": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 620 320\"><ellipse cx='310' cy='304' rx='250' ry='12' fill='#000000' opacity='0.15'/><rect x='20' y='30' width='580' height='250' fill='#2b3038' rx='36'/><rect x='20' y='30' width='580' height='36' fill='#3d4450' rx='36'/><rect x='54' y='66' width='512' height='180' fill='#0c1822' rx='20'/><rect x='120' y='278' width='60' height='20' fill='#1d2230' rx='6'/><rect x='440' y='278' width='60' height='20' fill='#1d2230' rx='6'/><rect x='110' y='101.7' width='15.5' height='52.7' fill='#ff5a4a' rx='7.036363636363635'/><rect x='119.3' y='148.3' width='67.4' height='15.5' fill='#ff5a4a' rx='7.036363636363635'/><rect x='180.5' y='101.7' width='15.5' height='52.7' fill='#ff5a4a' rx='7.036363636363635'/><rect x='180.5' y='157.5' width='15.5' height='52.7' fill='#ff5a4a' rx='7.036363636363635'/><circle cx='238' cy='134' r='10' fill='#ff5a4a'/><circle cx='238' cy='180' r='10' fill='#ff5a4a'/><rect x='289.3' y='94' width='67.4' height='15.5' fill='#ff5a4a' rx='7.036363636363635'/><rect x='280' y='101.7' width='15.5' height='52.7' fill='#ff5a4a' rx='7.036363636363635'/><rect x='289.3' y='148.3' width='67.4' height='15.5' fill='#ff5a4a' rx='7.036363636363635'/><rect x='350.5' y='157.5' width='15.5' height='52.7' fill='#ff5a4a' rx='7.036363636363635'/><rect x='289.3' y='202.5' width='67.4' height='15.5' fill='#ff5a4a' rx='7.036363636363635'/><rect x='409.3' y='94' width='67.4' height='15.5' fill='#ff5a4a' rx='7.036363636363635'/><rect x='470.5' y='101.7' width='15.5' height='52.7' fill='#ff5a4a' rx='7.036363636363635'/><rect x='470.5' y='157.5' width='15.5' height='52.7' fill='#ff5a4a' rx='7.036363636363635'/><rect x='409.3' y='202.5' width='67.4' height='15.5' fill='#ff5a4a' rx='7.036363636363635'/><rect x='400' y='157.5' width='15.5' height='52.7' fill='#ff5a4a' rx='7.036363636363635'/><rect x='400' y='101.7' width='15.5' height='52.7' fill='#ff5a4a' rx='7.036363636363635'/></svg>",
+    "calzon_logo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 460 400\"><path d='M50 60 H410 L440 340 Q340 366 250 340 L230 220 L210 340 Q120 366 20 340 Z' fill='#3f7fd0'/><path d='M300 60 H410 L440 340 Q340 366 250 340 L244 300 Q310 220 300 60 Z' fill='#2f62a8'/><rect x='44' y='40' width='372' height='46' fill='#ffd23f' rx='10'/><path d='M56 63 H404' fill='none' stroke='#e0ab1c' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='14 12'/><g transform='translate(126 230) scale(1.05)'><path d='M-50 0 L-25 -44 H25 L50 0 L25 44 H-25 Z' fill='#ffffff' stroke='#1d2230' stroke-width='8'/><path d='M-15 -24 V24 M15 -24 V24 M-15 0 H15' fill='none' stroke='#1d2230' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(330 230) scale(1.05)'><path d='M-50 0 L-25 -44 H25 L50 0 L25 44 H-25 Z' fill='#ffffff' stroke='#1d2230' stroke-width='8'/><path d='M-15 -24 V24 M15 -24 V24 M-15 0 H15' fill='none' stroke='#1d2230' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/></g><path d='M230 90 V214' fill='none' stroke='#24508c' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "guantes_colores": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 480 360\"><g transform='translate(130 190) scale(-1 1)'><path d='M-44 -40 V-120 M-14 -50 V-150 M16 -50 V-146 M46 -40 V-116' fill='none' stroke='#e8483b' stroke-width='30' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 40 L100 -10' fill='none' stroke='#b5221d' stroke-width='32' stroke-linecap='round' stroke-linejoin='round'/><rect x='-62' y='-60' width='124' height='140' fill='#e8483b' rx='36'/><path d='M20 -60 Q62 -56 62 -20 V50 Q62 80 20 80 Z' fill='#b5221d'/><rect x='-56' y='70' width='112' height='50' fill='#ffffff' rx='10'/><rect x='-56' y='86' width='112' height='10' fill='#d8dee8'/></g><g transform='translate(340 190) scale(1 1)'><path d='M-44 -40 V-120 M-14 -50 V-150 M16 -50 V-146 M46 -40 V-116' fill='none' stroke='#2f9e5a' stroke-width='30' stroke-linecap='round' stroke-linejoin='round'/><path d='M60 40 L100 -10' fill='none' stroke='#23784a' stroke-width='32' stroke-linecap='round' stroke-linejoin='round'/><rect x='-62' y='-60' width='124' height='140' fill='#2f9e5a' rx='36'/><path d='M20 -60 Q62 -56 62 -20 V50 Q62 80 20 80 Z' fill='#23784a'/><rect x='-56' y='70' width='112' height='50' fill='#ffffff' rx='10'/><rect x='-56' y='86' width='112' height='10' fill='#d8dee8'/></g></svg>",
+    "carretera_lado": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 1200 200\"><rect x='0' y='30' width='1200' height='170' fill='#4b5260'/><rect x='0' y='30' width='1200' height='10' fill='#ffffff'/><rect x='40' y='116' width='110' height='12' fill='#ffd23f' rx='4'/><rect x='240' y='116' width='110' height='12' fill='#ffd23f' rx='4'/><rect x='440' y='116' width='110' height='12' fill='#ffd23f' rx='4'/><rect x='640' y='116' width='110' height='12' fill='#ffd23f' rx='4'/><rect x='840' y='116' width='110' height='12' fill='#ffd23f' rx='4'/><rect x='1040' y='116' width='110' height='12' fill='#ffd23f' rx='4'/><rect x='0' y='0' width='1200' height='32' fill='#6cbf6a'/></svg>",
+    "conductor_asustado": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 420\"><ellipse cx='280' cy='404' rx='250' ry='12' fill='#000000' opacity='0.15'/><path d='M40 300 Q40 250 92 246 L150 160 Q164 136 196 136 H360 Q392 136 408 160 L470 246 Q524 250 524 300 V350 H40 Z' fill='#ffc93a'/><path d='M360 136 Q392 136 408 160 L470 246 Q524 250 524 300 V350 H400 Q420 240 360 136 Z' fill='#e0a11c'/><path d='M130 246 L176 172 Q182 164 194 164 H366 Q378 164 384 172 L430 246 Z' fill='#cfeafa'/><circle cx='280' cy='210' r='40' fill='#f1c7a3'/><path d='M240 204 Q240 160 280 162 Q320 160 320 204 Q300 180 280 182 Q258 180 240 204 Z' fill='#4a2f20'/><circle cx='266' cy='212' r='9' fill='#ffffff'/><circle cx='294' cy='212' r='9' fill='#ffffff'/><circle cx='266' cy='212' r='4' fill='#2a1d18'/><circle cx='294' cy='212' r='4' fill='#2a1d18'/><path d='M264 236 q8 -8 16 0 q8 8 16 0' fill='none' stroke='#2a1d18' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><rect x='230' y='238' width='100' height='14' fill='#1d2230' rx='7'/><circle cx='232' cy='240' r='13' fill='#f1c7a3'/><circle cx='328' cy='240' r='13' fill='#e6b48e'/><rect x='90' y='246' width='384' height='20' fill='#ffc93a'/><rect x='56' y='274' width='60' height='30' fill='#fff3c4' rx='12'/><rect x='448' y='274' width='60' height='30' fill='#fff3c4' rx='12'/><rect x='180' y='286' width='200' height='34' fill='#1d2230' rx='12'/><rect x='30' y='336' width='504' height='24' fill='#2b3038' rx='10'/><rect x='70' y='350' width='70' height='50' fill='#1d2230' rx='12'/><rect x='420' y='350' width='70' height='50' fill='#1d2230' rx='12'/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En 1967 Suecia se pasó del carril izquierdo al derecho. Todo el país, el mismo día.",
+      "voz": "En mil novecientos sesenta y siete Suecia se pasó del carril izquierdo al derecho. Todo el país, el mismo día.",
+      "clave": "el mismo día",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "calle_cruce", "x": 0.5, "y": 0.5, "ancho": 800, "anim": "pop", "sombra": false, "en": 0 },
+        { "svg": "bandera_suecia", "x": 0.83, "y": 0.32, "ancho": 230, "anim": "pop", "en": "Suecia" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Doce años antes le preguntaron a la gente, y el 83 por ciento dijo que no. Lo hicieron igual.",
+      "voz": "Doce años antes le preguntaron a la gente, y el ochenta y tres por ciento dijo que no. Lo hicieron igual.",
+      "clave": "dijo que no",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "urna_no", "x": 0.5, "y": 0.49, "ancho": 640, "anim": "pop", "en": 0 },
+        { "numero": "83 % no", "x": 0.5, "y": 0.69, "color": "#d93427", "tam": 100, "en": "83" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "A las 4:50 de la madrugada todos frenaron, cruzaron al otro lado y esperaron hasta las cinco.",
+      "voz": "A las cuatro y cincuenta de la madrugada todos frenaron, cruzaron al otro lado y esperaron hasta las cinco.",
+      "clave": "todos frenaron",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "reloj_450", "x": 0.5, "y": 0.4, "ancho": 620, "anim": "pop", "en": 0 },
+        { "svg": "carretera_lado", "x": 0.5, "y": 0.655, "ancho": 1240, "anim": "fade", "sombra": false, "en": 0 },
+        { "svg": "auto", "x": 0.27, "y": 0.63, "ancho": 360, "anim": "slideIn", "desde": "izquierda", "en": "frenaron" },
+        { "svg": "auto", "x": 0.73, "y": 0.63, "ancho": 360, "anim": "slideIn", "desde": "izquierda", "colores": { "#e8483b": "#3f7fd0" }, "en": "cruzaron" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Hubo canción, guantes de colores y hasta calzones con el logo, para que a nadie se le olvidara.",
+      "clave": "hasta calzones",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "notas", "x": 0.5, "y": 0.35, "ancho": 260, "anim": "pop", "en": "canción" },
+        { "svg": "guantes_colores", "x": 0.28, "y": 0.53, "ancho": 430, "anim": "pop", "en": "guantes" },
+        { "svg": "calzon_logo", "x": 0.72, "y": 0.53, "ancho": 440, "anim": "pop", "en": "calzones" },
+        { "etiqueta": "a la derecha, siempre", "x": 0.5, "y": 0.68, "color": "#2f6fd0", "en": "logo" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "¿Y el desastre? Ese lunes hubo menos choques que otros lunes. Todos iban despacito.",
+      "clave": "menos choques",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "carretera_lado", "x": 0.5, "y": 0.63, "ancho": 1240, "anim": "fade", "sombra": false, "en": 0 },
+        { "svg": "conductor_asustado", "x": 0.5, "y": 0.5, "ancho": 560, "anim": "pop", "en": 0 },
+        { "numero": "125 choques", "x": 0.5, "y": 0.735, "color": "#2f9e5a", "tam": 84, "en": "menos" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "O sea que el secreto para manejar bien era ir muerto de miedo.",
+      "clave": "muerto de miedo",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    { "dato": "Cambio el 3 de septiembre de 1967: alto a las 4:50, cruzar y seguir a las 5:00; 83 % en contra en la consulta de 1955; logo en envases de leche y ropa interior; guantes de colores; canción «Håll dig till höger, Svensson»; el lunes siguiente hubo 125 accidentes, frente a entre 130 y 198 de otros lunes", "fuente": "Wikipedia, «Dagen H» (https://en.wikipedia.org/wiki/Dagen_H)" },
+    { "dato": "Alto a las 4:50, pausa de 10 minutos y a menor velocidad; 83 % en contra en 1955; la canción llegó al quinto lugar; 157 accidentes en el día, pocos graves", "fuente": "Popular Science (https://www.popsci.com/technology/sweden-switch-sides-of-road/)" }
+  ],
+  "nota": "La mejora duró poco: los accidentes volvieron a lo normal con el tiempo (en 1969, según Wikipedia). También ayudó que bajaron el límite de velocidad. Casi todos los carros suecos ya tenían el volante a la izquierda."
+}
