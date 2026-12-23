@@ -205,11 +205,12 @@ jobs:
           path: reenvio
 
       # Token de TikTok e historial de figuras, cifrados con STATE_KEY entre corridas
+      # (la clave lleva el intento: al relanzar una corrida, antes volvía el estado viejo y no se guardaba el nuevo)
       - name: Recuperar estado
         uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
         with:
           path: state.enc
-          key: tiktok-state-${{ github.run_id }}
+          key: tiktok-state-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: tiktok-state-
       # El token guardado gana sobre el secreto, salvo con reseed (después de reconectar: desconectar la cuenta
       # en la web o en TikTok revoca todos sus tokens, también el de aquí). El historial de figuras se conserva.
@@ -364,7 +365,7 @@ jobs:
         uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
         with:
           path: state.enc
-          key: tiktok-state-${{ github.run_id }}
+          key: tiktok-state-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Video del día
         if: always()
