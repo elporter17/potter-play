@@ -755,7 +755,7 @@ function prefieresVideo(hist) {
   return { formato: 'prefieres', titulo: '¿Qué prefieres?', rapido: [['8 DECISIONES', true], ['IMPOSIBLES', false]], finCorto: true, escenas, texto, prefieres: elegidos.map((x) => x.id) };
 }
 
-const CATEGORIA_EMOJI = { pelicula: '🎬 PELÍCULA', serie: '📺 SERIE', cancion: '🎵 CANCIÓN', pais: '🌎 PAÍS', personaje: '🦸 PERSONAJE', refran: '💬 REFRÁN' };
+const CATEGORIA_EMOJI = { pelicula: '🎬 PELÍCULA', serie: '📺 SERIE', cancion: '🎵 CANCIÓN', pais: '🌎 PAÍS', personaje: '🦸 PERSONAJE', refran: '💬 REFRÁN', comida: '🍽️ COMIDA' };
 function emojisVideo(hist) {
   const base = leer(path.join(ROOT, 'data', 'emojis.json'), []), b = MEM.banco('', hist.emojis);
   // De más fácil a más difícil

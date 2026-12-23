@@ -110,8 +110,11 @@ function divide(usados) {
     dibujar(ctx, b, p = 1) {
       pizarron(ctx, b, sello);
       const x = b.x + 70, ancho = b.w - 140;
-      const f = ajustar(ctx, pregunta, ancho, corta ? 112 : 64, corta ? 56 : 42, MANO, 700);
-      const alto = f.lineas.length * f.size * 1.25, y0 = b.y + (corta ? b.h * 0.3 : b.h * 0.12) + f.size * 0.6;
+      // 2026-12-23: una pregunta corta que ocupa 3 líneas empujaba los óvalos fuera del pizarrón: sube y, si no basta, se achica
+      const tope = b.y + b.h * 0.7 - 90, altoDe = (g) => g.lineas.length * g.size * 1.25, desde = (g, k) => b.y + b.h * k + g.size * 0.6;
+      let f = ajustar(ctx, pregunta, ancho, corta ? 112 : 64, corta ? 56 : 42, MANO, 700), arriba = corta ? 0.3 : 0.12;
+      while (corta && desde(f, arriba) + altoDe(f) > tope && (arriba > 0.12 || f.size > 56)) { if (arriba > 0.12) arriba = Math.max(0.12, arriba - 0.03); else f = ajustar(ctx, pregunta, ancho, f.size - 2, 56, MANO, 700); }
+      const alto = altoDe(f), y0 = desde(f, arriba);
       f.lineas.forEach((l, i) => escribir(ctx, l, b.x + b.w / 2, y0 + i * f.size * 1.25, { size: f.size, color: TIZA, p: clamp(p * Math.max(2.4, 1 + 0.5 * (f.lineas.length - 1)) - i * 0.5), align: 'center', tiza: true }));
       // Los dos bandos
       const q = clamp((p - 0.6) / 0.35), yo = Math.max(y0 + alto + 90, b.y + b.h * 0.68);
