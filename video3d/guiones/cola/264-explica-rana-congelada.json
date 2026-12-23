@@ -1,0 +1,96 @@
+{
+  "id": "explica-rana-congelada",
+  "motor": "explica",
+  "titulo": "La rana que se congela y revive",
+  "categoria": "curiosidad",
+  "etiquetas": ["animalesraros", "rana", "alaska", "naturaleza", "datosrandom", "curiosidades"],
+  "descripcion": "Se le para el corazón, no respira y queda dura como paleta. Meses después, se va saltando.",
+  "musica": "pop",
+  "paleta": { "a": "#bfe8ff", "b": "#2c5f9e" },
+  "gancho": "Esta se pone fría, te ignora meses y luego vuelve.",
+  "picardia": "Una dulzura por dentro y un hielo por fuera. Peligrosa.",
+  "dibujos": {
+    "rana_bosque": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 420\"><ellipse cx=\"300\" cy=\"402\" rx=\"260\" ry=\"16\" fill=\"#000\" opacity=\"0.16\"/><path d=\"M96 330 C30 300 20 200 90 190 C150 184 190 250 180 340 Z\" fill=\"#87582c\"/><path d=\"M504 330 C570 300 580 200 510 190 C450 184 410 250 420 340 Z\" fill=\"#87582c\"/><path d=\"M120 300 C120 180 210 130 300 130 C390 130 480 180 480 300 C480 370 400 392 300 392 C200 392 120 370 120 300 Z\" fill=\"#a9743f\"/><path d=\"M400 154 C450 184 480 230 480 300 C480 370 400 392 300 392 C410 370 440 260 400 154 Z\" fill=\"#87582c\"/><path d=\"M190 312 C190 260 240 246 300 246 C360 246 410 260 410 312 C410 366 360 388 300 388 C240 388 190 366 190 312 Z\" fill=\"#e9cfa0\"/><path d=\"M150 380 q-70 -6 -96 24 h130 Z M450 380 q70 -6 96 24 h-130 Z\" fill=\"#a9743f\"/><path d=\"M226 340 L206 404 h60 L262 340 Z M374 340 L394 404 h-60 L338 340 Z\" fill=\"#a9743f\"/><path d=\"M150 176 C150 90 220 70 300 70 C380 70 450 90 450 176 C450 236 380 252 300 252 C220 252 150 236 150 176 Z\" fill=\"#a9743f\"/><path d=\"M380 82 C430 96 450 126 450 176 C450 236 380 252 300 252 C390 232 410 150 380 82 Z\" fill=\"#87582c\"/><path d=\"M156 150 q50 -34 106 -4 q-20 50 -96 50 Z M444 150 q-50 -34 -106 -4 q20 50 96 50 Z\" fill=\"#4a2f1a\"/><circle cx=\"204\" cy=\"92\" r=\"46\" fill=\"#a9743f\"/><circle cx=\"396\" cy=\"92\" r=\"46\" fill=\"#87582c\"/><circle cx=\"204\" cy=\"90\" r=\"33\" fill=\"#fff\"/><circle cx=\"396\" cy=\"90\" r=\"33\" fill=\"#fff\"/><circle cx=\"208\" cy=\"92\" r=\"18\" fill=\"#1d1d2b\"/><circle cx=\"392\" cy=\"92\" r=\"18\" fill=\"#1d1d2b\"/><circle cx=\"214\" cy=\"84\" r=\"6\" fill=\"#fff\"/><circle cx=\"398\" cy=\"84\" r=\"6\" fill=\"#fff\"/><path d=\"M216 206 Q300 244 384 206\" stroke=\"#4a2f1a\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><g fill=\"#87582c\"><circle cx=\"280\" cy=\"112\" r=\"8\"/><circle cx=\"320\" cy=\"104\" r=\"6\"/><circle cx=\"302\" cy=\"134\" r=\"6\"/></g></svg>",
+    "rana_congelada": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 520\"><ellipse cx=\"350\" cy=\"504\" rx=\"320\" ry=\"14\" fill=\"#000\" opacity=\"0.16\"/><path d=\"M30 110 L90 24 H600 L668 96 L676 470 L640 506 H60 L22 470 Z\" fill=\"#7fcdf2\" opacity=\"0.6\"/><g transform=\"translate(50 78)\"><path d=\"M96 330 C30 300 20 200 90 190 C150 184 190 250 180 340 Z\" fill=\"#6d7c86\"/><path d=\"M504 330 C570 300 580 200 510 190 C450 184 410 250 420 340 Z\" fill=\"#6d7c86\"/><path d=\"M120 300 C120 180 210 130 300 130 C390 130 480 180 480 300 C480 370 400 392 300 392 C200 392 120 370 120 300 Z\" fill=\"#8d9aa0\"/><path d=\"M400 154 C450 184 480 230 480 300 C480 370 400 392 300 392 C410 370 440 260 400 154 Z\" fill=\"#6d7c86\"/><path d=\"M190 312 C190 260 240 246 300 246 C360 246 410 260 410 312 C410 366 360 388 300 388 C240 388 190 366 190 312 Z\" fill=\"#cfe2ea\"/><path d=\"M150 380 q-70 -6 -96 24 h130 Z M450 380 q70 -6 96 24 h-130 Z\" fill=\"#8d9aa0\"/><path d=\"M226 340 L206 404 h60 L262 340 Z M374 340 L394 404 h-60 L338 340 Z\" fill=\"#8d9aa0\"/><path d=\"M150 176 C150 90 220 70 300 70 C380 70 450 90 450 176 C450 236 380 252 300 252 C220 252 150 236 150 176 Z\" fill=\"#8d9aa0\"/><path d=\"M380 82 C430 96 450 126 450 176 C450 236 380 252 300 252 C390 232 410 150 380 82 Z\" fill=\"#6d7c86\"/><path d=\"M156 150 q50 -34 106 -4 q-20 50 -96 50 Z M444 150 q-50 -34 -106 -4 q20 50 96 50 Z\" fill=\"#4a2f1a\"/><circle cx=\"204\" cy=\"92\" r=\"46\" fill=\"#8d9aa0\"/><circle cx=\"396\" cy=\"92\" r=\"46\" fill=\"#6d7c86\"/><g stroke=\"#2f2a3a\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M180 92 q24 18 48 0\"/><path d=\"M372 92 q24 18 48 0\"/></g><path d=\"M216 206 Q300 244 384 206\" stroke=\"#4a2f1a\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><g fill=\"#6d7c86\"><circle cx=\"280\" cy=\"112\" r=\"8\"/><circle cx=\"320\" cy=\"104\" r=\"6\"/><circle cx=\"302\" cy=\"134\" r=\"6\"/></g></g><path d=\"M30 110 L90 24 H600 L668 96 L676 470 L640 506 H60 L22 470 Z\" fill=\"#d6f4ff\" opacity=\"0.36\" stroke=\"#fff\" stroke-width=\"10\" stroke-linejoin=\"round\"/><path d=\"M62 130 L56 330 M96 110 L92 190 M600 60 L636 104\" stroke=\"#fff\" stroke-width=\"15\" stroke-linecap=\"round\"/></svg>",
+    "celula_azucar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 560\"><g fill=\"#d6f4ff\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M20 90 L90 40 L140 100 L90 160 L30 150 Z\"/><path d=\"M560 30 L640 20 L680 90 L620 140 L560 110 Z\"/><path d=\"M10 420 L80 390 L130 450 L90 530 L20 510 Z\"/><path d=\"M590 420 L660 400 L690 470 L640 540 L580 500 Z\"/><path d=\"M300 10 L380 6 L396 50 L340 74 L296 50 Z\"/><path d=\"M290 510 L360 494 L404 526 L370 556 L300 552 Z\"/></g><ellipse cx=\"350\" cy=\"284\" rx=\"240\" ry=\"196\" fill=\"#ff9bb0\"/><path d=\"M430 100 C540 130 590 200 590 284 C590 392 483 480 350 480 C500 440 530 230 430 100 Z\" fill=\"#e5718c\"/><ellipse cx=\"350\" cy=\"284\" rx=\"240\" ry=\"196\" fill=\"none\" stroke=\"#fff\" stroke-width=\"10\"/><circle cx=\"350\" cy=\"290\" r=\"62\" fill=\"#c94f74\"/><circle cx=\"332\" cy=\"272\" r=\"18\" fill=\"#e88aa4\"/><g stroke=\"#e3d9c4\" stroke-width=\"5\" fill=\"#fff\"><rect x=\"190\" y=\"200\" width=\"58\" height=\"58\" rx=\"8\" transform=\"rotate(-12 219 229)\"/><rect x=\"230\" y=\"350\" width=\"58\" height=\"58\" rx=\"8\" transform=\"rotate(14 259 379)\"/><rect x=\"420\" y=\"350\" width=\"58\" height=\"58\" rx=\"8\" transform=\"rotate(-10 449 379)\"/><rect x=\"450\" y=\"210\" width=\"58\" height=\"58\" rx=\"8\" transform=\"rotate(16 479 239)\"/><rect x=\"320\" y=\"140\" width=\"58\" height=\"58\" rx=\"8\" transform=\"rotate(6 349 169)\"/></g></svg>",
+    "hojas_secas": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 300\"><ellipse cx=\"450\" cy=\"284\" rx=\"420\" ry=\"14\" fill=\"#000\" opacity=\"0.16\"/><path d=\"M30 284 C90 150 240 90 450 80 C660 90 820 150 870 284 Z\" fill=\"#8a4f24\"/><g stroke=\"#fff\" stroke-opacity=\"0.25\" stroke-width=\"4\"><path d=\"M90 250 C120 170 200 150 260 170 C250 240 170 280 90 250 Z\" fill=\"#d9822b\"/><path d=\"M240 180 C290 90 380 90 440 130 C410 200 320 230 240 180 Z\" fill=\"#c4552a\"/><path d=\"M420 130 C500 60 590 90 630 150 C570 210 480 200 420 130 Z\" fill=\"#e0a63a\"/><path d=\"M600 170 C670 120 760 160 800 230 C730 270 640 250 600 170 Z\" fill=\"#c4552a\"/><path d=\"M280 260 C330 190 430 190 480 240 C430 290 340 296 280 260 Z\" fill=\"#e0a63a\"/><path d=\"M480 250 C530 190 620 200 660 250 C610 290 530 290 480 250 Z\" fill=\"#d9822b\"/></g><g stroke=\"#7a3c18\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"><path d=\"M110 246 Q180 210 250 176\"/><path d=\"M256 180 Q350 150 430 134\"/><path d=\"M432 134 Q530 140 620 150\"/><path d=\"M612 176 Q700 200 790 228\"/><path d=\"M294 258 Q380 240 470 240\"/></g><g fill=\"#fff\"><circle cx=\"160\" cy=\"150\" r=\"10\"/><circle cx=\"330\" cy=\"90\" r=\"9\"/><circle cx=\"560\" cy=\"86\" r=\"11\"/><circle cx=\"740\" cy=\"140\" r=\"9\"/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En Alaska vive una rana que pasa el invierno congelada. Dura, como paleta.",
+      "clave": "congelada",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"rana_bosque","x":0.5,"y":0.42,"ancho":560,"anim":"pop","en":0},
+        {"svg":"rana_congelada","x":0.5,"y":0.63,"ancho":640,"anim":"pop","en":"congelada"},
+        {"svg":"copo","x":0.85,"y":0.36,"ancho":150,"anim":"pop","idle":"flotar","en":"invierno"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Se le para el corazón y deja de respirar. Hasta el 60 por ciento de su cuerpo se hace hielo.",
+      "voz": "Se le para el corazón y deja de respirar. Hasta el sesenta por ciento de su cuerpo se hace hielo.",
+      "clave": "Se le para el corazón",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"rana_congelada","x":0.5,"y":0.6,"ancho":760,"anim":"pop","en":0},
+        {"svg":"corazon_rojo","x":0.27,"y":0.375,"ancho":200,"anim":"pop","idle":"latido","en":"corazón"},
+        {"svg":"tache","x":0.27,"y":0.375,"ancho":190,"anim":"pop","en":"respirar"},
+        {"numero":"60 %","x":0.68,"y":0.375,"color":"#2f6fd0","tam":150,"en":"60"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "El truco es azúcar: su hígado llena las células de glucosa, y ahí adentro el agua no se congela.",
+      "clave": "azúcar",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"celula_azucar","x":0.5,"y":0.52,"ancho":860,"anim":"pop","en":0},
+        {"etiqueta":"hielo afuera","x":0.24,"y":0.31,"color":"#2f6fd0","tam":44,"en":"congela"},
+        {"etiqueta":"azúcar adentro","x":0.5,"y":0.735,"color":"#d93427","tam":52,"en":"glucosa"}
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Así puede pasar siete meses, debajo de unas hojas secas y con la nieve encima.",
+      "clave": "siete meses",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"rana_congelada","x":0.5,"y":0.6,"ancho":500,"anim":"pop","en":0},
+        {"svg":"hojas_secas","x":0.5,"y":0.68,"ancho":960,"anim":"pop","en":"hojas"},
+        {"svg":"calendario","x":0.3,"y":0.38,"ancho":330,"anim":"pop","en":"siete"},
+        {"numero":"7 meses","x":0.7,"y":0.38,"color":"#2f6fd0","tam":96,"en":"siete"},
+        {"svg":"copo","x":0.13,"y":0.52,"ancho":130,"anim":"pop","idle":"flotar","en":"nieve"},
+        {"svg":"copo","x":0.87,"y":0.5,"ancho":150,"anim":"pop","idle":"flotar","en":"nieve"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En primavera se descongela de adentro hacia afuera: primero el corazón, luego el cerebro y al final las patas.",
+      "clave": "de adentro hacia afuera",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"rana_bosque","x":0.5,"y":0.62,"ancho":760,"anim":"pop","en":0},
+        {"svg":"corazon_rojo","x":0.2,"y":0.36,"ancho":180,"anim":"pop","idle":"latido","en":"corazón"},
+        {"svg":"cerebro","x":0.5,"y":0.36,"ancho":210,"anim":"pop","en":"cerebro"},
+        {"svg":"sol","x":0.82,"y":0.36,"ancho":220,"anim":"pop","idle":"balanceo","en":0},
+        {"etiqueta":"1","x":0.2,"y":0.45,"color":"#d93427","tam":46,"en":"corazón"},
+        {"etiqueta":"2","x":0.5,"y":0.45,"color":"#d93427","tam":46,"en":"cerebro"},
+        {"etiqueta":"3: las patas","x":0.5,"y":0.75,"color":"#d93427","tam":46,"en":"patas"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Siete meses sin mover un dedo, y nadie le dice floja.",
+      "clave": "nadie le dice floja",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"Rana de bosque (Rana sylvatica): congelada hasta siete meses, con hasta el 60 % del cuerpo hecho hielo; el corazón y la respiración se detienen; la glucosa la protege","fuente":"Audubon (https://audubon.org/news/frogs-freeze-survive-alaskan-winter)"},
+    {"dato":"El hielo llena el abdomen y se forma entre la piel y los músculos; la glucosa del hígado evita que se congele el interior de las células; se descongela de adentro hacia afuera: corazón, cerebro y patas","fuente":"Servicio de Parques Nacionales de EE. UU. (https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm)"},
+    {"dato":"Ranas de Alaska seguidas con transmisores: pasan el invierno bajo hojas y musgo y despiertan al descongelarse","fuente":"Universidad de Alaska Fairbanks (https://www.uaf.edu/news/archives/2023/report-of-frogs-death-greatly-exaggerated.php)"}
+  ],
+  "nota": "No se muere ni resucita: queda en pausa. Audubon da hasta siete meses y Parques Nacionales, hasta ocho; se usa la cifra menor. Es la rana de bosque, y aguanta frío hasta cierto punto, no cualquier temperatura."
+}

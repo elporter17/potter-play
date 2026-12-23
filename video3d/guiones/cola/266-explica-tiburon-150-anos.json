@@ -1,0 +1,90 @@
+{
+  "id": "explica-tiburon-150-anos",
+  "motor": "explica",
+  "titulo": "El tiburón que espera 150 años",
+  "categoria": "curiosidad",
+  "etiquetas": ["tiburon", "oceano", "animalesraros", "groenlandia", "datosrandom", "curiosidades"],
+  "descripcion": "Vive siglos, crece menos de un centímetro al año y no tiene prisa para nada. Para nada.",
+  "musica": "lofi",
+  "paleta": { "a": "#a9d8f0", "b": "#12304f" },
+  "gancho": "¿Llevas rato sin nada de nada? Este lleva más de un siglo.",
+  "picardia": "Ciento cincuenta años diciéndole a mamá que no hay novio.",
+  "dibujos": {
+    "tiburon_groenlandia": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 420\"><path d=\"M770 200 L880 70 Q856 200 890 330 L770 236 Z\" fill=\"#59636b\"/><path d=\"M440 96 L500 40 L540 110 Z\" fill=\"#59636b\"/><path d=\"M650 130 L690 96 L712 146 Z\" fill=\"#59636b\"/><path d=\"M20 214 C60 120 220 80 400 86 C560 92 700 150 800 206 C700 276 560 326 400 330 C220 334 60 306 20 214 Z\" fill=\"#7d8a93\"/><path d=\"M20 214 C60 306 220 334 400 330 C560 326 700 276 800 206 C640 250 260 270 20 214 Z\" fill=\"#a9b4bb\"/><path d=\"M320 290 L270 400 L400 326 Z\" fill=\"#59636b\"/><path d=\"M600 290 L590 350 L660 270 Z\" fill=\"#59636b\"/><g stroke=\"#59636b\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M250 170 q-16 40 0 84\"/><path d=\"M276 166 q-16 44 0 90\"/><path d=\"M302 164 q-16 46 0 94\"/></g><circle cx=\"116\" cy=\"180\" r=\"24\" fill=\"#fff\"/><circle cx=\"112\" cy=\"182\" r=\"12\" fill=\"#1d1d2b\"/><circle cx=\"108\" cy=\"177\" r=\"4\" fill=\"#fff\"/><path d=\"M90 158 q24 -18 52 -2\" stroke=\"#4d565e\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M52 246 Q110 262 176 244\" stroke=\"#3a4249\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><g stroke=\"#6b7780\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M136 204 q10 8 22 6\"/><path d=\"M130 214 q12 10 26 8\"/></g><g fill=\"#6b7780\"><circle cx=\"420\" cy=\"140\" r=\"9\"/><circle cx=\"480\" cy=\"180\" r=\"7\"/><circle cx=\"560\" cy=\"160\" r=\"9\"/><circle cx=\"620\" cy=\"200\" r=\"7\"/><circle cx=\"380\" cy=\"200\" r=\"7\"/></g><path d=\"M200 116 Q340 92 460 104\" stroke=\"#c5cdd3\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "tren_vapor": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 360\"><ellipse cx=\"310\" cy=\"344\" rx=\"290\" ry=\"13\" fill=\"#000\" opacity=\"0.16\"/><rect x=\"60\" y=\"80\" width=\"190\" height=\"190\" rx=\"14\" fill=\"#c23a2c\"/><rect x=\"40\" y=\"56\" width=\"230\" height=\"34\" rx=\"12\" fill=\"#7a2018\"/><rect x=\"90\" y=\"112\" width=\"130\" height=\"76\" rx=\"8\" fill=\"#a9e0ff\"/><rect x=\"240\" y=\"150\" width=\"270\" height=\"120\" rx=\"40\" fill=\"#e8574d\"/><path d=\"M240 220 H510 V230 Q510 270 470 270 H240 Z\" fill=\"#c23a2c\"/><path d=\"M420 60 h64 l-10 92 h-44 Z\" fill=\"#2f3340\"/><rect x=\"408\" y=\"44\" width=\"88\" height=\"24\" rx=\"8\" fill=\"#4d5468\"/><circle cx=\"330\" cy=\"146\" r=\"24\" fill=\"#ffd23f\"/><path d=\"M510 270 L580 318 H470 Z\" fill=\"#ffd23f\"/><rect x=\"50\" y=\"264\" width=\"460\" height=\"24\" rx=\"8\" fill=\"#2f3340\"/><g fill=\"#2f3340\"><circle cx=\"120\" cy=\"296\" r=\"46\"/><circle cx=\"260\" cy=\"304\" r=\"38\"/><circle cx=\"360\" cy=\"304\" r=\"38\"/><circle cx=\"456\" cy=\"304\" r=\"38\"/></g><g fill=\"#ffd23f\"><circle cx=\"120\" cy=\"296\" r=\"18\"/><circle cx=\"260\" cy=\"304\" r=\"14\"/><circle cx=\"360\" cy=\"304\" r=\"14\"/><circle cx=\"456\" cy=\"304\" r=\"14\"/></g><g fill=\"#fff\" opacity=\"0.9\"><circle cx=\"450\" cy=\"20\" r=\"18\"/><circle cx=\"410\" cy=\"8\" r=\"12\"/></g></svg>",
+    "lente_ojo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 520\"><circle cx=\"260\" cy=\"260\" r=\"246\" fill=\"#fff\"/><circle cx=\"260\" cy=\"260\" r=\"228\" fill=\"#a9d8f0\"/><circle cx=\"260\" cy=\"260\" r=\"180\" fill=\"#8cc6e6\"/><circle cx=\"260\" cy=\"260\" r=\"132\" fill=\"#6db0d8\"/><circle cx=\"260\" cy=\"260\" r=\"84\" fill=\"#4d94c4\"/><circle cx=\"260\" cy=\"260\" r=\"38\" fill=\"#ffd23f\"/><path d=\"M260 32 A228 228 0 0 1 260 488 A170 228 0 0 0 260 32 Z\" fill=\"#1d3a5a\" opacity=\"0.16\"/><path d=\"M110 160 Q160 90 230 78\" stroke=\"#fff\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "El tiburón de Groenlandia es el vertebrado que más años vive, hasta donde se sabe.",
+      "clave": "que más años vive",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"tiburon_groenlandia","x":0.5,"y":0.5,"ancho":900,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"hielo","x":0.16,"y":0.35,"ancho":150,"anim":"pop","idle":"flotar","en":"Groenlandia"},
+        {"svg":"pastel","x":0.8,"y":0.69,"ancho":230,"anim":"pop","en":"años"}
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Al más grande que estudiaron le calcularon 392 años. Y mínimo 272: ya nadaba antes de que hubiera trenes.",
+      "voz": "Al más grande que estudiaron le calcularon trescientos noventa y dos años. Y mínimo doscientos setenta y dos: ya nadaba antes de que hubiera trenes.",
+      "clave": "392 años",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"tiburon_groenlandia","x":0.5,"y":0.46,"ancho":820,"anim":"pop","idle":"flotar","en":0},
+        {"numero":"392 años","x":0.5,"y":0.33,"color":"#ffd23f","tam":120,"en":"392"},
+        {"svg":"tren_vapor","x":0.5,"y":0.67,"ancho":520,"anim":"slideIn","en":"trenes"}
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "¿Y cuándo le toca el amor? Se cree que las hembras maduran como a los 150 años.",
+      "voz": "¿Y cuándo le toca el amor? Se cree que las hembras maduran como a los ciento cincuenta años.",
+      "clave": "como a los 150 años",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"tiburon_groenlandia","x":0.5,"y":0.58,"ancho":860,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"corazon_rojo","x":0.24,"y":0.375,"ancho":200,"anim":"pop","idle":"latido","en":"amor"},
+        {"numero":"150","x":0.65,"y":0.38,"color":"#ffd23f","tam":170,"en":"150"},
+        {"etiqueta":"todavía no","x":0.5,"y":0.735,"color":"#d93427","tam":52,"en":"maduran"}
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "No tiene prisa: crece menos de un centímetro al año y nada a menos de tres kilómetros por hora.",
+      "clave": "No tiene prisa",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"tiburon_groenlandia","x":0.55,"y":0.47,"ancho":760,"anim":"pop","idle":"flotar","en":0},
+        {"etiqueta":"menos de 1 cm al año","x":0.5,"y":0.33,"color":"#6b4fe0","tam":50,"en":"centímetro"},
+        {"svg":"persona","x":0.22,"y":0.66,"ancho":170,"anim":"pop","en":"nada"},
+        {"etiqueta":"tú, caminando, le ganas","x":0.63,"y":0.7,"color":"#d93427","tam":42,"en":"kilómetros"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "¿Cómo saben su edad? Por los ojos: el centro del lente se forma antes de nacer y ahí queda guardada la fecha.",
+      "clave": "Por los ojos",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"lente_ojo","x":0.5,"y":0.55,"ancho":680,"anim":"pop","en":"ojos"},
+        {"svg":"ojo","x":0.5,"y":0.325,"ancho":250,"anim":"pop","en":0},
+        {"etiqueta":"de cuando era bebé","x":0.5,"y":0.745,"color":"#d93427","tam":48,"en":"nacer"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que tranquilo: a ti todavía no se te va el tren.",
+      "clave": "no se te va el tren",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"Al menos 272 años; el más grande (5 metros), unos 392 (entre 272 y 512, con 95 % de certeza); las hembras maduran hacia los 156; edad medida con radiocarbono en el centro del lente del ojo de 28 hembras","fuente":"National Geographic (https://www.nationalgeographic.com/animals/article/greenland-sharks-animals-science-age)"},
+    {"dato":"Crece menos de 1 cm al año, nada a menos de 2,9 km/h y madura después de un siglo; las proteínas del ojo se forman antes de nacer","fuente":"NOAA (https://oceanservice.noaa.gov/facts/greenland-shark.html)"},
+    {"dato":"El vertebrado más longevo que se conoce","fuente":"NOVA, PBS (https://www.pbs.org/wgbh/nova/article/greenland-shark-is-officially-the-longest-living-vertebrate-on-earth)"}
+  ],
+  "nota": "Las edades son estimaciones con mucho margen: de 272 a 512 años para el más grande. La madurez a los 150 se calcula por el tamaño, nadie lo ha visto. Lo de los trenes: 272 años antes de 2016 es 1744, y el primer tren de vapor es de 1804."
+}

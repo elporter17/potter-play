@@ -1,0 +1,90 @@
+{
+  "id": "explica-hormiga-que-explota",
+  "motor": "explica",
+  "titulo": "La hormiga que explota",
+  "categoria": "curiosidad",
+  "etiquetas": ["animalesraros", "hormiga", "borneo", "insectos", "datosrandom", "curiosidades"],
+  "descripcion": "No pica ni muerde fuerte: revienta y baña al enemigo en una baba amarilla. Y huele a curry.",
+  "musica": "pop",
+  "paleta": { "a": "#ffe98a", "b": "#7a4a14" },
+  "gancho": "Esta no amenaza con explotar. Esta explota.",
+  "picardia": "Así se termina con alguien tóxico: siendo más tóxica.",
+  "dibujos": {
+    "hormiga_roja": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 390\"><ellipse cx=\"310\" cy=\"376\" rx=\"260\" ry=\"12\" fill=\"#000\" opacity=\"0.16\"/><g stroke=\"#7a2e18\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M290 226 L240 290 L200 372\"/><path d=\"M320 232 L310 300 L290 376\"/><path d=\"M352 226 L390 290 L410 374\"/></g><ellipse cx=\"160\" cy=\"180\" rx=\"124\" ry=\"86\" fill=\"#c45a30\"/><path d=\"M190 98 C250 110 284 146 284 180 C284 228 228 266 160 266 C230 240 240 150 190 98 Z\" fill=\"#9c4020\"/><g stroke=\"#8a3a1c\" stroke-width=\"7\" fill=\"none\"><path d=\"M110 104 q-22 76 0 152\"/><path d=\"M170 95 q-22 84 0 170\"/></g><path d=\"M66 150 Q90 112 130 108\" stroke=\"#f0a07a\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"200\" rx=\"66\" ry=\"44\" fill=\"#c45a30\"/><path d=\"M340 158 C380 168 386 190 386 202 C386 224 356 244 320 244 C360 230 366 186 340 158 Z\" fill=\"#9c4020\"/><ellipse cx=\"450\" cy=\"164\" rx=\"74\" ry=\"64\" fill=\"#d4683c\"/><path d=\"M470 102 C510 112 524 140 524 166 C524 202 490 228 450 228 C500 206 506 140 470 102 Z\" fill=\"#a84622\"/><g stroke=\"#7a2e18\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M462 104 L486 40 L540 30\"/><path d=\"M490 116 L540 74 L590 80\"/></g><path d=\"M512 196 L556 206 L520 220 Z\" fill=\"#7a2e18\"/><circle cx=\"470\" cy=\"150\" r=\"21\" fill=\"#fff\"/><circle cx=\"476\" cy=\"152\" r=\"11\" fill=\"#1d1d2b\"/><path d=\"M446 126 L486 134\" stroke=\"#5a1f10\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M468 196 q18 -10 34 0\" stroke=\"#5a1f10\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "hormiga_cola": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 460\"><ellipse cx=\"310\" cy=\"446\" rx=\"260\" ry=\"12\" fill=\"#000\" opacity=\"0.16\"/><g transform=\"translate(0 70)\"><g stroke=\"#7a2e18\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M290 226 L240 290 L200 372\"/><path d=\"M320 232 L310 300 L290 376\"/><path d=\"M352 226 L390 290 L410 374\"/></g><g transform=\"rotate(48 262 190)\"><ellipse cx=\"160\" cy=\"180\" rx=\"124\" ry=\"86\" fill=\"#c45a30\"/><path d=\"M190 98 C250 110 284 146 284 180 C284 228 228 266 160 266 C230 240 240 150 190 98 Z\" fill=\"#9c4020\"/><g stroke=\"#8a3a1c\" stroke-width=\"7\" fill=\"none\"><path d=\"M110 104 q-22 76 0 152\"/><path d=\"M170 95 q-22 84 0 170\"/></g><path d=\"M66 150 Q90 112 130 108\" stroke=\"#f0a07a\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/></g><ellipse cx=\"320\" cy=\"200\" rx=\"66\" ry=\"44\" fill=\"#c45a30\"/><path d=\"M340 158 C380 168 386 190 386 202 C386 224 356 244 320 244 C360 230 366 186 340 158 Z\" fill=\"#9c4020\"/><ellipse cx=\"450\" cy=\"164\" rx=\"74\" ry=\"64\" fill=\"#d4683c\"/><path d=\"M470 102 C510 112 524 140 524 166 C524 202 490 228 450 228 C500 206 506 140 470 102 Z\" fill=\"#a84622\"/><g stroke=\"#7a2e18\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M462 104 L486 40 L540 30\"/><path d=\"M490 116 L540 74 L590 80\"/></g><path d=\"M512 196 L556 206 L520 220 Z\" fill=\"#7a2e18\"/><circle cx=\"470\" cy=\"150\" r=\"21\" fill=\"#fff\"/><circle cx=\"476\" cy=\"152\" r=\"11\" fill=\"#1d1d2b\"/><path d=\"M446 126 L486 134\" stroke=\"#5a1f10\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M468 196 q18 -10 34 0\" stroke=\"#5a1f10\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+    "hormiga_explota": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 560\"><path d=\"M250 40 L286 130 L380 70 L366 170 L470 180 L390 250 L460 340 L350 330 L340 440 L262 360 L180 450 L170 340 L50 360 L120 262 L20 190 L140 170 L110 60 L210 128 Z\" fill=\"#ffd21f\"/><path d=\"M250 120 L276 180 L340 160 L324 220 L390 240 L330 280 L350 340 L290 320 L262 370 L226 316 L160 340 L180 276 L110 240 L184 214 L170 150 L226 178 Z\" fill=\"#fff3a0\"/><g fill=\"#ffd21f\"><circle cx=\"40\" cy=\"90\" r=\"18\"/><circle cx=\"110\" cy=\"470\" r=\"22\"/><circle cx=\"420\" cy=\"40\" r=\"16\"/><circle cx=\"500\" cy=\"110\" r=\"14\"/><circle cx=\"250\" cy=\"500\" r=\"18\"/><circle cx=\"30\" cy=\"440\" r=\"13\"/></g><g transform=\"translate(130 120)\"><g stroke=\"#7a2e18\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M290 226 L240 290 L200 372\"/><path d=\"M320 232 L310 300 L290 376\"/><path d=\"M352 226 L390 290 L410 374\"/></g><path d=\"M264 150 L220 120 L236 170 L196 186 L238 206 L222 252 L276 236 Z\" fill=\"#9c4020\"/><ellipse cx=\"320\" cy=\"200\" rx=\"66\" ry=\"44\" fill=\"#c45a30\"/><path d=\"M340 158 C380 168 386 190 386 202 C386 224 356 244 320 244 C360 230 366 186 340 158 Z\" fill=\"#9c4020\"/><ellipse cx=\"450\" cy=\"164\" rx=\"74\" ry=\"64\" fill=\"#d4683c\"/><path d=\"M470 102 C510 112 524 140 524 166 C524 202 490 228 450 228 C500 206 506 140 470 102 Z\" fill=\"#a84622\"/><g stroke=\"#7a2e18\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M462 104 L486 40 L540 30\"/><path d=\"M490 116 L540 74 L590 80\"/></g><path d=\"M512 196 L556 206 L520 220 Z\" fill=\"#7a2e18\"/><g stroke=\"#2a120a\" stroke-width=\"9\" stroke-linecap=\"round\"><path d=\"M452 134 L486 166 M486 134 L452 166\"/></g><path d=\"M468 196 q18 -10 34 0\" stroke=\"#5a1f10\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+    "hormiga_enemiga": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 390\"><ellipse cx=\"310\" cy=\"376\" rx=\"260\" ry=\"12\" fill=\"#000\" opacity=\"0.16\"/><g transform=\"translate(620 0) scale(-1 1)\"><g stroke=\"#26301e\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M290 226 L240 290 L200 372\"/><path d=\"M320 232 L310 300 L290 376\"/><path d=\"M352 226 L390 290 L410 374\"/></g><ellipse cx=\"160\" cy=\"180\" rx=\"124\" ry=\"86\" fill=\"#4a5a3a\"/><path d=\"M190 98 C250 110 284 146 284 180 C284 228 228 266 160 266 C230 240 240 150 190 98 Z\" fill=\"#34422a\"/><g stroke=\"#26301e\" stroke-width=\"7\" fill=\"none\"><path d=\"M110 104 q-22 76 0 152\"/><path d=\"M170 95 q-22 84 0 170\"/></g><path d=\"M66 150 Q90 112 130 108\" stroke=\"#8fa07a\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"200\" rx=\"66\" ry=\"44\" fill=\"#4a5a3a\"/><path d=\"M340 158 C380 168 386 190 386 202 C386 224 356 244 320 244 C360 230 366 186 340 158 Z\" fill=\"#34422a\"/><ellipse cx=\"450\" cy=\"164\" rx=\"74\" ry=\"64\" fill=\"#5a6c48\"/><path d=\"M470 102 C510 112 524 140 524 166 C524 202 490 228 450 228 C500 206 506 140 470 102 Z\" fill=\"#3f4e32\"/><g stroke=\"#26301e\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M462 104 L486 40 L540 30\"/><path d=\"M490 116 L540 74 L590 80\"/></g><path d=\"M512 196 L556 206 L520 220 Z\" fill=\"#26301e\"/><circle cx=\"470\" cy=\"150\" r=\"21\" fill=\"#fff\"/><circle cx=\"476\" cy=\"152\" r=\"11\" fill=\"#1d1d2b\"/><path d=\"M446 126 L486 134\" stroke=\"#5a1f10\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M468 196 q18 -10 34 0\" stroke=\"#5a1f10\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+    "enemiga_baba": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 430\"><ellipse cx=\"310\" cy=\"406\" rx=\"290\" ry=\"18\" fill=\"#d9a410\"/><ellipse cx=\"300\" cy=\"400\" rx=\"270\" ry=\"14\" fill=\"#ffd21f\"/><ellipse cx=\"310\" cy=\"376\" rx=\"260\" ry=\"12\" fill=\"#000\" opacity=\"0.16\"/><g transform=\"translate(620 0) scale(-1 1)\"><g stroke=\"#26301e\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M290 226 L240 290 L200 372\"/><path d=\"M320 232 L310 300 L290 376\"/><path d=\"M352 226 L390 290 L410 374\"/></g><ellipse cx=\"160\" cy=\"180\" rx=\"124\" ry=\"86\" fill=\"#4a5a3a\"/><path d=\"M190 98 C250 110 284 146 284 180 C284 228 228 266 160 266 C230 240 240 150 190 98 Z\" fill=\"#34422a\"/><g stroke=\"#26301e\" stroke-width=\"7\" fill=\"none\"><path d=\"M110 104 q-22 76 0 152\"/><path d=\"M170 95 q-22 84 0 170\"/></g><path d=\"M66 150 Q90 112 130 108\" stroke=\"#8fa07a\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"200\" rx=\"66\" ry=\"44\" fill=\"#4a5a3a\"/><path d=\"M340 158 C380 168 386 190 386 202 C386 224 356 244 320 244 C360 230 366 186 340 158 Z\" fill=\"#34422a\"/><ellipse cx=\"450\" cy=\"164\" rx=\"74\" ry=\"64\" fill=\"#5a6c48\"/><path d=\"M470 102 C510 112 524 140 524 166 C524 202 490 228 450 228 C500 206 506 140 470 102 Z\" fill=\"#3f4e32\"/><g stroke=\"#26301e\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M462 104 L486 40 L540 30\"/><path d=\"M490 116 L540 74 L590 80\"/></g><path d=\"M512 196 L556 206 L520 220 Z\" fill=\"#26301e\"/><circle cx=\"470\" cy=\"150\" r=\"21\" fill=\"#fff\"/><circle cx=\"476\" cy=\"152\" r=\"11\" fill=\"#1d1d2b\"/><path d=\"M446 126 L486 134\" stroke=\"#5a1f10\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M468 196 q18 -10 34 0\" stroke=\"#5a1f10\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g><path d=\"M60 120 C110 40 260 70 330 60 C420 50 560 70 580 160 C590 210 560 230 552 280 C548 312 524 310 522 280 C520 240 490 230 484 270 C480 340 446 340 444 276 C440 230 400 240 392 262 C384 300 356 296 352 262 C346 226 300 236 296 280 C290 360 250 356 250 280 C248 240 210 230 200 262 C192 300 164 294 164 256 C160 200 60 200 60 120 Z\" fill=\"#ffd21f\"/><path d=\"M110 120 Q160 82 240 96\" stroke=\"#fff3a0\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><g fill=\"#fff\"><circle cx=\"160\" cy=\"154\" r=\"24\"/><circle cx=\"218\" cy=\"150\" r=\"24\"/></g><circle cx=\"162\" cy=\"158\" r=\"10\" fill=\"#1d1d2b\"/><circle cx=\"216\" cy=\"154\" r=\"10\" fill=\"#1d1d2b\"/></svg>",
+    "plato_curry": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 360\"><ellipse cx=\"280\" cy=\"336\" rx=\"230\" ry=\"16\" fill=\"#000\" opacity=\"0.16\"/><path d=\"M40 170 H520 C510 270 420 330 280 330 C140 330 50 270 40 170 Z\" fill=\"#f4f6f8\"/><path d=\"M330 170 H520 C510 270 420 330 280 330 C380 300 380 230 330 170 Z\" fill=\"#c9d1dc\"/><ellipse cx=\"280\" cy=\"170\" rx=\"240\" ry=\"58\" fill=\"#fff\"/><ellipse cx=\"280\" cy=\"172\" rx=\"212\" ry=\"46\" fill=\"#e8a020\"/><path d=\"M280 126 a212 46 0 0 1 0 92 a150 46 0 0 0 0 -92 Z\" fill=\"#c9821a\"/><g fill=\"#d4683c\"><circle cx=\"190\" cy=\"168\" r=\"18\"/><circle cx=\"350\" cy=\"188\" r=\"16\"/></g><g fill=\"#3f9a5a\"><circle cx=\"250\" cy=\"190\" r=\"9\"/><circle cx=\"300\" cy=\"150\" r=\"9\"/><circle cx=\"400\" cy=\"160\" r=\"9\"/></g><g stroke=\"#fff\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.9\"><path d=\"M200 100 q-22 -30 0 -56 q18 -22 0 -40\"/><path d=\"M280 96 q-22 -30 0 -56 q18 -22 0 -36\"/><path d=\"M360 100 q-22 -30 0 -56 q18 -22 0 -40\"/></g></svg>",
+    "hormiga_puerta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 560\"><path d=\"M0 40 Q180 0 360 26 Q540 0 720 40 V530 Q540 560 360 536 Q180 560 0 530 Z\" fill=\"#8a5a34\"/><path d=\"M0 400 Q180 430 360 406 Q540 430 720 400 V530 Q540 560 360 536 Q180 560 0 530 Z\" fill=\"#6b4426\"/><g stroke=\"#6b4426\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M30 120 q80 -20 150 4\"/><path d=\"M540 110 q80 -20 150 4\"/><path d=\"M40 330 q70 20 130 0\"/><path d=\"M560 330 q70 20 130 0\"/></g><circle cx=\"360\" cy=\"270\" r=\"190\" fill=\"#2a1a10\"/><circle cx=\"360\" cy=\"270\" r=\"168\" fill=\"#d4683c\"/><path d=\"M400 106 A168 168 0 0 1 360 438 A140 168 0 0 0 400 106 Z\" fill=\"#a84622\"/><circle cx=\"360\" cy=\"250\" r=\"112\" fill=\"#e88a5a\"/><circle cx=\"318\" cy=\"240\" r=\"28\" fill=\"#fff\"/><circle cx=\"402\" cy=\"240\" r=\"28\" fill=\"#fff\"/><circle cx=\"320\" cy=\"244\" r=\"13\" fill=\"#1d1d2b\"/><circle cx=\"400\" cy=\"244\" r=\"13\" fill=\"#1d1d2b\"/><path d=\"M286 196 L344 212 M434 196 L376 212\" stroke=\"#5a1f10\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M324 312 Q360 296 396 312\" stroke=\"#5a1f10\" stroke-width=\"11\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Vive en los árboles de Borneo. No tiene aguijón ni mandíbulas grandes. Tiene algo peor.",
+      "clave": "algo peor",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"selva_plana","x":0.5,"y":0.66,"ancho":1080,"anim":"pop","en":0},
+        {"svg":"hormiga_roja","x":0.5,"y":0.52,"ancho":680,"anim":"pop","en":0},
+        {"etiqueta":"sin aguijón","x":0.27,"y":0.36,"color":"#6b4fe0","tam":44,"en":"aguijón"},
+        {"etiqueta":"sin mordida","x":0.73,"y":0.36,"color":"#6b4fe0","tam":44,"en":"mandíbulas"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Primero avisa: levanta la cola. Si el enemigo no se va, se le pega, aprieta la panza y se revienta.",
+      "clave": "se revienta",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"hormiga_cola","x":0.3,"y":0.42,"ancho":520,"anim":"pop","en":0},
+        {"svg":"hormiga_enemiga","x":0.72,"y":0.43,"ancho":460,"anim":"pop","en":"enemigo"},
+        {"svg":"hormiga_explota","x":0.5,"y":0.65,"ancho":640,"anim":"pop","en":"revienta"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Lo deja bañado en una baba amarilla, pegajosa y tóxica. Y ella muere ahí mismo.",
+      "clave": "baba amarilla",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"enemiga_baba","x":0.5,"y":0.55,"ancho":820,"anim":"pop","en":0},
+        {"svg":"calavera","x":0.8,"y":0.36,"ancho":170,"anim":"pop","en":"muere"},
+        {"etiqueta":"pegajosa y tóxica","x":0.5,"y":0.73,"color":"#d93427","tam":50,"en":"tóxica"}
+      ]
+    },
+    {
+      "fondo": "cocina",
+      "texto": "Y ahora lo más raro: según los científicos, la baba huele como a curry.",
+      "clave": "como a curry",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"plato_curry","x":0.5,"y":0.63,"ancho":600,"anim":"pop","en":"curry"},
+        {"svg":"enemiga_baba","x":0.5,"y":0.41,"ancho":480,"anim":"pop","en":0},
+        {"etiqueta":"provecho","x":0.5,"y":0.75,"color":"#d9782f","tam":50,"en":"curry"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Las que explotan son las obreras chiquitas. Las grandes tienen la cabeza como tapón, y sirven de puerta.",
+      "clave": "sirven de puerta",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"hormiga_roja","x":0.5,"y":0.365,"ancho":360,"anim":"pop","en":0},
+        {"svg":"hormiga_puerta","x":0.5,"y":0.6,"ancho":780,"anim":"pop","en":"grandes"},
+        {"etiqueta":"ocupado","x":0.5,"y":0.75,"color":"#d93427","tam":52,"en":"puerta"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Moraleja: si te levantan la cola, no es coqueteo. Corre.",
+      "clave": "no es coqueteo",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"Colobopsis explodens, de Borneo: sin mandíbulas grandes ni aguijón; levanta la parte de atrás como aviso; muerde, se pega y revienta el abdomen; la secreción amarilla mata al atacante y a ella, y huele parecido al curry; las grandes tapan la entrada con la cabeza","fuente":"National Geographic (https://www.nationalgeographic.com/animals/article/animals-ants-borneo-exploding-defense)"},
+    {"dato":"Descrita en 2018; solo explotan las obreras menores; las mayores, de cabeza ancha, hacen de porteras","fuente":"Mongabay (https://news.mongabay.com/2018/04/new-species-of-exploding-ant-discovered-in-borneo/)"}
+  ],
+  "nota": "La especie se describió en 2018, pero las hormigas que explotan se conocen desde hace más de un siglo. Los dibujos están agrandados: son hormigas pequeñas."
+}

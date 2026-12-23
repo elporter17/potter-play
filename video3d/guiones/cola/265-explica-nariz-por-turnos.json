@@ -1,0 +1,91 @@
+{
+  "id": "explica-nariz-por-turnos",
+  "motor": "explica",
+  "titulo": "Tu nariz trabaja por turnos",
+  "categoria": "curiosidad",
+  "etiquetas": ["cuerpohumano", "nariz", "ciencia", "sabiasque", "datosrandom", "curiosidades"],
+  "descripcion": "Un hoyo respira y el otro descansa. Cada pocas horas cambian, y tú ni enterado.",
+  "musica": "pop",
+  "paleta": { "a": "#ffd9c0", "b": "#b8455a" },
+  "gancho": "Hay algo que se te hincha varias veces al día.",
+  "picardia": "No, no es eso. Pero funciona parecido.",
+  "dibujos": {
+    "nariz_izq": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 540\"><path d=\"M250 20 C240 160 190 240 110 330 C40 400 60 500 160 510 C230 520 260 500 320 500 C380 500 410 520 480 510 C580 500 600 400 530 330 C450 240 400 160 390 20 Z\" fill=\"#f2c39b\"/><path d=\"M340 20 H390 C400 160 450 240 530 330 C600 400 580 500 480 510 C420 518 390 500 340 500 C420 440 380 200 340 20 Z\" fill=\"#e3a982\"/><path d=\"M286 60 C282 170 250 240 214 292\" stroke=\"#ffe3c8\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"205\" cy=\"420\" rx=\"70\" ry=\"52\" fill=\"#3a1420\"/><path d=\"M135 420 A70 52 0 0 1 185 371 Q159 410 165 462 A70 52 0 0 1 135 420 Z\" fill=\"#e0566e\"/><ellipse cx=\"435\" cy=\"420\" rx=\"70\" ry=\"52\" fill=\"#5a1f2c\"/><path d=\"M373 420 C375 376 425 368 439 372 C485 374 497 400 497 424 C491 462 455 470 429 470 C391 468 373 450 373 420 Z\" fill=\"#f0607a\"/><path d=\"M397 404 q20 -22 48 -16\" stroke=\"#ffb0bf\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M96 372 C60 420 84 486 150 496\" stroke=\"#c98a64\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M544 372 C580 420 556 486 490 496\" stroke=\"#b87650\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "nariz_der": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 540\"><path d=\"M250 20 C240 160 190 240 110 330 C40 400 60 500 160 510 C230 520 260 500 320 500 C380 500 410 520 480 510 C580 500 600 400 530 330 C450 240 400 160 390 20 Z\" fill=\"#f2c39b\"/><path d=\"M340 20 H390 C400 160 450 240 530 330 C600 400 580 500 480 510 C420 518 390 500 340 500 C420 440 380 200 340 20 Z\" fill=\"#e3a982\"/><path d=\"M286 60 C282 170 250 240 214 292\" stroke=\"#ffe3c8\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"205\" cy=\"420\" rx=\"70\" ry=\"52\" fill=\"#5a1f2c\"/><path d=\"M143 420 C145 376 195 368 209 372 C255 374 267 400 267 424 C261 462 225 470 199 470 C161 468 143 450 143 420 Z\" fill=\"#f0607a\"/><path d=\"M167 404 q20 -22 48 -16\" stroke=\"#ffb0bf\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"435\" cy=\"420\" rx=\"70\" ry=\"52\" fill=\"#3a1420\"/><path d=\"M365 420 A70 52 0 0 1 415 371 Q389 410 395 462 A70 52 0 0 1 365 420 Z\" fill=\"#e0566e\"/><path d=\"M96 372 C60 420 84 486 150 496\" stroke=\"#c98a64\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M544 372 C580 420 556 486 490 496\" stroke=\"#b87650\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "aire_entra": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 320\"><g fill=\"none\" stroke=\"#fff\" stroke-width=\"30\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 300 V60\"/><path d=\"M40 120 L100 50 L160 120\"/></g><g fill=\"none\" stroke=\"#3aa0e8\" stroke-width=\"18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 300 V60\"/><path d=\"M40 120 L100 50 L160 120\"/></g></svg>",
+    "flor_rosa": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 420\"><path d=\"M130 180 C140 270 124 340 130 410\" stroke=\"#2f7d47\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M130 320 C80 270 40 280 20 300 C50 340 100 346 130 320 Z\" fill=\"#3f9a5a\"/><g fill=\"#ff7aa8\"><circle cx=\"130\" cy=\"60\" r=\"44\"/><circle cx=\"190\" cy=\"100\" r=\"44\"/><circle cx=\"168\" cy=\"170\" r=\"44\"/><circle cx=\"92\" cy=\"170\" r=\"44\"/><circle cx=\"70\" cy=\"100\" r=\"44\"/></g><circle cx=\"130\" cy=\"120\" r=\"38\" fill=\"#ffd23f\"/><path d=\"M130 158 a38 38 0 0 0 30 -60 a50 50 0 0 1 -30 60 Z\" fill=\"#e0a63a\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Tu nariz. Por un hoyo pasa casi todo el aire, y el otro está medio tapado, descansando.",
+      "clave": "medio tapado",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"nariz_izq","x":0.5,"y":0.47,"ancho":760,"anim":"pop","en":0},
+        {"svg":"aire_entra","x":0.335,"y":0.7,"ancho":120,"anim":"pop","idle":"flotar","en":"pasa"},
+        {"svg":"zzz","x":0.78,"y":0.35,"ancho":170,"anim":"pop","idle":"flotar","en":"descansando"},
+        {"etiqueta":"en su descanso","x":0.68,"y":0.7,"color":"#d93427","tam":42,"en":"descansando"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y cada pocas horas cambian de turno. Lo hace tu cuerpo solito, sin avisarte.",
+      "clave": "cambian de turno",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"nariz_der","x":0.5,"y":0.54,"ancho":760,"anim":"pop","en":0},
+        {"svg":"reloj","x":0.2,"y":0.355,"ancho":220,"anim":"pop","idle":"balanceo","en":"horas"},
+        {"svg":"aire_entra","x":0.665,"y":0.755,"ancho":100,"anim":"pop","idle":"flotar","en":"turno"},
+        {"etiqueta":"cambio de turno","x":0.32,"y":0.735,"color":"#6b4fe0","tam":42,"en":"turno"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Por dentro hay un tejido que se llena de sangre y se hincha. Tapa un lado y luego el otro.",
+      "clave": "se hincha",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"nariz_izq","x":0.5,"y":0.51,"ancho":900,"anim":"pop","en":0},
+        {"etiqueta":"hinchado","x":0.7,"y":0.745,"color":"#d93427","tam":48,"en":"hincha"},
+        {"etiqueta":"libre","x":0.31,"y":0.745,"color":"#2f9e5a","tam":48,"en":"lado"}
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "¿Para qué? Se cree que así no se reseca, y que hueles mejor: unos olores se pescan con aire rápido y otros con lento.",
+      "clave": "hueles mejor",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"nariz_izq","x":0.5,"y":0.44,"ancho":560,"anim":"pop","en":0},
+        {"svg":"flor_rosa","x":0.25,"y":0.655,"ancho":240,"anim":"pop","idle":"balanceo","en":"olores"},
+        {"svg":"taza_cafe","x":0.72,"y":0.68,"ancho":360,"anim":"pop","en":"olores"},
+        {"etiqueta":"rápido","x":0.25,"y":0.755,"color":"#2f6fd0","tam":44,"en":"rápido"},
+        {"etiqueta":"lento","x":0.72,"y":0.755,"color":"#d93427","tam":44,"en":"lento"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Y si te acuestas de lado, se tapa más el hoyo de abajo. Si amaneces tapado de un solo lado, ya sabes.",
+      "clave": "el hoyo de abajo",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"cama","x":0.5,"y":0.62,"ancho":900,"anim":"pop","en":0},
+        {"svg":"nariz_der","x":0.5,"y":0.37,"ancho":300,"anim":"pop","rot":-90,"en":"hoyo"},
+        {"svg":"zzz","x":0.82,"y":0.38,"ancho":170,"anim":"pop","idle":"flotar","en":0}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Hasta tu nariz tiene turnos y descanso. Revisa tu contrato.",
+      "clave": "Revisa tu contrato",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"Casi todo el aire pasa por un lado y cada pocas horas cambian; un tejido que se hincha y se deshincha abre y cierra cada paso; ayuda a oler distintas moléculas y a que la nariz no se reseque","fuente":"Mental Floss (https://www.mentalfloss.com/article/30363/why-does-your-nose-get-stuffy-one-nostril-time)"},
+    {"dato":"El flujo alterna cada pocas horas por el tejido eréctil de la nariz, controlado por el sistema nervioso autónomo; las razones son propuestas, no un hecho cerrado","fuente":"University of Texas Medical Branch (https://utmb.edu/mdnews/podcast/episode/little-known-nose-facts)"},
+    {"dato":"Ciclo nasal: dura unas dos horas y media en promedio y varía mucho; al acostarse de lado se congestiona el lado de abajo","fuente":"Wikipedia (https://en.wikipedia.org/wiki/Nasal_cycle)"}
+  ],
+  "nota": "La duración cambia mucho de una persona a otra y no a todos se les nota. Para qué sirve todavía se discute. No es un consejo de salud."
+}

@@ -1,0 +1,95 @@
+{
+  "id": "explica-caer-en-jupiter",
+  "motor": "explica",
+  "titulo": "¿Y si caes en Júpiter?",
+  "categoria": "curiosidad",
+  "etiquetas": ["quepasaria", "jupiter", "espacio", "nasa", "datosrandom", "curiosidades"],
+  "descripcion": "No hay suelo donde caer. Solo nubes, calor y una presión que no perdona ni a las sondas.",
+  "musica": "lofi",
+  "paleta": { "a": "#ffe0b0", "b": "#6a2c1c" },
+  "gancho": "Aquí nunca vas a aterrizar. Literal: no hay dónde.",
+  "picardia": "Cincuenta y ocho minutos. Hay relaciones que duran menos.",
+  "dibujos": {
+    "jupiter": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 600\"><defs><clipPath id=\"jc\"><circle cx=\"300\" cy=\"300\" r=\"286\"/></clipPath></defs><g clip-path=\"url(#jc)\"><rect width=\"600\" height=\"600\" fill=\"#e9c79a\"/><rect y=\"70\" width=\"600\" height=\"60\" fill=\"#c98a5a\"/><path d=\"M0 170 q75 -22 150 0 t150 0 t150 0 t150 0 V240 q-75 22 -150 0 t-150 0 t-150 0 t-150 0 Z\" fill=\"#b8683c\"/><rect y=\"270\" width=\"600\" height=\"46\" fill=\"#fff0d6\"/><path d=\"M0 340 q75 -20 150 0 t150 0 t150 0 t150 0 V420 q-75 20 -150 0 t-150 0 t-150 0 t-150 0 Z\" fill=\"#c67a4a\"/><rect y=\"450\" width=\"600\" height=\"34\" fill=\"#f6ddb4\"/><rect y=\"510\" width=\"600\" height=\"60\" fill=\"#b8794e\"/><ellipse cx=\"400\" cy=\"384\" rx=\"82\" ry=\"50\" fill=\"#fff0d6\"/><ellipse cx=\"400\" cy=\"384\" rx=\"68\" ry=\"38\" fill=\"#d4442c\"/><ellipse cx=\"392\" cy=\"378\" rx=\"40\" ry=\"20\" fill=\"#e8705a\"/><path d=\"M380 0 A300 300 0 0 1 380 600 H600 V0 Z\" fill=\"#5a2c1c\" opacity=\"0.26\"/><path d=\"M90 160 Q140 80 230 46\" stroke=\"#fff\" stroke-width=\"20\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"/></g></svg>",
+    "astronauta_cae": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 460\"><rect x=\"82\" y=\"150\" width=\"136\" height=\"150\" rx=\"24\" fill=\"#8d95a3\"/><path d=\"M96 200 L34 280\" stroke=\"#e3e8f0\" stroke-width=\"44\" stroke-linecap=\"round\"/><path d=\"M204 200 L266 120\" stroke=\"#c5ccd8\" stroke-width=\"44\" stroke-linecap=\"round\"/><rect x=\"96\" y=\"290\" width=\"48\" height=\"140\" rx=\"22\" fill=\"#e3e8f0\"/><rect x=\"156\" y=\"290\" width=\"48\" height=\"140\" rx=\"22\" fill=\"#c5ccd8\"/><rect x=\"90\" y=\"410\" width=\"58\" height=\"34\" rx=\"14\" fill=\"#5a6478\"/><rect x=\"152\" y=\"410\" width=\"58\" height=\"34\" rx=\"14\" fill=\"#5a6478\"/><rect x=\"84\" y=\"160\" width=\"132\" height=\"160\" rx=\"34\" fill=\"#f4f6f8\"/><path d=\"M176 160 h6 q34 0 34 34 v92 q0 34 -34 34 h-6 Z\" fill=\"#cfd6e0\"/><rect x=\"112\" y=\"222\" width=\"76\" height=\"46\" rx=\"10\" fill=\"#4d5b73\"/><circle cx=\"130\" cy=\"245\" r=\"8\" fill=\"#e8394d\"/><circle cx=\"154\" cy=\"245\" r=\"8\" fill=\"#6be08a\"/><circle cx=\"150\" cy=\"96\" r=\"84\" fill=\"#f4f6f8\"/><path d=\"M150 12 A84 84 0 0 1 150 180 A60 84 0 0 0 150 12 Z\" fill=\"#cfd6e0\"/><rect x=\"88\" y=\"54\" width=\"124\" height=\"88\" rx=\"40\" fill=\"#1d2a4a\"/><circle cx=\"126\" cy=\"96\" r=\"13\" fill=\"#fff\"/><circle cx=\"174\" cy=\"96\" r=\"13\" fill=\"#fff\"/><circle cx=\"127\" cy=\"98\" r=\"6\" fill=\"#1d1d2b\"/><circle cx=\"173\" cy=\"98\" r=\"6\" fill=\"#1d1d2b\"/><ellipse cx=\"150\" cy=\"124\" rx=\"10\" ry=\"8\" fill=\"#e8394d\"/><circle cx=\"34\" cy=\"284\" r=\"24\" fill=\"#ff7a3c\"/><circle cx=\"266\" cy=\"116\" r=\"24\" fill=\"#ff7a3c\"/></svg>",
+    "nubes_jupiter": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1200\"><path d=\"M0 120 q60 -80 150 -50 q50 -80 150 -40 q70 -60 150 0 q80 -60 160 0 q90 -50 150 20 q90 -50 160 10 q60 -20 80 40 V1200 H0 Z\" fill=\"#fff0d6\"/><path d=\"M0 240 q70 -60 160 -20 q70 -60 170 -10 q80 -50 160 10 q90 -60 170 0 q80 -40 150 20 q90 -50 190 0 V1200 H0 Z\" fill=\"#e9b98a\"/><path d=\"M0 370 q80 -50 170 -10 q90 -50 180 0 q90 -40 170 10 q90 -50 180 0 q80 -40 150 10 q80 -30 150 0 V1200 H0 Z\" fill=\"#c67a4a\"/></svg>",
+    "sonda_paracaidas": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 700\"><path d=\"M30 200 C30 90 110 20 210 20 C310 20 390 90 390 200 Q360 170 330 200 Q300 170 270 200 Q240 170 210 200 Q180 170 150 200 Q120 170 90 200 Q60 170 30 200 Z\" fill=\"#f4f6f8\"/><path d=\"M210 20 C250 60 270 130 270 200 Q300 170 330 200 Q360 170 390 200 C390 90 310 20 210 20 Z\" fill=\"#ff7a3c\"/><path d=\"M210 20 C170 60 150 130 150 200 Q120 170 90 200 Q120 90 210 20 Z\" fill=\"#ff7a3c\"/><path d=\"M30 200 L190 470 M150 200 L200 470 M270 200 L220 470 M390 200 L230 470\" stroke=\"#dfe5ee\" stroke-width=\"6\"/><rect x=\"186\" y=\"460\" width=\"48\" height=\"40\" rx=\"8\" fill=\"#5a6478\"/><path d=\"M120 520 Q120 490 150 490 H270 Q300 490 300 520 V570 H120 Z\" fill=\"#ffd23f\"/><path d=\"M230 490 H270 Q300 490 300 520 V570 H240 Z\" fill=\"#d9a520\"/><path d=\"M96 570 H324 C314 640 270 680 210 680 C150 680 106 640 96 570 Z\" fill=\"#c5ccd8\"/><path d=\"M230 570 H324 C314 640 270 680 210 680 C240 650 240 610 230 570 Z\" fill=\"#8d95a3\"/><circle cx=\"170\" cy=\"532\" r=\"13\" fill=\"#1d2a4a\"/><circle cx=\"212\" cy=\"532\" r=\"13\" fill=\"#1d2a4a\"/></svg>",
+    "mar_hidrogeno": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1200\"><path d=\"M0 60 q62 -44 125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 V1200 H0 Z\" fill=\"#d9782f\"/><path d=\"M0 60 q62 -44 125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0\" stroke=\"#fff0d6\" stroke-width=\"16\" fill=\"none\"/><path d=\"M0 240 q125 -50 250 0 t250 0 t250 0 t250 0 V1200 H0 Z\" fill=\"#b84a24\"/><path d=\"M0 420 q125 -40 250 0 t250 0 t250 0 t250 0 V1200 H0 Z\" fill=\"#7f2a1c\"/><g fill=\"#ffb87a\" opacity=\"0.8\"><circle cx=\"160\" cy=\"180\" r=\"13\"/><circle cx=\"820\" cy=\"170\" r=\"15\"/><circle cx=\"700\" cy=\"330\" r=\"11\"/><circle cx=\"240\" cy=\"350\" r=\"12\"/><circle cx=\"500\" cy=\"500\" r=\"12\"/><circle cx=\"860\" cy=\"480\" r=\"10\"/></g></svg>",
+    "sonda_derretida": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 360\"><path d=\"M40 70 Q40 40 70 44 H214 Q250 40 256 80 L262 130 H34 Z\" fill=\"#ffb03a\"/><path d=\"M30 130 H268 C270 180 236 200 238 250 C240 290 216 290 214 250 C212 226 190 230 190 270 C192 330 160 334 160 280 C160 240 130 240 128 262 C124 300 98 290 98 252 C98 200 34 190 30 130 Z\" fill=\"#e8574d\"/><path d=\"M150 130 H268 C270 180 236 200 238 250 C240 290 216 290 214 250 C212 200 170 190 150 130 Z\" fill=\"#b8322a\"/><circle cx=\"100\" cy=\"92\" r=\"13\" fill=\"#1d2a4a\"/><circle cx=\"150\" cy=\"92\" r=\"13\" fill=\"#1d2a4a\"/><g fill=\"#ffd98a\"><circle cx=\"110\" cy=\"330\" r=\"12\"/><circle cx=\"216\" cy=\"324\" r=\"10\"/><circle cx=\"164\" cy=\"350\" r=\"8\"/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "¿Y si caes en Júpiter? No hay suelo. Es una bola gigante de gas y líquido, así que caes, y sigues cayendo.",
+      "clave": "No hay suelo",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"jupiter","x":0.5,"y":0.6,"ancho":760,"anim":"pop","en":0},
+        {"svg":"astronauta_cae","x":0.5,"y":0.36,"ancho":190,"anim":"caer","idle":"balanceo","en":"caes"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Primero cruzas las nubes de arriba, que parecen ser de amoniaco congelado, con vientos de más de 500 kilómetros por hora.",
+      "voz": "Primero cruzas las nubes de arriba, que parecen ser de amoniaco congelado, con vientos de más de quinientos kilómetros por hora.",
+      "clave": "amoniaco congelado",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"nubes_jupiter","x":0.5,"y":0.82,"ancho":1080,"anim":"pop","en":0},
+        {"svg":"astronauta_cae","x":0.5,"y":0.45,"ancho":240,"anim":"pop","idle":"sacudir","rot":20,"en":0},
+        {"etiqueta":"huele a limpiador","x":0.5,"y":0.735,"color":"#5a8f1f","tam":46,"en":"amoniaco"},
+        {"numero":"500 km/h","x":0.5,"y":0.32,"color":"#ffd23f","tam":110,"en":"500"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "En 1995 la NASA dejó caer una sonda ahí. Mandó datos durante 58 minutos, y se calló.",
+      "voz": "En mil novecientos noventa y cinco la NASA dejó caer una sonda ahí. Mandó datos durante cincuenta y ocho minutos, y se calló.",
+      "clave": "58 minutos",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"nubes_jupiter","x":0.5,"y":0.86,"ancho":1080,"anim":"pop","en":0},
+        {"svg":"sonda_paracaidas","x":0.42,"y":0.49,"ancho":370,"anim":"pop","idle":"balanceo","en":"sonda"},
+        {"svg":"reloj","x":0.79,"y":0.42,"ancho":220,"anim":"pop","idle":"balanceo","en":"minutos"},
+        {"etiqueta":"y ya no contestó","x":0.5,"y":0.75,"color":"#d93427","tam":48,"en":"calló"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Había más de 150 grados y 23 veces la presión de la Tierra. Y eso que apenas iba por la orilla.",
+      "voz": "Había más de ciento cincuenta grados y veintitrés veces la presión de la Tierra. Y eso que apenas iba por la orilla.",
+      "clave": "apenas iba por la orilla",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"jupiter","x":0.5,"y":0.58,"ancho":780,"anim":"pop","en":0},
+        {"svg":"sonda_paracaidas","x":0.5,"y":0.345,"ancho":130,"anim":"pop","idle":"balanceo","en":0},
+        {"numero":"150 °C","x":0.3,"y":0.5,"color":"#d93427","tam":110,"en":"150"},
+        {"numero":"× 23 presión","x":0.7,"y":0.5,"color":"#c98a12","tam":74,"en":"23"},
+        {"etiqueta":"aquí se quedó","x":0.77,"y":0.345,"color":"#d93427","tam":44,"a":[0.54,0.4],"en":"orilla"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Más abajo el gas está tan apretado que se vuelve líquido, y a cualquier nave la aplasta, la derrite y la evapora.",
+      "clave": "la derrite",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"mar_hidrogeno","x":0.5,"y":0.813,"ancho":1080,"anim":"pop","en":0},
+        {"svg":"sonda_derretida","x":0.5,"y":0.42,"ancho":330,"anim":"pop","idle":"sacudir","en":"nave"},
+        {"etiqueta":"un mar de hidrógeno","x":0.5,"y":0.735,"color":"#d9782f","tam":48,"en":"líquido"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Tú nunca encontrarías el fondo, y nadie te encontraría a ti.",
+      "clave": "nadie te encontraría",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"Júpiter no tiene superficie sólida; nubes altas probablemente de hielo de amoniaco; vientos de hasta 539 km/h; el hidrógeno se comprime en un océano líquido; la presión y el calor aplastan, derriten y evaporan las naves","fuente":"NASA (https://science.nasa.gov/jupiter/jupiter-facts/)"},
+    {"dato":"La sonda Galileo mandó datos durante 58 minutos; el transmisor falló a 22,7 atmósferas, unos 180 km abajo","fuente":"NASA (https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe)"},
+    {"dato":"Al apagarse la sonda había 23 atmósferas y 153 °C, a unos 156 km de profundidad","fuente":"IFLScience (https://www.iflscience.com/what-would-happen-to-you-if-you-tried-to-stand-on-jupiter-58407)"}
+  ],
+  "nota": "La sonda bajó entre 150 y 180 km según cómo se mida; Júpiter tiene unos 70.000 de radio. El núcleo existe, pero parece difuso y no hay un piso donde pararse. El «× 23» es la presión comparada con la del nivel del mar."
+}
