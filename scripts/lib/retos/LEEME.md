@@ -64,11 +64,11 @@ En lo que devuelve `crear()`:
 ## Arranque y tono (2026-12-22)
 
 `--arranque auto|rapido|clasico` (por defecto `auto`, lógica en `scripts/lib/arranque.mjs`): si la corrida va a Instagram, `clasico`
-(portada y después el reto); si va solo a TikTok, a Facebook o al perfil, `rapido`: sin portada, el primer reto en pantalla desde el
+(portada de 3,5 s como máximo, con una sola frase hablada y en movimiento, y después el reto); si va solo a TikTok, a Facebook o al perfil, `rapido`: sin portada, el primer reto en pantalla desde el
 cuadro 0 y el título encima 1,3 a 2,2 s. El cuadro 0 es la portada en TikTok: revísalo con `--tiktok draft --instagram no --facebook no --youtube no --still 0`.
 
+- En `formato`, `nClasico`: rondas cuando hay portada, solo si con `n` el video pasa de 60 s (no escribas el número en los textos).
 - En `formato`, `rapido: [['SIGUE', true], ['LA BOLITA', false]]`: título del arranque rápido (true: en color de acento). Si falta, sale de `lineas`.
-- En `formato`, `nClasico`: rondas cuando hay portada (una menos que `n`), para que quepan el remate y el cierre hablados.
 - En `crear()`, `arranqueEn`: segundo de la animación en el que la primera ronda ya se entiende (por defecto 1.1; 0.6 si es `fijo` o usa `relojDesde`).
 - El tono (inicio, remate a la mitad y chiste final) es un solo hilo de `tono.mjs`. El remate entra al acabarse el reloj de la ronda
   del medio, o después de la revelación si es `revelaEnRonda`; `yRemate` (en `crear()`) lo baja si ahí va un letrero propio. Si la voz no cabe en 59,5 s se quitan primero el chiste final y luego el remate.

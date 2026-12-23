@@ -13,7 +13,7 @@ export const formato = {
   corto: 'ACERTIJO',
   tema: 'inventos',
   // Modo difícil: 5 + 6 × (piensa × 0.8 + 0.8) + respuestas 5.5 + cierre 4.2 ≈ 58.5 s
-  n: 6, nClasico: 5,
+  n: 6,
   lineas: [{ texto: '6 ACERTIJOS', size: 130, color: 'acento' }, { texto: 'DE LÓGICA', size: 110 }, { texto: 'Todos tienen trampa 👀', size: 58, color: 'rgba(255,255,255,0.85)' }],
   iconos: ['🧠', '🍎', '⚖️', '⏰', '🚆'],
   descripcion: '🧠 6 acertijos de lógica, de difícil a GOD 💀: ecuaciones con dibujos, edades, balanzas y relojes. Todos tienen trampa. ¿Cuántos sacas?',

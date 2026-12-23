@@ -8,7 +8,7 @@ export const formato = {
   titulo: 'Encuentra el intruso',
   corto: 'INTRUSO',
   tema: 'tecnologia',
-  n: 7, nClasico: 6,
+  n: 7,
   lineas: [{ texto: 'ENCUENTRA', size: 120, color: 'acento' }, { texto: 'EL INTRUSO', size: 120 }, { texto: 'Solo uno es distinto 👀', size: 56, color: 'rgba(255,255,255,0.85)' }],
   iconos: ['🔍', '👀', '🧠', '❓'],
   descripcion: '🔍 Encuentra el intruso: entre muchos símbolos iguales hay uno distinto. ¿En qué fila y columna está? Cada nivel con más casillas y más parecidos.',

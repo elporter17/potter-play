@@ -13,6 +13,7 @@ export const formato = {
   titulo: '¿Lo recuerdas?',
   tema: 'nostalgia',
   n: 8,
+  nClasico: 7, // con portada, 8 no bajan de 60 s
   lineas: [{ texto: '¿LO', size: 130 }, { texto: 'RECUERDAS?', size: 130, color: 'acento' }, { texto: 'Solo si creciste en los 2000 👀', size: 54, color: 'rgba(255,255,255,0.85)' }],
   iconos: ['📼', '💿', '📟', '🎮', '💾'],
   voz: 'Si recuerdas estas cosas, creciste en los dos mil.',
@@ -34,22 +35,22 @@ const corto = (s, n) => (s.length > n ? `${s.slice(0, n - 1)}…` : s);
 // Licencia abreviada para la pantalla: «CC BY-SA 4.0», «Dominio público»…
 const lic = (l) => (/public domain|^pd/i.test(l) ? 'Dominio público' : l);
 
-// Intro y cierre en broma, distintos en cada video (2026-12-05; desde 2026-12-14 el cierre dedica, no pide «envíaselo»): [intro en pantalla, voz de la intro, cierre en pantalla, voz del cierre]
+// Intro y cierre en broma, distintos en cada video (2026-12-05; desde 2026-12-14 el cierre dedica, no pide «envíaselo»): [intro en pantalla, voz de la intro, cierre en pantalla, voz del cierre]. La voz de la intro, de 44 letras o menos (INICIO_MAX): cabe en la portada de 3,5 s
 const CHISTES = [
   ['Si recuerdas esto, ya te duele la rodilla 🦵', 'Si recuerdas esto, ya te duele la rodilla.', 'Va por quien ya le duele la rodilla 🦵', 'Esto va por quien ya le duele la rodilla.'],
-  ['Si te acuerdas de esto, ya se te empezó a caer el pelo 👨‍🦲', 'Si te acuerdas de esto, es porque ya se te empezó a caer el pelo.', 'Va por tu amigo que ya se está quedando pelón 👨‍🦲', 'Esto va por tu amigo que ya se está quedando pelón.'],
-  ['Si sabes qué es esto, ya dices «en mis tiempos» 👴', 'Si sabes qué es esto, ya dices en mis tiempos.', 'Va por quien todavía dice «en mis tiempos» 👴', 'Esto va por quien todavía dice en mis tiempos.'],
-  ['Si recuerdas esto, ya te truena la espalda al levantarte 🔧', 'Si recuerdas esto, ya te truena la espalda al levantarte.', 'Va por quien le truena la espalda 🔧', 'Esto va por quien le truena todo al levantarse.'],
-  ['Si te acuerdas de esto, ya te duermes viendo tele 😴', 'Si te acuerdas de esto, ya te duermes viendo la tele.', 'Va por quien se duerme viendo una película 😴', 'Esto va por quien se duerme a los diez minutos de la película.'],
-  ['Si reconoces esto, en la tienda ya te dicen «señor» o «señora» 🙃', 'Si reconoces esto, en la tienda ya te dicen señor o señora.', 'Va por quien ya le dicen «señor» o «señora» 🙃', 'Esto va por quien ya le dicen señor o señora.'],
-  ['Si recuerdas esto, ya te emociona más una olla que una fiesta 🍲', 'Si recuerdas esto, ya te emociona más una olla nueva que una fiesta.', 'Va por quien prefiere dormir que salir de fiesta 🍲', 'Esto va por quien ya prefiere dormir que salir de fiesta.'],
-  ['Si te acuerdas de esto, una desvelada ya te dura tres días 🥱', 'Si te acuerdas de esto, una desvelada ya te dura tres días.', 'Va por quien se desvela una vez y sufre toda la semana 🥱', 'Esto va por quien se desvela una noche y sufre toda la semana.'],
-  ['Si sabes qué es esto, ya tienes una silla favorita 🪑', 'Si sabes qué es esto, ya tienes tu silla favorita.', 'Va por quien ya tiene su silla favorita 🪑', 'Esto va por quien ya tiene su silla favorita y nadie se la puede quitar.'],
-  ['Si recuerdas esto, ya haces ruido al sentarte 😮‍💨', 'Si recuerdas esto, ya haces ruido al sentarte.', 'Va por quien hace «ay» cada vez que se sienta 😮‍💨', 'Esto va por quien dice ay cada vez que se sienta.'],
-  ['Si te acuerdas de esto, ya te acuestas a las 9 y feliz 🛌', 'Si te acuerdas de esto, ya te acuestas a las nueve y feliz.', 'Va por quien ya se duerme a las 9 🛌', 'Esto va por quien ya se duerme a las nueve de la noche.'],
-  ['Si recuerdas esto, ya lees con el celular lejos 👓', 'Si recuerdas esto, ya lees con el celular bien lejos de la cara.', 'Va por quien ya aleja el celular para leer 👓', 'Esto va por quien ya aleja el celular para poder leer.'],
-  ['Si sabes qué es esto, ya no aguantas la música a todo volumen 🔉', 'Si sabes qué es esto, ya le pides a todos que bajen la música.', 'Va por quien ya pide que le bajen a la música 🔉', 'Esto va por quien ya pide que le bajen a la música.'],
-  ['Si te acuerdas de esto, ya te cuesta adivinar la edad de los jóvenes 🤷', 'Si te acuerdas de esto, para ti todos los jóvenes ya tienen doce años.', 'Va por quien ya ve a todos los jóvenes como niños 🤷', 'Esto va por quien ya ve a todos los jóvenes como niños.']
+  ['Si te acuerdas de esto, ya se te empezó a caer el pelo 👨‍🦲', 'Si te acuerdas, ya se te cae el pelo.', 'Va por tu amigo que ya se está quedando pelón 👨‍🦲', 'Esto va por tu amigo que ya se está quedando pelón.'],
+  ['Si sabes qué es esto, ya dices «en mis tiempos» 👴', 'Si sabes qué es, ya dices en mis tiempos.', 'Va por quien todavía dice «en mis tiempos» 👴', 'Esto va por quien todavía dice en mis tiempos.'],
+  ['Si recuerdas esto, ya te truena la espalda al levantarte 🔧', 'Si recuerdas esto, ya te truena la espalda.', 'Va por quien le truena la espalda 🔧', 'Esto va por quien le truena todo al levantarse.'],
+  ['Si te acuerdas de esto, ya te duermes viendo tele 😴', 'Si te acuerdas, te duermes viendo la tele.', 'Va por quien se duerme viendo una película 😴', 'Esto va por quien se duerme a los diez minutos de la película.'],
+  ['Si reconoces esto, en la tienda ya te dicen «señor» o «señora» 🙃', 'Si lo reconoces, ya te dicen señor o señora.', 'Va por quien ya le dicen «señor» o «señora» 🙃', 'Esto va por quien ya le dicen señor o señora.'],
+  ['Si recuerdas esto, ya te emociona más una olla que una fiesta 🍲', 'Si lo recuerdas, una olla ya te emociona.', 'Va por quien prefiere dormir que salir de fiesta 🍲', 'Esto va por quien ya prefiere dormir que salir de fiesta.'],
+  ['Si te acuerdas de esto, una desvelada ya te dura tres días 🥱', 'Si te acuerdas, ya no aguantas desvelarte.', 'Va por quien se desvela una vez y sufre toda la semana 🥱', 'Esto va por quien se desvela una noche y sufre toda la semana.'],
+  ['Si sabes qué es esto, ya tienes una silla favorita 🪑', 'Si sabes qué es, ya tienes silla favorita.', 'Va por quien ya tiene su silla favorita 🪑', 'Esto va por quien ya tiene su silla favorita y nadie se la puede quitar.'],
+  ['Si recuerdas esto, ya haces ruido al sentarte 😮‍💨', 'Si lo recuerdas, haces ruido al sentarte.', 'Va por quien hace «ay» cada vez que se sienta 😮‍💨', 'Esto va por quien dice ay cada vez que se sienta.'],
+  ['Si te acuerdas de esto, ya te acuestas a las 9 y feliz 🛌', 'Si te acuerdas, te acuestas a las nueve.', 'Va por quien ya se duerme a las 9 🛌', 'Esto va por quien ya se duerme a las nueve de la noche.'],
+  ['Si recuerdas esto, ya lees con el celular lejos 👓', 'Si lo recuerdas, lees con el celular lejos.', 'Va por quien ya aleja el celular para leer 👓', 'Esto va por quien ya aleja el celular para poder leer.'],
+  ['Si sabes qué es esto, ya no aguantas la música a todo volumen 🔉', 'Si sabes qué es, ya pides bajar la música.', 'Va por quien ya pide que le bajen a la música 🔉', 'Esto va por quien ya pide que le bajen a la música.'],
+  ['Si te acuerdas de esto, ya te cuesta adivinar la edad de los jóvenes 🤷', 'Si te acuerdas, todos te parecen niños.', 'Va por quien ya ve a todos los jóvenes como niños 🤷', 'Esto va por quien ya ve a todos los jóvenes como niños.']
 ];
 export function variante(h) {
   const [intro, vozIntro, cierre, vozCierre] = h.azar(CHISTES);

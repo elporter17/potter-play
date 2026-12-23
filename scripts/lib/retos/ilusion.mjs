@@ -9,7 +9,7 @@ export const formato = {
   titulo: 'Ilusiones ópticas',
   corto: 'ILUSIONES ÓPTICAS',
   tema: 'ciencia',
-  n: 6, nClasico: 5, sinRepaso: true,
+  n: 6, sinRepaso: true,
   lineas: [{ texto: 'NO CREAS', size: 140, color: 'acento' }, { texto: 'LO QUE VES', size: 120 }, { texto: '6 ilusiones ópticas 👁️', size: 56, color: 'rgba(255,255,255,0.85)' }],
   iconos: ['👁️', '🌀', '🤯'],
   descripcion: '👁️ Ilusiones ópticas: ¿cuál es más grande? ¿cuál es más claro? Tu cerebro te engaña y al final de cada una se ve la verdad.',

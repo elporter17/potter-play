@@ -3,7 +3,7 @@
 //
 // Medido el 2026-12-22: en TikTok los retos se ven 5–9 s de 59 y en Facebook 2–5 s; casi todos se van durante la portada
 // de 5 s. En Instagram el mismo video retiene 15–24 s. Por eso hay dos arranques:
-//   clasico  portada, «subimos el nivel» y después el primer reto (Instagram)
+//   clasico  portada de 3,5 s como máximo, con una sola frase y en movimiento, y después el primer reto (Instagram)
 //   rapido   sin portada: el primer reto está en pantalla desde el cuadro 0, con el gancho encima ~1,3 s (TikTok y Facebook)
 import { momentosDe } from './tono.mjs';
 
@@ -17,6 +17,12 @@ export function arranqueDe({ arranque = 'auto', facebook = 'no', instagram = 'no
   if (instagram !== 'no') return 'clasico';
   return tiktok !== 'no' || facebook !== 'no' ? 'rapido' : 'clasico';
 }
+
+// Portada del arranque clásico: 3,5 s como máximo; la frase (hiloCorto con INICIO_MAX) se dice en 3,1 s o menos
+export const PORTADA_MAX = 3.5, INICIO_MAX = 44;
+// El bot de comentarios (scripts/comentarios.mjs) solo publica las respuestas en Facebook e Instagram. Si el video va también a
+// TikTok, a YouTube o al perfil, prometerlas «en los comentarios» sería mentira: se enseñan en el propio video
+export const respuestaEnVideo = ({ tiktok = 'no', youtube = 'no', perfil = false } = {}) => !!perfil || tiktok !== 'no' || youtube !== 'no';
 
 // ---------- los tres momentos de tono ----------
 // Red para el tono (tono.mjs): da frases catrachas en TikTok y quita las groserías en YouTube. Solo si la corrida va a una red;
@@ -45,7 +51,7 @@ export function hiloCorto(clave, op = {}, { maxInicio = Infinity } = {}) {
 export const rondaDelMedio = (n) => (n < 3 ? -1 : Math.min(n - 2, Math.max(1, Math.ceil(n / 2) - 1)));
 // Cuándo entra el remate en su ronda: al acabarse el reloj (no quita tiempo de pensar); si la ronda revela la respuesta con
 // una animación, cuando termina de revelarla
-export const inicioRemate = (e) => (e.revelaEnRonda || (e.piensa != null && e.sinReloj && e.fijo) || e.piensa == null ? Math.max(e.dur - 0.25, 0.5) : (e.escribe || 0) + e.piensa + 0.2);
+export const inicioRemate = (e) => (e.revelaEnRonda || (e.piensa != null && e.sinReloj && e.fijo) || e.piensa == null ? Math.max(e.dur - 0.25, 0.5) : (e.escribe || 0) + e.piensa + (e.muestra ? 1.1 : 0.2));
 
 // ---------- el arranque rápido ----------
 const CUADRO = 1 / 30, aCuadro = (t) => Math.round(t / CUADRO) * CUADRO;

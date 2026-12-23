@@ -14,7 +14,7 @@ export const formato = {
   titulo: 'Encuentra el distinto',
   corto: 'ENCUENTRA EL DISTINTO',
   tema: 'matematicas',
-  n: 5, nClasico: 4, sinRepaso: true,
+  n: 5, sinRepaso: true,
   lineas: [{ texto: 'ENCUENTRA', size: 140, color: 'acento' }, { texto: 'EL DISTINTO', size: 116 }, { texto: 'Solo uno es diferente. ¿Lo ves? 👁️', size: 52, color: 'rgba(255,255,255,0.85)' }],
   iconos: ['🔎', '👁️'],
   descripcion: '🔎 Encuentra el distinto: letras que se confunden, un detalle mínimo, un color casi igual, una pieza en espejo. Cada nivel más difícil y con menos tiempo.',
