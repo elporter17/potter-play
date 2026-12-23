@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { arranqueDe, redTono, hiloCorto, rondaDelMedio, tiempoArranque, inicioRemate, GANCHO_MIN, GANCHO_MAX } from './arranque.mjs';
+import { arranqueDe, respuestaEnVideo, redTono, hiloCorto, rondaDelMedio, tiempoArranque, inicioRemate, GANCHO_MIN, GANCHO_MAX } from './arranque.mjs';
 import { HILOS, momentosDe } from './tono.mjs';
 
 const TIPOS = ['reto', 'eleccion', 'truco', 'dato'];
@@ -16,6 +16,11 @@ test('el arranque se decide por red e Instagram conserva el clásico', () => {
   assert.equal(arranqueDe({ arranque: 'rapido', instagram: 'si' }), 'rapido');
   assert.equal(arranqueDe({ arranque: 'clasico', tiktok: 'draft' }), 'clasico');
   assert.throws(() => arranqueDe({ arranque: 'veloz' }));
+});
+
+test('la respuesta va en el video solo si alguna red de la corrida no tiene bot de comentarios', () => {
+  assert.equal(respuestaEnVideo({ facebook: 'si', instagram: 'si', tiktok: 'no', youtube: 'no' }), false);
+  for (const o of [{ tiktok: 'draft' }, { youtube: 'si' }, { perfil: true }]) assert.equal(respuestaEnVideo(o), true);
 });
 
 test('la red del tono solo va si es una; con YouTube en la corrida, la de YouTube', () => {

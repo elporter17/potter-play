@@ -8,7 +8,7 @@ export const formato = {
   titulo: 'Cuenta rápido',
   corto: 'CUENTA RÁPIDO',
   tema: 'inventos',
-  n: 6, nClasico: 5,
+  n: 6,
   lineas: [{ texto: 'CUENTA', size: 150, color: 'acento' }, { texto: 'RÁPIDO', size: 150 }, { texto: 'Las figuras desaparecen 👀', size: 56, color: 'rgba(255,255,255,0.85)' }],
   iconos: ['🔺', '⭐', '🔵', '❤️', '🧠'],
   descripcion: '👀 Cuenta rápido: salen figuras unos segundos y desaparecen. ¿Cuántas había? Cada nivel con más figuras y menos tiempo.',

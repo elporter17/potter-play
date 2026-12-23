@@ -14,6 +14,7 @@ import { midiFreq } from '../../src/melodias.js';
 import { TEMAS } from './tarjetas.mjs';
 import { tituloVisual, marcaVisual, insigniaNivel } from './retos-visuales.mjs';
 import { escritorio, gancho as ganchoDebate } from './debate.mjs';
+import { nivelar } from './motor2d/volumen.mjs';
 import { pistaMusical } from './musica.mjs';
 import { dibujarMaquina, fondoFabrica } from './maquinas.mjs';
 import { cargarObjetos } from './objetos3d.mjs';
@@ -219,6 +220,23 @@ function visualGeo(ctx, e, lt, revela, rt, cy) {
   });
 }
 
+// La frase del narrador, en una cinta que se llena mientras la dice
+function cinta(ctx, frase, y, lt, dice, { acento, claro = false }) {
+  const f = fit(ctx, frase, W - 220, 60, { from: 50, to: 30, peso: 400, fam: BLACK });
+  ctx.font = font(400, f.size, BLACK); const w = Math.min(W - 120, ctx.measureText(f.lines[0]).width + 70), x = (W - w) / 2;
+  caja(ctx, x, y, w, 78, 39, claro ? '#16130f' : 'rgba(0,0,0,0.55)');
+  ctx.save(); ctx.beginPath(); ctx.roundRect(x, y, w, 78, 39); ctx.clip(); ctx.fillStyle = acento; ctx.globalAlpha *= 0.55; ctx.fillRect(x, y, w * clamp(0.12 + lt / Math.max(0.8, dice || 1.4)), 78); ctx.restore();
+  ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(f.lines[0], W / 2, y + 42);
+}
+// Rayos que giran detrás del título: hay movimiento desde el primer cuadro
+function rayos(ctx, cy, lt, color, { largo = 640, a = 0.17 } = {}) {
+  ctx.save(); ctx.translate(W / 2, cy); ctx.rotate(lt * 0.9);
+  const g = ctx.createLinearGradient(0, 0, largo, 0); g.addColorStop(0, color); g.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.globalAlpha *= a; ctx.fillStyle = g;
+  for (let k = 0; k < 14; k++) { ctx.rotate(Math.PI / 7); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(largo, -largo * 0.097); ctx.lineTo(largo, largo * 0.097); ctx.closePath(); ctx.fill(); }
+  ctx.restore();
+}
+
 // ---------- escenas ----------
 // Cada escena: { tipo, dur, tema, ...datos }. dibujar(ctx, escena, lt) con lt = segundos desde que empieza la escena
 // Escenas con fondo propio (el motor lo pinta quieto y lo que se mueve en las transiciones es solo el contenido)
@@ -235,10 +253,17 @@ const ESCENAS = {
   intro(ctx, e, lt) {
     // e.lineas: [{ texto, size, color? }]; e.iconos: emojis en fila
     // Portada: el primer cuadro del video ya muestra todo (es la miniatura del Reel)
-    const pop = (x) => e.portada && lt === 0 ? 1 : back(x);
+    // e.viva: todo está puesto desde el cuadro 0 y se mueve sin parar (rayos, golpes de las líneas por turno, íconos que
+    // saltan y un acercamiento lento); e.frase: lo que dice el narrador, en una cinta
+    const viva = e.viva && e.portada, pop = (x) => viva || (e.portada && lt === 0) ? 1 : back(x);
     let y = e.y0 || 520;
+    if (viva) {
+      rayos(ctx, y + 210, lt, e.tema.acento, { largo: 900, a: 0.2 });
+      const z = 1 + 0.045 * clamp(lt / (e.dur || 3.5)); ctx.translate(W / 2, y + 210); ctx.scale(z, z); ctx.translate(-W / 2, -(y + 210));
+      if (e.frase) cinta(ctx, e.frase, y - 118, lt, (e._dice || 2) + 0.12, { acento: e.tema.acento });
+    }
     e.lineas.forEach((l, i) => {
-      const s = pop((lt - i * 0.18) / 0.45);
+      const s = pop((lt - i * 0.18) / 0.45) * (viva ? 1 + 0.09 * FX.campana(((lt + 0.12 - i * 0.22) % 1.5) / 0.32) : 1);
       const f = fit(ctx, l.texto, W - 160, l.size * 2.3, { from: l.size, to: Math.round(l.size * 0.55), peso: 400, fam: BLACK, lh: 1.08, parejo: !!l.parejo });
       const h = f.lines.length * f.lh;
       if (s > 0.01) escala(ctx, s, W / 2, y + h / 2, () => bloque(ctx, f, W / 2, y, h, l.color || '#fff'));
@@ -254,7 +279,7 @@ const ESCENAS = {
       const n = e.iconos.length, paso = Math.min(170, (W - 200) / n);
       e.iconos.forEach((ic, i) => {
         const s = pop((lt - 0.5 - i * 0.08) / 0.4); if (s <= 0.01) return;
-        escala(ctx, s, W / 2 + (i - (n - 1) / 2) * paso, y + 110, () => emoji(ctx, ic, W / 2 + (i - (n - 1) / 2) * paso, y + 110 + 8 * Math.sin(lt * 4 + i), 120));
+        escala(ctx, s, W / 2 + (i - (n - 1) / 2) * paso, y + 110, () => emoji(ctx, ic, W / 2 + (i - (n - 1) / 2) * paso, y + 110 + (viva ? 14 - 44 * Math.abs(Math.sin(lt * 3.6 - i * 0.55)) : 8 * Math.sin(lt * 4 + i)), 120));
       });
     }
     return y; // dónde terminan las líneas
@@ -511,7 +536,7 @@ const ESCENAS = {
     else sello(ctx, v.corta, VERDE, rt, 1345);
   },
   // Reto de debate (scripts/lib/debate.mjs): el gancho arriba, la hoja o el pizarrón que se escribe a mano, la cuenta
-  // atrás y una pregunta («¿Ya la tienes?», sin pedir comentarios). La respuesta NO se dice: la publica el bot de comentarios unas horas después
+  // atrás y una pregunta («¿Ya la tienes?», sin pedir comentarios). La respuesta NO se dice (la publica el bot de comentarios unas horas después), salvo con e.muestra
   debate(ctx, e, lt) {
     const d = e.debate, escribe = e.escribe || 2.6, rt = lt - escribe;
     alfa(ctx, ease(lt / 0.25));
@@ -519,7 +544,17 @@ const ESCENAS = {
     d.dibujar(ctx, { x: 70, y: fin + 40, w: W - 140, h: Math.min(1020, 1450 - fin - 40) }, clamp(lt / escribe));
     alfa(ctx, 1);
     if (rt >= 0 && rt < e.piensa) reloj(ctx, W / 2, 1600, 70, e.piensa - rt, e.piensa, e.tema);
-    else if (rt >= e.piensa && !TAPA_SELLO) {
+    // e.muestra (TikTok y YouTube, sin bot de comentarios): la respuesta y su porqué, en una tarjeta sobre la hoja
+    else if (rt >= e.piensa && e.muestra) {
+      const u = rt - e.piensa, y = 1225, h = 226, corta = d.explica.length <= 95 ? d.explica : `${d.explica.split('. ')[0].replace(/\.$/, '')}.`;
+      FX.confeti(ctx, W / 2, y + h / 2, u, { n: 40, semilla: (e.idx || 0) + 3 });
+      escala(ctx, back(u / 0.32), W / 2, y + h / 2, () => {
+        ctx.save(); ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 10; caja(ctx, 60, y, W - 120, h, 34, VERDE); ctx.restore();
+        caja(ctx, 60, y, W - 120, h, 34, null, '#fff', 6);
+        bloque(ctx, fit(ctx, `✅ ${d.titular}`, W - 200, 84, { from: 64, to: 38, peso: 400, fam: BLACK + EMOJI }), W / 2, y + 14, 84, '#fff');
+        bloque(ctx, fit(ctx, corta, W - 200, 118, { from: 42, to: 28, peso: 600 }), W / 2, y + 100, 118, '#fff');
+      });
+    } else if (rt >= e.piensa && !TAPA_SELLO) {
       const s = back((rt - e.piensa) / 0.35), pulso = 1 + 0.04 * Math.sin((rt - e.piensa) * 6);
       escala(ctx, s * pulso, W / 2, 1600, () => {
         ctx.font = font(400, 54, BLACK + EMOJI); const txt = '🤔 ¿YA LA TIENES?', w = ctx.measureText(txt).width + 90;
@@ -750,20 +785,9 @@ function capaGancho(ctx, e, lt) {
   const a = e.arranque, out = salidaGancho(e, lt); if (out >= 1) return;
   const claro = e.tipo === 'visual', acento = claro ? '#d92b3a' : e.tema.acento, tinta = claro ? '#16130f' : '#fff', entra = FX.campana(lt / 0.32);
   ctx.save(); ctx.globalAlpha = 1 - out; ctx.translate(0, -300 * out * out);
-  // Rayos que giran detrás del título: hay movimiento desde el primer cuadro
-  ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, 640); ctx.clip(); ctx.translate(W / 2, 420); ctx.rotate(lt * 0.9);
-  for (let k = 0; k < 14; k++) {
-    ctx.rotate(Math.PI / 7); const g = ctx.createLinearGradient(0, 0, 640, 0); g.addColorStop(0, acento); g.addColorStop(1, 'rgba(0,0,0,0)');
-    ctx.globalAlpha = (1 - out) * 0.17; ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(640, -62); ctx.lineTo(640, 62); ctx.closePath(); ctx.fill();
-  }
-  ctx.restore();
+  ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, 640); ctx.clip(); rayos(ctx, 420, lt, acento); ctx.restore();
   escala(ctx, 1 + 0.07 * entra, W / 2, 420, () => {
-    // La frase del narrador, en una cinta que se llena mientras la dice
-    const f = fit(ctx, a.frase, W - 220, 60, { from: 50, to: 30, peso: 400, fam: BLACK });
-    ctx.font = font(400, f.size, BLACK); const w = Math.min(W - 120, ctx.measureText(f.lines[0]).width + 70), x = (W - w) / 2;
-    caja(ctx, x, 286, w, 78, 39, claro ? '#16130f' : 'rgba(0,0,0,0.55)');
-    ctx.save(); ctx.beginPath(); ctx.roundRect(x, 286, w, 78, 39); ctx.clip(); ctx.fillStyle = acento; ctx.globalAlpha *= 0.55; ctx.fillRect(x, 286, w * clamp(0.12 + lt / Math.max(0.8, a.dice || 1.4)), 78); ctx.restore();
-    ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(f.lines[0], W / 2, 328);
+    cinta(ctx, a.frase, 286, lt, a.dice, { acento, claro });
     ganchoDebate(ctx, a.titulo, { W, ...TITULO, ancho: W - 90, fuente: BLACK + EMOJI, base: tinta, acento, sombra: !claro });
   });
   ctx.restore();
@@ -773,7 +797,7 @@ function notaRemate(ctx, e, rt) {
   if (rt < 0) return;
   const s = back(rt / 0.28), f = fit(ctx, e.remate.texto, W - 260, 128, { from: 56, to: 34, peso: 400, fam: BLACK, lh: 1.12, parejo: true });
   // Un poco más abajo si son dos líneas, para no pisar las opciones; yRemate: donde el reto deja su propio letrero
-  const y = Math.min(1600, (e.yRemate ?? (e.tipo === 'debate' ? 1480 : ySello(e))) + (f.lines.length - 1) * 22);
+  const y = Math.min(1600, (e.yRemate ?? (e.tipo === 'debate' ? (e.muestra ? 1535 : 1480) : ySello(e))) + (f.lines.length - 1) * 22);
   ctx.font = font(400, f.size, BLACK); const w = Math.min(W - 110, Math.max(...f.lines.map((l) => ctx.measureText(l).width)) + 110), h = f.lines.length * f.lh + 44;
   FX.chispas(ctx, W / 2, y, rt, { r0: 120, r1: 460, color: e.tipo === 'visual' ? '#7b4bb7' : '#fff6c2' });
   ctx.save(); ctx.translate(W / 2, y); ctx.rotate(-0.025 * Math.min(1, s) + 0.008 * Math.sin(rt * 5)); ctx.scale(s, s);
@@ -1023,6 +1047,10 @@ export async function renderQuiz({ escenas, out, melodia, estilo = 'pop', semill
   fs.writeFileSync(wav, wavBuffer(buf, SR));
   const wavIG = outIG ? wav.replace(/\.wav$/, '-efectos.wav') : null;
   if (wavIG) fs.writeFileSync(wavIG, wavBuffer(efectos.map((x, i) => Math.tanh((x + 0.95 * narra[i]) * 1.2) * 0.9), SR));
+  // Volumen medido y corregido a −14 LUFS con pico bajo −1 dBTP; si falla, el loudnorm de una pasada (se queda ~2 LU corto).
+  // La copia sin música se nivela solo si lleva voz: con puros efectos quedarían a todo volumen
+  const listo = (f) => { const n = f.replace(/\.wav$/, '-nivel.wav'), r = nivelar(ffmpegPath, f, n); if (r) { fs.renameSync(n, f); log(`Volumen: ${r.lufs} LUFS, pico ${r.pico} dBTP\n`); } return !!r; };
+  const nivelado = listo(wav); if (wavIG && narrado) listo(wavIG);
 
   // Sin video: el canvas es el cuadro entero. Con video: cada escena aporta su clip (o negro), se concatenan y el
   // canvas (con transparencia) va encima
@@ -1043,7 +1071,7 @@ export async function renderQuiz({ escenas, out, melodia, estilo = 'pop', semill
     '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(FPS), '-i', 'pipe:0', '-i', wav, ...entradas, ...mapa,
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '5M', '-bufsize', '10M', '-profile:v', 'high', '-level:v', '4.2', '-g', String(FPS * 2),
     '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
-    '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-ac', '2', '-t', dur.toFixed(3), '-movflags', '+faststart', out];
+    ...(nivelado ? [] : ['-af', 'loudnorm=I=-14:TP=-1.5:LRA=11']), '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-ac', '2', '-t', dur.toFixed(3), '-movflags', '+faststart', out];
   const ff = spawn(ffmpegPath, args, { stdio: ['pipe', 'ignore', 'pipe'] });
   let err = ''; ff.stderr.on('data', (d) => { err += d; });
   const fin = new Promise((res, rej) => { ff.on('error', rej); ff.on('close', (c) => c === 0 ? res() : rej(new Error(`ffmpeg terminó con código ${c}: ${err.trim().slice(-600)}`))); });
@@ -1098,12 +1126,14 @@ function colocarVoz(e) {
   for (const p of ps) {
     if (p.clase === 'gancho') p.en = 0.04;
     else if (p.clase === 'remate') p.en = Math.max(e.remate.t0 + corre, fin + 0.15);
-    else p.en = Math.max(T, (e.vozEn?.[p.i] ?? (p.i ? fin - corre + 0.2 : VOZ_INI)) + corre, fin ? fin + 0.15 : 0);
-    fin = p.en + p.largo; cola = p.clase === 'remate' ? 0.35 : p.clase === 'gancho' ? 0.2 : 0.6;
+    else p.en = Math.max(T, (e.vozEn?.[p.i] ?? (p.i ? fin - corre + 0.2 : e.tope ? 0.1 : VOZ_INI)) + corre, fin ? fin + 0.15 : 0);
+    fin = p.en + p.largo; cola = p.clase === 'remate' ? 0.35 : p.clase === 'gancho' || e.tope ? 0.2 : 0.6;
   }
   if (e.remate) { const p = ps.find((x) => x.clase === 'remate'); e.remate.en = p ? p.en : e.remate.t0 + corre; if (!p) { fin = Math.max(fin, e.remate.en); cola = 1.3; } }
   // Para los módulos (mentalista): cuándo empezó cada frase, en el tiempo de la ronda
   e._vozIni = Array.isArray(e.vozEn) ? propias.map((p) => p.en - corre) : undefined;
+  // Portada (e.tope): dura lo que su frase, que se elige corta (INICIO_MAX), y nunca menos que su base
+  if (e.tope) e._dice = propias[0]?.largo;
   if (e.pedir) e._pedirEn = propias.at(-1)?.en ?? 1;
   e.pisoVoz = ps.length || e.remate ? fin + cola : 0;
   e.dur = Math.max(e.dur, e.pisoVoz);

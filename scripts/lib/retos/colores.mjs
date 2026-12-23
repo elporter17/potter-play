@@ -8,7 +8,7 @@ export const formato = {
   titulo: 'Colores engañosos',
   corto: 'COLORES',
   tema: 'emojis',
-  n: 10, nClasico: 9,
+  n: 10,
   lineas: [{ texto: 'COLORES', size: 150, color: 'acento' }, { texto: 'ENGAÑOSOS', size: 120 }, { texto: 'Di el color, no la palabra 🧠', size: 54, color: 'rgba(255,255,255,0.85)' }],
   iconos: ['🎨', '🧠', '👀', '⚡'],
   descripcion: '🎨 Colores engañosos: di de qué color está escrita la palabra, no lo que dice. Tu cerebro te va a querer engañar.',
