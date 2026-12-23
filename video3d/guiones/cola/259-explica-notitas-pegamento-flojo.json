@@ -1,0 +1,92 @@
+{
+  "id": "explica-notitas-pegamento-flojo",
+  "motor": "explica",
+  "titulo": "La notita que nació de un error",
+  "categoria": "curiosidad",
+  "etiquetas": ["inventos", "oficina", "escuela", "quimica", "historia", "curiosidades"],
+  "descripcion": "En 1968 un químico buscaba un pegamento fortísimo y le salió uno flojo. Años después, ese error se convirtió en las notitas adhesivas.",
+  "musica": "lofi",
+  "paleta": { "a": "#fff6bf", "b": "#f5cf2e" },
+  "gancho": "Quería el pegamento más fuerte y le salió el más flojo.",
+  "picardia": "Se pega, se despega sin drama y vuelve cuando quieres. Todos conocemos uno así.",
+  "escenas": [
+    {
+      "fondo": "plano",
+      "texto": "En 1968, un químico buscaba un pegamento fortísimo. Le salió uno que se despegaba con dos dedos.",
+      "voz": "En mil novecientos sesenta y ocho, un químico buscaba un pegamento fortísimo. Le salió uno que se despegaba con dos dedos.",
+      "clave": "se despegaba con dos dedos",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "quimico", "x": 0.3, "y": 0.48, "ancho": 290, "anim": "pop", "en": 0 },
+        { "svg": "frasco_lab", "x": 0.7, "y": 0.41, "ancho": 270, "anim": "pop", "en": "pegamento" },
+        { "svg": "notita", "x": 0.7, "y": 0.63, "ancho": 220, "anim": "pop", "en": "despegaba" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Estaba hecho de bolitas diminutas. Sostenía un papel, lo soltabas y se podía volver a pegar, una y otra vez.",
+      "clave": "bolitas diminutas",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "bolitas_pegamento", "x": 0.5, "y": 0.49, "ancho": 860, "anim": "pop", "en": 0 },
+        { "etiqueta": "papel", "x": 0.2, "y": 0.335, "color": "#e07b1a", "en": "papel" },
+        { "etiqueta": "bolitas", "x": 0.5, "y": 0.66, "color": "#2f6fd0", "a": [0.46, 0.51], "en": "bolitas" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Pasó años enseñándoselo a sus compañeros. Y nada: en esa empresa querían pegamentos fuertes, no uno que se rindiera.",
+      "clave": "no uno que se rindiera",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "quimico", "x": 0.24, "y": 0.48, "ancho": 260, "anim": "pop", "en": 0 },
+        { "svg": "persona", "x": 0.6, "y": 0.48, "ancho": 200, "anim": "pop", "en": "compañeros" },
+        { "svg": "persona", "x": 0.8, "y": 0.48, "ancho": 200, "anim": "pop", "en": "compañeros" },
+        { "etiqueta": "¿y eso pa qué?", "x": 0.7, "y": 0.665, "color": "#d93427", "en": "nada" }
+      ]
+    },
+    {
+      "fondo": "cocina",
+      "texto": "Hasta que un compañero que cantaba en el coro se hartó: los papelitos se le caían del libro de cantos. ¡Para eso servía!",
+      "clave": "¡Para eso servía!",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "himnario", "x": 0.5, "y": 0.47, "ancho": 680, "anim": "pop", "en": 0 },
+        { "svg": "papelito", "x": 0.3, "y": 0.635, "ancho": 130, "anim": "pop", "idle": "balanceo", "en": "papelitos" },
+        { "svg": "papelito", "x": 0.64, "y": 0.65, "ancho": 110, "anim": "pop", "idle": "balanceo", "en": "caían" },
+        { "svg": "foco", "x": 0.86, "y": 0.345, "ancho": 130, "anim": "pop", "en": "servía" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "¿Y el amarillo? Pura casualidad: era el papel que sobraba en el laboratorio de al lado. En 1980 se vendían en todo Estados Unidos.",
+      "voz": "¿Y el amarillo? Pura casualidad: era el papel que sobraba en el laboratorio de al lado. En mil novecientos ochenta se vendían en todo Estados Unidos.",
+      "clave": "Pura casualidad",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "notitas_bloque", "x": 0.5, "y": 0.46, "ancho": 520, "anim": "pop", "en": 0 },
+        { "numero": "1980", "x": 0.5, "y": 0.645, "color": "#2f9e5a", "tam": 110, "en": "1980" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "O sea que no eres un fracaso. Nomás no has encontrado tu coro.",
+      "clave": "tu coro",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "notita": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 400 420\"><path d='M30 30 H370 V330 Q300 340 270 396 H30 Z' fill='#c9a71f' opacity='0.35' transform='translate(10 10)'/><path d='M30 24 H370 V320 Q296 330 266 390 H30 Z' fill='#ffe14d'/><path d='M370 320 Q296 330 266 390 Q300 330 292 300 Q330 322 370 320 Z' fill='#d9b51f'/><rect x='30' y='24' width='340' height='46' fill='#f5cf2e'/><path d='M80 130 H310 M80 180 H280 M80 230 H300 M80 280 H210' stroke='#5b6572' stroke-width='13' stroke-linecap='round'/></svg>",
+    "notitas_bloque": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 400\"><ellipse cx='220' cy='384' rx='180' ry='10' fill='#000000' opacity='0.18'/><path d='M50 80 L360 60 L396 330 L86 366 Z' fill='#c9a71f'/><path d='M50 66 L360 46 L394 306 L84 342 Z' fill='#e6c22a'/><path d='M50 50 L360 30 L392 286 L82 322 Z' fill='#ffe14d'/><path d='M50 50 L360 30 L365 70 L55 91 Z' fill='#f5cf2e'/><path d='M120 150 L310 136 M126 200 L280 188' stroke='#5b6572' stroke-width='13' stroke-linecap='round'/></svg>",
+    "quimico": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 560\"><ellipse cx='150' cy='546' rx='100' ry='10' fill='#000000' opacity='0.18'/><rect x='98' y='420' width='44' height='110' rx='12' fill='#39404d'/><rect x='158' y='420' width='44' height='110' rx='12' fill='#2a2f39'/><rect x='84' y='514' width='64' height='30' rx='13' fill='#1d1d2b'/><rect x='152' y='514' width='64' height='30' rx='13' fill='#1d1d2b'/><rect x='42' y='224' width='46' height='160' rx='23' fill='#e9eef2'/><rect x='212' y='224' width='46' height='160' rx='23' fill='#cfd6df'/><circle cx='65' cy='390' r='20' fill='#f2c39b'/><circle cx='235' cy='390' r='20' fill='#e0a87c'/><path d='M82 240 Q82 204 118 204 H182 Q218 204 218 240 V440 H82 Z' fill='#ffffff'/><path d='M180 204 H182 Q218 204 218 240 V440 H180 Z' fill='#dfe6ec'/><path d='M126 204 L150 262 L174 204 Z' fill='#2f9e5a'/><path d='M150 262 V440' stroke='#cfd6df' stroke-width='6'/><rect x='170' y='300' width='34' height='40' rx='6' fill='#cfd6df'/><rect x='178' y='286' width='8' height='30' fill='#e8483b'/><rect x='131' y='172' width='38' height='44' fill='#e0a87c'/><circle cx='150' cy='112' r='74' fill='#f2c39b'/><path d='M76 112 Q70 30 150 30 Q230 30 224 112 Q204 66 150 70 Q96 66 76 112 Z' fill='#8f9aa6'/><g fill='#ffffff' stroke='#39404d' stroke-width='7'><circle cx='120' cy='116' r='22'/><circle cx='180' cy='116' r='22'/></g><path d='M142 114 H158' stroke='#39404d' stroke-width='7'/><circle cx='120' cy='117' r='8' fill='#1d1d2b'/><circle cx='180' cy='117' r='8' fill='#1d1d2b'/><path d='M126 160 Q150 150 174 160' fill='none' stroke='#a8553a' stroke-width='7' stroke-linecap='round'/></svg>",
+    "bolitas_pegamento": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 720 310\"><rect x='20' y='20' width='680' height='70' rx='12' fill='#ffe14d'/><rect x='20' y='68' width='680' height='22' rx='10' fill='#d9b51f'/><rect x='20' y='198' width='680' height='90' rx='12' fill='#b56f33'/><path d='M30 240 Q200 224 380 244 T690 236' fill='none' stroke='#8f5222' stroke-width='8'/><circle cx='90' cy='144' r='55' fill='#3f9fd6'/><circle cx='90' cy='144' r='45.099999999999994' fill='#6fc3ff'/><circle cx='73.5' cy='124.75' r='11' fill='#ffffff'/><circle cx='205' cy='128' r='38' fill='#3f9fd6'/><circle cx='205' cy='128' r='31.159999999999997' fill='#6fc3ff'/><circle cx='193.6' cy='114.7' r='7.6000000000000005' fill='#ffffff'/><circle cx='318' cy='144' r='56' fill='#3f9fd6'/><circle cx='318' cy='144' r='45.919999999999995' fill='#6fc3ff'/><circle cx='301.2' cy='124.4' r='11.200000000000001' fill='#ffffff'/><circle cx='432' cy='128' r='38' fill='#3f9fd6'/><circle cx='432' cy='128' r='31.159999999999997' fill='#6fc3ff'/><circle cx='420.6' cy='114.7' r='7.6000000000000005' fill='#ffffff'/><circle cx='540' cy='144' r='55' fill='#3f9fd6'/><circle cx='540' cy='144' r='45.099999999999994' fill='#6fc3ff'/><circle cx='523.5' cy='124.75' r='11' fill='#ffffff'/><circle cx='646' cy='128' r='38' fill='#3f9fd6'/><circle cx='646' cy='128' r='31.159999999999997' fill='#6fc3ff'/><circle cx='634.6' cy='114.7' r='7.6000000000000005' fill='#ffffff'/></svg>",
+    "himnario": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 640 480\"><ellipse cx='320' cy='464' rx='280' ry='10' fill='#000000' opacity='0.18'/><path d='M24 80 Q170 40 320 90 Q470 40 616 80 V410 Q470 380 320 430 Q170 380 24 410 Z' fill='#7a2f3a'/><path d='M46 66 Q180 34 320 80 V410 Q180 364 46 392 Z' fill='#fff8e6'/><path d='M594 66 Q460 34 320 80 V410 Q460 364 594 392 Z' fill='#efe3c6'/><g stroke='#8a8270' stroke-width='5' fill='none'><path d='M80 120 Q190 104 290 140 M350 140 Q450 104 560 120'/><path d='M80 150 Q190 134 290 170 M350 170 Q450 134 560 150'/><path d='M80 240 Q190 224 290 260 M350 260 Q450 224 560 240'/><path d='M80 270 Q190 254 290 290 M350 290 Q450 254 560 270'/></g><g fill='#23262f'><ellipse cx='110' cy='136' rx='13' ry='10'/><rect x='118' y='90' width='6' height='46'/><ellipse cx='170' cy='128' rx='13' ry='10'/><rect x='178' y='82' width='6' height='46'/><ellipse cx='230' cy='140' rx='13' ry='10'/><rect x='238' y='94' width='6' height='46'/><ellipse cx='120' cy='256' rx='13' ry='10'/><rect x='128' y='210' width='6' height='46'/><ellipse cx='190' cy='246' rx='13' ry='10'/><rect x='198' y='200' width='6' height='46'/><ellipse cx='250' cy='264' rx='13' ry='10'/><rect x='258' y='218' width='6' height='46'/><ellipse cx='390' cy='140' rx='13' ry='10'/><rect x='398' y='94' width='6' height='46'/><ellipse cx='450' cy='128' rx='13' ry='10'/><rect x='458' y='82' width='6' height='46'/><ellipse cx='520' cy='134' rx='13' ry='10'/><rect x='528' y='88' width='6' height='46'/><ellipse cx='400' cy='262' rx='13' ry='10'/><rect x='408' y='216' width='6' height='46'/><ellipse cx='470' cy='246' rx='13' ry='10'/><rect x='478' y='200' width='6' height='46'/><ellipse cx='530' cy='252' rx='13' ry='10'/><rect x='538' y='206' width='6' height='46'/></g><path d='M100 330 H270 M370 330 H540' stroke='#b7ab8d' stroke-width='10' stroke-linecap='round'/></svg>",
+    "papelito": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 160 240\"><path d='M20 10 L130 24 L140 226 L30 214 Z' fill='#ffffff'/><path d='M104 21 L130 24 L140 226 L112 223 Z' fill='#dfe6ec'/><path d='M44 60 L100 66 M46 96 L102 102' stroke='#aab5c1' stroke-width='9' stroke-linecap='round'/></svg>",
+    "frasco_lab": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 340 440\"><ellipse cx='170' cy='426' rx='140' ry='10' fill='#000000' opacity='0.18'/><path d='M124 30 H216 V160 L312 370 Q326 420 276 422 H64 Q14 420 28 370 L124 160 Z' fill='#d9eefc'/><path d='M96 222 H244 L312 370 Q326 420 276 422 H64 Q14 420 28 370 Z' fill='#ffd23f'/><path d='M206 222 H244 L312 370 Q326 420 276 422 H230 Q276 400 256 350 Z' fill='#dfa82a'/><rect x='110' y='16' width='120' height='28' rx='12' fill='#aab5c1'/><circle cx='120' cy='330' r='16' fill='#fff0b0'/><circle cx='180' cy='370' r='12' fill='#fff0b0'/><circle cx='176' cy='280' r='10' fill='#fff0b0'/><path d='M142 60 V160 L112 226' fill='none' stroke='#ffffff' stroke-width='10' stroke-linecap='round'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "1968: Spencer Silver, adhesivo de burbujas diminutas, reutilizable; le costó interesar a sus colegas, que buscaban pegamentos más fuertes; unos cinco años después Arthur Fry, que cantaba en un coro, lo usó para sus separadores; lanzamiento en 1980", "fuente": "Coloradan, Universidad de Colorado (https://www.colorado.edu/coloradan/2013/12/01/origins-post-it-note-adhesive)" },
+    { "dato": "Buscaba un adhesivo súper fuerte; himnario en 1974; prueba floja en 1977; más del 90 % de quienes recibieron muestras las comprarían; amarillo por el papel sobrante del laboratorio vecino; 1980", "fuente": "Wikipedia, «Post-it note» (https://en.wikipedia.org/wiki/Post-it_note)" }
+  ],
+  "nota": "La marca no se nombra. Unas fuentes ponen la idea del coro en 1973 y otras en 1974, por eso no se dice el año."
+}

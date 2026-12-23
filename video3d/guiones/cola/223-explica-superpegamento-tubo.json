@@ -1,0 +1,92 @@
+{
+  "id": "explica-superpegamento-tubo",
+  "motor": "explica",
+  "titulo": "El pegamento que no pega su tubo",
+  "categoria": "porque",
+  "etiquetas": ["porque", "ciencia", "quimica", "inventos", "casa", "curiosidades"],
+  "descripcion": "El superpegamento se endurece cuando toca humedad. Dentro del tubo cerrado no hay, y por eso sigue líquido.",
+  "musica": "electro",
+  "paleta": { "a": "#fff0a8", "b": "#e8483b" },
+  "gancho": "Pega todo lo que toca, menos la casa donde vive.",
+  "picardia": "Con tantita humedad ya se pone duro. No me vean así, es química.",
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "¿Por qué el superpegamento no se queda pegado a su propio tubo? Porque ahí adentro le falta algo: agua.",
+      "clave": "le falta algo",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "tubo_pegamento", "x": 0.32, "y": 0.5, "ancho": 340, "anim": "pop", "en": 0 },
+        { "svg": "tubo_corte", "x": 0.71, "y": 0.5, "ancho": 350, "anim": "pop", "en": "adentro" },
+        { "svg": "gota", "x": 0.71, "y": 0.68, "ancho": 90, "anim": "pop", "en": "agua" },
+        { "svg": "tache", "x": 0.71, "y": 0.68, "ancho": 110, "anim": "pop", "en": "agua" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Cerrado es puro líquido, con sus moléculas sueltas. En cuanto tocan humedad, se agarran unas con otras y forman cadenas larguísimas.",
+      "clave": "cadenas larguísimas",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "moleculas_sueltas", "x": 0.5, "y": 0.37, "ancho": 760, "anim": "pop", "en": 0 },
+        { "svg": "gota", "x": 0.5, "y": 0.505, "ancho": 110, "anim": "pop", "en": "humedad" },
+        { "svg": "cadena_pegamento", "x": 0.5, "y": 0.635, "ancho": 860, "anim": "pop", "en": "cadenas" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Y casi todo tiene una capita de agua encima, aunque lo veas seco. Hasta el aire trae humedad.",
+      "clave": "una capita de agua",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "superficie_agua", "x": 0.5, "y": 0.5, "ancho": 900, "anim": "pop", "en": 0 },
+        { "etiqueta": "capita de agua", "x": 0.3, "y": 0.65, "color": "#2f6fd0", "a": [0.3, 0.51], "en": "capita" },
+        { "etiqueta": "humedad del aire", "x": 0.7, "y": 0.36, "color": "#2f9e5a", "a": [0.62, 0.43], "en": "aire" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Lo hallaron por accidente en 1942, buscando un plástico transparente. Lo descartaron por una razón: se pegaba a todo.",
+      "voz": "Lo hallaron por accidente en mil novecientos cuarenta y dos, buscando un plástico transparente. Lo descartaron por una razón: se pegaba a todo.",
+      "clave": "se pegaba a todo",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "frasco_lab", "x": 0.3, "y": 0.42, "ancho": 330, "anim": "pop", "en": 0 },
+        { "numero": "1942", "x": 0.73, "y": 0.36, "color": "#2f6fd0", "tam": 110, "en": "1942" },
+        { "svg": "manos_pegadas", "x": 0.55, "y": 0.625, "ancho": 680, "anim": "pop", "en": "pegaba" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Nueve años después se les volvió a cruzar, y ahora sí cayeron en cuenta. Salió a la venta en 1958.",
+      "voz": "Nueve años después se les volvió a cruzar, y ahora sí cayeron en cuenta. Salió a la venta en mil novecientos cincuenta y ocho.",
+      "clave": "cayeron en cuenta",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "tubo_pegamento", "x": 0.5, "y": 0.48, "ancho": 330, "anim": "pop", "en": 0 },
+        { "svg": "foco", "x": 0.79, "y": 0.38, "ancho": 170, "anim": "pop", "en": "cuenta" },
+        { "numero": "a la venta: 1958", "x": 0.5, "y": 0.71, "color": "#2f9e5a", "tam": 84, "en": "1958" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Lo botaron por pegajoso y se hizo famoso por lo mismo. Todavía hay esperanza para tu primo.",
+      "clave": "tu primo",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "tubo_pegamento": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 240 520\"><path d='M108 30 H132 L140 120 H100 Z' fill='#dfe6ec'/><circle cx='120' cy='24' r='11' fill='#bfe6f7'/><rect x='86' y='116' width='68' height='34' rx='8' fill='#c23a2e'/><path d='M60 150 H180 L204 450 H36 Z' fill='#ffd23f'/><path d='M144 150 H180 L204 450 H150 Z' fill='#dfa82a'/><path d='M56 200 H184 L196 356 H44 Z' fill='#e8483b'/><path d='M146 200 H184 L196 356 H150 Z' fill='#c23a2e'/><path d='M128 218 L86 286 H116 L104 342 L154 268 H124 Z' fill='#ffffff'/><rect x='26' y='446' width='188' height='48' rx='10' fill='#8f9aa6'/><path d='M44 456 V484 M70 456 V484 M96 456 V484 M122 456 V484 M148 456 V484 M174 456 V484 M196 456 V484' stroke='#6b7683' stroke-width='7'/></svg>",
+    "tubo_corte": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 260 520\"><path d='M118 30 H142 L150 120 H110 Z' fill='#dfe6ec'/><rect x='92' y='6' width='76' height='130' rx='16' fill='#c23a2e'/><path d='M140 6 H152 Q168 6 168 22 V120 Q168 136 152 136 H140 Z' fill='#9c2a20'/><path d='M62 150 H198 L224 450 H36 Z' fill='#ffd23f'/><path d='M80 172 H180 L200 430 H60 Z' fill='#e9f7ff'/><path d='M76 226 Q104 214 130 226 T184 226 L200 430 H60 Z' fill='#a9dcf5'/><circle cx='100' cy='270' r='14' fill='#2f8fd0'/><circle cx='96' cy='266' r='4' fill='#ffffff'/><circle cx='150' cy='262' r='14' fill='#2f8fd0'/><circle cx='146' cy='258' r='4' fill='#ffffff'/><circle cx='120' cy='320' r='14' fill='#2f8fd0'/><circle cx='116' cy='316' r='4' fill='#ffffff'/><circle cx='172' cy='318' r='14' fill='#2f8fd0'/><circle cx='168' cy='314' r='4' fill='#ffffff'/><circle cx='92' cy='370' r='14' fill='#2f8fd0'/><circle cx='88' cy='366' r='4' fill='#ffffff'/><circle cx='144' cy='376' r='14' fill='#2f8fd0'/><circle cx='140' cy='372' r='4' fill='#ffffff'/><circle cx='186' cy='400' r='14' fill='#2f8fd0'/><circle cx='182' cy='396' r='4' fill='#ffffff'/><circle cx='110' cy='412' r='14' fill='#2f8fd0'/><circle cx='106' cy='408' r='4' fill='#ffffff'/><rect x='26' y='446' width='208' height='48' rx='10' fill='#8f9aa6'/></svg>",
+    "moleculas_sueltas": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 620 240\"><circle cx='60' cy='70' r='27' fill='#1f6fa8'/><circle cx='60' cy='70' r='21' fill='#2f8fd0'/><circle cx='53' cy='62' r='6' fill='#ffffff' opacity='0.85'/><circle cx='160' cy='170' r='27' fill='#1f6fa8'/><circle cx='160' cy='170' r='21' fill='#2f8fd0'/><circle cx='153' cy='162' r='6' fill='#ffffff' opacity='0.85'/><circle cx='210' cy='60' r='27' fill='#1f6fa8'/><circle cx='210' cy='60' r='21' fill='#2f8fd0'/><circle cx='203' cy='52' r='6' fill='#ffffff' opacity='0.85'/><circle cx='310' cy='130' r='27' fill='#1f6fa8'/><circle cx='310' cy='130' r='21' fill='#2f8fd0'/><circle cx='303' cy='122' r='6' fill='#ffffff' opacity='0.85'/><circle cx='390' cy='50' r='27' fill='#1f6fa8'/><circle cx='390' cy='50' r='21' fill='#2f8fd0'/><circle cx='383' cy='42' r='6' fill='#ffffff' opacity='0.85'/><circle cx='430' cy='180' r='27' fill='#1f6fa8'/><circle cx='430' cy='180' r='21' fill='#2f8fd0'/><circle cx='423' cy='172' r='6' fill='#ffffff' opacity='0.85'/><circle cx='530' cy='90' r='27' fill='#1f6fa8'/><circle cx='530' cy='90' r='21' fill='#2f8fd0'/><circle cx='523' cy='82' r='6' fill='#ffffff' opacity='0.85'/><circle cx='580' cy='190' r='27' fill='#1f6fa8'/><circle cx='580' cy='190' r='21' fill='#2f8fd0'/><circle cx='573' cy='182' r='6' fill='#ffffff' opacity='0.85'/><circle cx='90' cy='190' r='27' fill='#1f6fa8'/><circle cx='90' cy='190' r='21' fill='#2f8fd0'/><circle cx='83' cy='182' r='6' fill='#ffffff' opacity='0.85'/></svg>",
+    "cadena_pegamento": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 680 240\"><path d='M40 120 L100 70 L160 120 L220 90 L280 160 L340 70 L400 120 L460 90 L520 160 L580 70 L640 120' fill='none' stroke='#ffffff' stroke-width='15' stroke-linejoin='round'/><circle cx='40' cy='120' r='27' fill='#cc6d12'/><circle cx='40' cy='120' r='21' fill='#ff9d3f'/><circle cx='33' cy='112' r='6' fill='#ffffff' opacity='0.85'/><circle cx='100' cy='70' r='27' fill='#cc6d12'/><circle cx='100' cy='70' r='21' fill='#ff9d3f'/><circle cx='93' cy='62' r='6' fill='#ffffff' opacity='0.85'/><circle cx='160' cy='120' r='27' fill='#cc6d12'/><circle cx='160' cy='120' r='21' fill='#ff9d3f'/><circle cx='153' cy='112' r='6' fill='#ffffff' opacity='0.85'/><circle cx='220' cy='90' r='27' fill='#cc6d12'/><circle cx='220' cy='90' r='21' fill='#ff9d3f'/><circle cx='213' cy='82' r='6' fill='#ffffff' opacity='0.85'/><circle cx='280' cy='160' r='27' fill='#cc6d12'/><circle cx='280' cy='160' r='21' fill='#ff9d3f'/><circle cx='273' cy='152' r='6' fill='#ffffff' opacity='0.85'/><circle cx='340' cy='70' r='27' fill='#cc6d12'/><circle cx='340' cy='70' r='21' fill='#ff9d3f'/><circle cx='333' cy='62' r='6' fill='#ffffff' opacity='0.85'/><circle cx='400' cy='120' r='27' fill='#cc6d12'/><circle cx='400' cy='120' r='21' fill='#ff9d3f'/><circle cx='393' cy='112' r='6' fill='#ffffff' opacity='0.85'/><circle cx='460' cy='90' r='27' fill='#cc6d12'/><circle cx='460' cy='90' r='21' fill='#ff9d3f'/><circle cx='453' cy='82' r='6' fill='#ffffff' opacity='0.85'/><circle cx='520' cy='160' r='27' fill='#cc6d12'/><circle cx='520' cy='160' r='21' fill='#ff9d3f'/><circle cx='513' cy='152' r='6' fill='#ffffff' opacity='0.85'/><circle cx='580' cy='70' r='27' fill='#cc6d12'/><circle cx='580' cy='70' r='21' fill='#ff9d3f'/><circle cx='573' cy='62' r='6' fill='#ffffff' opacity='0.85'/><circle cx='640' cy='120' r='27' fill='#cc6d12'/><circle cx='640' cy='120' r='21' fill='#ff9d3f'/><circle cx='633' cy='112' r='6' fill='#ffffff' opacity='0.85'/></svg>",
+    "superficie_agua": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 720 360\"><rect x='20' y='196' width='680' height='150' rx='16' fill='#b56f33'/><path d='M20 250 Q200 230 380 254 T700 246 M20 304 Q220 286 420 306 T700 300' fill='none' stroke='#8f5222' stroke-width='9'/><path d='M20 200 V176 Q60 158 110 172 T220 168 T340 174 T460 166 T580 174 T700 168 V200 Z' fill='#6fc3ff'/><path d='M40 178 Q80 166 120 178 M260 174 Q300 164 340 180 M500 172 Q540 164 580 180' fill='none' stroke='#d4f0fc' stroke-width='8' stroke-linecap='round'/><path d='M120 64 Q100 92 103 102 Q108 116 120 116 Q132 116 137 102 Q140 92 120 64 Z' fill='#6fc3ff'/><path d='M230 24 Q210 52 213 62 Q218 76 230 76 Q242 76 247 62 Q250 52 230 24 Z' fill='#6fc3ff'/><path d='M330 84 Q310 112 313 122 Q318 136 330 136 Q342 136 347 122 Q350 112 330 84 Z' fill='#6fc3ff'/><path d='M450 34 Q430 62 433 72 Q438 86 450 86 Q462 86 467 72 Q470 62 450 34 Z' fill='#6fc3ff'/><path d='M560 78 Q540 106 543 116 Q548 130 560 130 Q572 130 577 116 Q580 106 560 78 Z' fill='#6fc3ff'/><path d='M640 24 Q620 52 623 62 Q628 76 640 76 Q652 76 657 62 Q660 52 640 24 Z' fill='#6fc3ff'/></svg>",
+    "frasco_lab": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 340 440\"><ellipse cx='170' cy='426' rx='140' ry='10' fill='#000000' opacity='0.18'/><path d='M124 30 H216 V160 L312 370 Q326 420 276 422 H64 Q14 420 28 370 L124 160 Z' fill='#d9eefc'/><path d='M96 222 H244 L312 370 Q326 420 276 422 H64 Q14 420 28 370 Z' fill='#ffd23f'/><path d='M206 222 H244 L312 370 Q326 420 276 422 H230 Q276 400 256 350 Z' fill='#dfa82a'/><rect x='110' y='16' width='120' height='28' rx='12' fill='#aab5c1'/><circle cx='120' cy='330' r='16' fill='#fff0b0'/><circle cx='180' cy='370' r='12' fill='#fff0b0'/><circle cx='176' cy='280' r='10' fill='#fff0b0'/><path d='M142 60 V160 L112 226' fill='none' stroke='#ffffff' stroke-width='10' stroke-linecap='round'/></svg>",
+    "manos_pegadas": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 360\"><path d='M0 210 L130 150 L160 250 L0 330 Z' fill='#ffffff'/><path d='M560 210 L430 150 L400 250 L560 330 Z' fill='#dfe6ec'/><path d='M110 150 Q170 100 240 116 L286 130 Q300 140 286 152 L250 154 L286 170 Q300 180 286 192 L250 190 L284 210 Q294 222 280 230 L240 226 L268 244 Q276 256 262 262 Q200 276 156 256 Z' fill='#f2c39b'/><path d='M450 150 Q390 100 320 116 L278 130 Q264 140 278 152 L312 154 L278 170 Q264 180 278 192 L312 190 L280 210 Q270 222 284 230 L322 226 L296 244 Q288 256 302 262 Q360 276 404 256 Z' fill='#e6ad82'/><path d='M262 118 Q282 104 302 118 Q312 140 300 160 Q316 186 302 210 Q312 236 298 262 Q282 278 266 262 Q256 236 266 210 Q250 186 264 160 Q252 140 262 118 Z' fill='#ffd23f' opacity='0.92'/><path d='M282 60 V24 M226 76 L204 46 M338 76 L360 46' stroke='#ffffff' stroke-width='12' stroke-linecap='round'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Se endurece al contacto con el vapor de agua; el envase no deja entrar humedad", "fuente": "BBC Science Focus (https://www.sciencefocus.com/science/why-doesnt-glue-stick-to-bottle)" },
+    { "dato": "1942: buscaban plástico transparente para miras y lo descartaron por pegajoso; casi todo tiene una capa fina de humedad que lo activa; 1951: lo redescubren; 1958: a la venta", "fuente": "Lemelson-MIT, Harry Coover (https://lemelson.mit.edu/resources/harry-coover); Wikipedia, «Cyanoacrylate» (https://en.wikipedia.org/wiki/Cyanoacrylate)" }
+  ],
+  "nota": "Se habla del cianoacrilato. El pegamento blanco escolar funciona al revés: pega cuando pierde agua. El plástico de 1942 era para miras de armas; no se dice en el video para no desviar el tema."
+}

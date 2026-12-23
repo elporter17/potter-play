@@ -1,0 +1,91 @@
+{
+  "id": "explica-paleta-nino-olvido",
+  "motor": "explica",
+  "titulo": "La paleta la inventó un niño",
+  "categoria": "curiosidad",
+  "etiquetas": ["inventos", "comida", "helado", "ninos", "historia", "curiosidades"],
+  "descripcion": "En 1905, un niño de 11 años dejó afuera un vaso de refresco con el palito adentro. Amaneció congelado: así nació la paleta de hielo.",
+  "musica": "pop",
+  "paleta": { "a": "#ffd3dc", "b": "#ff5f7a" },
+  "gancho": "Un niño de 11 años olvidó su vaso y se volvió inventor.",
+  "picardia": "Tú a esa edad olvidabas el suéter y lo único que ganabas era regaño.",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "En 1905, un niño de 11 años se preparó un refresco de polvito. Y lo dejó afuera, con todo y el palito de revolver.",
+      "voz": "En mil novecientos cinco, un niño de once años se preparó un refresco de polvito. Y lo dejó afuera, con todo y el palito de revolver.",
+      "clave": "lo dejó afuera",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "nino", "x": 0.3, "y": 0.49, "ancho": 330, "anim": "pop", "en": 0 },
+        { "svg": "vaso_palito", "x": 0.7, "y": 0.48, "ancho": 320, "anim": "pop", "en": "refresco" },
+        { "etiqueta": "el palito", "x": 0.72, "y": 0.67, "color": "#d93427", "a": [0.75, 0.43], "en": "palito" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Esa noche heló. En la mañana el refresco era un bloque, y el palito había quedado atrapado: ya venía con mango.",
+      "clave": "ya venía con mango",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "copo", "x": 0.22, "y": 0.36, "ancho": 190, "anim": "pop", "en": "heló" },
+        { "svg": "vaso_congelado", "x": 0.43, "y": 0.52, "ancho": 370, "anim": "pop", "en": "bloque" },
+        { "svg": "paleta_hielo", "x": 0.79, "y": 0.52, "ancho": 200, "anim": "pop", "en": "mango" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Se llamaba Frank Epperson y se puso a venderlas en el barrio. En 1923 ya las vendía en un parque de diversiones.",
+      "voz": "Se llamaba Frank Epperson y se puso a venderlas en el barrio. En mil novecientos veintitrés ya las vendía en un parque de diversiones.",
+      "clave": "venderlas en el barrio",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "nino", "x": 0.24, "y": 0.49, "ancho": 280, "anim": "pop", "en": 0 },
+        { "svg": "paleta_hielo", "x": 0.46, "y": 0.5, "ancho": 120, "anim": "pop", "en": "venderlas" },
+        { "svg": "rueda_feria", "x": 0.75, "y": 0.47, "ancho": 410, "anim": "pop", "en": "parque" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "De adulto pidió la patente. Hasta recomendaba la madera del palito: tilo, abedul o álamo.",
+      "clave": "la madera del palito",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "patente", "x": 0.33, "y": 0.48, "ancho": 420, "anim": "pop", "en": 0 },
+        { "svg": "paleta_hielo", "x": 0.75, "y": 0.44, "ancho": 190, "anim": "pop", "en": "palito" },
+        { "etiqueta": "abedul", "x": 0.75, "y": 0.65, "color": "#2f9e5a", "en": "abedul" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Pero andaba sin un peso y vendió los derechos en 1925. Años después dijo que desde entonces no volvió a ser el mismo.",
+      "voz": "Pero andaba sin un peso y vendió los derechos en mil novecientos veinticinco. Años después dijo que desde entonces no volvió a ser el mismo.",
+      "clave": "vendió los derechos",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "patente", "x": 0.3, "y": 0.46, "ancho": 340, "anim": "pop", "en": 0 },
+        { "svg": "monedas", "x": 0.7, "y": 0.47, "ancho": 330, "anim": "pop", "en": "peso" },
+        { "numero": "1925", "x": 0.5, "y": 0.66, "color": "#2f6fd0", "tam": 110, "en": "1925" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Moraleja: si dejas los platos sin lavar, no es flojera. Es investigación.",
+      "clave": "Es investigación",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "paleta_hielo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 240 520\"><rect x='100' y='350' width='40' height='160' rx='18' fill='#e9c98d'/><path d='M124 350 H140 V492 Q140 510 122 510 Z' fill='#c9a25f'/><path d='M40 130 Q40 20 120 20 Q200 20 200 130 V350 Q200 376 174 376 H66 Q40 376 40 350 Z' fill='#ff5f7a'/><path d='M150 26 Q200 46 200 130 V350 Q200 376 174 376 H146 Q166 300 164 150 Q164 70 150 26 Z' fill='#d93f5c'/><rect x='72' y='100' width='22' height='220' rx='11' fill='#ff9db0'/><rect x='118' y='100' width='22' height='220' rx='11' fill='#ff9db0'/><path d='M60 376 Q58 408 68 410 Q80 408 78 376 Z' fill='#ff5f7a'/></svg>",
+    "vaso_palito": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 280 440\"><ellipse cx='130' cy='426' rx='90' ry='10' fill='#000000' opacity='0.18'/><path d='M190 20 L150 330' stroke='#e9c98d' stroke-width='24' stroke-linecap='round'/><path d='M40 100 H230 L206 400 Q204 416 188 416 H82 Q66 416 64 400 Z' fill='#d9eefc' opacity='0.75'/><path d='M50 190 Q90 176 134 190 T221 190 L206 396 Q204 410 188 410 H82 Q66 410 64 396 Z' fill='#ff7f93'/><path d='M174 184 Q200 184 221 190 L206 396 Q204 410 188 410 H160 Q176 330 174 184 Z' fill='#e0586f'/><g fill='#ffffff' opacity='0.8'><circle cx='90' cy='250' r='9'/><circle cx='120' cy='310' r='7'/><circle cx='96' cy='360' r='8'/><circle cx='150' cy='230' r='7'/></g><path d='M190 20 L172 168' stroke='#e9c98d' stroke-width='24' stroke-linecap='round'/><path d='M64 124 L74 330' stroke='#ffffff' stroke-width='11' stroke-linecap='round' opacity='0.9'/></svg>",
+    "vaso_congelado": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 280 440\"><ellipse cx='130' cy='426' rx='90' ry='10' fill='#000000' opacity='0.18'/><path d='M140 20 V200' stroke='#e9c98d' stroke-width='26' stroke-linecap='round'/><path d='M40 100 H230 L206 400 Q204 416 188 416 H82 Q66 416 64 400 Z' fill='#d9eefc'/><path d='M46 150 L80 136 L112 152 L150 134 L186 150 L225 140 L206 396 Q204 410 188 410 H82 Q66 410 64 396 Z' fill='#ffb3c1'/><path d='M186 150 L225 140 L206 396 Q204 410 188 410 H160 Q184 330 186 150 Z' fill='#f08aa0'/><path d='M84 200 L124 250 L100 300 M124 250 L176 236 M150 320 L186 350 M150 320 L120 366' stroke='#ffffff' stroke-width='8' fill='none' stroke-linecap='round'/><path d='M34 96 Q60 84 84 98 Q110 82 140 98 Q170 84 196 98 Q222 86 238 98 V118 Q226 150 216 118 Q200 144 190 118 H92 Q82 156 70 118 Q56 140 48 118 H34 Z' fill='#ffffff'/></svg>",
+    "nino": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 280 520\"><ellipse cx='140' cy='506' rx='90' ry='10' fill='#000000' opacity='0.18'/><rect x='96' y='380' width='36' height='110' rx='10' fill='#2f57b5'/><rect x='148' y='380' width='36' height='110' rx='10' fill='#24468f'/><rect x='84' y='476' width='54' height='26' rx='12' fill='#1d1d2b'/><rect x='144' y='476' width='54' height='26' rx='12' fill='#1d1d2b'/><rect x='46' y='234' width='38' height='120' rx='19' fill='#3fae5a'/><rect x='196' y='234' width='38' height='120' rx='19' fill='#2f8a46'/><circle cx='65' cy='358' r='19' fill='#f2c39b'/><circle cx='215' cy='358' r='19' fill='#e0a87c'/><path d='M80 250 Q80 220 112 220 H168 Q200 220 200 250 V394 H80 Z' fill='#3fae5a'/><path d='M164 220 H168 Q200 220 200 250 V394 H164 Z' fill='#2f8a46'/><path d='M80 290 H200 M80 330 H200' stroke='#ffffff' stroke-width='14'/><rect x='122' y='190' width='36' height='40' fill='#e0a87c'/><circle cx='140' cy='122' r='86' fill='#f2c39b'/><circle cx='52' cy='130' r='17' fill='#f2c39b'/><circle cx='228' cy='130' r='17' fill='#e0a87c'/><path d='M52 116 Q48 26 140 26 Q232 26 228 116 Q206 66 158 74 Q100 82 52 116 Z' fill='#6e4425'/><circle cx='110' cy='128' r='10' fill='#1d1d2b'/><circle cx='172' cy='128' r='10' fill='#1d1d2b'/><path d='M112 160 Q140 188 170 160' fill='#ffffff' stroke='#a8553a' stroke-width='6' stroke-linejoin='round'/><circle cx='88' cy='154' r='11' fill='#f29a80' opacity='0.7'/><circle cx='194' cy='154' r='11' fill='#f29a80' opacity='0.7'/></svg>",
+    "rueda_feria": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 520 560\"><ellipse cx='260' cy='544' rx='200' ry='10' fill='#000000' opacity='0.18'/><path d='M260 260 L150 536 M260 260 L370 536' stroke='#8f9aa6' stroke-width='22' stroke-linecap='round'/><circle cx='260' cy='250' r='190' fill='none' stroke='#e8483b' stroke-width='18'/><circle cx='260' cy='250' r='150' fill='none' stroke='#ffd84d' stroke-width='8'/><path d='M70 250 H450' stroke='#cfd6df' stroke-width='9' transform='rotate(0 260 250)'/><path d='M70 250 H450' stroke='#cfd6df' stroke-width='9' transform='rotate(45 260 250)'/><path d='M70 250 H450' stroke='#cfd6df' stroke-width='9' transform='rotate(90 260 250)'/><path d='M70 250 H450' stroke='#cfd6df' stroke-width='9' transform='rotate(135 260 250)'/><circle cx='260' cy='250' r='30' fill='#e8483b'/><path d='M420 256 H480 L472 294 H428 Z' fill='#2f9e5a'/><path d='M416 256 Q450 220 484 256 Z' fill='#ffffff'/><path d='M364 390 H424 L416 428 H372 Z' fill='#2f6fd0'/><path d='M360 390 Q394 354 428 390 Z' fill='#ffffff'/><path d='M230 446 H290 L282 484 H238 Z' fill='#e07b1a'/><path d='M226 446 Q260 410 294 446 Z' fill='#ffffff'/><path d='M96 390 H156 L148 428 H104 Z' fill='#8f5fe0'/><path d='M92 390 Q126 354 160 390 Z' fill='#ffffff'/><path d='M40 256 H100 L92 294 H48 Z' fill='#2f9e5a'/><path d='M36 256 Q70 220 104 256 Z' fill='#ffffff'/><path d='M96 122 H156 L148 160 H104 Z' fill='#2f6fd0'/><path d='M92 122 Q126 86 160 122 Z' fill='#ffffff'/><path d='M230 66 H290 L282 104 H238 Z' fill='#e07b1a'/><path d='M226 66 Q260 30 294 66 Z' fill='#ffffff'/><path d='M364 122 H424 L416 160 H372 Z' fill='#8f5fe0'/><path d='M360 122 Q394 86 428 122 Z' fill='#ffffff'/></svg>",
+    "patente": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 520\"><ellipse cx='210' cy='508' rx='180' ry='10' fill='#000000' opacity='0.18'/><rect x='30' y='16' width='360' height='484' rx='14' fill='#fdf7e8'/><rect x='70' y='48' width='280' height='22' rx='8' fill='#5b6572'/><rect x='120' y='84' width='180' height='12' rx='6' fill='#b7b09c'/><path d='M160 190 Q160 130 210 130 Q260 130 260 190 V300 H160 Z' fill='none' stroke='#2f57b5' stroke-width='9'/><rect x='198' y='300' width='24' height='80' fill='none' stroke='#2f57b5' stroke-width='8'/><path d='M190 170 V270 M230 170 V270' stroke='#2f57b5' stroke-width='7'/><path d='M264 210 H320 M226 344 H320' stroke='#e8483b' stroke-width='6'/><circle cx='330' cy='210' r='11' fill='#e8483b'/><circle cx='330' cy='344' r='11' fill='#e8483b'/><rect x='70' y='412' width='280' height='11' rx='5' fill='#b7b09c'/><rect x='70' y='436' width='280' height='11' rx='5' fill='#b7b09c'/><rect x='70' y='460' width='170' height='11' rx='5' fill='#b7b09c'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "1905, once años, bahía de San Francisco; vendió en el barrio y desde 1923 en Neptune Beach; la patente recomendaba madera de tilo, abedul o álamo; vendió los derechos: «I was flat… I haven't been the same since»", "fuente": "KCUR / NPR (https://www.kcur.org/2015-07-24/how-an-11-year-old-boy-invented-the-popsicle)" },
+    { "dato": "Once años, 1905; el palito quedó congelado; vendió los derechos en 1925", "fuente": "Lemelson-MIT, Frank Epperson (https://lemelson.mit.edu/resources/frank-epperson)" }
+  ],
+  "nota": "NPR advierte que la historia tiene algo de leyenda: unas fuentes dicen Oakland y otras San Francisco, CBS le pone diez años y la patente aparece como 1923 o 1924 (por eso no se dice el año). Hay registros anteriores de jugos congelados en palito; él es a quien se le reconoce la paleta comercial."
+}

@@ -1,0 +1,89 @@
+{
+  "id": "explica-flecha-gasolina",
+  "motor": "explica",
+  "titulo": "La flechita del tanque",
+  "categoria": "comofunciona",
+  "etiquetas": ["carros", "gasolina", "trucos", "inventos", "comofunciona", "curiosidades"],
+  "descripcion": "La flechita junto a la bomba del tablero te dice de qué lado está el tanque. Se le ocurrió a un diseñador un día de lluvia.",
+  "musica": "electro",
+  "paleta": { "a": "#ffe7a0", "b": "#f0a53c" },
+  "gancho": "Tu carro lleva años diciéndote algo y tú ni en cuenta.",
+  "picardia": "Es muy triste llegar con la manguera y que sea por el otro lado.",
+  "escenas": [
+    {
+      "fondo": "fabrica",
+      "texto": "Fíjate en la bombita de gasolina de tu tablero. ¿Ves la flecha que tiene al lado? Te dice de qué lado está el tanque.",
+      "clave": "la flecha",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "tablero_gasolina", "x": 0.5, "y": 0.49, "ancho": 780, "anim": "pop", "en": 0 },
+        { "marca": true, "x": 0.594, "y": 0.596, "radio": 62, "en": "flecha" },
+        { "etiqueta": "esta", "x": 0.8, "y": 0.71, "color": "#d93427", "a": [0.63, 0.625], "en": "lado" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "¿Apunta a la derecha? Pues te estacionas con la bomba a tu derecha. Y ya no das vueltas en la gasolinera.",
+      "clave": "a la derecha",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "auto_arriba", "x": 0.34, "y": 0.52, "ancho": 420, "anim": "pop", "en": 0 },
+        { "svg": "bomba_gasolina", "x": 0.79, "y": 0.52, "ancho": 320, "anim": "pop", "en": "bomba" },
+        { "etiqueta": "tanque", "x": 0.22, "y": 0.7, "color": "#2f6fd0", "a": [0.47, 0.6], "en": "derecha" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "La idea se le ocurrió en 1986 a Jim Moylan, un diseñador de carros, cuando se paró del lado equivocado para cargar.",
+      "voz": "La idea se le ocurrió en mil novecientos ochenta y seis a Jim Moylan, un diseñador de carros, cuando se paró del lado equivocado para cargar.",
+      "clave": "del lado equivocado",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "auto_arriba", "x": 0.7, "y": 0.52, "ancho": 380, "anim": "pop", "en": 0 },
+        { "svg": "bomba_gasolina", "x": 0.25, "y": 0.52, "ancho": 300, "anim": "pop", "en": "diseñador" },
+        { "svg": "tache", "x": 0.45, "y": 0.4, "ancho": 130, "anim": "pop", "en": "equivocado" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Encima llovía, y se empapó moviendo el carro. Al volver a su escritorio, lo primero que hizo fue escribir la propuesta.",
+      "clave": "se empapó",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "nube_lluvia", "x": 0.31, "y": 0.38, "ancho": 440, "anim": "pop", "en": 0 },
+        { "svg": "auto", "x": 0.31, "y": 0.55, "ancho": 440, "anim": "pop", "en": 0 },
+        { "svg": "carta_idea", "x": 0.76, "y": 0.5, "ancho": 380, "anim": "pop", "en": "propuesta" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "La flecha salió en los modelos de 1989, y después la copiaron muchas otras marcas.",
+      "voz": "La flecha salió en los modelos de mil novecientos ochenta y nueve, y después la copiaron muchas otras marcas.",
+      "clave": "la copiaron",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "tablero_gasolina", "x": 0.5, "y": 0.48, "ancho": 640, "anim": "pop", "en": 0 },
+        { "numero": "1989", "x": 0.5, "y": 0.69, "color": "#2f9e5a", "tam": 110, "en": "1989" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Un señor se mojó una vez, y millones dejamos de hacer el ridículo.",
+      "clave": "el ridículo",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "tablero_gasolina": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 620 520\"><rect x='10' y='10' width='600' height='500' rx='70' fill='#23262f'/><rect x='34' y='34' width='552' height='452' rx='54' fill='#10141d'/><path d='M110 330 A206 206 0 0 1 510 330' fill='none' stroke='#39404d' stroke-width='34'/><path d='M110 330 A206 206 0 0 1 154 236' fill='none' stroke='#e8483b' stroke-width='34'/><path d='M124 334 L96 326 M172 232 L148 212 M310 172 V138 M448 232 L472 212 M496 334 L524 326' stroke='#ffffff' stroke-width='10' stroke-linecap='round'/><path d='M66 356 V400 M66 356 H92 M66 378 H88 M66 400 H92' stroke='#ffffff' stroke-width='10' stroke-linecap='round'/><path d='M534 356 V400 M534 356 H560 M534 378 H554' stroke='#ffffff' stroke-width='10' stroke-linecap='round'/><path d='M310 330 L206 216' stroke='#ff7a2f' stroke-width='15' stroke-linecap='round'/><circle cx='310' cy='330' r='28' fill='#cfd6df'/><circle cx='310' cy='330' r='13' fill='#5b6572'/><g transform='translate(252 376) scale(0.8)'><path d='M0 100 V14 Q0 0 14 0 H56 Q70 0 70 14 V100 Z' fill='#ffffff'/><rect x='-8' y='96' width='86' height='14' rx='4' fill='#ffffff'/><rect x='14' y='14' width='42' height='30' rx='5' fill='#10141d'/><path d='M70 50 H82 V82 Q82 94 92 94 Q102 94 102 82 V40 L84 18' fill='none' stroke='#ffffff' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/></g><path d='M366 392 L416 422 L366 452 Z' fill='#ffd23f'/></svg>",
+    "auto_arriba": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 360 560\"><rect x='30' y='96' width='34' height='90' rx='12' fill='#1d1d2b'/><rect x='30' y='376' width='34' height='90' rx='12' fill='#1d1d2b'/><rect x='276' y='96' width='34' height='90' rx='12' fill='#1d1d2b'/><rect x='276' y='376' width='34' height='90' rx='12' fill='#1d1d2b'/><path d='M50 120 Q50 20 170 20 Q290 20 290 120 V450 Q290 540 170 540 Q50 540 50 450 Z' fill='#e8483b'/><path d='M236 34 Q290 52 290 120 V450 Q290 520 236 532 Q256 500 256 440 V120 Q256 70 236 34 Z' fill='#c23a2e'/><path d='M76 190 Q170 146 264 190 L244 250 H96 Z' fill='#9fdcf7'/><path d='M96 400 H244 L262 454 Q170 484 78 454 Z' fill='#7cc4e6'/><rect x='96' y='258' width='148' height='134' rx='16' fill='#f2604f'/><path d='M72 204 L90 260 V392 L74 440 Z M268 204 L250 260 V392 L266 440 Z' fill='#7cc4e6'/><ellipse cx='96' cy='50' rx='22' ry='12' fill='#ffe08a'/><ellipse cx='244' cy='50' rx='22' ry='12' fill='#ffe08a'/><path d='M50 196 L22 210 V226 L50 220 Z M290 196 L318 210 V226 L290 220 Z' fill='#c23a2e'/><circle cx='274' cy='424' r='15' fill='#ffd23f' stroke='#10141d' stroke-width='6'/><path d='M292 424 H342' stroke='#ffd23f' stroke-width='12' stroke-linecap='round'/><path d='M334 404 L360 424 L334 444 Z' fill='#ffd23f'/></svg>",
+    "bomba_gasolina": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 480\"><ellipse cx='140' cy='466' rx='120' ry='10' fill='#000000' opacity='0.18'/><rect x='30' y='430' width='210' height='32' rx='8' fill='#8f9aa6'/><rect x='44' y='20' width='180' height='416' rx='22' fill='#2f9e5a'/><path d='M184 20 H202 Q224 20 224 42 V414 Q224 436 202 436 H184 Z' fill='#237a45'/><rect x='66' y='50' width='116' height='92' rx='10' fill='#d9f2e2'/><path d='M82 78 H166 M82 100 H146 M82 120 H156' stroke='#237a45' stroke-width='8' stroke-linecap='round'/><rect x='66' y='166' width='116' height='150' rx='10' fill='#ffffff'/><path d='M124 186 Q92 230 96 254 Q102 284 124 284 Q146 284 152 254 Q156 230 124 186 Z' fill='#e07b1a'/><path d='M224 120 H246 Q262 120 262 140 V330 Q262 366 280 366 Q296 366 296 330 V210' fill='none' stroke='#23262f' stroke-width='14' stroke-linecap='round'/><path d='M280 212 V150 Q280 136 266 132 L240 126 V104 L286 112 Q300 116 300 134 V212 Z' fill='#39404d'/></svg>",
+    "carta_idea": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 500\"><ellipse cx='210' cy='488' rx='170' ry='10' fill='#000000' opacity='0.18'/><path d='M30 20 H330 L390 80 V480 H30 Z' fill='#ffffff'/><path d='M330 20 V80 H390 Z' fill='#cfd8e2'/><rect x='70' y='66' width='190' height='20' rx='8' fill='#2f6fd0'/><rect x='70' y='120' width='280' height='11' rx='5' fill='#b7c2cc'/><rect x='70' y='152' width='280' height='11' rx='5' fill='#b7c2cc'/><rect x='70' y='184' width='190' height='11' rx='5' fill='#b7c2cc'/><rect x='70' y='226' width='280' height='180' rx='14' fill='#eef4fb'/><path d='M120 330 Q120 306 142 304 L166 270 Q172 262 184 262 H250 Q262 262 270 272 L290 304 Q316 306 316 334 V352 H120 Z' fill='none' stroke='#2f6fd0' stroke-width='9' stroke-linejoin='round'/><circle cx='164' cy='356' r='20' fill='#ffffff' stroke='#2f6fd0' stroke-width='9'/><circle cx='272' cy='356' r='20' fill='#ffffff' stroke='#2f6fd0' stroke-width='9'/><rect x='282' y='312' width='22' height='22' fill='#e8483b'/><path d='M300 250 L296 300 M296 300 L280 284 M296 300 L314 288' stroke='#e8483b' stroke-width='9' stroke-linecap='round' fill='none'/><path d='M70 446 Q100 420 120 446 T170 440 T220 446' fill='none' stroke='#23262f' stroke-width='8' stroke-linecap='round'/></svg>",
+    "nube_lluvia": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 520 420\"><path d='M90 190 Q20 190 20 130 Q20 78 78 74 Q96 10 176 10 Q240 10 268 56 Q300 36 340 48 Q386 60 392 104 Q496 96 500 150 Q500 192 440 192 Z' fill='#8f9aa6'/><path d='M90 190 Q20 190 20 130 Q60 164 140 158 Q300 174 500 150 Q500 192 440 192 Z' fill='#6b7683'/><path d='M100 226 L80 286 M190 226 L170 286 M280 226 L260 286 M370 226 L350 286 M450 226 L430 286 M140 310 L120 370 M230 310 L210 370 M320 310 L300 370 M410 310 L390 370' stroke='#6fc3ff' stroke-width='12' stroke-linecap='round'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Abril de 1986, día de lluvia: Moylan, de Ford, se estacionó del lado equivocado, se empapó y escribió la propuesta al volver a su escritorio; salió en modelos de 1989", "fuente": "Jalopnik (https://jalopnik.com/2061179/inventor-little-arrow-what-side-fuel-filler-is-on-dies)" },
+    { "dato": "La flecha indica el lado de la tapa del tanque; otras marcas la adoptaron después", "fuente": "The Drive (https://www.thedrive.com/news/the-moylan-arrow-is-one-of-fords-best-contributions-to-car-design)" },
+    { "dato": "Mercedes-Benz tuvo antes una luz con forma de flecha en algunos modelos (1975 a 1986)", "fuente": "The Autopian (https://www.theautopian.com/rip-the-guy-who-put-the-little-arrow-on-your-fuel-gauge-though-i-think-there-was-an-earlier-one/)" }
+  ],
+  "nota": "No todos los carros traen la flecha, sobre todo los viejos. Por eso se dice que a Moylan se le ocurrió la idea, no que fue el primero del mundo: Mercedes-Benz tuvo antes algo parecido."
+}

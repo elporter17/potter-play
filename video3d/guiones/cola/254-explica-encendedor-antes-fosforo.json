@@ -1,0 +1,89 @@
+{
+  "id": "explica-encendedor-antes-fosforo",
+  "motor": "explica",
+  "titulo": "El encendedor le ganó al fósforo",
+  "categoria": "curiosidad",
+  "etiquetas": ["inventos", "quimica", "casa", "historia", "fuego", "curiosidades"],
+  "descripcion": "El encendedor de hidrógeno es de 1823; el fósforo que se raspa, de hacia 1826. El encendedor llegó primero.",
+  "musica": "electro",
+  "paleta": { "a": "#ffe2a8", "b": "#ff7a2b" },
+  "gancho": "Primero inventaron el encendedor. El fósforo llegó después.",
+  "picardia": "Ácido y gas inflamable juntos en la sala. ¿Qué podía salir mal?",
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "El encendedor es de 1823. El fósforo que se raspa, de hacia 1826. Todos creemos que fue al revés.",
+      "voz": "El encendedor es de mil ochocientos veintitrés. El fósforo que se raspa, de hacia mil ochocientos veintiséis. Todos creemos que fue al revés.",
+      "clave": "fue al revés",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "encendedor_frasco", "x": 0.3, "y": 0.46, "ancho": 370, "anim": "pop", "en": 0 },
+        { "etiqueta": "1823", "x": 0.3, "y": 0.635, "color": "#2f9e5a", "en": "1823" },
+        { "svg": "fosforo", "x": 0.72, "y": 0.46, "ancho": 190, "anim": "pop", "en": "fósforo" },
+        { "etiqueta": "hacia 1826", "x": 0.72, "y": 0.635, "color": "#d93427", "en": "1826" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Lo hizo un químico alemán, y no cabía en el bolsillo: era un frasco con ácido y un trozo de zinc adentro.",
+      "clave": "un frasco con ácido",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "encendedor_frasco", "x": 0.5, "y": 0.5, "ancho": 560, "anim": "pop", "en": 0 },
+        { "etiqueta": "zinc", "x": 0.2, "y": 0.6, "color": "#2f6fd0", "a": [0.45, 0.56], "en": "zinc" },
+        { "etiqueta": "ácido", "x": 0.8, "y": 0.69, "color": "#2f9e5a", "a": [0.6, 0.58], "en": "ácido" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Juntos soltaban hidrógeno. El gas salía en chorrito, tocaba un pedazo de platino y se encendía solo.",
+      "clave": "se encendía solo",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "encendedor_frasco", "x": 0.42, "y": 0.49, "ancho": 520, "anim": "pop", "en": 0 },
+        { "etiqueta": "platino", "x": 0.8, "y": 0.45, "color": "#e07b1a", "a": [0.6, 0.385], "en": "platino" },
+        { "svg": "vela", "x": 0.8, "y": 0.62, "ancho": 150, "anim": "pop", "en": "encendía" }
+      ]
+    },
+    {
+      "fondo": "cocina",
+      "texto": "¿Y el fósforo? Fue un descuido. A un farmacéutico inglés se le raspó un palito con químicos en la chimenea, y prendió.",
+      "clave": "Fue un descuido",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "chimenea", "x": 0.5, "y": 0.45, "ancho": 680, "anim": "pop", "en": 0 },
+        { "svg": "fosforo", "x": 0.5, "y": 0.67, "ancho": 130, "anim": "pop", "en": "prendió" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Se llamaba John Walker y no lo patentó: dijo que era para beneficio de todos. Otro lo vendió más barato y lo sacó del negocio.",
+      "clave": "no lo patentó",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "persona", "x": 0.29, "y": 0.49, "ancho": 260, "anim": "pop", "en": 0 },
+        { "svg": "caja_fosforos", "x": 0.67, "y": 0.43, "ancho": 390, "anim": "pop", "en": "patentó" },
+        { "svg": "caja_fosforos", "x": 0.67, "y": 0.62, "ancho": 290, "anim": "pop", "en": "barato" },
+        { "etiqueta": "más barato", "x": 0.67, "y": 0.715, "color": "#d93427", "en": "barato" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Dos siglos después, el encendedor sigue sin dueño: siempre se lo queda un amigo.",
+      "clave": "se lo queda un amigo",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "encendedor_frasco": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 560\"><ellipse cx='200' cy='540' rx='170' ry='10' fill='#000000' opacity='0.18'/><path d='M70 190 H330 V480 Q330 530 280 530 H120 Q70 530 70 480 Z' fill='#d9eefc'/><path d='M84 300 Q140 284 200 300 T316 300 V478 Q316 516 278 516 H122 Q84 516 84 478 Z' fill='#a8e08a'/><path d='M250 300 Q290 290 316 300 V478 Q316 516 278 516 H240 Q264 470 250 300 Z' fill='#84c266'/><path d='M200 170 V330' stroke='#5b6572' stroke-width='10'/><rect x='168' y='326' width='64' height='110' rx='12' fill='#8f9aa6'/><path d='M206 326 H220 Q232 326 232 338 V424 Q232 436 220 436 H206 Z' fill='#6b7683'/><g fill='#ffffff'><circle cx='140' cy='400' r='10'/><circle cx='260' cy='380' r='12'/><circle cx='150' cy='340' r='8'/><circle cx='256' cy='440' r='8'/><circle cx='138' cy='460' r='8'/></g><rect x='50' y='150' width='300' height='48' rx='14' fill='#d9a441'/><path d='M50 176 H350 V184 Q350 198 336 198 H64 Q50 198 50 184 Z' fill='#b07f27'/><rect x='176' y='90' width='48' height='64' rx='8' fill='#d9a441'/><path d='M200 104 H290' stroke='#b07f27' stroke-width='20' stroke-linecap='round'/><rect x='150' y='70' width='100' height='26' rx='12' fill='#b07f27'/><path d='M318 150 V120 H372 V150' fill='none' stroke='#8f9aa6' stroke-width='10'/><rect x='324' y='92' width='44' height='34' rx='8' fill='#5b6572'/><path d='M102 220 V460' stroke='#ffffff' stroke-width='10' stroke-linecap='round' opacity='0.8'/><g transform='translate(346 70) scale(0.72)'><path d='M0 -90 Q46 -40 40 0 Q36 40 0 42 Q-36 40 -40 0 Q-40 -30 -16 -52 Q-14 -30 -4 -28 Q8 -52 0 -90 Z' fill='#ff7a2b'/><path d='M2 -38 Q24 -10 20 12 Q16 34 0 34 Q-18 34 -20 12 Q-20 -6 2 -38 Z' fill='#ffd84d'/></g></svg>",
+    "fosforo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 200 520\"><rect x='86' y='170' width='28' height='340' rx='8' fill='#e9c98d'/><path d='M102 170 H106 Q114 170 114 178 V502 Q114 510 106 510 H102 Z' fill='#c9a25f'/><ellipse cx='100' cy='160' rx='25' ry='36' fill='#c23a2e'/><g transform='translate(100 122) scale(1.3)'><path d='M0 -90 Q46 -40 40 0 Q36 40 0 42 Q-36 40 -40 0 Q-40 -30 -16 -52 Q-14 -30 -4 -28 Q8 -52 0 -90 Z' fill='#ff7a2b'/><path d='M2 -38 Q24 -10 20 12 Q16 34 0 34 Q-18 34 -20 12 Q-20 -6 2 -38 Z' fill='#ffd84d'/></g></svg>",
+    "caja_fosforos": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 300\"><ellipse cx='210' cy='284' rx='190' ry='10' fill='#000000' opacity='0.18'/><g><rect x='80' y='52' width='16' height='90' rx='4' fill='#e9c98d'/><ellipse cx='88' cy='50' rx='14' ry='19' fill='#c23a2e'/><rect x='120' y='62' width='16' height='90' rx='4' fill='#e9c98d'/><ellipse cx='128' cy='60' rx='14' ry='19' fill='#c23a2e'/><rect x='160' y='52' width='16' height='90' rx='4' fill='#e9c98d'/><ellipse cx='168' cy='50' rx='14' ry='19' fill='#c23a2e'/><rect x='200' y='62' width='16' height='90' rx='4' fill='#e9c98d'/><ellipse cx='208' cy='60' rx='14' ry='19' fill='#c23a2e'/><rect x='240' y='52' width='16' height='90' rx='4' fill='#e9c98d'/><ellipse cx='248' cy='50' rx='14' ry='19' fill='#c23a2e'/><rect x='280' y='62' width='16' height='90' rx='4' fill='#e9c98d'/><ellipse cx='288' cy='60' rx='14' ry='19' fill='#c23a2e'/></g><path d='M40 120 H380 V270 H40 Z' fill='#2f6fd0'/><path d='M320 120 H380 V270 H320 Z' fill='#234f99'/><rect x='40' y='228' width='340' height='42' fill='#6b4a35'/><rect x='110' y='142' width='160' height='68' rx='10' fill='#ffd84d'/><path d='M190 148 Q210 170 204 186 Q198 202 188 202 Q172 200 174 184 Q176 168 190 148 Z' fill='#e8483b'/></svg>",
+    "chimenea": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 620 520\"><ellipse cx='310' cy='506' rx='290' ry='10' fill='#000000' opacity='0.18'/><clipPath id='chim254'><rect x='40' y='90' width='540' height='410'/></clipPath><rect x='40' y='90' width='540' height='410' fill='#b5553f'/><g fill='#97402d' clip-path='url(#chim254)'><rect x='46' y='98' width='104' height='36' rx='4' opacity='0.9'/><rect x='164' y='98' width='104' height='36' rx='4' opacity='0.55'/><rect x='282' y='98' width='104' height='36' rx='4' opacity='0.9'/><rect x='400' y='98' width='104' height='36' rx='4' opacity='0.55'/><rect x='518' y='98' width='104' height='36' rx='4' opacity='0.9'/><rect x='-4' y='148' width='104' height='36' rx='4' opacity='0.55'/><rect x='114' y='148' width='104' height='36' rx='4' opacity='0.9'/><rect x='232' y='148' width='104' height='36' rx='4' opacity='0.55'/><rect x='350' y='148' width='104' height='36' rx='4' opacity='0.9'/><rect x='468' y='148' width='104' height='36' rx='4' opacity='0.55'/><rect x='46' y='198' width='104' height='36' rx='4' opacity='0.9'/><rect x='164' y='198' width='104' height='36' rx='4' opacity='0.55'/><rect x='282' y='198' width='104' height='36' rx='4' opacity='0.9'/><rect x='400' y='198' width='104' height='36' rx='4' opacity='0.55'/><rect x='518' y='198' width='104' height='36' rx='4' opacity='0.9'/><rect x='-4' y='248' width='104' height='36' rx='4' opacity='0.55'/><rect x='114' y='248' width='104' height='36' rx='4' opacity='0.9'/><rect x='232' y='248' width='104' height='36' rx='4' opacity='0.55'/><rect x='350' y='248' width='104' height='36' rx='4' opacity='0.9'/><rect x='468' y='248' width='104' height='36' rx='4' opacity='0.55'/><rect x='46' y='298' width='104' height='36' rx='4' opacity='0.9'/><rect x='164' y='298' width='104' height='36' rx='4' opacity='0.55'/><rect x='282' y='298' width='104' height='36' rx='4' opacity='0.9'/><rect x='400' y='298' width='104' height='36' rx='4' opacity='0.55'/><rect x='518' y='298' width='104' height='36' rx='4' opacity='0.9'/><rect x='-4' y='348' width='104' height='36' rx='4' opacity='0.55'/><rect x='114' y='348' width='104' height='36' rx='4' opacity='0.9'/><rect x='232' y='348' width='104' height='36' rx='4' opacity='0.55'/><rect x='350' y='348' width='104' height='36' rx='4' opacity='0.9'/><rect x='468' y='348' width='104' height='36' rx='4' opacity='0.55'/><rect x='46' y='398' width='104' height='36' rx='4' opacity='0.9'/><rect x='164' y='398' width='104' height='36' rx='4' opacity='0.55'/><rect x='282' y='398' width='104' height='36' rx='4' opacity='0.9'/><rect x='400' y='398' width='104' height='36' rx='4' opacity='0.55'/><rect x='518' y='398' width='104' height='36' rx='4' opacity='0.9'/><rect x='-4' y='448' width='104' height='36' rx='4' opacity='0.55'/><rect x='114' y='448' width='104' height='36' rx='4' opacity='0.9'/><rect x='232' y='448' width='104' height='36' rx='4' opacity='0.55'/><rect x='350' y='448' width='104' height='36' rx='4' opacity='0.9'/><rect x='468' y='448' width='104' height='36' rx='4' opacity='0.55'/></g><path d='M150 500 V280 Q150 200 310 200 Q470 200 470 280 V500 Z' fill='#2a1c1a'/><rect x='14' y='56' width='592' height='46' rx='10' fill='#8a5a33'/><rect x='14' y='80' width='592' height='22' rx='10' fill='#6e4425'/><path d='M200 480 L420 450 M210 450 L410 486' stroke='#8a5a33' stroke-width='26' stroke-linecap='round'/><g transform='translate(262 410) scale(1)'><path d='M0 -90 Q46 -40 40 0 Q36 40 0 42 Q-36 40 -40 0 Q-40 -30 -16 -52 Q-14 -30 -4 -28 Q8 -52 0 -90 Z' fill='#ff7a2b'/><path d='M2 -38 Q24 -10 20 12 Q16 34 0 34 Q-18 34 -20 12 Q-20 -6 2 -38 Z' fill='#ffd84d'/></g><g transform='translate(360 410) scale(1)'><path d='M0 -90 Q46 -40 40 0 Q36 40 0 42 Q-36 40 -40 0 Q-40 -30 -16 -52 Q-14 -30 -4 -28 Q8 -52 0 -90 Z' fill='#ff7a2b'/><path d='M2 -38 Q24 -10 20 12 Q16 34 0 34 Q-18 34 -20 12 Q-20 -6 2 -38 Z' fill='#ffd84d'/></g><g transform='translate(310 390) scale(1.5)'><path d='M0 -90 Q46 -40 40 0 Q36 40 0 42 Q-36 40 -40 0 Q-40 -30 -16 -52 Q-14 -30 -4 -28 Q8 -52 0 -90 Z' fill='#ff7a2b'/><path d='M2 -38 Q24 -10 20 12 Q16 34 0 34 Q-18 34 -20 12 Q-20 -6 2 -38 Z' fill='#ffd84d'/></g></svg>"
+  },
+  "fuentes": [
+    { "dato": "Johann Wolfgang Döbereiner, 1823: zinc y ácido sulfúrico diluido dan hidrógeno, que se enciende al tocar una esponja de platino; se fabricó hasta cerca de 1880", "fuente": "Wikipedia, «Döbereiner's lamp» (https://en.wikipedia.org/wiki/D%C3%B6bereiner%27s_lamp)" },
+    { "dato": "John Walker, fósforo de fricción de 1826 o 1827: se encendió por accidente contra la chimenea; primera venta registrada el 7 de abril de 1827; no lo patentó", "fuente": "Wikipedia, «John Walker (inventor)» (https://en.wikipedia.org/wiki/John_Walker_(inventor)) y «Match» (https://en.wikipedia.org/wiki/Match)" },
+    { "dato": "Comparación de las dos fechas", "fuente": "Today I Found Out (https://www.todayifoundout.com/index.php/2011/10/lighters-were-invented-before-the-match/)" }
+  ],
+  "nota": "Se compara con el fósforo de fricción, el de raspar. Antes hubo palitos químicos que había que mojar en ácido (Jean Chancel, 1805) y astillas con azufre que necesitaban otra llama."
+}

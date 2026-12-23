@@ -1,0 +1,95 @@
+{
+  "id": "explica-control-remoto-sin-pilas",
+  "motor": "explica",
+  "titulo": "El control remoto sin pilas",
+  "categoria": "comofunciona",
+  "etiquetas": ["tecnologia", "television", "inventos", "sonido", "comofunciona", "curiosidades"],
+  "descripcion": "En 1956 salió un control remoto que no usaba pilas: un martillito golpeaba varillas de aluminio y la tele reconocía el sonido.",
+  "musica": "synthwave",
+  "paleta": { "a": "#ffe6a8", "b": "#e07b1a" },
+  "gancho": "Hubo un control remoto que jamás te pidió pilas.",
+  "picardia": "Apretabas donde era, hacía clic y respondía. Hay gente que ni así.",
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "En 1956 salió un control para la tele que funcionaba sin pilas y sin cable. Y no es que fuera magia.",
+      "voz": "En mil novecientos cincuenta y seis salió un control para la tele que funcionaba sin pilas y sin cable. Y no es que fuera magia.",
+      "clave": "sin pilas",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "tele_vieja", "x": 0.32, "y": 0.44, "ancho": 470, "anim": "pop", "en": 0 },
+        { "svg": "control_viejo", "x": 0.76, "y": 0.45, "ancho": 230, "anim": "pop", "en": 0 },
+        { "svg": "pila_bateria", "x": 0.5, "y": 0.665, "ancho": 130, "anim": "pop", "en": "pilas" },
+        { "svg": "tache", "x": 0.5, "y": 0.665, "ancho": 170, "anim": "pop", "en": "pilas" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Antes hubo uno con cable, y la gente se tropezaba. Y otro con linterna: si le daba el sol a la tele, los canales cambiaban solos.",
+      "clave": "los canales cambiaban solos",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "cable_tele", "x": 0.35, "y": 0.36, "ancho": 540, "anim": "pop", "en": 0 },
+        { "svg": "linterna", "x": 0.27, "y": 0.51, "ancho": 360, "anim": "pop", "en": "linterna" },
+        { "svg": "tele_vieja", "x": 0.68, "y": 0.57, "ancho": 400, "anim": "pop", "en": "tele" },
+        { "svg": "sol", "x": 0.84, "y": 0.38, "ancho": 190, "anim": "pop", "en": "sol" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "¿Y este cómo le hacía? Adentro tenía cuatro varillas de aluminio. Apretabas, y un martillito golpeaba una.",
+      "clave": "cuatro varillas de aluminio",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "control_varillas", "x": 0.5, "y": 0.48, "ancho": 840, "anim": "pop", "en": 0 },
+        { "etiqueta": "varillas", "x": 0.68, "y": 0.655, "color": "#2f6fd0", "a": [0.6, 0.56], "en": "varillas" },
+        { "etiqueta": "martillito", "x": 0.25, "y": 0.655, "color": "#d93427", "a": [0.19, 0.44], "en": "martillito" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Cada varilla daba un sonido distinto, tan agudo que tú no lo oías. La tele sí: una cambiaba de canal y otra la apagaba.",
+      "clave": "tan agudo",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "control_viejo", "x": 0.2, "y": 0.48, "ancho": 230, "anim": "pop", "en": 0 },
+        { "svg": "ondas_sonido", "x": 0.43, "y": 0.44, "ancho": 200, "anim": "pop", "en": "sonido" },
+        { "svg": "tele_vieja", "x": 0.74, "y": 0.47, "ancho": 420, "anim": "pop", "en": "tele" },
+        { "etiqueta": "tú: nada", "x": 0.3, "y": 0.68, "color": "#e07b1a", "en": "oías" },
+        { "etiqueta": "la tele: ¡clic!", "x": 0.72, "y": 0.68, "color": "#2f9e5a", "en": "canal" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "¿Y por qué sin pilas? Los vendedores temían que se gastaran y la gente creyera que se había dañado la tele. Ese sistema duró unos 25 años.",
+      "voz": "¿Y por qué sin pilas? Los vendedores temían que se gastaran y la gente creyera que se había dañado la tele. Ese sistema duró unos veinticinco años.",
+      "clave": "sin pilas",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "pila_bateria", "x": 0.28, "y": 0.45, "ancho": 190, "anim": "pop", "en": 0 },
+        { "svg": "tele_vieja", "x": 0.68, "y": 0.45, "ancho": 430, "anim": "pop", "en": "tele" },
+        { "svg": "tache", "x": 0.65, "y": 0.45, "ancho": 170, "anim": "pop", "en": "dañado" },
+        { "numero": "25 años", "x": 0.5, "y": 0.665, "color": "#2f9e5a", "tam": 110, "en": "25" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Hoy sí lleva pilas. Y cuando fallan, el remedio técnico es girarlas tantito y rezar.",
+      "clave": "girarlas tantito y rezar",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "control_viejo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 260 480\"><ellipse cx='130' cy='466' rx='110' ry='10' fill='#000000' opacity='0.18'/><rect x='30' y='30' width='200' height='430' rx='30' fill='#d9c08a'/><path d='M184 30 H200 Q230 30 230 60 V430 Q230 460 200 460 H184 Z' fill='#b3965a'/><rect x='50' y='54' width='150' height='70' rx='12' fill='#5a3a26'/><g fill='#a58448'><rect x='64' y='70' width='122' height='8' rx='4'/><rect x='64' y='86' width='122' height='8' rx='4'/><rect x='64' y='102' width='122' height='8' rx='4'/></g><rect x='62' y='156' width='126' height='52' rx='16' fill='#5a3a26'/><rect x='62' y='156' width='126' height='42' rx='16' fill='#e8483b'/><rect x='62' y='226' width='126' height='52' rx='16' fill='#5a3a26'/><rect x='62' y='226' width='126' height='42' rx='16' fill='#f3ead6'/><rect x='62' y='296' width='126' height='52' rx='16' fill='#5a3a26'/><rect x='62' y='296' width='126' height='42' rx='16' fill='#f3ead6'/><rect x='62' y='366' width='126' height='52' rx='16' fill='#5a3a26'/><rect x='62' y='366' width='126' height='42' rx='16' fill='#f3ead6'/></svg>",
+    "control_varillas": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 660 420\"><ellipse cx='330' cy='406' rx='290' ry='10' fill='#000000' opacity='0.18'/><rect x='20' y='30' width='620' height='366' rx='40' fill='#d9c08a'/><rect x='48' y='58' width='564' height='310' rx='26' fill='#3a2a22'/><rect x='160' y='100' width='430' height='34' rx='10' fill='#cfd6df'/><rect x='160' y='120' width='430' height='14' rx='7' fill='#96a1ad'/><rect x='160' y='164' width='380' height='34' rx='10' fill='#cfd6df'/><rect x='160' y='184' width='380' height='14' rx='7' fill='#96a1ad'/><rect x='160' y='228' width='330' height='34' rx='10' fill='#cfd6df'/><rect x='160' y='248' width='330' height='14' rx='7' fill='#96a1ad'/><rect x='160' y='292' width='280' height='34' rx='10' fill='#cfd6df'/><rect x='160' y='312' width='280' height='14' rx='7' fill='#96a1ad'/><path d='M70 178 L140 118' stroke='#a8683a' stroke-width='16' stroke-linecap='round'/><rect x='112' y='84' width='34' height='62' rx='8' fill='#e8483b'/><path d='M128 68 L112 52 M150 66 L156 46' stroke='#ffd84d' stroke-width='9' stroke-linecap='round'/></svg>",
+    "ondas_sonido": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 260 300\"><g fill='none' stroke='#ffd84d' stroke-width='20' stroke-linecap='round'><path d='M50 110 Q82 150 50 190'/><path d='M106 72 Q166 150 106 228'/><path d='M164 34 Q250 150 164 266'/></g></svg>",
+    "cable_tele": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 170\"><path d='M20 60 Q120 -10 180 80 T340 90 T520 70' fill='none' stroke='#1d1d2b' stroke-width='18' stroke-linecap='round'/><rect x='484' y='38' width='64' height='100' rx='16' fill='#d9c08a'/><circle cx='516' cy='68' r='12' fill='#e8483b'/><circle cx='516' cy='106' r='12' fill='#5a3a26'/></svg>",
+    "pila_bateria": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 200 380\"><ellipse cx='100' cy='366' rx='70' ry='10' fill='#000000' opacity='0.18'/><rect x='74' y='20' width='52' height='34' rx='8' fill='#cfd6df'/><rect x='36' y='44' width='128' height='318' rx='20' fill='#23262f'/><path d='M36 64 Q36 44 56 44 H144 Q164 44 164 64 V130 H36 Z' fill='#e07b1a'/><path d='M130 44 H144 Q164 44 164 64 V342 Q164 362 144 362 H130 Z' fill='#000000' opacity='0.25'/><path d='M100 66 V110 M78 88 H122' stroke='#ffffff' stroke-width='12' stroke-linecap='round'/><path d='M110 180 L72 256 H98 L88 316 L130 236 H104 Z' fill='#ffd84d'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "1950, control con cable con el que la gente se tropezaba; 1955, linterna y el sol movía el sintonizador; 1956, ultrasonido con cuatro varillas de aluminio y sin pilas, por temor de los vendedores a que una pila gastada pareciera tele dañada; unos 25 años de uso", "fuente": "Zenith, historia del control remoto (https://zenith.com/heritage/remote-background/)" },
+    { "dato": "Un martillito golpea una de cuatro varillas de distinto largo; cada tono es una orden", "fuente": "SlashGear (https://www.slashgear.com/2081515/how-first-wireless-tv-remote-control-worked)" },
+    { "dato": "Tres modelos: 1950, 1955 y 1956", "fuente": "Wikipedia, «Remote control» (https://en.wikipedia.org/wiki/Remote_control)" }
+  ],
+  "nota": "Es el Space Command de Zenith; la marca no se nombra en el video. Los 25 años son de los controles por ultrasonido en general: desde los años 60 ya los hubo con pilas."
+}

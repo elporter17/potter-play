@@ -1,0 +1,91 @@
+{
+  "id": "explica-codigo-barras-playa",
+  "motor": "explica",
+  "titulo": "El código que nació en la arena",
+  "categoria": "tecnologia",
+  "etiquetas": ["inventos", "tecnologia", "supermercado", "comofunciona", "playa", "curiosidades"],
+  "descripcion": "El código de barras nació cuando un estudiante hundió los dedos en la arena de la playa pensando en el código Morse. El primero en venderse: unos chicles.",
+  "musica": "synthwave",
+  "paleta": { "a": "#ffe9bd", "b": "#4fb6e0" },
+  "gancho": "Lo pasas por la caja a diario y se inventó jugando con arena.",
+  "picardia": "Gruesas o delgadas, todas funcionan. El tamaño no importa, el orden sí.",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "El código de barras nació en una playa de Miami, hacia 1949. Lo dibujó un estudiante con los dedos, en la arena.",
+      "voz": "El código de barras nació en una playa de Miami, hacia mil novecientos cuarenta y nueve. Lo dibujó un estudiante con los dedos, en la arena.",
+      "clave": "en la arena",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "codigo_barras", "x": 0.5, "y": 0.36, "ancho": 400, "anim": "pop", "en": 0 },
+        { "svg": "playa_lineas", "x": 0.5, "y": 0.595, "ancho": 820, "anim": "pop", "en": "playa" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Joseph Woodland buscaba cómo identificar solitos los productos del súper. Y de niño había aprendido el código Morse: puntos y rayas.",
+      "clave": "puntos y rayas",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "carrito", "x": 0.5, "y": 0.41, "ancho": 460, "anim": "pop", "en": 0 },
+        { "svg": "morse", "x": 0.5, "y": 0.63, "ancho": 760, "anim": "pop", "en": "Morse" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Hundió los dedos, los jaló hacia él y ahí lo vio: en vez de puntos y rayas, líneas delgadas y líneas gruesas.",
+      "clave": "líneas delgadas y líneas gruesas",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "playa_lineas", "x": 0.5, "y": 0.4, "ancho": 700, "anim": "pop", "en": 0 },
+        { "svg": "mano_arena", "x": 0.52, "y": 0.385, "ancho": 210, "anim": "slideIn", "desde": "arriba", "en": "dedos" },
+        { "svg": "lineas_morse", "x": 0.5, "y": 0.63, "ancho": 520, "anim": "pop", "en": "líneas" },
+        { "etiqueta": "delgada = punto", "x": 0.25, "y": 0.755, "color": "#2f6fd0", "en": "delgadas" },
+        { "etiqueta": "gruesa = raya", "x": 0.75, "y": 0.755, "color": "#d93427", "en": "gruesas" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Hubo un diseño redondo, como tiro al blanco, para leerlo desde cualquier lado. Pero al imprimirlo se embarraba la tinta.",
+      "clave": "se embarraba la tinta",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "codigo_redondo", "x": 0.5, "y": 0.49, "ancho": 600, "anim": "pop", "en": 0 },
+        { "etiqueta": "manchado", "x": 0.8, "y": 0.7, "color": "#d93427", "a": [0.7, 0.6], "en": "embarraba" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Ganaron las barras. Y el 26 de junio de 1974 pasó por la caja el primer producto: un paquete de chicles.",
+      "voz": "Ganaron las barras. Y el veintiséis de junio de mil novecientos setenta y cuatro pasó por la caja el primer producto: un paquete de chicles.",
+      "clave": "un paquete de chicles",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "escaner", "x": 0.76, "y": 0.38, "ancho": 380, "anim": "pop", "en": 0 },
+        { "svg": "chicles", "x": 0.4, "y": 0.57, "ancho": 600, "anim": "pop", "en": "chicles" },
+        { "numero": "1974", "x": 0.29, "y": 0.36, "color": "#2f9e5a", "tam": 110, "en": "1974" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Medio siglo después, siempre hay uno que no pasa y te toca gritar: ¡precio!",
+      "clave": "no pasa",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "codigo_barras": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 480 340\"><rect x='6' y='6' width='468' height='328' rx='26' fill='#ffffff'/><rect x='44' y='40' width='8' height='220' fill='#1d1d2b'/><rect x='60' y='40' width='8' height='220' fill='#1d1d2b'/><rect x='82' y='40' width='20' height='220' fill='#1d1d2b'/><rect x='110' y='40' width='8' height='220' fill='#1d1d2b'/><rect x='138' y='40' width='14' height='220' fill='#1d1d2b'/><rect x='160' y='40' width='8' height='220' fill='#1d1d2b'/><rect x='182' y='40' width='26' height='220' fill='#1d1d2b'/><rect x='216' y='40' width='8' height='220' fill='#1d1d2b'/><rect x='232' y='40' width='20' height='220' fill='#1d1d2b'/><rect x='266' y='40' width='8' height='220' fill='#1d1d2b'/><rect x='294' y='40' width='14' height='220' fill='#1d1d2b'/><rect x='316' y='40' width='8' height='220' fill='#1d1d2b'/><rect x='338' y='40' width='20' height='220' fill='#1d1d2b'/><rect x='366' y='40' width='8' height='220' fill='#1d1d2b'/><rect x='382' y='40' width='26' height='220' fill='#1d1d2b'/><rect x='422' y='40' width='8' height='220' fill='#1d1d2b'/><g fill='#1d1d2b'><rect x='60' y='280' width='12' height='26' rx='5'/><rect x='100' y='280' width='18' height='26' rx='5'/><rect x='140' y='280' width='18' height='26' rx='5'/><rect x='180' y='280' width='12' height='26' rx='5'/><rect x='220' y='280' width='18' height='26' rx='5'/><rect x='268' y='280' width='18' height='26' rx='5'/><rect x='308' y='280' width='12' height='26' rx='5'/><rect x='348' y='280' width='18' height='26' rx='5'/><rect x='388' y='280' width='18' height='26' rx='5'/></g></svg>",
+    "playa_lineas": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 760 520\"><rect x='8' y='8' width='744' height='504' rx='40' fill='#f0d9a0'/><path d='M8 48 Q8 8 48 8 H712 Q752 8 752 48 V120 Q690 160 620 128 T460 132 T300 124 T140 134 T8 116 Z' fill='#4fb6e0'/><path d='M8 116 Q80 160 140 134 T300 124 T460 132 T620 128 T752 120 V142 Q690 182 620 150 T460 154 T300 146 T140 156 T8 138 Z' fill='#ffffff'/><g fill='#c79a55'><path d='M250 230 Q262 226 270 230 L262 440 Q254 446 246 440 Z'/><path d='M310 228 Q334 222 352 228 L346 444 Q326 452 306 444 Z'/><path d='M394 230 Q404 226 412 230 L410 442 Q402 448 394 442 Z'/><path d='M452 228 Q476 222 494 228 L494 444 Q474 452 452 444 Z'/></g><path d='M250 230 L246 440 M310 228 L306 444 M394 230 L394 442 M452 228 L452 444' stroke='#a87c3a' stroke-width='6' stroke-linecap='round'/><circle cx='120' cy='260' r='6' fill='#d3b06c'/><circle cx='170' cy='400' r='7' fill='#d3b06c'/><circle cx='640' cy='300' r='7' fill='#d3b06c'/><circle cx='600' cy='440' r='6' fill='#d3b06c'/><path d='M620 210 L632 236 L660 238 L638 256 L646 284 L620 268 L594 284 L602 256 L580 238 L608 236 Z' fill='#ff8a5c'/></svg>",
+    "mano_arena": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 360\"><path d='M150 0 H270 L262 130 H140 Z' fill='#2f9e5a'/><path d='M140 110 H264 V140 H138 Z' fill='#237a45'/><path d='M136 130 H262 Q278 190 256 236 Q240 262 214 252 V300 Q214 320 196 320 Q180 320 180 300 V258 H172 V326 Q172 346 154 346 Q138 346 138 326 V256 H130 V320 Q130 340 113 340 Q97 340 97 320 V236 L90 296 Q86 312 70 310 Q56 306 58 290 L74 196 Q88 146 136 130 Z' fill='#f2c39b'/><path d='M230 130 H262 Q278 190 256 236 Q240 262 214 252 Q240 200 230 130 Z' fill='#dba47c'/><path d='M97 236 L102 206 M130 256 V214 M172 258 V214 M214 252 V212' stroke='#d99a72' stroke-width='6' stroke-linecap='round'/></svg>",
+    "morse": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 150\"><rect x='6' y='6' width='548' height='138' rx='36' fill='#ffffff'/><g fill='#1d1d2b'><circle cx='70' cy='75' r='18'/><rect x='112' y='57' width='84' height='36' rx='18'/><circle cx='238' cy='75' r='18'/><circle cx='294' cy='75' r='18'/><rect x='336' y='57' width='84' height='36' rx='18'/><circle cx='466' cy='75' r='18'/></g></svg>",
+    "lineas_morse": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 320\"><rect x='6' y='6' width='548' height='308' rx='36' fill='#ffffff'/><g fill='#1d1d2b'><rect x='58' y='40' width='24' height='240'/><rect x='122' y='40' width='64' height='240'/><rect x='226' y='40' width='24' height='240'/><rect x='282' y='40' width='24' height='240'/><rect x='346' y='40' width='64' height='240'/><rect x='454' y='40' width='24' height='240'/></g></svg>",
+    "codigo_redondo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 460 460\"><circle cx='230' cy='230' r='224' fill='#ffffff'/><g fill='none' stroke='#1d1d2b'><circle cx='230' cy='230' r='196' stroke-width='14'/><circle cx='230' cy='230' r='162' stroke-width='28'/><circle cx='230' cy='230' r='122' stroke-width='12'/><circle cx='230' cy='230' r='90' stroke-width='28'/><circle cx='230' cy='230' r='52' stroke-width='12'/></g><circle cx='230' cy='230' r='20' fill='#1d1d2b'/><path d='M372 300 Q420 336 408 380 Q392 404 366 392 Q330 366 340 330 Z M300 372 Q330 412 310 438 Q288 446 280 420 Z' fill='#1d1d2b'/><circle cx='420' cy='412' r='11' fill='#1d1d2b'/><circle cx='346' cy='430' r='8' fill='#1d1d2b'/></svg>",
+    "chicles": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 500 300\"><ellipse cx='250' cy='284' rx='220' ry='10' fill='#000000' opacity='0.18'/><path d='M60 90 L420 60 Q444 58 448 80 L464 210 Q466 232 444 236 L84 268 Q60 270 56 248 L38 116 Q36 94 60 90 Z' fill='#ffd23f'/><path d='M42 146 L454 112 L464 210 Q466 232 444 236 L84 268 Q60 270 56 248 Z' fill='#f0b52a'/><path d='M130 84 L196 78 L220 256 L152 262 Z' fill='#3fae5a'/><g transform='rotate(-5 330 160)'><rect x='256' y='106' width='160' height='104' rx='10' fill='#ffffff'/><rect x='270' y='118' width='6' height='80' fill='#1d1d2b'/><rect x='281' y='118' width='10' height='80' fill='#1d1d2b'/><rect x='296' y='118' width='5' height='80' fill='#1d1d2b'/><rect x='309' y='118' width='6' height='80' fill='#1d1d2b'/><rect x='320' y='118' width='12' height='80' fill='#1d1d2b'/><rect x='338' y='118' width='5' height='80' fill='#1d1d2b'/><rect x='348' y='118' width='8' height='80' fill='#1d1d2b'/><rect x='362' y='118' width='5' height='80' fill='#1d1d2b'/><rect x='375' y='118' width='6' height='80' fill='#1d1d2b'/><rect x='386' y='118' width='10' height='80' fill='#1d1d2b'/></g><path d='M448 80 L486 66 L490 96 L454 112 Z' fill='#cfd6df'/><path d='M452 96 L496 98 L494 126 L458 134 Z' fill='#ff9d8f'/></svg>",
+    "escaner": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 420\"><path d='M60 60 Q60 24 96 24 H300 Q340 24 350 62 L362 118 Q366 150 334 152 H90 Q60 152 60 122 Z' fill='#39404d'/><path d='M300 24 Q340 24 350 62 L362 118 Q366 150 334 152 H290 Q324 140 316 104 Z' fill='#23262f'/><path d='M200 150 H300 L280 390 Q276 408 256 408 H224 Q204 408 202 390 Z' fill='#5b6572'/><path d='M262 150 H300 L280 390 Q276 408 256 408 H240 Q256 300 262 150 Z' fill='#434c58'/><path d='M200 170 Q160 176 172 226 L198 230' fill='none' stroke='#e8483b' stroke-width='16' stroke-linecap='round'/><rect x='44' y='50' width='26' height='88' rx='10' fill='#e8483b'/><circle cx='280' cy='70' r='11' fill='#3fae5a'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Woodland, en la playa, dibujó líneas en la arena y pensó en el código Morse; el diseño circular se corría al imprimir; primer escaneo el 26 de junio de 1974, un paquete de chicles en Troy, Ohio", "fuente": "IBM, historia del UPC (https://www.ibm.com/history/upc)" },
+    { "dato": "Invierno de 1948-49 en Miami Beach; aprendió Morse en los scouts; el diseño circular se podía leer desde cualquier ángulo", "fuente": "GS1 UK (https://www.gs1uk.org/insights/news/the-history-of-the-barcode)" }
+  ],
+  "nota": "La patente es de 1952, de Woodland y Bernard Silver; el código lineal que se usa hoy lo diseñó George Laurer años después. «Delgada = punto» explica la idea, no cómo se lee el código actual."
+}

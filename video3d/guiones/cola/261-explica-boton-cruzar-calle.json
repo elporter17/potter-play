@@ -1,0 +1,89 @@
+{
+  "id": "explica-boton-cruzar-calle",
+  "motor": "explica",
+  "titulo": "El botón que no hace nada",
+  "categoria": "curiosidad",
+  "etiquetas": ["calle", "ciudad", "tecnologia", "semaforo", "psicologia", "curiosidades"],
+  "descripcion": "En Nueva York, la mayoría de los botones para cruzar la calle llevaba años desconectada. En otras ciudades sí funcionan.",
+  "musica": "electro",
+  "paleta": { "a": "#ffe9a8", "b": "#f7bd24" },
+  "gancho": "Ese botón que aprietas para cruzar quizá no hace nada.",
+  "picardia": "Le picas diez veces, no pasa nada, y aun así te sientes importante.",
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Llegas a la esquina, aprietas el botón, esperas y cambia la luz. ¡Funcionó! Pues quizá iba a cambiar de todos modos.",
+      "clave": "iba a cambiar de todos modos",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "boton_cruce", "x": 0.32, "y": 0.49, "ancho": 320, "anim": "pop", "en": 0 },
+        { "svg": "mano_boton", "x": 0.455, "y": 0.51, "ancho": 260, "anim": "slideIn", "desde": "derecha", "en": "aprietas" },
+        { "svg": "semaforo_peaton", "x": 0.83, "y": 0.45, "ancho": 190, "anim": "pop", "en": "cambia" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "En Nueva York, en 2004, había unos 3.250 botones para cruzar. Cerca de 2.500 ya no hacían absolutamente nada.",
+      "voz": "En Nueva York, en dos mil cuatro, había unos tres mil doscientos cincuenta botones para cruzar. Cerca de dos mil quinientos ya no hacían absolutamente nada.",
+      "clave": "ya no hacían absolutamente nada",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "boton_cruce", "x": 0.5, "y": 0.46, "ancho": 330, "anim": "pop", "en": 0 },
+        { "etiqueta": "había 3.250", "x": 0.25, "y": 0.67, "color": "#2f6fd0", "en": "3.250" },
+        { "etiqueta": "de adorno: 2.500", "x": 0.7, "y": 0.67, "color": "#d93427", "en": "2.500" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "¿Qué pasó? Que las computadoras tomaron el control de los semáforos, con tiempos fijos. Y el botón se quedó sin trabajo.",
+      "clave": "las computadoras",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "compu_semaforo", "x": 0.5, "y": 0.43, "ancho": 600, "anim": "pop", "en": 0 },
+        { "svg": "cable_roto", "x": 0.5, "y": 0.65, "ancho": 480, "anim": "pop", "en": "botón" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "¿Y por qué no los quitaron? Porque quitarlos costaba cerca de un millón de dólares. Salía más barato dejarte picarle.",
+      "clave": "un millón de dólares",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "dinero_pila", "x": 0.3, "y": 0.46, "ancho": 400, "anim": "pop", "en": "millón" },
+        { "svg": "boton_cruce", "x": 0.72, "y": 0.48, "ancho": 270, "anim": "pop", "en": "dejarte" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Pero ojo: no todos son de mentiras. En muchas ciudades sí piden el paso, y unos solo funcionan a ciertas horas. Tú apriétalo.",
+      "clave": "no todos son de mentiras",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "boton_cruce", "x": 0.28, "y": 0.48, "ancho": 290, "anim": "pop", "en": 0 },
+        { "svg": "semaforo_peaton", "x": 0.56, "y": 0.47, "ancho": 200, "anim": "pop", "en": "piden" },
+        { "svg": "reloj", "x": 0.82, "y": 0.44, "ancho": 200, "anim": "pop", "en": "horas" },
+        { "etiqueta": "por si acaso", "x": 0.5, "y": 0.69, "color": "#2f9e5a", "en": "apriétalo" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Es como tu opinión en el grupo familiar: te dejan darla, pero ya estaba decidido.",
+      "clave": "ya estaba decidido",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "boton_cruce": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 480\"><rect x='126' y='330' width='48' height='150' fill='#5b6572'/><path d='M152 330 H174 V480 H152 Z' fill='#434c58'/><rect x='40' y='16' width='220' height='330' rx='30' fill='#f7bd24'/><path d='M216 16 H230 Q260 16 260 46 V316 Q260 346 230 346 H216 Z' fill='#c98f10'/><rect x='66' y='42' width='136' height='116' rx='14' fill='#ffffff'/><circle cx='134' cy='62' r='12' fill='#1d1d2b'/><path d='M134 78 L126 108 L108 142 M130 106 L156 140 M132 84 L156 100 M132 84 L110 104' stroke='#1d1d2b' stroke-width='11' stroke-linecap='round' fill='none'/><circle cx='136' cy='246' r='66' fill='#8a93a0'/><circle cx='136' cy='242' r='52' fill='#e8483b'/><path d='M96 230 Q106 204 134 200' stroke='#ff9d90' stroke-width='10' fill='none' stroke-linecap='round'/></svg>",
+    "semaforo_peaton": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 240 520\"><rect x='102' y='350' width='36' height='170' fill='#5b6572'/><rect x='30' y='14' width='180' height='346' rx='34' fill='#23262f'/><path d='M170 14 H176 Q210 14 210 48 V326 Q210 360 176 360 H170 Z' fill='#14161c'/><circle cx='112' cy='106' r='72' fill='#3a1512'/><circle cx='112' cy='262' r='72' fill='#0f5a30'/><g transform='translate(112 106)' opacity='0.45'><circle cx='0' cy='-44' r='14' fill='#e8483b'/><path d='M0 -24 V8 M-8 8 V46 M8 8 V46 M-20 -18 V12 M20 -18 V12' stroke='#e8483b' stroke-width='13' stroke-linecap='round' fill='none'/><path d='M-14 -20 H14' stroke='#e8483b' stroke-width='14' stroke-linecap='round'/></g><g transform='translate(112 262)'><circle cx='0' cy='-44' r='14' fill='#7dffb0'/><path d='M0 -26 L-6 8 L-26 44 M-4 6 L22 42 M-2 -20 L24 0 M-2 -20 L-26 4' stroke='#7dffb0' stroke-width='13' stroke-linecap='round' fill='none'/></g></svg>",
+    "cable_roto": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 200\"><path d='M10 100 Q90 40 160 100 T236 96' fill='none' stroke='#1d1d2b' stroke-width='26' stroke-linecap='round'/><path d='M324 104 Q390 160 440 100 T550 100' fill='none' stroke='#1d1d2b' stroke-width='26' stroke-linecap='round'/><path d='M236 96 L262 78 M238 98 L266 100 M236 100 L260 122 M324 104 L298 84 M322 106 L294 106 M324 108 L300 130' stroke='#e07b1a' stroke-width='8' stroke-linecap='round'/><path d='M280 20 V52 M250 30 L262 56 M312 30 L298 56' stroke='#ffd84d' stroke-width='10' stroke-linecap='round'/></svg>",
+    "compu_semaforo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 440\"><ellipse cx='280' cy='426' rx='200' ry='10' fill='#000000' opacity='0.18'/><rect x='20' y='16' width='520' height='320' rx='28' fill='#d9cfb8'/><path d='M500 16 H512 Q540 16 540 44 V308 Q540 336 512 336 H500 Z' fill='#b5a98d'/><rect x='52' y='46' width='436' height='258' rx='16' fill='#12263a'/><path d='M90 90 H450 M90 170 H450 M90 250 H450 M150 66 V290 M270 66 V290 M390 66 V290' stroke='#2f7fb0' stroke-width='9'/><circle cx='150' cy='90' r='21' fill='#3fae5a'/><circle cx='270' cy='90' r='21' fill='#e8483b'/><circle cx='390' cy='90' r='21' fill='#3fae5a'/><circle cx='150' cy='170' r='21' fill='#e8483b'/><circle cx='270' cy='170' r='21' fill='#3fae5a'/><circle cx='390' cy='170' r='21' fill='#e8483b'/><circle cx='150' cy='250' r='21' fill='#3fae5a'/><circle cx='270' cy='250' r='21' fill='#ffd84d'/><circle cx='390' cy='250' r='21' fill='#3fae5a'/><path d='M220 336 H340 L360 396 H200 Z' fill='#b5a98d'/><rect x='150' y='392' width='260' height='28' rx='12' fill='#d9cfb8'/></svg>",
+    "mano_boton": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 360 260\"><path d='M360 60 L250 70 V210 L360 230 Z' fill='#8f5fe0'/><rect x='232' y='58' width='34' height='164' rx='10' fill='#6b3fc0'/><path d='M236 76 Q180 60 150 84 L40 92 Q14 94 14 114 Q16 134 40 134 L130 134 Q112 150 124 164 Q110 180 126 194 Q120 212 146 214 L236 208 Z' fill='#f2c39b'/><path d='M130 134 L176 136 M124 164 L172 166 M126 194 L170 194' stroke='#d99a72' stroke-width='7' stroke-linecap='round'/><path d='M20 104 Q30 98 44 100' stroke='#ffe6d2' stroke-width='9' fill='none' stroke-linecap='round'/></svg>",
+    "dinero_pila": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 460 320\"><ellipse cx='230' cy='306' rx='210' ry='10' fill='#000000' opacity='0.18'/><path d='M40 260 L120 214 H430 L360 260 Z' fill='#5cc06a'/><path d='M40 260 H360 V292 H40 Z' fill='#3a9a4c'/><path d='M360 260 L430 214 V246 L360 292 Z' fill='#2b7a3a'/><path d='M170 260 L230 214 H290 L236 260 V292 H170 Z' fill='#f7f1d8'/><path d='M54 210 L128 164 H422 L364 210 Z' fill='#5cc06a'/><path d='M54 210 H364 V242 H54 Z' fill='#3a9a4c'/><path d='M364 210 L422 164 V196 L364 242 Z' fill='#2b7a3a'/><path d='M176 210 L234 164 H290 L240 210 V242 H176 Z' fill='#f7f1d8'/><path d='M68 160 L136 114 H414 L368 160 Z' fill='#5cc06a'/><path d='M68 160 H368 V192 H68 Z' fill='#3a9a4c'/><path d='M368 160 L414 114 V146 L368 192 Z' fill='#2b7a3a'/><path d='M182 160 L238 114 H290 L244 160 V192 H182 Z' fill='#f7f1d8'/><ellipse cx='150' cy='136' rx='28' ry='9' fill='#2f8f42'/><ellipse cx='336' cy='136' rx='28' ry='9' fill='#2f8f42'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Nueva York, 2004: unos 2.500 de 3.250 botones eran placebo; en 2016, unos 120 activos; desmontarlos se estimó en un millón de dólares; semáforos computarizados desde los años 70", "fuente": "MEL Magazine, con datos de The New York Times (https://melmagazine.com/en-us/story/most-crosswalk-buttons-do-absolutely-nothing-and-the-world-is-a-desolate-lie)" },
+    { "dato": "2014: solo cerca del 9 % funcionaba, según el Departamento de Transporte; la mayoría de los semáforos tiene tiempo fijo", "fuente": "ABC News (https://abcnews.com/Business/idea-citys-crosswalk-buttons-work/story?id=24796722)" },
+    { "dato": "En otras ciudades sí funcionan y algunos solo de día; en Nueva York se dejaron porque no valía la pena el costo de quitarlos", "fuente": "WHYY (https://whyy.org/articles/streetsplainer-do-crosswalk-buttons-do-anything/)" }
+  ],
+  "nota": "Las cifras son de Nueva York en 2004, no de todas las ciudades ni de hoy: allá quedan muchos menos. Algunos botones además activan una señal sonora para personas ciegas."
+}

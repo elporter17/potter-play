@@ -1,0 +1,87 @@
+{
+  "id": "explica-tacones-hombres",
+  "motor": "explica",
+  "titulo": "Los tacones eran de hombres",
+  "categoria": "curiosidad",
+  "etiquetas": ["moda", "historia", "objetos", "zapatos", "inventos", "curiosidades"],
+  "descripcion": "Los tacones los usaban jinetes persas para sujetarse al estribo. En Europa se volvieron moda de nobles, y los rojos eran cosa del rey.",
+  "musica": "synthwave",
+  "paleta": { "a": "#f7d3e0", "b": "#c94f7c" },
+  "gancho": "Señores, los tacones eran de ustedes y los soltaron.",
+  "picardia": "Con el tamaño del tacón se presumía el rango. Nadie quería andar corto.",
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Los tacones no nacieron en una pasarela. Hace unos mil años ya los usaban los jinetes persas.",
+      "clave": "jinetes persas",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "tacon_aguja", "x": 0.27, "y": 0.35, "ancho": 330, "anim": "pop", "en": 0 },
+        { "svg": "jinete", "x": 0.55, "y": 0.58, "ancho": 820, "anim": "pop", "en": "jinetes" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "El tacón se trababa en el estribo. Así el jinete se paraba firme y podía disparar el arco.",
+      "clave": "en el estribo",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "estribo_bota", "x": 0.5, "y": 0.5, "ancho": 660, "anim": "pop", "en": 0 },
+        { "marca": true, "x": 0.38, "y": 0.625, "radio": 90, "en": "trababa" },
+        { "etiqueta": "aquí se traba", "x": 0.29, "y": 0.735, "color": "#d93427", "a": [0.37, 0.66], "en": "firme" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Hacia 1600 llegaron a Europa, y los nobles se los pusieron para verse altos y poderosos.",
+      "voz": "Hacia mil seiscientos llegaron a Europa, y los nobles se los pusieron para verse altos y poderosos.",
+      "clave": "los nobles",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "zapato_rojo", "x": 0.5, "y": 0.55, "ancho": 680, "anim": "pop", "en": 0 },
+        { "svg": "corona", "x": 0.5, "y": 0.34, "ancho": 300, "anim": "pop", "en": "nobles" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "El Rey Sol, en Francia, los usaba de unos 10 centímetros y en rojo. Y solo su gente podía copiárselos.",
+      "voz": "El Rey Sol, en Francia, los usaba de unos diez centímetros y en rojo. Y solo su gente podía copiárselos.",
+      "clave": "en rojo",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "zapato_rojo", "x": 0.52, "y": 0.5, "ancho": 740, "anim": "pop", "en": 0 },
+        { "numero": "10 cm", "x": 0.17, "y": 0.67, "color": "#d93427", "tam": 80, "en": "10" },
+        { "marca": true, "x": 0.31, "y": 0.57, "radio": 95, "en": "rojo" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Las mujeres también los adoptaron. Y en el siglo 18, los hombres los fueron dejando.",
+      "voz": "Las mujeres también los adoptaron. Y en el siglo dieciocho, los hombres los fueron dejando.",
+      "clave": "los fueron dejando",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "tacon_aguja", "x": 0.5, "y": 0.4, "ancho": 540, "anim": "pop", "en": "mujeres" },
+        { "svg": "zapato", "x": 0.5, "y": 0.66, "ancho": 440, "anim": "pop", "en": "hombres" },
+        { "etiqueta": "siglo 18: sin tacón", "x": 0.5, "y": 0.75, "color": "#e07b1a", "en": "dejando" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Mil años después, no aguantan ni una boda con zapato plano.",
+      "clave": "una boda",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "jinete": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 680 600\"><ellipse cx='320' cy='586' rx='270' ry='10' fill='#000000' opacity='0.18'/><path d='M110 330 Q40 330 34 430 Q30 480 50 520 Q60 440 90 400 Z' fill='#3a2413'/><path d='M150 400 L120 480 L140 576 H172 L160 484 L210 420 Z M400 400 L396 490 L380 576 H412 L432 490 L450 400 Z' fill='#6b4226'/><path d='M100 340 Q110 280 200 290 H420 Q470 230 500 160 L520 110 L540 130 L556 108 L562 144 Q620 190 640 232 Q640 262 606 258 L556 240 Q530 330 480 400 Q440 440 300 436 Q170 450 120 410 Q96 380 100 340 Z' fill='#8a5a34'/><path d='M180 410 L190 490 L214 576 H246 L224 484 L250 420 Z M430 400 L456 480 L470 576 H502 L490 476 L480 400 Z' fill='#8a5a34'/><path d='M138 560 H174 V582 H134 Z M378 560 H414 V582 H374 Z M210 560 H248 V582 H208 Z M466 560 H504 V582 H464 Z' fill='#2a1d18'/><path d='M520 110 Q470 130 450 200 Q430 260 400 290 L440 288 Q490 230 500 180 Q510 140 540 130 Z' fill='#3a2413'/><circle cx='572' cy='176' r='7' fill='#1d1d2b'/><path d='M596 250 Q610 220 640 232 M560 150 L596 254 M590 252 Q520 300 380 268' fill='none' stroke='#c23a2e' stroke-width='7'/><path d='M226 286 H392 Q398 330 370 344 H246 Q220 330 226 286 Z' fill='#c23a2e'/><path d='M232 330 H384' stroke='#f5c542' stroke-width='8'/><path d='M286 270 H352 L372 370 L350 430 H312 L326 372 Z' fill='#e0b04a'/><path d='M310 424 H352 L356 470 H398 Q404 494 380 494 H336 L332 508 H314 Z' fill='#7c1f3c'/><path d='M334 330 V500 H400' fill='none' stroke='#cfd6df' stroke-width='7'/><path d='M276 150 Q280 130 318 130 Q356 130 360 156 L366 290 H270 Z' fill='#2f6fd0'/><path d='M334 132 Q356 134 360 156 L366 290 H336 Z' fill='#2558a8'/><path d='M270 250 H366 V268 H270 Z' fill='#f5c542'/><path d='M340 160 L460 172 V198 L336 196 Z' fill='#3f82e6'/><circle cx='466' cy='185' r='15' fill='#e0a878'/><path d='M290 160 L250 200 L330 206 L332 186 L296 184 L312 168 Z' fill='#2558a8'/><circle cx='334' cy='196' r='14' fill='#e0a878'/><path d='M470 60 Q540 120 484 185 Q540 250 470 310' fill='none' stroke='#7a4a24' stroke-width='11' stroke-linecap='round'/><path d='M470 60 L336 196 L470 310' fill='none' stroke='#ffffff' stroke-width='4'/><path d='M330 192 H540' stroke='#d9b98a' stroke-width='6'/><path d='M536 178 L566 192 L536 206 Z' fill='#cfd6df'/><circle cx='320' cy='96' r='36' fill='#e0a878'/><path d='M298 112 Q320 142 350 110 Q350 134 322 138 Q300 136 298 112 Z' fill='#2a1d18'/><path d='M280 86 Q276 30 322 26 Q366 28 360 84 Q320 66 280 86 Z' fill='#ffffff'/><path d='M282 78 Q320 56 360 76' fill='none' stroke='#c23a2e' stroke-width='9'/><path d='M322 26 Q330 4 352 8 Q340 20 336 30 Z' fill='#c23a2e'/><circle cx='336' cy='94' r='4' fill='#1d1d2b'/></svg>",
+    "estribo_bota": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 520 520\"><path d='M250 0 V90' stroke='#7a4a24' stroke-width='34'/><rect x='222' y='66' width='56' height='44' rx='8' fill='#f5c542'/><path d='M250 100 Q120 180 104 420' fill='none' stroke='#aab5c1' stroke-width='22'/><path d='M150 60 H290 L300 300 Q380 330 440 372 Q466 396 456 420 H250 L236 424 L226 500 H168 L160 420 Q140 380 146 330 Z' fill='#94294b'/><path d='M150 60 H196 Q180 250 190 420 L186 500 H168 L160 420 Q140 380 146 330 Z' fill='#6e1a36'/><path d='M166 424 H236 L226 500 H172 Z' fill='#3a2413'/><path d='M150 60 H290 L292 96 H148 Z' fill='#f5c542'/><path d='M210 160 q24 -30 48 0 q-24 30 -48 0 M212 230 q24 -30 48 0 q-24 30 -48 0' fill='#f5c542'/><path d='M250 408 H452 Q462 424 444 430 H250 Z' fill='#3a2413'/><path d='M250 100 Q400 180 416 440' fill='none' stroke='#dfe6ec' stroke-width='22'/><path d='M244 432 H424 Q436 432 436 446 Q436 460 424 460 H244 Q232 460 232 446 Q232 432 244 432 Z' fill='#dfe6ec'/><path d='M240 452 H430' stroke='#8f9aa6' stroke-width='8'/></svg>",
+    "zapato_rojo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 520 400\"><ellipse cx='260' cy='384' rx='220' ry='10' fill='#000000' opacity='0.18'/><path d='M56 120 Q60 80 96 84 L190 110 Q220 170 300 196 L430 232 Q486 252 484 300 L480 316 H250 Q190 250 130 250 L120 250 Q60 210 56 120 Z' fill='#f7f1e3'/><path d='M120 250 Q190 246 250 316 H480 L484 300 Q380 300 300 262 Q200 210 130 214 Q90 210 66 176 Q80 230 120 250 Z' fill='#ddd0b4'/><path d='M66 190 Q88 244 140 250 Q132 300 148 372 H72 Q86 300 58 180 Z' fill='#e8313b'/><path d='M66 190 Q76 230 100 244 Q92 300 100 372 H72 Q86 300 58 180 Z' fill='#b81f2b'/><path d='M250 312 H484 Q488 332 470 334 H270 Q250 330 240 306 Z' fill='#e8313b'/><path d='M206 128 Q150 60 120 100 Q110 140 200 146 Q290 160 300 118 Q290 70 214 128 Z' fill='#e8313b'/><path d='M198 140 L160 196 L186 190 L204 206 L214 146 L250 190 L262 170 L290 172 L224 136 Z' fill='#c22732'/><circle cx='208' cy='136' r='18' fill='#f5c542'/></svg>",
+    "tacon_aguja": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 500 400\"><ellipse cx='250' cy='386' rx='210' ry='10' fill='#000000' opacity='0.18'/><path d='M50 110 Q58 70 100 74 Q124 110 190 170 Q270 240 370 290 Q450 310 464 340 Q466 362 440 362 H330 Q240 340 180 260 Q140 214 108 200 Q104 290 98 376 H76 Q74 270 62 190 Q44 150 50 110 Z' fill='#3b2a6b'/><path d='M62 190 Q74 230 76 376 H98 Q104 290 108 200 Q90 196 62 190 Z' fill='#271b4c'/><path d='M330 362 Q240 340 180 260 Q140 214 108 200 Q160 210 210 256 Q280 320 360 346 Q420 356 464 348 Q462 362 440 362 Z' fill='#271b4c'/><path d='M100 74 Q124 110 190 170 Q270 240 370 290' fill='none' stroke='#8d74e0' stroke-width='9' stroke-linecap='round'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Jinetes persas del siglo X usaban tacón para sujetar el pie al estribo y disparar el arco; Luis XIV reservó los tacones rojos a los suyos; los hombres los dejaron en el siglo XVIII", "fuente": "Google Arts & Culture, «The High Life: A History of Men in Heels» (https://artsandculture.google.com/story/the-high-life-a-history-of-men-in-heels/iQJCgMgwSKV5Kw)" },
+    { "dato": "Una misión persa los llevó a Europa en 1599; Luis XIV usaba tacones de unas 4 pulgadas (10 cm); las mujeres los adoptaron en el siglo XVII", "fuente": "Today I Found Out (https://www.todayifoundout.com/index.php/2013/06/high-heels-were-popular-among-men-before-women/)" }
+  ],
+  "nota": "Se habla del tacón de montar persa, el origen más aceptado del tacón europeo; hubo otros zapatos altos antes, como los de plataforma. Las fuentes ponen a los jinetes en el siglo IX o X, y el abandono masculino entre 1730 y 1800."
+}
