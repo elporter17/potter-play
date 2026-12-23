@@ -395,13 +395,13 @@ export function crearRender(C, { root }) {
     if (conCaja) intento(118, 70, 3); else if (!intento(132, 84, 2)) intento(132, 70, 3);
     return { size, filas, y: conCaja ? 318 : 400 };
   })();
-  const ganchoY = conCaja || !gancho ? 720 : Math.max(720, tituloL.y + (tituloL.filas.length - 1) * tituloL.size * 1.02 + tituloL.size * 0.6 + 50 + gancho.filas.length * gancho.size * 0.55);
+  const ganchoY = conCaja || !gancho ? 720 : 1495; // bajo las caras y bajo los subtítulos, que ya corren en el primer segundo
 
   function portada(t) {
     if (C.fragmento || comico) return;
     const k = t < 1.4 ? 1 : 1 - ease((t - 1.4) / 0.4); if (k <= 0) return;
     ctx.save(); ctx.globalAlpha = k;
-    if (!conCaja) { ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.fillRect(0, 0, W, H); }
+    if (!conCaja) { ctx.save(); ctx.globalCompositeOperation = 'color-dodge'; ctx.fillStyle = 'rgb(120,112,100)'; ctx.fillRect(0, 0, W, H); ctx.restore(); } // la escena se aclara: en la cuadrícula del perfil se tiene que ver quién sale
     const gr = ctx.createLinearGradient(0, 0, 0, 900); gr.addColorStop(0, 'rgba(0,0,0,0.78)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, 900);
     // Título grande (serif) con brillo rojo
     const P = ep.portada || {}, { size, filas } = tituloL; ctx.font = `900 ${size}px "Playfair Display"`;
