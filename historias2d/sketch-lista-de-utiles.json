@@ -1,0 +1,24 @@
+{
+  "tipo": "sketch",
+  "titulo": "La lista de útiles",
+  "gancho": "La lista de útiles de este año",
+  "descripcion": "Pedían jabón, escobas y una libra de carne. Humor catracho con personajes inventados.",
+  "fondo": "pulperia",
+  "personajes": ["senora", "mirna"],
+  "lineas": [
+    "senora (cuenta, con papel): Mirna, la lista de la escuela: doce cuadernos y seis *resmas*.",
+    "mirna (sorpresa): ¿Seis resmas? ¿Va a estudiar o a poner una *imprenta*?",
+    "senora (reclamo): ¡Y esto! Cuatro rollos de papel *higiénico*.",
+    "mirna (seco): Es que ahora la tarea viene *pesada*.",
+    "senora (cuenta, con papel): Jabón, dos escobas, un *foco*…",
+    "mirna (sospecha): ¿Y seguro que esa es la lista de la *escuela*?",
+    "senora (duda): Aquí dice «útiles».",
+    "mirna (seco, giro): Dele vuelta. Esa es la lista de la *maestra* para su casa.",
+    "senora (susto): ¡Por eso pedía una libra de *carne*!",
+    "mirna (pregunta): ¿Y el año pasado?",
+    "senora (pena): El año pasado le compré hasta la *estufa*.",
+    "mirna (pedir): Denle like y sígannos, los que todavía deben los útiles.",
+    "mirna (pregunta): ¿Y ahora qué va a hacer?",
+    "senora (descaro, remate): Ir a almorzar allá. Si yo puse la cocina, me toca *repetir*."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "tipo": "sketch",
+  "titulo": "La cita de internet",
+  "gancho": "Conocer en persona a tu cita de internet",
+  "descripcion": "La foto era de cuando las fotos se revelaban. Humor catracho con personajes inventados.",
+  "fondo": "calle_barrio",
+  "personajes": {
+    "franklin": { "crear": { "genero": "m", "edad": "adulto", "nombre": "Franklin" }, "pelo": { "estilo": "calvo" }},
+    "wendy": { "crear": { "genero": "f", "edad": "adulto", "nombre": "Wendy" }}
+  },
+  "lineas": [
+    "wendy (sospecha): ¿Usted es Franklin? En la foto tenía *pelo*.",
+    "franklin (excusa): Es que esa foto es de hace *poquito*.",
+    "wendy (pregunta): ¿Cuánto es poquito?",
+    "franklin (culpa): De cuando las fotos se *revelaban*.",
+    "wendy (reclamo): ¡Y puso que medía uno *ochenta*!",
+    "franklin (descaro): Eso es contando la *autoestima*.",
+    "wendy (sospecha): ¿Y lo de «empresario»?",
+    "franklin (orgullo): Tengo tres empresas. Las tres me están *buscando*.",
+    "franklin (sospecha, giro): ¿Y usted? En su foto salían dos muchachas. ¿Cuál *era*?",
+    "wendy (culpa): La que *tomó* la foto.",
+    "franklin (alivio): Entonces estamos *a mano*.",
+    "wendy (pedir): Denle like y sígannos, los que también usan filtro.",
+    "franklin (picaro): Empecemos de cero, Wendy. Sin *mentiras*.",
+    "wendy (alivio): Me parece. Yo soy *divorciada*.",
+    "franklin (susto, remate): Qué bonito. Yo soy casado… y ella viene ahí *atrás*."
+  ]
+}

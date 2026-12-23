@@ -1,0 +1,29 @@
+{
+  "tipo": "sketch",
+  "titulo": "Se lo cuido, jefe",
+  "gancho": "«Se lo cuido, jefe»",
+  "descripcion": "Nadie lo tocó… desde que se lo llevaron. Humor catracho con personajes inventados.",
+  "fondo": "calle_barrio",
+  "personajes": {
+    "pancho": { "crear": { "genero": "m", "edad": "adulto", "nombre": "Pancho" }, "accesorios": ["gorra_reves"] },
+    "ernesto": { "crear": { "genero": "m", "edad": "mayor", "oficio": "jubilado", "nombre": "Don Ernesto" }}
+  },
+  "lineas": [
+    "pancho (saludo): ¡Se lo cuido, *jefe*!",
+    "ernesto (reclamo): ¿Cuidarme qué? ¡Si vengo a *pie*!",
+    "pancho (explica): Le cuido el lugar, por si un día trae *carro*.",
+    "ernesto (sospecha): ¿Y cuánto cobra?",
+    "pancho (orgullo): Veinte. Con sombra, *treinta*.",
+    "ernesto (seco): ¿Y si no le pago?",
+    "pancho (amenaza): Después no diga que le rayaron los *zapatos*.",
+    "ernesto (seco, giro): Carro sí tenía. Usted me lo cuidó *ayer*.",
+    "pancho (culpa): Ah… ¿Uno *rojo*?",
+    "ernesto (furia): ¡Uno rojo! ¿Y dónde *está*?",
+    "pancho (mentira): Bien cuidado, jefe. Desde que se lo llevaron, nadie lo ha *tocado*.",
+    "pancho (pedir): Denle like y sígannos, que eso también se los cuido.",
+    "ernesto (reclamo): ¿Y usted qué hizo cuando se lo *llevaban*?",
+    "pancho (orgullo): Les cobré el *parqueo*.",
+    "ernesto (furia): ¿Y por qué no *gritó*?",
+    "pancho (descaro, remate): Sí grité, jefe: «¡Dele, dele, dele! ¡*Quiebre*, quiebre!»"
+  ]
+}

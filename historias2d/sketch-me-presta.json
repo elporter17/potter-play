@@ -1,0 +1,27 @@
+{
+  "tipo": "sketch",
+  "titulo": "¿Me presta?",
+  "gancho": "El vecino que todo lo pide prestado",
+  "descripcion": "Lo invitó a cenar… en su propia mesa. Humor catracho con personajes inventados.",
+  "fondo": "sala_dia",
+  "personajes": {
+    "memo": { "crear": { "genero": "m", "edad": "joven", "nombre": "Memo" }},
+    "amilcar": { "crear": { "genero": "m", "edad": "mayor", "nombre": "Don Amílcar" }}
+  },
+  "lineas": [
+    "memo (saludo): ¡Vecino! ¿Me presta la *licuadora*?",
+    "amilcar (seco): Todavía no me devuelve la *escalera*.",
+    "memo (excusa): Es que la ocupo para bajar el *taladro*.",
+    "amilcar (sospecha): ¿Cuál taladro?",
+    "memo (culpa): El *suyo*.",
+    "amilcar (cuenta): La escalera, el taladro, la hielera, las *sillas*…",
+    "memo (idea, giro): Mejor venga a cenar a mi casa. Y así las *visita*.",
+    "amilcar (sospecha): ¿A cenar? ¿Y en qué *mesa*?",
+    "memo (descaro): En la suya. Quedó *preciosa* en mi sala.",
+    "amilcar (pregunta): ¿Y qué hay de cenar?",
+    "memo (picaro): Depende. ¿Qué tiene en la *refri*?",
+    "memo (pedir): Denle like y sígannos, que eso no hay que devolverlo.",
+    "amilcar (furia): ¡Se me va de mi *casa*!",
+    "memo (descaro, remate): Ya me voy, vecino, no se enoje. ¿Me presta el *carro*?"
+  ]
+}

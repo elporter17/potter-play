@@ -1,0 +1,29 @@
+{
+  "tipo": "sketch",
+  "titulo": "No hace nada",
+  "gancho": "«No hace nada», dijo la dueña del perro",
+  "descripcion": "El perro no hace nada. La factura, sí. Humor catracho con personajes inventados.",
+  "fondo": "calle_barrio",
+  "objetos": [{ "id": "perro", "x": 0.5, "y": 0.87, "delante": true }],
+  "personajes": {
+    "junior": { "crear": { "genero": "m", "edad": "joven", "oficio": "repartidor", "nombre": "Junior" }},
+    "senora": { "elenco": "senora" }
+  },
+  "lineas": [
+    "junior (susto): ¡Señora, agarre a ese *perro*!",
+    "senora (seco): No hace nada, joven.",
+    "junior (reclamo): ¡Me está viendo la *pierna*! ¡Y se está saboreando!",
+    "senora (explica): Es que es muy *cariñoso*.",
+    "junior (cuenta): Ya me mordió la bota, el pantalón y la *pizza*.",
+    "senora (pregunta): ¿La pizza también? ¿Y de qué *era*?",
+    "junior (furia): ¡De *jamón*!",
+    "senora (seco, giro): Ah, entonces no es el mío. El mío solo muerde *cobradores*.",
+    "junior (culpa, con papel): Es que… también traigo la *factura*.",
+    "senora (picaro): ¿Trae factura? ¡Venga, *Canelo*!",
+    "junior (susto): ¡No, no! ¡Cortesía de la *casa*!",
+    "senora (orgullo): ¿Ya ve? Hasta barato sale *Canelo*.",
+    "senora (pedir): Denle like y sígannos, que tampoco hacemos nada.",
+    "junior (duda): ¿Y entonces este perro de *quién* es?",
+    "senora (descaro, remate): No sé, joven. Venía con *usted*."
+  ]
+}

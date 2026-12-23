@@ -1,0 +1,25 @@
+{
+  "tipo": "sketch",
+  "titulo": "El propósito de año nuevo",
+  "gancho": "Los propósitos de año nuevo de siempre",
+  "descripcion": "La misma lista desde el dos mil diecinueve. Humor catracho con personajes inventados.",
+  "fondo": "sala_dia",
+  "personajes": ["wilmer", "karla"],
+  "lineas": [
+    "wilmer (orgullo): Karla, este año sí cambio. Ya hice mi *lista*.",
+    "karla (sospecha): A ver. ¿Y por qué dice dos mil *diecinueve*?",
+    "wilmer (excusa): Es que la lista buena no se bota, se *repasa*.",
+    "karla (cuenta, con papel): Uno: buscar trabajo. Dos: arreglar la *puerta*.",
+    "wilmer (descaro): Esa ya casi. Ya compré el *tornillo*.",
+    "karla (reclamo): ¡Eso fue hace cuatro *años*!",
+    "wilmer (orgullo): Y ahí está, nuevecito.",
+    "karla (seco, giro): Yo también hice mi lista. Y solo tiene una *cosa*.",
+    "wilmer (picaro): ¿Yo, mi amor?",
+    "karla (seco): Sí. Dice: sacar lo que no *sirve*.",
+    "wilmer (susto): ¿Y a qué hora pasa eso?",
+    "karla (pedir): Denle like y sígannos, antes de que pase el camión.",
+    "wilmer (suplica): ¡No, no! Hoy mismo *empiezo*.",
+    "karla (sospecha): ¿Hoy? ¿Y qué vas a hacer?",
+    "wilmer (descaro, remate): Pasar la lista en *limpio*."
+  ]
+}

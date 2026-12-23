@@ -1,0 +1,27 @@
+{
+  "tipo": "sketch",
+  "titulo": "Su llamada es muy importante",
+  "gancho": "Llamar para reportar que no hay internet",
+  "descripcion": "Para seguir fingiendo, marque cinco. Humor catracho con personajes inventados.",
+  "fondo": "sala_dia",
+  "personajes": {
+    "maquina": { "crear": { "genero": "f", "edad": "joven", "nombre": "La grabación" }},
+    "oscar": { "elenco": "oscar" }
+  },
+  "lineas": [
+    "maquina (explica, por telefono): Gracias por llamar. Su llamada es muy *importante*.",
+    "oscar (alivio): ¡Por fin! Señorita, no tengo *internet*.",
+    "maquina (explica, por telefono): Para reportar la falla, entre a nuestra página de *internet*.",
+    "oscar (furia): ¡Que no tengo *internet*!",
+    "maquina (seco, por telefono): Usted dijo: «quiero *más* internet».",
+    "oscar (reclamo): ¡No! ¡Quiero hablar con una *persona*!",
+    "maquina (seco, giro, por telefono): Todas las personas están ocupadas… *almorzando*.",
+    "oscar (sospecha): ¿Desde *ayer*?",
+    "maquina (excusa, por telefono): Es que hubo *pastel*.",
+    "oscar (sospecha): Un momento. ¿Usted es una *grabación*?",
+    "maquina (culpa, por telefono): Para seguir fingiendo, marque *cinco*.",
+    "oscar (pedir): Denle like y sígannos, que aquí sí contestamos.",
+    "oscar (suplica): Señorita, solo dígame cuándo lo *arreglan*.",
+    "maquina (picaro, remate, por telefono): Ya casi, caballero. No cuelgue, que ya viene la *cancioncita*."
+  ]
+}

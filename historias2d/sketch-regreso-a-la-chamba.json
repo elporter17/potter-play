@@ -1,0 +1,28 @@
+{
+  "tipo": "sketch",
+  "titulo": "El regreso a la chamba",
+  "gancho": "El primer día después de vacaciones",
+  "descripcion": "Las vacaciones la dejaron en blanco. Humor catracho con personajes inventados.",
+  "fondo": "oficina_dia",
+  "personajes": {
+    "digna": { "crear": { "genero": "f", "edad": "adulto", "oficio": "oficinista", "nombre": "Digna" }},
+    "beto": { "crear": { "genero": "m", "edad": "joven", "oficio": "oficinista", "nombre": "Beto" }}
+  },
+  "lineas": [
+    "digna (pena): Primer día de trabajo y ya quiero que sea *viernes*.",
+    "beto (seco): Señora, hoy es *lunes*.",
+    "digna (duda): ¿Y usted quién es? ¿Es *nuevo*?",
+    "beto (reclamo): ¿Nuevo? ¡Llevo ocho años *aquí*!",
+    "digna (excusa): Es que las vacaciones me dejaron en *blanco*.",
+    "beto (pregunta): ¿Y se acuerda de la clave de la *computadora*?",
+    "digna (culpa): Esa todavía anda en la *playa*.",
+    "beto (sospecha): ¿Y en qué *área* trabaja usted?",
+    "digna (descaro): En la que queda más cerca del *café*.",
+    "beto (seco, giro): Señora… yo a usted nunca la había *visto*.",
+    "digna (sorpresa): ¿Este no es el *banco*?",
+    "beto (seco): El banco es *enfrente*.",
+    "digna (pedir): Denle like y sígannos, los que tampoco querían volver.",
+    "beto (orden): Corra, que ya va *tarde*.",
+    "digna (descaro, remate): ¿Hasta enfrente? Uy, no. Mejor empiezo *mañana*."
+  ]
+}

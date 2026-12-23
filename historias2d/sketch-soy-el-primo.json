@@ -1,0 +1,28 @@
+{
+  "tipo": "sketch",
+  "titulo": "Soy el primo",
+  "gancho": "Cuando llega el cobrador",
+  "descripcion": "Tan guapo y tan endeudado. Humor catracho con personajes inventados.",
+  "fondo": "sala_dia",
+  "personajes": {
+    "chepe": { "elenco": "chepe" },
+    "ramiro": { "crear": { "genero": "m", "edad": "adulto", "oficio": "abogado", "nombre": "Ramiro" }}
+  },
+  "lineas": [
+    "ramiro (orden, con papel): ¡Chepe! Vengo por la cuota del *televisor*.",
+    "chepe (mentira): Chepe no está. Yo soy el *primo*.",
+    "ramiro (sospecha): Pues tiene la misma *cara*.",
+    "chepe (excusa): Es que en la familia solo alcanzó para *una*.",
+    "ramiro (cuenta, con papel): Su primo debe ocho *cuotas*.",
+    "chepe (pena): Pobre Chepe. Tan guapo y tan *endeudado*.",
+    "ramiro (picaro, giro): Qué lástima. Le traía un *premio*.",
+    "chepe (sorpresa): ¡Chepe soy *yo*!",
+    "ramiro (seco): Ya sé. El premio es que hoy solo vengo por el *televisor*.",
+    "chepe (culpa): Mejor hubiera sido el *primo*.",
+    "chepe (pedir): Denle like y sígannos, pero no digan dónde vivo.",
+    "ramiro (orden): Desconéctelo, que me lo *llevo*.",
+    "chepe (suplica): ¿Y no puede ser el lunes?",
+    "ramiro (sospecha): ¿Y por qué el lunes?",
+    "chepe (descaro, remate): Porque hoy hay partido. ¿Usted trajo *sillas*?"
+  ]
+}
