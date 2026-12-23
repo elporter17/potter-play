@@ -1,0 +1,91 @@
+{
+  "tipo": "sketch",
+  "titulo": "La fila del banco",
+  "gancho": "Tres horas de fila y se cae el sistema",
+  "ganchoDur": 3,
+  "descripcion": "Entró a la fila sin canas. Humor catracho con personajes inventados.",
+  "hashtags": ["honduras", "humorcatracho", "banco", "catrachos", "comedia"],
+  "muestra": { "fondos": ["banco"], "poses": [["a_mi_que", "a mí qué"], ["reclamar", "reclamar"], ["palma_frente", "palma"], ["secreto", "secreto"], ["mostrar", "mostrar"], ["desmayo", "desmayo"]], "expresiones": ["seco", "furia", "asombro", "picaro", "pena", "culpa"] },
+  "pronunciar": { "like": "laik" },
+  "personajes": {
+    "oscar": {
+      "nombre": "Óscar", "genero": "m", "edad": "adulto", "piel": "#cb9a70", "complexion": "medio", "ojos": "#4a2c18",
+      "pelo": { "estilo": "corto", "color": "#8f8a86" },
+      "ropa": { "tipo": "camiseta", "color": "#3aa66b", "interior": "#f7cf2d", "pantalon": "#4a5670", "zapatos": "#5a3420", "manga": "corta" },
+      "accesorios": ["barba", "ojeras"],
+      "voz": { "voz": "kokoro:em_alex", "tono": 0, "velocidad": 1.12 }, "subtitulo": "#A8F0C0"
+    },
+    "cajera": {
+      "nombre": "La cajera", "genero": "f", "edad": "joven", "piel": "#e0b48c", "ojos": "#3a2416",
+      "pelo": { "estilo": "cola", "color": "#2a1712" },
+      "ropa": { "tipo": "blusa", "color": "#f07f2e", "pantalon": "#2f4a6f" },
+      "accesorios": ["aretes", "lapiz_oreja"],
+      "voz": { "voz": "kokoro:ef_dora", "tono": 2, "velocidad": 1.1 }, "subtitulo": "#FFD0A0"
+    },
+    "senora": {
+      "nombre": "La señora de la preguntita", "genero": "f", "edad": "mayor", "piel": "#c9976e", "complexion": "robusto", "altura": 0.9, "ojos": "#3a2416",
+      "pelo": { "estilo": "rizado", "color": "#b9b2ae" },
+      "ropa": { "tipo": "vestido", "color": "#e86aa0", "pantalon": "#e86aa0", "zapatos": "#5a3420", "manga": "corta" },
+      "accesorios": ["collar", "aretes"],
+      "voz": { "voz": "kokoro:ef_dora", "tono": -2.5, "velocidad": 1.05 }, "subtitulo": "#FFC2DC"
+    }
+  },
+  "escenas": [
+    {
+      "fondo": "banco", "musica": 0.45,
+      "actores": [
+        { "id": "oscar", "x": 0.45, "z": 0.2, "pose": "brazos_abiertos", "expresion": "reclamo", "mira": "der", "mirada": "cajera" },
+        { "id": "cajera", "x": 0.74, "z": 0.62, "pose": "revisar", "expresion": "seco", "mira": "izq", "mirada": "oscar" },
+        { "id": "senora", "x": -0.2, "z": 0.1, "pose": "de_pie", "expresion": "inocente", "mira": "der", "mirada": "oscar" }
+      ],
+      "camara": { "plano": "dos", "a": "oscar", "con": "cajera", "acercar": 0.25 },
+      "lineas": [
+        { "quien": "oscar", "texto": "¡Por fin! Tres horas. ¡Yo entré aquí sin canas!", "acciones": [
+          { "en": -0.05, "quien": "oscar", "pose": "brazos_abiertos", "expresion": "reclamo", "sonido": "campanita" },
+          { "en": "@canas", "quien": "oscar", "pose": "rascarse" }
+        ] },
+        { "quien": "cajera", "texto": "Le falta la copia de la copia.", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "cajera", "dur": 0 }, "quien": "cajera", "pose": "mostrar", "objeto": "papel", "expresion": "seco" },
+          { "en": "fin", "quien": "oscar", "expresion": "asombro", "pose": "de_pie" }
+        ] },
+        { "quien": "senora", "texto": "Joven, déjeme pasar. Es solo una preguntita.", "acciones": [
+          { "en": -0.3, "quien": "senora", "a": 0.08, "velocidad": 2.2, "luego": "rogar" },
+          { "en": 0, "camara": { "plano": "completo", "a": "senora", "con": "oscar", "dur": 0 }, "quien": "oscar", "mira": "izq", "mirada": "senora", "expresion": "incredulo" }
+        ] },
+        { "quien": "oscar", "texto": "Eso dijo la de adelante, ¡y ya hizo testamento!", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "oscar", "dur": 0 }, "quien": "oscar", "pose": "reclamar", "expresion": "furia" },
+          { "en": "@testamento", "sonido": "impacto" }
+        ] },
+        { "quien": "cajera", "texto": "Uy. Se cayó el sistema.", "pausa": 0.05, "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "cajera", "dur": 0 }, "quien": "cajera", "expresion": "culpa", "pose": "a_mi_que", "objeto": "nada", "sonido": "sistema" },
+          { "en": "@sistema", "cambia": { "ventanilla": { "caido": true } } }
+        ] },
+        { "silencio": 0.7, "acciones": [ { "en": 0, "efecto": "zoom_seco", "quien": "oscar", "nivel": 2.6, "golpes": 3, "expresion": "asombro", "mirada": "camara", "mira": "der", "pose": "de_pie", "sonido": "tantan" } ] },
+        { "quien": "oscar", "texto": "¡Pues levántenlo!", "acciones": [ { "en": 0, "camara": { "plano": "dos", "a": "oscar", "con": "cajera", "dur": 0 }, "quien": "oscar", "pose": "rogar", "expresion": "pena", "mirada": "cajera" } ] },
+        { "quien": "cajera", "texto": "Uno le hace de todo… pero después de las tres ya no se levanta.", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "cajera", "dur": 0 }, "quien": "cajera", "expresion": "pena", "pose": "gesticular" }
+        ] },
+        { "quien": "senora", "texto": "Igualito a mi marido.", "pausa": 0, "acciones": [
+          { "en": 0, "camara": { "plano": "primer", "a": "senora", "dur": 0 }, "quien": "senora", "expresion": "seco", "pose": "de_pie", "mirada": "camara" },
+          { "en": "fin", "sonido": "redoble" }
+        ] },
+        { "silencio": 1.0, "acciones": [ { "en": 0.3, "camara": { "plano": "completo", "a": "senora", "con": "oscar", "dur": 0 }, "quien": "oscar", "mira": "izq", "mirada": "senora", "expresion": "asombro" } ] },
+        { "quien": "cajera", "texto": "Mientras vuelve, dele like y siga la cuenta. Eso sí funciona a cualquier hora.", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "cajera", "dur": 0 }, "quien": "cajera", "expresion": "guino", "pose": "secreto", "mirada": "camara" }
+        ] },
+        { "quien": "oscar", "texto": "A ver, señora. ¿Cuál era la preguntita?", "acciones": [ { "en": 0, "camara": { "plano": "completo", "a": "senora", "con": "oscar", "dur": 0 }, "quien": "oscar", "expresion": "cansado", "mira": "izq", "mirada": "senora" }, { "en": 0, "quien": "senora", "mirada": "oscar", "expresion": "inocente" } ] },
+        { "quien": "senora", "texto": "¿Aquí es la fila… o la salida?", "pausa": 0.05, "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "senora", "dur": 0 }, "quien": "senora", "pose": "a_mi_que" }
+        ] },
+        { "quien": "cajera", "texto": "¡Volvió el sistema! Empezamos de nuevo: ¡turno uno!", "pausa": 0, "acciones": [
+          { "en": 0, "camara": { "plano": "general", "dur": 0 }, "quien": "cajera", "pose": "dedo_arriba", "expresion": "sonrisa", "mirada": "camara", "sonido": "campanita" },
+          { "en": 0, "cambia": { "ventanilla": { "caido": false } } },
+          { "en": "@uno", "cambia": { "turno": { "numero": "01" } } },
+          { "en": "@uno", "quien": "oscar", "expresion": "susto", "pose": "desmayo", "mira": "izq" },
+          { "en": "fin", "sonido": "caida" }, { "en": "fin", "sonido": "trombon" }
+        ] },
+        { "silencio": 1.3, "acciones": [ { "en": 0.3, "quien": "senora", "mirada": "camara", "expresion": "seco" } ] }
+      ]
+    }
+  ]
+}

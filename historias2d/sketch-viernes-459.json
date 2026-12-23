@@ -1,0 +1,97 @@
+{
+  "tipo": "sketch",
+  "titulo": "Viernes, 4:59",
+  "gancho": "Viernes 4:59 y el jefe pide «un minutito»",
+  "ganchoDur": 3,
+  "descripcion": "El minutito del jefe dura hasta el lunes. Humor catracho con personajes inventados.",
+  "hashtags": ["honduras", "humorcatracho", "chamba", "viernes", "comedia"],
+  "muestra": { "fondos": ["oficina_dia"], "poses": [["puntillas", "puntillas"], ["rogar", "rogar"], ["manos_cintura", "cintura"], ["brazos_abiertos", "brazos"], ["secreto", "secreto"], ["reclamar", "reclamar"]], "expresiones": ["culpa", "asombro", "seco", "pena", "descaro", "furia"] },
+  "pronunciar": { "like": "laik", "4:59": "cuatro cincuenta y nueve" },
+  "personajes": {
+    "nelson": {
+      "nombre": "Nelson", "genero": "m", "edad": "joven", "piel": "#c99a72", "complexion": "delgado", "ojos": "#4a2c18",
+      "pelo": { "estilo": "raya", "color": "#20130f" },
+      "ropa": { "tipo": "camisa", "color": "#8fd0ee", "pantalon": "#3c4a63", "zapatos": "#5a3420" },
+      "accesorios": ["mochila", "ojeras"], "colores": { "mochila": "#e8493f" },
+      "voz": { "voz": "kokoro:em_alex", "tono": 1.5, "velocidad": 1.1 }, "subtitulo": "#9ED8FF"
+    },
+    "jefe": {
+      "nombre": "El licenciado", "genero": "m", "edad": "adulto", "piel": "#dbb08a", "complexion": "robusto", "ojos": "#3a2416",
+      "pelo": { "estilo": "calvo", "color": "#3a2a24" },
+      "ropa": { "tipo": "camisa", "color": "#ffffff", "pantalon": "#4a3b5c", "zapatos": "#2a1a18" },
+      "accesorios": ["bigote", "corbata", "lentes"],
+      "voz": { "voz": "kokoro:em_santa", "tono": -3, "velocidad": 1.05 }, "subtitulo": "#FFD9A0"
+    },
+    "abuela": {
+      "nombre": "La abuela", "genero": "f", "edad": "mayor", "piel": "#cf9d74", "complexion": "medio", "altura": 0.84, "ojos": "#3a2416",
+      "pelo": { "estilo": "moño", "color": "#d9d4d0" },
+      "ropa": { "tipo": "vestido", "color": "#8d5bc2", "pantalon": "#8d5bc2", "zapatos": "#5a3420" },
+      "accesorios": ["aretes", "lentes_redondos"],
+      "voz": { "voz": "kokoro:ef_dora", "tono": -2, "velocidad": 1 }, "subtitulo": "#E3CCFF"
+    }
+  },
+  "escenas": [
+    {
+      "fondo": "oficina_dia", "musica": 0.5,
+      "actores": [
+        { "id": "nelson", "x": 0.3, "z": 0.2, "pose": "puntillas", "expresion": "picaro", "mira": "der", "mirada": "der" },
+        { "id": "jefe", "x": 1.2, "z": 0.3, "pose": "de_pie", "expresion": "sonrisa", "mira": "izq", "mirada": "nelson" },
+        { "id": "abuela", "x": 1.25, "z": 0.28, "pose": "mostrar", "expresion": "sonrisa", "mira": "izq", "mirada": "nelson", "objeto": "lonchera" }
+      ],
+      "camara": { "plano": "dos", "a": "nelson", "acercar": 0.3 },
+      "lineas": [
+        { "quien": "nelson", "texto": "Cuatro cincuenta y nueve. ¡Hoy sí me voy temprano!", "acciones": [
+          { "en": -0.05, "quien": "nelson", "a": 0.44, "pose": "de_puntillas", "luego": "puntillas", "velocidad": 0.5 },
+          { "en": "fin", "quien": "jefe", "a": 0.8, "velocidad": 2.4 }
+        ] },
+        { "quien": "jefe", "texto": "¡Nelson! ¿Tenés un minutito?", "acciones": [
+          { "en": 0, "camara": { "plano": "completo", "a": "nelson", "con": "jefe", "dur": 0 }, "quien": "nelson", "pose": "de_pie", "expresion": "susto", "mirada": "camara", "sonido": "tantan" }
+        ] },
+        { "quien": "nelson", "texto": "El minutito del jefe dura hasta el lunes.", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "nelson", "dur": 0 }, "quien": "nelson", "pose": "secreto", "expresion": "seco", "mirada": "camara" }
+        ] },
+        { "quien": "jefe", "texto": "Es rapidito. ¡Solo son cuarenta páginas!", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "jefe", "dur": 0 }, "quien": "jefe", "pose": "gesticular", "expresion": "inocente" },
+          { "en": "@Solo", "quien": "jefe", "pose": "mostrar", "objeto": "papel", "sonido": "plop" }
+        ] },
+        { "quien": "nelson", "texto": "No puedo, licenciado. Se me murió mi abuela.", "acciones": [
+          { "en": 0, "camara": { "plano": "completo", "a": "nelson", "con": "jefe", "dur": 0 }, "quien": "nelson", "pose": "pecho", "expresion": "pena", "mirada": "jefe" }
+        ] },
+        { "quien": "jefe", "texto": "¿Otra vez? Van cuatro este año.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "jefe", "dur": 0 }, "quien": "jefe", "expresion": "incredulo", "pose": "manos_cintura", "objeto": "nada" } ] },
+        { "silencio": 0.6, "acciones": [ { "en": 0, "camara": { "plano": "primer", "a": "nelson", "dur": 0 }, "quien": "nelson", "expresion": "culpa", "mirada": "camara", "emote": "gota", "sonido": "plop" } ] },
+        { "quien": "nelson", "texto": "Es que mi abuelo era bien enamorado.", "acciones": [ { "en": 0, "quien": "nelson", "expresion": "descaro", "mirada": "jefe" } ] },
+        { "quien": "jefe", "texto": "Qué raro. Porque ahí te trajo el almuerzo.", "pausa": 0.05, "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "jefe", "dur": 0 }, "quien": "jefe", "expresion": "seco", "a": 0.9, "z": 0.75, "luego": "manos_cintura" },
+          { "en": 0.4, "quien": "abuela", "a": 0.7, "velocidad": 1.8, "luego": "mostrar" },
+          { "en": "fin", "sonido": "rayon" }
+        ] },
+        { "quien": "abuela", "texto": "¿Y a mí cuándo me enterraste, mijo?", "acciones": [
+          { "en": -0.05, "camara": { "plano": "completo", "a": "nelson", "con": "jefe", "dur": 0 }, "quien": "abuela", "expresion": "reclamo" },
+          { "en": 0, "quien": "nelson", "expresion": "asombro", "pose": "de_pie", "mirada": "abuela" }
+        ] },
+        { "quien": "nelson", "texto": "Dele like y siga la cuenta, abuelita, que de esta no salgo vivo.", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "nelson", "dur": 0 }, "quien": "nelson", "pose": "secreto", "expresion": "culpa", "mirada": "camara" }
+        ] },
+        { "quien": "jefe", "texto": "¡Estás despedido, Nelson!", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "jefe", "dur": 0 }, "quien": "jefe", "expresion": "furia", "pose": "reclamar", "sonido": "impacto" }
+        ] },
+        { "quien": "abuela", "texto": "Ay, Rigo… anoche no eras tan bravo.", "pausa": 0, "acciones": [
+          { "en": 0, "camara": { "plano": "medio", "a": "abuela", "con": "jefe", "dur": 0 }, "quien": "abuela", "expresion": "picaro", "pose": "manos_cintura", "mira": "der", "mirada": "jefe" },
+          { "en": "fin", "sonido": "rayon" }
+        ] },
+        { "silencio": 1.1, "acciones": [
+          { "en": 0, "camara": { "plano": "primer", "a": "nelson", "dur": 0 }, "quien": "nelson", "expresion": "asombro", "pose": "de_pie", "mirada": "camara" },
+          { "en": 0.55, "camara": { "plano": "primer", "a": "jefe", "dur": 0 }, "quien": "jefe", "expresion": "culpa", "pose": "de_pie", "mirada": "camara", "emote": "gota", "sonido": "plop" }
+        ] },
+        { "quien": "nelson", "texto": "¿Rigo?", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "nelson", "dur": 0 }, "quien": "nelson", "expresion": "incredulo", "mirada": "jefe" } ] },
+        { "quien": "jefe", "texto": "Te lo dije en la entrevista, mijo: aquí somos familia.", "pausa": 0, "acciones": [
+          { "en": 0, "camara": { "plano": "completo", "a": "nelson", "con": "jefe", "dur": 0 }, "quien": "jefe", "expresion": "orgullo", "pose": "brazos_abiertos", "mirada": "nelson" },
+          { "en": "@aquí", "quien": "jefe", "expresion": "guino", "pose": "dedo_arriba", "mirada": "camara" },
+          { "en": "@aquí", "quien": "abuela", "expresion": "guino", "mirada": "camara" },
+          { "en": "fin", "sonido": "redoble" }
+        ] },
+        { "silencio": 1.2, "acciones": [ { "en": 0.35, "camara": { "plano": "primer", "a": "nelson", "dur": 0 }, "quien": "nelson", "expresion": "susto", "mirada": "camara" } ] }
+      ]
+    }
+  ]
+}

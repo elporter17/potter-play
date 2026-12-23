@@ -14,12 +14,16 @@ import { ROOT } from './node-env.mjs';
 import { numerosEnPalabras } from './numeros.mjs';
 
 export const VOZ_DEFECTO = 'kokoro:em_alex';
+// Acento de Kokoro (2026-12-22): español latino, sin la z de España. VOZ_IDIOMA=es vuelve al de antes
+const idioma = () => process.env.VOZ_IDIOMA || 'es-419';
+// Para las cachés de voz: cambia cuando la misma frase pasa a sonar distinto (súbele el número si se toca voz.py)
+export const versionVoz = (voz = process.env.VOZ || VOZ_DEFECTO) => (voz.startsWith('kokoro:') ? `${idioma()}/1` : '');
 
 function motor(voz) {
   const [m, v] = voz.includes(':') ? voz.split(':') : ['piper', voz];
   if (m === 'kokoro') {
     const d = process.env.VOZ_KOKORO || path.join(ROOT, '.tools', 'kokoro');
-    return { pedido: { motor: m, voz: v, modelo: path.join(d, 'kokoro-v1.0.onnx'), voces: path.join(d, 'voices-v1.0.bin') }, archivo: path.join(d, 'kokoro-v1.0.onnx') };
+    return { pedido: { motor: m, voz: v, idioma: idioma(), modelo: path.join(d, 'kokoro-v1.0.onnx'), voces: path.join(d, 'voices-v1.0.bin') }, archivo: path.join(d, 'kokoro-v1.0.onnx') };
   }
   const archivo = path.join(process.env.VOZ_PIPER || path.join(ROOT, '.tools', 'voces'), `${v}.onnx`);
   return { pedido: { motor: 'piper', modelo: archivo }, archivo };
@@ -87,7 +91,8 @@ function narrarSapi(textos, nombre, velocidad, SR, log) {
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 }
 
-// textos → [Float32Array] en el mismo orden, o null si no hay Piper/voz
+// textos → [Float32Array] en el mismo orden, o null si no hay Piper/voz. «acentoOriginal» en el resultado = el acento latino
+// falló y alguna frase salió con el de España (no conviene guardarla en caché)
 // Hasta 3 intentos si el motor falla (2026-12-15: un video sin voz al principio es peor que 6 s de espera); null si el
 // motor no está instalado o si los 3 intentos fallan
 export function narrar(textos, op = {}) {
@@ -109,6 +114,8 @@ function narrarUna(textos, { SR = 44100, voz = process.env.VOZ || VOZ_DEFECTO, v
       // Sin modo UTF-8, Python en Windows lee «á» como «Ã¡» y la voz «lee las tildes»
       env: { ...process.env, PYTHONUTF8: '1', PYTHONIOENCODING: 'utf-8' } });
     if (r.status !== 0) { log(`Sin narración: Piper falló (${String(r.stderr).trim().slice(-300)})\n`); return undefined; }
-    return textos.map((_, i) => leerWav(path.join(dir, `${String(i).padStart(3, '0')}.wav`), SR));
+    const audios = textos.map((_, i) => leerWav(path.join(dir, `${String(i).padStart(3, '0')}.wav`), SR));
+    if (/"acento": "original"/.test(r.stdout) && idioma() !== 'es') { audios.acentoOriginal = true; log(`Voz con acento de España: ${String(r.stderr).trim().slice(-200)}\n`); }
+    return audios;
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 }

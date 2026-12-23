@@ -14,6 +14,7 @@ import { PLANOS } from './guion.mjs';
 import { envolvente } from './sonido.mjs';
 import { dibujarInserto } from './pantallas.mjs';
 import { relojDigital } from './fondos-depto.mjs';
+import { emote, rayasImpacto } from './comedia.mjs';
 
 const PX = 6.2; // píxeles por unidad del personaje con z = 0
 const CACHE_ESC = 1.5;
@@ -66,7 +67,7 @@ function pistaActor(a, escena, eventos, S) {
   return function estado(t) {
     let i = marcas.length - 1; while (i > 0 && marcas[i].t > t) i--;
     const s = marcas[i].st;
-    let x = s.x, z = s.z, poseQ;
+    let x = s.x, z = s.z, poseQ; const paso = S.comico ? 0.2 : 0.35; // la comedia cambia de pose de golpe
     const P = (nombre, tt) => preparar(poseBase(nombre, tt, s.sentado && !CICLOS[nombre]), S);
     if (s.mov && t < s.mov.t1) {
       const m = s.mov, k = (t - m.t0) / (m.t1 - m.t0); x = lerp(m.x0, m.x1, k); z = lerp(m.z0, m.z1, k);
@@ -74,11 +75,11 @@ function pistaActor(a, escena, eventos, S) {
     } else {
       if (s.mov) { x = s.mov.x1; z = s.mov.z1; }
       const cur = P(s.pose, t - s.poseT);
-      if (t - s.poseT < 0.35) { const prev = s.mov && Math.abs(s.poseT - s.mov.t1) < 1e-6 ? P(s.mov.andar, s.mov.t1 - s.mov.t0) : P(s.posePrev, t); poseQ = mezclar(prev, cur, easeInOut((t - s.poseT) / 0.35)); }
+      if (t - s.poseT < paso) { const prev = s.mov && Math.abs(s.poseT - s.mov.t1) < 1e-6 ? P(s.mov.andar, s.mov.t1 - s.mov.t0) : P(s.posePrev, t); poseQ = mezclar(prev, cur, easeInOut((t - s.poseT) / paso)); }
       else poseQ = cur;
     }
     const sa = t - s.saltoT; if (sa >= 0 && sa < 0.9) { poseQ = { ...poseQ, salto: poseQ.salto + (sa < 0.35 ? 12 * Math.sin(Math.PI * sa / 0.35) : 0), torso: poseQ.torso - 6 * Math.exp(-sa * 4) }; x += sa < 0.9 ? Math.sin(sa * 60) * 2 * (1 - sa) : 0; }
-    const expr = mezclarExpr(s.exprPrev, s.expr, easeInOut((t - s.exprT) / 0.3));
+    const expr = mezclarExpr(s.exprPrev, s.expr, easeInOut((t - s.exprT) / (S.comico ? 0.14 : 0.3)));
     let parp = 0; for (const b of parpados) { const d = t - b; if (d >= 0 && d < 0.16) parp = 1 - Math.abs(d - 0.08) / 0.08; }
     return { x, z, pose: poseQ, expr, mira: s.mira, mirada: s.mirada, objeto: s.objeto, visible: s.visible, parpadeo: clamp(parp), ondas: s.ondas, desv: s.desvT != null ? clamp((t - s.desvT) / s.desvDur) : 0 };
   };
@@ -121,7 +122,7 @@ function textoFilas(ctx, L, cy, { activo = -1, color = '#fff', colorActivo = '#F
 /* ---------- renderer ---------- */
 export function crearRender(C, { root }) {
   fuentes(root);
-  const { g, ep, escenas, lineas, personajes } = C, estilo = g.estilo || {};
+  const { g, ep, escenas, lineas, personajes } = C, comico = g.tipo === 'sketch', estilo = { ...(comico ? { vineta: 0.1, grano: 0, tonoFrio: 0 } : {}), ...(g.estilo || {}) };
   const cv = createCanvas(W, H), ctx = cv.getContext('2d'), aux = createCanvas(W, H), actx = aux.getContext('2d');
   const caches = new Map();
   const fondoCache = (nombre, dia) => { const k = nombre + (dia ? ':dia' : ''); if (!caches.has(k)) { const c = createCanvas(W * CACHE_ESC, H * CACHE_ESC), x = c.getContext('2d'); x.scale(CACHE_ESC, CACHE_ESC); FONDOS[nombre].pintar(x, { dia: !!dia }); caches.set(k, c); } return caches.get(k); };
@@ -135,7 +136,7 @@ export function crearRender(C, { root }) {
     e.pistas = {};
     for (const a of e.spec.actores || []) e.pistas[a.id] = pistaActor(a, e, evs.filter((v) => v.quien === a.id), personajes[a.id]);
     e.camaras = [{ t: e.ini, ...(e.spec.camara || { plano: 'general' }), dur: 0 }, ...evs.filter((v) => v.camara).map((v) => ({ dur: 1.4, ...v.camara, t: v.t }))];
-    e.efs = evs.filter((v) => v.efecto);
+    e.efs = evs.filter((v) => v.efecto); e.emotes = evs.filter((v) => v.emote);
     e.cambios = evs.filter((v) => v.cambia).sort((p, q) => p.t - q.t);
     e.pantallas = evs.filter((v) => v.pantalla).sort((p, q) => p.t - q.t);
     // Objetos: los fijos del fondo + los de la escena (mismo id = se ajusta el fijo)
@@ -181,7 +182,8 @@ export function crearRender(C, { root }) {
       if (typeof id === 'string' && estados[id]) {
         const s = estados[id], cab = s.cabeza;
         cx = cab[0];
-        if (z0 >= 1.5) cy = cab[1] + 230 / z0; else if (z0 > 1.05) cy = (cab[1] + s.pies) / 2 + 20; else cy = H / 2;
+        if (comico) { const otro = c.con && estados[c.con]; if (otro) cx = (cab[0] + otro.cabeza[0]) / 2; cy = (otro ? (cab[1] + otro.cabeza[1]) / 2 : cab[1]) + (z0 >= 1.5 ? 250 : 330) / z0; } // la cara queda en el tercio de arriba, lejos del subtítulo
+        else if (z0 >= 1.5) cy = cab[1] + 230 / z0; else if (z0 > 1.05) cy = (cab[1] + s.pies) / 2 + 20; else cy = H / 2;
       } else if (Array.isArray(id)) { cx = id[0] * W; cy = id[1] * H; }
       if (c.x != null) cx = c.x * W; if (c.y != null) cy = c.y * H;
       return { z: Math.max(1, z0), cx, cy, temblor: c.temblor ?? 0.25 };
@@ -191,6 +193,10 @@ export function crearRender(C, { root }) {
     if (i > 0 && e.camaras[i].dur > 0) { const k = easeInOut((t - e.camaras[i].t) / e.camaras[i].dur); if (k < 1) { const prev = desde(e.camaras[i - 1]); res = { z: lerp(prev.z, cur.z, k), cx: lerp(prev.cx, cur.cx, k), cy: lerp(prev.cy, cur.cy, k), temblor: lerp(prev.temblor, cur.temblor, k) }; } }
     // Golpe: acerca de un tirón y vuelve
     for (const f of e.efs) if (f.efecto === 'golpe' && t >= f.t && t < f.t + 1.2) res.z *= 1 + 0.08 * Math.exp(-(t - f.t) / 0.25);
+    // Zoom seco: salta a la cara de «quien» en 1–3 golpes y se queda ahí (o.dur; por defecto, hasta el siguiente plano)
+    for (const f of e.efs) if (f.efecto === 'zoom_seco' && t >= f.t && t < f.t + (f.dur ?? 99) && f.t >= e.camaras[i].t) {
+      const n = f.golpes ?? 1, d = t - f.t, paso = Math.min(n - 1, Math.floor(d / 0.24)), k = (paso + ease((d - paso * 0.24) / 0.07)) / n, s = estados[f.quien];
+      const z1 = lerp(res.z, (f.nivel ?? 2.3) * (1 + 0.02 * d), k); if (s) { res.cx = lerp(res.cx, s.cabeza[0], k); res.cy = lerp(res.cy, s.cabeza[1] + 250 / z1, k); } res.z = z1; }
     const z = res.z; res.cx = clamp(res.cx, W / 2 / z, W - W / 2 / z); res.cy = clamp(res.cy, H / 2 / z, H - H / 2 / z);
     let ox = (ruido1(t * 0.6, 3) - 0.5) * 18 * res.temblor, oy = (ruido1(t * 0.5, 7) - 0.5) * 14 * res.temblor, rot = (ruido1(t * 0.4, 11) - 0.5) * 0.008 * res.temblor;
     for (const f of e.efs) if (f.efecto === 'incendio' && t >= f.t && t < f.t + 1.2) { const a = 22 * (1 - (t - f.t) / 1.2); ox += Math.sin(t * 61) * a; oy += Math.cos(t * 53) * a; }
@@ -204,7 +210,8 @@ export function crearRender(C, { root }) {
     if (sp.repaso) { // «Anteriormente»: cuadros cortos de partes anteriores, sin color, con grano y un destello en cada corte
       const n = e.subs.length, d = (e.fin - e.ini) / n, i = clamp(Math.floor((t - e.ini) / d), 0, n - 1), s = e.subs[i];
       dibujarEscena(c, s, t); desaturar(c, 0.85, '#b08a5a', 0.18); grano(c, t, 0.22); rayas(c, 0.08);
-      const k = t - s.ini; if (k < 0.18) { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = `rgba(255,255,255,${0.7 * (1 - k / 0.18)})`; c.fillRect(0, 0, W, H); c.restore(); }
+      const k = t - s.ini; if (k < 0.18 && s.ini > 0) { // el primero no lleva destello: el cuadro 0 es la portada
+        c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = `rgba(255,255,255,${0.7 * (1 - k / 0.18)})`; c.fillRect(0, 0, W, H); c.restore(); }
       return nada;
     }
     if (sp.dividida) { // pantalla dividida: dos escenas en mitades verticales con un leve desfase
@@ -225,7 +232,7 @@ export function crearRender(C, { root }) {
     }
     // Estado de cada actor (antes de la cámara, que los sigue)
     const estados = {};
-    for (const a of sp.actores || []) { const s = e.pistas[a.id](t), S = personajes[a.id]; const y = a.y != null ? a.y * H : pisoY(s.z), px = PX * (a.escala ?? escalaZ(s.z));
+    for (const a of sp.actores || []) { const s = e.pistas[a.id](t), S = personajes[a.id]; if (S.comico) s.pose = vida(s, a.id, t); const y = a.y != null ? a.y * H : pisoY(s.z), px = PX * (a.escala ?? escalaZ(s.z));
       const K = esqueleto(s.pose, S); estados[a.id] = { ...s, S, y, px, alfa: a.alfa, silueta: a.silueta, hueco: a.detras ? F.hueco : a.recorte ? [a.recorte[0] * W, a.recorte[1] * H, (a.recorte[2] - a.recorte[0]) * W, (a.recorte[3] - a.recorte[1]) * H] : null, cabeza: [s.x + K.cab[0] * px * (s.mira < 0 ? -1 : 1), y + K.cab[1] * px], pies: y }; }
     const cam = camara(e, t, estados), z = cam.z;
     const M = [z * Math.cos(cam.rot), z * Math.sin(cam.rot), -z * Math.sin(cam.rot), z * Math.cos(cam.rot), W / 2 - cam.cx * z + cam.ox, H / 2 - cam.cy * z + cam.oy];
@@ -235,15 +242,17 @@ export function crearRender(C, { root }) {
     if (sp.lluvia && F.ventanas?.length) lluviaVentana(c, F.ventanas, t, typeof sp.lluvia === 'number' ? sp.lluvia : 1);
     if (I > 0) for (const [x, y, w, h] of F.ventanas || []) { c.fillStyle = `rgba(225,235,255,${0.85 * I})`; c.fillRect(x, y, w, h); }
     const luces = [];
-    const objetos = (delante) => { for (const o0 of e.objetos) { if (!!o0.delante !== delante) continue;
+    // delante: false (detrás de todos) | true (delante de todos) | 'capa': entre los actores según su z (el mostrador de una tienda)
+    const objetos = (delante, z0 = 0, z1 = 0) => { for (const o0 of e.objetos) { if (delante === 'capa' ? !(o0.capa != null && o0.capa > z0 && o0.capa <= z1) : o0.capa != null || !!o0.delante !== delante) continue;
       let o = o0, tc = t - e.ini; for (const cb of e.cambios) if (cb.t <= t && cb.cambia[o0.id]) { o = { ...o, ...cb.cambia[o0.id] }; tc = t - cb.t; }
       if (o.oculto) continue;
       const oz = o.z ?? 0.3, y = o.y != null ? o.y * H : pisoY(oz), s = escalaZ(oz) * (o.escala ?? 1);
       let ab = o.abierta ?? 0; if (o.id === 'puerta') for (const f of e.efs) if (f.efecto === 'puerta' && t >= f.t) ab = lerp(ab, f.abrir ?? 1, easeInOut((t - f.t) / (f.dur ?? 1.4)));
       const l = OBJETOS[o.id](c, (o.x ?? 0.5) * W, y, s, t, { ...o, abierta: ab, ts: t - e.ini, tc, nivel: o.voz ? nivelVoz(o.voz, t) : o.nivel, S: o.retrato ? personajes[o.retrato] : null }); if (l) luces.push(l); } };
     objetos(false);
-    for (const id of Object.keys(estados).sort((p, q) => estados[q].z - estados[p].z)) {
-      const s = estados[id]; if (!s.visible) continue;
+    let capaT = Infinity; const orden = Object.keys(estados).sort((p, q) => estados[q].z - estados[p].z);
+    for (const id of orden) {
+      const s = estados[id]; objetos('capa', s.z, capaT); capaT = Math.min(capaT, s.z); if (!s.visible) continue;
       const otro = typeof s.mirada === 'string' && estados[s.mirada];
       const g0 = s.pose.giro, mir = s.mirada === 'camara' ? [-0.55 * g0, 0] : s.mirada === 'arriba' ? [0.2, -1] : s.mirada === 'abajo' ? [0.2, 0.9] : s.mirada === 'izq' ? [-s.mira, 0] : s.mirada === 'der' ? [s.mira, 0] : otro ? [Math.sign(otro.x - s.x) * s.mira, 0] : [0.5, 0];
       mir[0] += (ruido1(t * 1.3, hash(id) % 97) - 0.5) * 0.25;
@@ -263,9 +272,10 @@ export function crearRender(C, { root }) {
       if (r.emisor) luces.push(r.emisor.tipo === 'cono' ? r.emisor : { ...r.emisor, tipo: 'punto', radio: r.emisor.alcance * 1.5 });
       if (s.ondas && r.emisor) ondasDe(c, r.emisor.x, r.emisor.y, s.px, s.mira, t);
     }
-    objetos(true);
+    objetos('capa', -Infinity, capaT); objetos(true);
+    for (const m of e.emotes) { const d = t - m.t, D = m.dur ?? 1.3, s = estados[m.quien]; if (d >= 0 && d < D && s?.visible) emote(c, m.emote, s.cabeza[0], s.cabeza[1], s.px, m.lado === 'izq' ? -1 : 1, d, D); }
     // Luz de relleno en planos cerrados: la cara se ve aunque el cuarto esté a oscuras
-    const relleno = clamp((z - 1.35) / 0.9);
+    const relleno = comico ? 0 : clamp((z - 1.35) / 0.9);
     if (relleno > 0) for (const s of Object.values(estados)) if (s.visible && s.desv < 1) luces.push({ tipo: 'punto', x: s.cabeza[0], y: s.cabeza[1] + 3 * s.px, radio: 70 * s.px, color: '#c4d2ee', fuerza: 0.34 * relleno });
     const exterior = !!F.exterior;
     const nb = sp.niebla === true ? 0.7 : sp.niebla ?? (exterior ? F.niebla ?? 0.7 : 0); if (nb) niebla(c, t, { fuerza: nb, y: exterior ? 1300 : 1450 });
@@ -281,7 +291,14 @@ export function crearRender(C, { root }) {
     if (sp.reflejo && e.subs?.[0]) reflejo(c, e, t);
     if (sp.video) videoCamara(c, sp.video, t - e.ini, t, e.recorte);
     efectosPantalla(c, e, t);
+    for (const f of e.efs) if (f.efecto === 'rayas' && t >= f.t && t < f.t + (f.dur ?? 0.7)) { const s = estados[f.quien], foco = s ? [(s.cabeza[0] - cam.cx) * z + W / 2, (s.cabeza[1] - cam.cy) * z + H / 2] : [W / 2, 700]; rayasImpacto(c, foco, clamp(((f.dur ?? 0.7) - (t - f.t)) / 0.25), Math.round(t * FPS)); }
     return { cam, estados };
+  }
+
+  // Vida del personaje cómico: cabecea y rebota con su propia voz, respira cuando calla y gira la cara si mira a cámara
+  function vida(s, id, t) {
+    const h = hablaDe(id, t), a = h ? h.abre : 0, f = hash(id) % 7, P = s.pose;
+    return { ...P, giro: s.mirada === 'camara' ? P.giro * 0.3 : P.giro, cabeza: P.cabeza + (h ? Math.sin(t * 9 + f) * 3 * a : Math.sin(t * 1.9 + f) * 0.8), torso: P.torso + (h ? Math.sin(t * 6.3 + f) * 1.3 : Math.sin(t * 1.7 + f) * 0.5), salto: P.salto + (P.salto || s.mov ? 0 : a * 0.9) };
   }
 
   // Reflejo en un vidrio: otra vista (normalmente lo que está detrás del personaje) en espejo, aclarando lo que ya hay
@@ -370,14 +387,24 @@ export function crearRender(C, { root }) {
   const ultima = g.tipo !== 'serie' || n(ep) >= g.episodios.length;
   function n(e) { return e.parte; }
 
+  // Título de la portada. Sin reloj, número ni icono se busca que quepa en dos líneas; si no cabe, el gancho baja lo necesario
+  const conCaja = !!(ep.portada?.reloj || ep.portada?.numero || ep.portada?.icono);
+  const tituloL = (() => {
+    const anchoT = SEGURA.x1 - SEGURA.x0 - 20, pal = titulo.split(/\s+/); let size, filas;
+    const intento = (desde, hasta, max) => { for (size = desde; size >= hasta; size -= 4) { ctx.font = `900 ${size}px "Playfair Display"`; filas = []; let cur = ''; for (const w of pal) { const p = cur ? cur + ' ' + w : w; if (ctx.measureText(p).width > anchoT && cur) { filas.push(cur); cur = w; } else cur = p; } filas.push(cur); if (filas.length <= max && filas.every((f) => ctx.measureText(f).width <= anchoT)) return true; } return false; };
+    if (conCaja) intento(118, 70, 3); else if (!intento(132, 84, 2)) intento(132, 70, 3);
+    return { size, filas, y: conCaja ? 318 : 400 };
+  })();
+  const ganchoY = conCaja || !gancho ? 720 : Math.max(720, tituloL.y + (tituloL.filas.length - 1) * tituloL.size * 1.02 + tituloL.size * 0.6 + 50 + gancho.filas.length * gancho.size * 0.55);
+
   function portada(t) {
-    if (C.fragmento) return;
+    if (C.fragmento || comico) return;
     const k = t < 1.4 ? 1 : 1 - ease((t - 1.4) / 0.4); if (k <= 0) return;
     ctx.save(); ctx.globalAlpha = k;
+    if (!conCaja) { ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.fillRect(0, 0, W, H); }
     const gr = ctx.createLinearGradient(0, 0, 0, 900); gr.addColorStop(0, 'rgba(0,0,0,0.78)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, 900);
     // Título grande (serif) con brillo rojo
-    const P = ep.portada || {}, caja = P.reloj || P.numero || P.icono; const pal = titulo.split(/\s+/); let size = caja ? 118 : 132, filas;
-    for (; size >= 70; size -= 4) { ctx.font = `900 ${size}px "Playfair Display"`; filas = []; let cur = ''; for (const w of pal) { const p = cur ? cur + ' ' + w : w; if (ctx.measureText(p).width > SEGURA.x1 - SEGURA.x0 - 20 && cur) { filas.push(cur); cur = w; } else cur = p; } filas.push(cur); if (filas.length <= 3 && filas.every((f) => ctx.measureText(f).width <= SEGURA.x1 - SEGURA.x0 - 20)) break; }
+    const P = ep.portada || {}, { size, filas } = tituloL; ctx.font = `900 ${size}px "Playfair Display"`;
     const cx = (SEGURA.x0 + SEGURA.x1) / 2; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     if (P.numero) { // ventana encendida con un número escrito en el vaho
       ctx.save(); ctx.fillStyle = 'rgba(0,0,0,0.85)'; ctx.beginPath(); ctx.roundRect(cx - 250, 700, 500, 560, 30); ctx.fill(); const gv = ctx.createLinearGradient(0, 730, 0, 1230); gv.addColorStop(0, '#fff1cf'); gv.addColorStop(1, '#e7b56b'); ctx.fillStyle = gv; ctx.fillRect(cx - 220, 730, 440, 500);
@@ -389,14 +416,23 @@ export function crearRender(C, { root }) {
     if (P.reloj) { // reloj rojo enorme
       ctx.fillStyle = 'rgba(0,0,0,0.82)'; ctx.beginPath(); ctx.roundRect(cx - 400, 830, 800, 330, 40); ctx.fill(); ctx.strokeStyle = 'rgba(255,40,40,0.35)'; ctx.lineWidth = 4; ctx.stroke();
       relojDigital(ctx, ep.portada.reloj, cx, 995, 230); }
-    filas.forEach((f, i) => { const y = (caja ? 318 : 400) + i * size * 1.02; ctx.shadowColor = 'rgba(200,20,30,0.9)'; ctx.shadowBlur = 40; ctx.lineWidth = 12; ctx.strokeStyle = '#000'; ctx.strokeText(f, cx, y); ctx.fillStyle = '#F4EFE6'; ctx.fillText(f, cx, y); ctx.shadowBlur = 0; });
+    filas.forEach((f, i) => { const y = tituloL.y + i * size * 1.02; ctx.shadowColor = 'rgba(200,20,30,0.9)'; ctx.shadowBlur = 40; ctx.lineWidth = 12; ctx.strokeStyle = '#000'; ctx.strokeText(f, cx, y); ctx.fillStyle = '#F4EFE6'; ctx.fillText(f, cx, y); ctx.shadowBlur = 0; });
     ctx.restore();
+  }
+  // Sketch: la situación en una etiqueta blanca desde el primer cuadro (sin tapar la acción ni esperar a nadie)
+  const etiqueta = comico && ep.gancho ? maquetar(ctx, ep.gancho.split(/\s+/), { size: 60, min: 42, ancho: SEGURA.x1 - SEGURA.x0 - 70 }) : null;
+  function etiquetaSketch(t) {
+    const D = ep.ganchoDur ?? 3; if (!etiqueta || t > D + 0.2) return;
+    const L = etiqueta, k = t > D ? 1 - (t - D) / 0.2 : 1, lh = L.size * 1.16, cx = (SEGURA.x0 + SEGURA.x1) / 2, y0 = 196, giro = -0.018;
+    ctx.save(); ctx.globalAlpha = k; ctx.translate(cx, y0 + L.filas.length * lh / 2 + 14); ctx.rotate(giro); ctx.scale(1 + 0.05 * Math.exp(-t / 0.12), 1 + 0.05 * Math.exp(-t / 0.12)); ctx.font = `900 ${L.size}px Montserrat`; ctx.textBaseline = 'middle'; ctx.textAlign = 'center';
+    const an = Math.max(...L.filas.map((f) => f.ancho)) + 64, al = L.filas.length * lh + 30; ctx.fillStyle = 'rgba(40,20,20,0.35)'; ctx.beginPath(); ctx.roundRect(-an / 2 + 8, -al / 2 + 10, an, al, 24); ctx.fill(); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.roundRect(-an / 2, -al / 2, an, al, 24); ctx.fill(); ctx.strokeStyle = '#1d1514'; ctx.lineWidth = 7; ctx.stroke();
+    ctx.fillStyle = '#1d1514'; L.filas.forEach((f, i) => ctx.fillText(f.ws.join(' '), 0, (i - (L.filas.length - 1) / 2) * lh + 2)); ctx.restore();
   }
   function pastillaParte(t) {
     if (g.tipo !== 'serie' || t > 3.3 || C.fragmento) return;
     const a = t < 3 ? 1 : 1 - (t - 3) / 0.3, txt = ep.sello || `PARTE ${ep.parte}`;
     ctx.save(); ctx.globalAlpha = a; ctx.font = '900 46px Montserrat'; const w = ctx.measureText(txt).width + 60, cx = (SEGURA.x0 + SEGURA.x1) / 2;
-    const P = ep.portada || {}, py = P.reloj || P.numero || P.icono ? 176 : 205; ctx.fillStyle = 'rgba(190,18,40,0.95)'; ctx.beginPath(); ctx.roundRect(cx - w / 2, py, w, 70, 35); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, cx, py + 37); ctx.restore();
+    const py = conCaja ? 176 : 205; ctx.fillStyle = 'rgba(190,18,40,0.95)'; ctx.beginPath(); ctx.roundRect(cx - w / 2, py, w, 70, 35); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, cx, py + 37); ctx.restore();
   }
   // Cintillo de noticiero (hora + lugar) que entra desde la izquierda, en la franja segura sobre los subtítulos
   function cintillo(K, ts, resta) {
@@ -409,7 +445,7 @@ export function crearRender(C, { root }) {
     ctx.fillStyle = '#f4efe6'; ctx.fillRect(x0 + wh, y - 40, wt, 104); ctx.font = `900 ${size}px Montserrat`; ctx.fillStyle = '#121418'; ctx.fillText(txt, x0 + wh + 25, y + 13); ctx.restore();
   }
   function tarjeta(t) {
-    const a = t - C.finHistoria; if (a < 0 || C.fragmento) return;
+    const a = t - C.finHistoria; if (a < 0 || C.fragmento || comico) return;
     ctx.fillStyle = `rgba(0,0,0,${0.75 * clamp(a / 0.4)})`; ctx.fillRect(0, 0, W, H);
     const k = ease(a / 0.35), cx = (SEGURA.x0 + SEGURA.x1) / 2;
     ctx.save(); ctx.globalAlpha = clamp(a / 0.25); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -441,8 +477,8 @@ export function crearRender(C, { root }) {
     if (sig && t > e.fin - 0.45) { const k = (t - (e.fin - 0.45)) / 0.45; if (sig.transicion === 'negro') { ctx.fillStyle = `rgba(0,0,0,${easeInOut(k)})`; ctx.fillRect(0, 0, W, H); } if (sig.transicion === 'iris') iris(1 - easeInOut(k), focoPantalla(estados)); }
     acabado(ctx, { vineta: estilo.vineta ?? 0.6, grano: estilo.grano ?? 0.07, frame, tonoFrio: estilo.tonoFrio ?? 0.22 });
     // Textos
-    portada(t); pastillaParte(t);
-    if (t < 3.35 && !C.fragmento && gancho) { const a = t < 3 ? 1 : 1 - (t - 3) / 0.35; textoFilas(ctx, gancho, t < 1.6 ? 720 : lerp(720, 470, ease((t - 1.6) / 0.4)), { color: '#FFD23C', trazo: 12, alfa: a, escala: 0.94 + 0.06 * ease(t / 0.2) }); }
+    portada(t); pastillaParte(t); if (comico && !C.fragmento) etiquetaSketch(t);
+    if (t < 3.35 && !C.fragmento && !comico && gancho) { const a = t < 3 ? 1 : 1 - (t - 3) / 0.35; textoFilas(ctx, gancho, t < 1.6 ? ganchoY : lerp(ganchoY, 470, ease((t - 1.6) / 0.4)), { color: '#FFD23C', trazo: 12, alfa: a, escala: 0.94 + 0.06 * ease(t / 0.2) }); }
     if (e.spec.repaso && !C.fragmento) { const a = clamp((t - 1.5) / 0.3) * clamp((e.fin - t) / 0.3); if (a > 0) { ctx.save(); ctx.globalAlpha = a; ctx.font = '900 58px Montserrat'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; const cx = (SEGURA.x0 + SEGURA.x1) / 2, tx = 'ANTERIORMENTE';
       ctx.lineWidth = 10; ctx.strokeStyle = '#000'; ctx.strokeText(tx, cx, 1110); ctx.fillStyle = '#F4EFE6'; ctx.fillText(tx, cx, 1110); const w = ctx.measureText(tx).width; ctx.fillStyle = 'rgba(200,30,40,0.95)'; ctx.fillRect(cx - w / 2, 1150, w, 6); ctx.restore(); } }
     if (e.spec.rotulo && ts < 2.6) { const a = ts < 0.3 ? ts / 0.3 : ts > 2.2 ? 1 - (ts - 2.2) / 0.4 : 1; ctx.save(); ctx.globalAlpha = clamp(a); ctx.font = '900 112px "Playfair Display"'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';

@@ -18,7 +18,7 @@ export function hojaPersonajes(g) {
   const fondo = ctx.createLinearGradient(0, 0, 0, cv.height); fondo.addColorStop(0, '#1b2233'); fondo.addColorStop(1, '#0d111b'); ctx.fillStyle = fondo; ctx.fillRect(0, 0, cv.width, cv.height);
   const tmp = createCanvas(cw, caras), tc = tmp.getContext('2d');
   ids.forEach((id, k) => {
-    const d = g.personajes[id], S = normalizar(id, d), y0 = k * (fila + caras + cab);
+    const d = g.personajes[id], S = normalizar(id, d, { comico: g.tipo === 'sketch' }), y0 = k * (fila + caras + cab);
     etiqueta(ctx, `${d.nombre || id}  ·  ${id}`, 30, y0 + 50, 44, '#FFD23C', false);
     const v = typeof d.voz === 'string' ? d.voz : d.voz?.voz; etiqueta(ctx, [v ? `voz ${v}${d.voz?.filtro ? ' + ' + d.voz.filtro : ''}` : 'sin voz', d.parpadeo === false ? 'no parpadea' : '', d.silueta ? 'siempre en silueta' : '', d.nota || ''].filter(Boolean).join(' · '), 30, y0 + 92, 24, '#9fb0c8', false);
     const exprBase = d.parpadeo === false ? 'sonrisa_rara' : 'neutral';
@@ -46,7 +46,7 @@ export function hojaFondos(g) {
   // Cada muestra: «nombre» o { fondo, dia, titulo, objetos: [...], actores: [{ id, x, z, pose, expresion, mira, escala }] }
   const lista = (g.muestra?.fondos || usados).map((m) => (typeof m === 'string' ? { fondo: m } : m)), cols = 2, esc = 0.5, cv = createCanvas(W * esc * cols, H * esc * Math.ceil(lista.length / cols)), o = cv.getContext('2d');
   const c = createCanvas(W, H), ctx = c.getContext('2d');
-  const bib = {}; for (const [id, d] of Object.entries(g.personajes || {})) bib[id] = normalizar(id, d);
+  const bib = {}; for (const [id, d] of Object.entries(g.personajes || {})) bib[id] = normalizar(id, d, { comico: g.tipo === 'sketch' });
   lista.forEach((M, i) => {
     const n = M.fondo, F = FONDOS[n], dia = !!M.dia; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
     F.pintar(ctx, { dia }); if (F.ventanas?.length && M.lluvia) lluviaVentana(ctx, F.ventanas, 3.3, 0.8);
@@ -63,7 +63,7 @@ export function hojaFondos(g) {
     if (M.humo) humo(ctx, 3.3, M.humo);
     if (F.exterior && (F.niebla ?? 0.7)) niebla(ctx, 2, { fuerza: F.niebla ?? 0.7 });
     iluminar(ctx, { cam: (x) => x.setTransform(1, 0, 0, 1, 0, 0), luces, oscuridad: F.oscuridad, t: 3.3 });
-    acabado(ctx, { frame: i, vineta: 0.6, grano: 0.07, tonoFrio: 0.22 });
+    acabado(ctx, F.claro ? { frame: i, vineta: 0.12, grano: 0, tonoFrio: 0 } : { frame: i, vineta: 0.6, grano: 0.07, tonoFrio: 0.22 });
     const x = (i % cols) * W * esc, y = Math.floor(i / cols) * H * esc; o.drawImage(c, x, y, W * esc, H * esc);
     o.fillStyle = 'rgba(0,0,0,0.6)'; o.fillRect(x, y, W * esc, 56); etiqueta(o, M.titulo || n + (dia ? ' (día)' : ''), x + 20, y + 29, 30, '#FFD23C', false);
   });
