@@ -13,6 +13,7 @@ import { retrato } from './fondos-barrio.mjs';
 import { PLANOS } from './guion.mjs';
 import { envolvente } from './sonido.mjs';
 import { dibujarInserto } from './pantallas.mjs';
+import { huella } from './objetos-hospital.mjs';
 import { relojDigital } from './fondos-depto.mjs';
 import { emote, rayasImpacto } from './comedia.mjs';
 
@@ -357,6 +358,7 @@ export function crearRender(C, { root }) {
       c.fillStyle = '#2b2b33'; c.font = '900 46px "Playfair Display"'; c.textAlign = 'left'; c.textBaseline = 'alphabetic'; c.fillText(I.titulo || 'CONTRATOS', -w / 2 + 130, -h / 2 + 100);
       c.font = 'italic 700 40px "Playfair Display"'; L.forEach((l, i) => { const y = -h / 2 + 214 + i * 74; c.fillStyle = i === I.marca ? '#1d2a6b' : '#3a3a48'; c.fillText(l, -w / 2 + 130, y);
         if (i === I.marca) { const a = clamp((ts - (I.marcaEn ?? 1)) / 0.8); if (a > 0) { const ww = c.measureText(l).width + 40; c.strokeStyle = 'rgba(200,30,40,0.9)'; c.lineWidth = 6; c.beginPath(); c.ellipse(-w / 2 + 130 + ww / 2 - 20, y - 14, ww / 2 + 6, 40, -0.02, -Math.PI * 0.6, -Math.PI * 0.6 + PI2 * a); c.stroke(); } } });
+      if (I.huella) huella(c, 40, -h / 2 + 200 + (L.length + 1.2) * 74, 1.3, I.huella === true ? '#2f56c9' : I.huella, clamp((ts - (I.huellaEn ?? 0)) / 0.25));
     }
     c.restore();
     c.save(); c.setTransform(1, 0, 0, 1, 0, 0); const lx = W / 2 + Math.sin(ts * 0.7) * 50, ly = 760 + Math.cos(ts * 0.5) * 40, g = c.createRadialGradient(lx, ly, 200, lx, ly, 900); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.88)'); c.fillStyle = g; c.fillRect(0, 0, W, H); c.restore();

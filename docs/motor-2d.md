@@ -121,6 +121,13 @@ Salida en `out/motor2d/<slug>/`:
 
 **Objetos, más campos**: `oculto` (aparece con `cambia`), `voz: "locutor"` (el objeto se ilumina con el volumen de esa voz, por ejemplo la radio), `retrato: "abuelo"` (`foto_marco` dibuja el busto de ese personaje). Cada objeto recibe además el tiempo desde su último `cambia`, que usan las animaciones (vaho que se escribe, camioneta que cruza, pelota que rueda).
 
+**Hospital y recepción** (`scripts/lib/motor2d/objetos-hospital.mjs`, serie «El timbre del nueve»):
+- `tablero_timbres` (`cuartos: [6, 7, …]`, `encendido: 9`, `titulo`, `cols`): tablero con un foco por cuarto; el encendido parpadea en rojo y da luz.
+- `almohadones` y `manta` (`w`, `h`, `color`, con `"delante": true`): para acostar a alguien en la cama del fondo `hospital`, con la pose `recostado`, `y: 0.714` y `escala: 0.78`.
+- `libro_visitas` (`tinta`, `mueble`): libro abierto con almohadilla de tinta; con `mueble` lleva su mostrador y el actor atiende detrás.
+- Inserto `{ "tipo": "mano", "mano": "anselmo", "mancha": "#2f56c9", "boton": true, "aprieta": 1.5 }`: mano sobre la sábana; `mancha` pinta de tinta el pulgar y `boton` agrega un timbre con cable que se enciende en el segundo `aprieta`.
+- Inserto `cuaderno` con `"huella": true` (o un color) y `huellaEn`: huella digital debajo de la última línea.
+
 **Portadas**: `{ "reloj": "3:17" }` (reloj digital rojo), `{ "numero": "7" }` (ventana encendida con el número escrito) o `{ "icono": "radio", "hora": "12:00" }` (radio y reloj de pared).
 
 **Sonidos nuevos**: chirrido (`dur`, dedo en el vidrio), cortinilla (`grave`), clic, crujido (`dur`), campanadas (`veces`), sirena (`dur`), fuego (`dur`), estallido, corte y vehiculo (`dur`). Ambiente nuevo: `calle`. **Filtro de voz** nuevo: `radio` (banda AM con estática y zumbido).

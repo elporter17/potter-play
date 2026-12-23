@@ -4,9 +4,10 @@
 //           "aviso": "Llamada perdida", "mano": "daniel", "vibra": true, "sobre": "mesa|cama" } }
 // Acción: { "pantalla": "en_llamada" } cambia la pantalla en ese momento (el contador arranca ahí).
 import { W, H, PI2, clamp, ease, azar, tono } from './util.mjs';
+import { insertoMano } from './objetos-hospital.mjs';
 
 export const PANTALLAS = ['bloqueo', 'llamando', 'en_llamada'];
-export const INSERTOS = ['celular', 'laptop', 'celular_tapa', 'casete', 'grabadora', 'mirilla', 'foto', 'identificacion', 'cuaderno'];
+export const INSERTOS = ['celular', 'laptop', 'celular_tapa', 'casete', 'grabadora', 'mirilla', 'foto', 'identificacion', 'cuaderno', 'mano'];
 const CX = 540, CY = 700, PW = 470, PH = 960;
 
 function fondo(ctx, sobre, t) {
@@ -37,7 +38,7 @@ function manoDelante(ctx, piel) { // pulgar a la izquierda y yemas de los dedos 
 
 // estado: { pantalla, desde (s en que cambió), piel }
 export function dibujarInserto(ctx, I, ts, t, estado = {}) {
-  const otro = { laptop, celular_tapa: celularTapa, casete, grabadora, mirilla }[I.tipo];
+  const otro = { laptop, celular_tapa: celularTapa, casete, grabadora, mirilla, mano: insertoMano }[I.tipo];
   if (otro) { ctx.save(); const z = 1 + 0.025 * ts + (I.acercar || 0) * ts * 0.02; ctx.translate(W / 2, H * 0.4); ctx.scale(z, z); ctx.translate(-W / 2, -H * 0.4); otro(ctx, I, ts, t, estado); ctx.restore(); return; }
   const pant = estado.pantalla || I.pantalla || 'bloqueo', dt = ts - (estado.desde ?? 0);
   const vibra = I.vibra && pant !== 'en_llamada' && (ts % 1.3) < 0.55, z = 1 + 0.025 * ts + (I.acercar || 0) * ts * 0.02;
