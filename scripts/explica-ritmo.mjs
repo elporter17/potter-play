@@ -20,10 +20,12 @@ const letras = (t) => norm(t).length;
 
 // ---------- tono ----------
 const PIDE = /s[ií]guenos|nos sigues/i, GENERICA = /^(s[ií]guenos( para (?!que).*)?|¿lo sab[ií]as\?|ahora ya lo sabes)[.!]?$/i;
+// Pedir comentarios, compartidos o etiquetas está vetado (Meta lo castiga): esa frase del guion se cambia por la petición
+const CEBO = /(^|[ ¡,])(comparte|comenta|etiqueta|m[aá]nda(se)?lo|env[ií]a(se)?lo)( |,|\.|!)/i;
 // El cierre: un remate (el del guion si trae uno propio; si no, el final del hilo de tono) y UNA sola petición de like + seguir
 export function cierreCon(texto, m) {
   if (/\blike\b/i.test(texto)) return { texto, pedir: null };
-  const propias = oraciones(texto).filter((o) => !GENERICA.test(o));
+  const propias = oraciones(texto).filter((o) => !GENERICA.test(o) && !CEBO.test(o));
   const conPeticion = propias.find((o) => PIDE.test(o)), remate = propias.filter((o) => o !== conPeticion).join(' ');
   // «Síguenos, y la próxima vez que abras el mapa, acuérdate» trae su propia gracia: se queda y solo se le suma el like
   const pedir = conPeticion ? conPeticion.replace(/s[ií]guenos/i, (x) => (x[0] === 'S' ? 'Deja tu like y síguenos' : 'deja tu like y síguenos')) : m.pedir;
