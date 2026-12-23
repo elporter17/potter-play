@@ -1,0 +1,60 @@
+{
+  "tipo": "sketch",
+  "titulo": "El que va por el café",
+  "gancho": "El que va al velorio solo por el café",
+  "ganchoDur": 3,
+  "descripcion": "Era como un hermano. Lástima que no se acuerda del nombre. Humor catracho con personajes inventados.",
+  "hashtags": ["honduras", "humorcatracho", "humornegro", "catrachos", "comedia"],
+  "muestra": { "fondos": ["velorio"], "poses": [["pecho", "pecho"], ["mostrar", "mostrar"], ["manos_cintura", "cintura"], ["secreto", "secreto"], ["a_mi_que", "a mí qué"], ["pensar", "pensar"]], "expresiones": ["pena", "seco", "culpa", "incredulo", "descaro", "asombro"] },
+  "pronunciar": { "like": "laik" },
+  "personajes": {
+    "beto": {
+      "nombre": "Beto", "genero": "m", "edad": "adulto", "piel": "#cb9a70", "complexion": "robusto", "ojos": "#4a2c18",
+      "pelo": { "estilo": "raya", "color": "#2a1712" },
+      "ropa": { "tipo": "camisa", "color": "#4a5670", "pantalon": "#2b3240", "zapatos": "#2a1a18" },
+      "accesorios": ["barba_corta"],
+      "voz": { "voz": "kokoro:em_santa", "tono": -0.5, "velocidad": 1.1 }, "subtitulo": "#A9D4FF"
+    },
+    "lety": {
+      "nombre": "Doña Lety", "genero": "f", "edad": "adulto", "piel": "#d6a67c", "complexion": "medio", "ojos": "#3a2416",
+      "pelo": { "estilo": "moño", "color": "#3a1d14" },
+      "ropa": { "tipo": "vestido", "color": "#2b2733", "pantalon": "#2b2733", "zapatos": "#2a1a18", "manga": "corta" },
+      "accesorios": ["aretes", "collar"], "colores": { "collar": "#f4f0e6" },
+      "voz": { "voz": "kokoro:ef_dora", "tono": 0.5, "velocidad": 1.08 }, "subtitulo": "#FFC2DC"
+    }
+  },
+  "escenas": [
+    {
+      "fondo": "velorio", "musica": 0.4,
+      "actores": [
+        { "id": "beto", "x": 0.27, "z": 0.2, "pose": "mostrar", "objeto": "taza", "expresion": "pena", "mira": "der", "mirada": "lety" },
+        { "id": "lety", "x": 0.74, "z": 0.24, "pose": "manos_cintura", "expresion": "seco", "mira": "izq", "mirada": "beto" }
+      ],
+      "camara": { "plano": "completo", "a": "beto", "con": "lety", "acercar": 0.15 },
+      "lineas": [
+        { "quien": "beto", "texto": "¡Ay, no somos nada! ¿Queda café?", "acciones": [ { "en": -0.05, "sonido": "campanita", "volumen": 0.6 }, { "en": "@Queda", "quien": "beto", "expresion": "inocente" } ] },
+        { "quien": "lety", "texto": "Esa es la séptima taza, joven.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "lety", "dur": 0 }, "quien": "lety", "expresion": "incredulo" } ] },
+        { "quien": "beto", "texto": "Es que el dolor me da sed.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "beto", "dur": 0 }, "quien": "beto", "pose": "pecho", "expresion": "pena" } ] },
+        { "quien": "lety", "texto": "¿Y la bolsa de pan?", "acciones": [ { "en": 0, "camara": { "plano": "completo", "a": "beto", "con": "lety", "dur": 0 }, "quien": "lety", "pose": "reclamar", "expresion": "reclamo" }, { "en": "@bolsa", "quien": "beto", "pose": "mostrar", "objeto": "bolsa", "expresion": "culpa", "sonido": "plop" } ] },
+        { "quien": "beto", "texto": "Para el otro velorio. Hoy tengo tres.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "beto", "dur": 0 }, "quien": "beto", "expresion": "descaro" } ] },
+        { "quien": "lety", "texto": "¿Y usted de dónde conocía a la persona?", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "lety", "dur": 0 }, "quien": "lety", "pose": "manos_cintura", "expresion": "incredulo" } ] },
+        { "quien": "beto", "texto": "¡Uy! Éramos como hermanos.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "beto", "dur": 0 }, "quien": "beto", "pose": "pecho", "objeto": "nada", "expresion": "orgullo" } ] },
+        { "quien": "lety", "texto": "¿Ah, sí? ¿Y cómo se llamaba?", "pausa": 0, "acciones": [ { "en": 0, "camara": { "plano": "primer", "a": "lety", "dur": 0 }, "quien": "lety", "expresion": "seco" } ] },
+        { "silencio": 1.3, "acciones": [
+          { "en": 0, "camara": { "plano": "primer", "a": "beto", "dur": 0 }, "quien": "beto", "expresion": "susto", "mirada": "arriba", "pose": "de_pie", "sonido": "tantan" },
+          { "en": 0.65, "camara": { "plano": "medio", "x": 0.5, "y": 0.29, "dur": 0 }, "sonido": "plop" }
+        ] },
+        { "quien": "beto", "texto": "Don… Descanse.", "pausa": 0, "acciones": [ { "en": 0, "camara": { "plano": "primer", "a": "beto", "dur": 0 }, "quien": "beto", "expresion": "culpa", "mirada": "lety" } ] },
+        { "silencio": 0.8, "acciones": [ { "en": 0, "sonido": "grillitos", "dur": 0.8 }, { "en": 0, "camara": { "plano": "completo", "a": "beto", "con": "lety", "dur": 0 }, "quien": "lety", "expresion": "seco", "mirada": "camara" } ] },
+        { "quien": "lety", "texto": "Era mi suegra.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "lety", "dur": 0 }, "quien": "lety", "expresion": "seco", "mirada": "beto" } ] },
+        { "quien": "beto", "texto": "¡Con razón la veo tan tranquila!", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "beto", "dur": 0 }, "quien": "beto", "pose": "dedo_arriba", "expresion": "descaro" }, { "en": "fin", "quien": "lety", "expresion": "guino", "mirada": "camara" } ] },
+        { "quien": "lety", "texto": "Dele like y siga la cuenta, que el café no es gratis.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "lety", "dur": 0 }, "quien": "lety", "pose": "secreto", "expresion": "picaro", "mirada": "camara" } ] },
+        { "quien": "beto", "texto": "Si quiere, me quedo a consolarla.", "acciones": [ { "en": 0, "camara": { "plano": "completo", "a": "beto", "con": "lety", "dur": 0 }, "quien": "beto", "pose": "a_mi_que", "expresion": "picaro", "mirada": "lety" }, { "en": 0, "quien": "lety", "pose": "manos_cintura", "expresion": "incredulo", "mirada": "beto" } ] },
+        { "quien": "lety", "texto": "Cuidado, que mi marido está calentando el café.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "lety", "dur": 0 }, "quien": "lety", "pose": "dedo_arriba", "expresion": "reclamo" } ] },
+        { "quien": "beto", "texto": "¿Y todavía calienta?", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "beto", "dur": 0 }, "quien": "beto", "pose": "secreto", "expresion": "picaro", "mirada": "lety" } ] },
+        { "quien": "lety", "texto": "Solo el café.", "antes": 0.35, "pausa": 0, "acciones": [ { "en": -0.3, "camara": { "plano": "primer", "a": "lety", "dur": 0 }, "quien": "lety", "pose": "de_pie", "expresion": "seco", "mirada": "camara" }, { "en": "fin", "sonido": "redoble" } ] },
+        { "silencio": 1.2, "acciones": [ { "en": 0.4, "camara": { "plano": "completo", "a": "beto", "con": "lety", "dur": 0 }, "quien": "beto", "expresion": "asombro", "pose": "mostrar", "objeto": "taza", "mirada": "camara" } ] }
+      ]
+    }
+  ]
+}

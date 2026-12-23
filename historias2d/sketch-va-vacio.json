@@ -52,6 +52,8 @@
         ] },
         { "quien": "cobrador", "texto": "¡Córranse, por favor, que atrás hay campo!", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "cobrador", "dur": 0, "temblor": 2 }, "quien": "cobrador", "mira": "der", "mirada": "tono" } ] },
         { "quien": "tono", "texto": "¡Pero si atrás ya es otro bus!", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "tono", "dur": 0, "temblor": 2 }, "quien": "tono", "pose": "de_la_barra_grito", "expresion": "reclamo" }, { "en": "@otro", "sonido": "impacto" } ] },
+        { "quien": "cobrador", "texto": "¡Pues salude, no sea malcriado!", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "cobrador", "dur": 0, "temblor": 2 }, "quien": "cobrador", "expresion": "descaro", "pose": "manos_cintura" } ] },
+        { "silencio": 0.5, "acciones": [ { "en": 0, "camara": { "plano": "primer", "a": "tono", "dur": 0 }, "quien": "tono", "expresion": "seco", "pose": "de_la_barra", "mirada": "camara", "sonido": "plop" } ] },
         { "quien": "tono", "texto": "Señora… algo me está puyando.", "acciones": [
           { "en": 0, "camara": { "plano": "dos", "a": "rosa", "con": "tono", "dur": 0, "temblor": 1.5 }, "quien": "tono", "pose": "de_la_barra", "expresion": "culpa", "mirada": "rosa" },
           { "en": "@puyando", "quien": "tono", "mirada": "abajo", "emote": "gota" },
@@ -66,7 +68,7 @@
         { "quien": "cobrador", "texto": "¿Cuál chofer? ¿No era usted el que venía manejando?", "pausa": 0, "acciones": [
           { "en": 0, "camara": { "plano": "busto", "a": "cobrador", "dur": 0, "temblor": 2 }, "quien": "cobrador", "pose": "a_mi_que", "expresion": "incredulo", "mirada": "tono" }
         ] },
-        { "silencio": 1.0, "acciones": [
+        { "silencio": 1.3, "acciones": [
           { "en": 0, "sonido": "rayon" },
           { "en": 0, "camara": { "plano": "completo", "a": "cobrador", "con": "tono", "dur": 0, "temblor": 0.2 } },
           { "en": 0, "quien": "cobrador", "expresion": "susto", "mirada": "camara", "pose": "a_mi_que" }, { "en": 0, "quien": "rosa", "expresion": "susto", "mirada": "camara" }, { "en": 0, "quien": "tono", "expresion": "susto", "mirada": "camara", "pose": "de_la_barra" },

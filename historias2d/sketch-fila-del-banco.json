@@ -34,7 +34,7 @@
     {
       "fondo": "banco", "musica": 0.45,
       "actores": [
-        { "id": "oscar", "x": 0.45, "z": 0.2, "pose": "de_pie", "expresion": "cansado", "mira": "der", "mirada": "cajera" },
+        { "id": "oscar", "x": 0.45, "z": 0.2, "pose": "brazos_abiertos", "expresion": "reclamo", "mira": "der", "mirada": "cajera" },
         { "id": "cajera", "x": 0.74, "z": 0.62, "pose": "revisar", "expresion": "seco", "mira": "izq", "mirada": "oscar" },
         { "id": "senora", "x": -0.2, "z": 0.1, "pose": "de_pie", "expresion": "inocente", "mira": "der", "mirada": "oscar" }
       ],

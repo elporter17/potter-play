@@ -1,0 +1,66 @@
+{
+  "tipo": "sketch",
+  "titulo": "Solo por el fin de semana",
+  "gancho": "La suegra llega «solo por el fin de semana»",
+  "ganchoDur": 3,
+  "descripcion": "Vino solo por el fin de semana. Con gallina y todo. Humor catracho con personajes inventados.",
+  "hashtags": ["honduras", "humorcatracho", "suegra", "catrachos", "comedia"],
+  "muestra": { "fondos": ["sala_dia"], "poses": [["manos_cintura", "cintura"], ["rogar", "rogar"], ["secreto", "secreto"], ["dedo_arriba", "dedo"], ["brazos_abiertos", "brazos"], ["al_oido", "al oído"]], "expresiones": ["descaro", "asombro", "seco", "culpa", "picaro", "inocente"] },
+  "pronunciar": { "like": "laik" },
+  "personajes": {
+    "chela": {
+      "nombre": "Doña Chela", "genero": "f", "edad": "mayor", "piel": "#cf9d74", "complexion": "robusto", "altura": 0.92, "ojos": "#3a2416",
+      "pelo": { "estilo": "melena", "color": "#8f8580" },
+      "ropa": { "tipo": "vestido", "color": "#2f7fd1", "pantalon": "#2f7fd1", "zapatos": "#5a3420", "manga": "corta" },
+      "accesorios": ["collar", "aretes"], "colores": { "collar": "#f4f0e6" },
+      "voz": { "voz": "kokoro:ef_dora", "tono": -2, "velocidad": 1.1 }, "subtitulo": "#A9D4FF"
+    },
+    "mauro": {
+      "nombre": "Mauro", "genero": "m", "edad": "adulto", "piel": "#c08a60", "complexion": "delgado", "ojos": "#4a2c18",
+      "pelo": { "estilo": "rizado", "color": "#20130f" },
+      "ropa": { "tipo": "camiseta", "color": "#f2b51d", "interior": "#ffffff", "pantalon": "#4a5670", "zapatos": "#5a3420", "manga": "corta" },
+      "accesorios": ["bigote"],
+      "voz": { "voz": "kokoro:em_alex", "tono": 1, "velocidad": 1.1 }, "subtitulo": "#FFE27A"
+    }
+  },
+  "escenas": [
+    {
+      "fondo": "sala_dia", "musica": 0.5,
+      "objetos": [ { "id": "equipaje", "x": 0.1, "y": 0.87, "nuevo": true, "capa": 0.1 } ],
+      "actores": [
+        { "id": "chela", "x": 0.2, "z": 0.24, "pose": "brazos_abiertos", "expresion": "sonrisa", "mira": "der", "mirada": "mauro" },
+        { "id": "mauro", "x": 0.7, "z": 0.22, "pose": "de_pie", "expresion": "asombro", "mira": "izq", "mirada": "chela" }
+      ],
+      "camara": { "plano": "completo", "a": "chela", "con": "mauro", "acercar": 0.15 },
+      "lineas": [
+        { "quien": "chela", "texto": "¡Yerno! ¡Vengo solo por el fin de semana!", "acciones": [
+          { "en": -0.05, "quien": "chela", "a": 0.33, "luego": "brazos_abiertos", "velocidad": 0.8, "sonido": "campanita" },
+          { "en": "@solo", "quien": "mauro", "expresion": "susto", "mirada": "camara" }
+        ] },
+        { "quien": "mauro", "texto": "Suegra… ¿y la gallina?", "acciones": [
+          { "en": 0, "camara": { "plano": "busto", "a": "mauro", "dur": 0 }, "quien": "mauro", "expresion": "incredulo", "mirada": "chela", "pose": "rascarse" },
+          { "en": "@gallina", "camara": { "plano": "primer", "x": 0.14, "y": 0.72, "dur": 0 }, "sonido": "plop" }
+        ] },
+        { "quien": "chela", "texto": "Es que ella tampoco conoce.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "chela", "dur": 0 }, "quien": "chela", "pose": "manos_cintura", "expresion": "inocente" } ] },
+        { "quien": "mauro", "texto": "¿Y por cuál fin de semana viene?", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "mauro", "dur": 0 }, "quien": "mauro", "pose": "gesticular", "expresion": "culpa" } ] },
+        { "quien": "chela", "texto": "Por todos.", "pausa": 0, "acciones": [ { "en": 0, "camara": { "plano": "primer", "a": "chela", "dur": 0 }, "quien": "chela", "expresion": "descaro" }, { "en": "fin", "sonido": "tantan" } ] },
+        { "silencio": 1.0, "acciones": [ { "en": 0, "efecto": "zoom_seco", "quien": "mauro", "nivel": 2.6, "golpes": 3 }, { "en": 0, "quien": "mauro", "expresion": "asombro", "mirada": "camara", "pose": "de_pie" } ] },
+        { "quien": "mauro", "texto": "Suegra, aquí solo hay una cama.", "acciones": [ { "en": 0, "camara": { "plano": "completo", "a": "chela", "con": "mauro", "dur": 0 }, "quien": "mauro", "pose": "rogar", "expresion": "pena", "mirada": "chela" } ] },
+        { "quien": "chela", "texto": "No importa. Yo duermo en medio.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "chela", "dur": 0 }, "quien": "chela", "pose": "a_mi_que", "expresion": "inocente" }, { "en": "@medio", "sonido": "resorte" } ] },
+        { "quien": "chela", "texto": "Mi hija dice que esa cama suena toda la noche.", "acciones": [ { "en": 0, "camara": { "plano": "primer", "a": "chela", "dur": 0 }, "quien": "chela", "pose": "secreto", "expresion": "picaro", "mirada": "mauro" } ] },
+        { "quien": "mauro", "texto": "Es que ya está vieja.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "mauro", "dur": 0 }, "quien": "mauro", "expresion": "culpa", "pose": "rascarse", "mirada": "camara", "emote": "gota" } ] },
+        { "quien": "chela", "texto": "¿La cama… o usted?", "pausa": 0, "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "chela", "dur": 0 }, "quien": "chela", "expresion": "seco", "pose": "manos_cintura" }, { "en": "fin", "sonido": "redoble" } ] },
+        { "silencio": 0.8, "acciones": [ { "en": 0.1, "camara": { "plano": "primer", "a": "mauro", "dur": 0 }, "quien": "mauro", "expresion": "seco", "mirada": "camara", "pose": "de_pie" } ] },
+        { "quien": "chela", "texto": "Denle like y sigan la cuenta, que yo de aquí no me muevo.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "chela", "dur": 0 }, "quien": "chela", "pose": "dedo_arriba", "expresion": "guino", "mirada": "camara" } ] },
+        { "quien": "mauro", "texto": "¿Y mi suegro qué dice de esto?", "acciones": [ { "en": 0, "camara": { "plano": "completo", "a": "chela", "con": "mauro", "dur": 0 }, "quien": "mauro", "pose": "gesticular", "expresion": "reclamo", "mirada": "chela" }, { "en": 0, "quien": "chela", "mirada": "mauro", "expresion": "neutral", "pose": "manos_cintura" } ] },
+        { "quien": "chela", "texto": "Él me hizo las maletas. Y le dijo al taxista que no esperara.", "acciones": [ { "en": 0, "camara": { "plano": "busto", "a": "chela", "dur": 0 }, "quien": "chela", "expresion": "orgullo", "pose": "pecho" } ] },
+        { "silencio": 0.5, "acciones": [ { "en": 0, "camara": { "plano": "primer", "a": "mauro", "dur": 0 }, "quien": "mauro", "expresion": "pensativo", "pose": "pensar", "mirada": "arriba", "emote": "idea", "sonido": "brillo" } ] },
+        { "quien": "mauro", "texto": "Suegra… ¿y allá con él, quedó campo?", "pausa": 0, "acciones": [
+          { "en": 0, "camara": { "plano": "completo", "a": "chela", "con": "mauro", "dur": 0 }, "quien": "mauro", "expresion": "inocente", "pose": "rogar", "mirada": "chela" },
+          { "en": "@campo", "quien": "chela", "expresion": "asombro" }, { "en": "fin", "sonido": "caja" }
+        ] },
+        { "silencio": 1.2, "acciones": [ { "en": 0.1, "quien": "mauro", "sale": "der", "pose": "correr", "velocidad": 1.1 }, { "en": 0.5, "camara": { "plano": "primer", "a": "chela", "dur": 0 }, "quien": "chela", "expresion": "furia", "mirada": "camara" } ] }
+      ]
+    }
+  ]
+}

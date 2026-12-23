@@ -12,7 +12,7 @@ import { NOMBRES_SONIDOS, AMBIENTES, cambiarTono, recortar, filtrarVoz, FILTROS_
 import { PANTALLAS, INSERTOS } from './pantallas.mjs';
 import { EMOTES } from './comedia.mjs';
 import { SR, hash, azar } from './util.mjs';
-import { narrar, hayVozLocal, VOZ_DEFECTO } from '../voz.mjs';
+import { narrar, hayVozLocal, VOZ_DEFECTO, versionVoz } from '../voz.mjs';
 
 export const DURACION_MIN = 60;
 // Sketch (comedia de una sola parte): 30–45 s, voz seguida, sin portada, sin pastilla y sin tarjeta final
@@ -161,21 +161,19 @@ export function motorDeVoz(spec, { respaldo = process.env.MOTOR2D_RESPALDO ?? 's
   return null;
 }
 // «pronunciar»: { "3:17": "tres diecisiete" } → lo que dice la voz; el subtítulo conserva el texto escrito
-// En los sketches se sesea («decime» → «desime»): la voz local lee el español con la z de España y aquí los personajes son hondureños
-const sesear = (x) => x.replace(/c(?=[eiéí])/g, 's').replace(/C(?=[eiéí])/g, 'S').replace(/z/g, 's').replace(/Z/g, 'S');
-export function pronunciado(g, texto) { let x = String(texto); for (const [a, b] of Object.entries(g.pronunciar || {})) x = x.split(a).join(b); return g.tipo === 'sketch' ? sesear(x) : x; }
+export function pronunciado(g, texto) { let x = String(texto); for (const [a, b] of Object.entries(g.pronunciar || {})) x = x.split(a).join(b); return x; }
 function sintetizar(lineas, g, cacheDir, log) {
   const grupos = new Map();
   for (const l of lineas) { if (!l.texto) continue; const base = vozDe(g, l.quien); if (l.velocidad) base.velocidad = l.velocidad; if (l.tono != null) base.tono += l.tono; const sp = motorDeVoz(base); l.vozUsada = sp; if (!sp) continue; const k = JSON.stringify([sp.voz, sp.velocidad]); if (!grupos.has(k)) grupos.set(k, { sp, ls: [] }); grupos.get(k).ls.push(l); }
   fs.mkdirSync(cacheDir, { recursive: true });
   for (const { sp, ls } of grupos.values()) {
     const falta = [];
-    for (const l of ls) { const f = path.join(cacheDir, crypto.createHash('sha1').update(JSON.stringify([sp, pronunciado(g, l.texto)])).digest('hex').slice(0, 16) + '.f32'); l._cache = f; if (fs.existsSync(f)) { const b = fs.readFileSync(f); l.audio = new Float32Array(b.buffer, b.byteOffset, b.length / 4); } else falta.push(l); }
+    for (const l of ls) { const f = path.join(cacheDir, crypto.createHash('sha1').update(JSON.stringify([sp, pronunciado(g, l.texto), versionVoz(sp.voz)])).digest('hex').slice(0, 16) + '.f32'); l._cache = f; if (fs.existsSync(f)) { const b = fs.readFileSync(f); l.audio = new Float32Array(b.buffer, b.byteOffset, b.length / 4); } else falta.push(l); }
     if (!falta.length) continue;
     log(`Voz ${sp.voz}${sp.respaldo ? ' (respaldo local)' : ''}: ${falta.length} línea(s)…\n`);
     const r = narrar(falta.map((l) => pronunciado(g, l.texto)), { SR, voz: sp.voz, velocidad: sp.velocidad, log });
     if (!r) continue;
-    falta.forEach((l, i) => { let a = recortar(r[i]); a = cambiarTono(a, sp.tono); l.audio = new Float32Array(a); fs.writeFileSync(l._cache, Buffer.from(l.audio.buffer)); });
+    falta.forEach((l, i) => { let a = recortar(r[i]); a = cambiarTono(a, sp.tono); l.audio = new Float32Array(a); if (!r.acentoOriginal) fs.writeFileSync(l._cache, Buffer.from(l.audio.buffer)); });
   }
 }
 

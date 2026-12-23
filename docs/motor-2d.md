@@ -29,6 +29,7 @@ Salida en `out/motor2d/<slug>/`:
   ```powershell
   $env:VOZ_PYTHON = 'C:\Users\elpor\pp-voz\voz\Scripts\python.exe'; $env:VOZ_KOKORO = 'C:\Users\elpor\pp-voz\kokoro'
   ```
+- **Acento**: `scripts/voz.py` fonemiza con `es-419` (seseo y yeísmo) y le pasa los fonemas a Kokoro, para todos los videos. Si falta `es-419`, adapta los fonemas de `es`; si eso también falla, lee como antes y lo avisa. `VOZ_IDIOMA=es` vuelve al acento anterior. La caché de voz lleva la versión del acento, así que no devuelve audios viejos.
 - Sin Kokoro, en Windows se usa SAPI (Sabina) solo para probar. El log y el `.json` lo marcan con `voz_respaldo: true`. Esa versión no se publica.
 
 ## Formato del guion
@@ -210,7 +211,7 @@ Las `escenas` van en la raíz, como en una `historia`. Diferencias:
 - **Arranque**: no hay portada, pastilla ni tarjeta final. El cuadro 0 ya es la escena y la primera voz entra antes de 0,3 s. `gancho` es una etiqueta blanca arriba durante `ganchoDur` segundos (3 por defecto).
 - **Ritmo**: las líneas van casi pegadas (`antes` 0,04 y `pausa` 0,12 por defecto).
 - **Pausa cómica**: una línea `{ "silencio": 0.8, "acciones": [...] }`. Nadie habla y la música se corta (con `"musica": true` sigue).
-- **Voz**: cada personaje lleva su `voz` con `tono` (semitonos) y `velocidad`; una línea puede cambiarlos con sus propios `tono` (se suma) y `velocidad`. El texto se sesea antes de sintetizar, porque la voz local lee con la z de España. El subtítulo no cambia. `like` se pronuncia con `"pronunciar": { "like": "laik" }`.
+- **Voz**: cada personaje lleva su `voz` con `tono` (semitonos) y `velocidad`; una línea puede cambiarlos con sus propios `tono` (se suma) y `velocidad`. El acento latino sale de `voz.py` (ver «Voz»): escribe con ortografía normal, sin cambiar la z ni la c. `like` se pronuncia con `"pronunciar": { "like": "laik" }`.
 
 El validador rechaza un sketch si:
 - dura menos de 30 s o más de 45 s estimados. El tiempo real suele salir entre 1 y 4 s más corto que el estimado, así que apunta a 33 s o más;
@@ -234,7 +235,9 @@ El validador rechaza un sketch si:
 - **Ropa y accesorios**: camiseta (`interior` es la franja), corbata, aretes, tubos y lapiz_oreja.
 - **Sonidos**: redoble, trombon, rayon, resorte, plop, zas, impacto, tantan, caja, campanita, pito, grillitos (`dur`), brillo, palmada, frenazo y sistema.
 
-**Fondos de día** (`scripts/lib/motor2d/fondos-dia.mjs`), con su ambiente y sus puntos:
+**Volumen**: la mezcla del sketch se mide y se nivela a −14 LUFS con el pico real por debajo de −1 dBTP (`scripts/lib/motor2d/volumen.mjs`). Las series siguen con `loudnorm` de una pasada, que se queda cerca de −16.
+
+**Fondos de día** (`scripts/lib/motor2d/fondos-dia.mjs`), con su ambiente y sus puntos. Entre y = 600 y 900 van las cabezas: no pongas ahí carteles ni nada que cuelgue.
 
 | Fondo | Puntos | Objetos fijos que se pueden ajustar |
 | --- | --- | --- |
@@ -243,13 +246,15 @@ El validador rechaza un sketch si:
 | `banco` | caja, cliente, fila, centro | ventanilla (`caido`), turno (`numero`) |
 | `oficina_dia` | escritorio, jefe, puerta, centro | reloj_pared (`hora`), escritorio_dia |
 | `bus` | puerta, izq, centro, der, fondo | paisaje_bus (`parado`), asientos_bus, barra_bus |
+| `sala_dia` | puerta, centro, izq, der, sofa | ninguno; `equipaje` (maletas y gallina) se agrega con `"nuevo": true` |
+| `velorio` | izq, centro, der, fondo | ninguno |
 
 Un objeto con `capa` (0–1) se dibuja entre los actores según su `z`: quien tenga una `z` mayor queda detrás (por ejemplo, la señora detrás del mostrador).
 
 **Cómo se escribe uno**: conflicto en la primera línea, frases de 3 a 12 palabras, giro hacia la mitad, petición de like y seguir en boca de un personaje como parte del chiste y remate en la última línea, seguido de una pausa de alrededor de 1 s con la reacción. Doble sentido sí, sin nombrar nunca el acto. Nada de personas reales, marcas, menores en doble sentido ni burla de víctimas, etnias, orientación, enfermedades o acentos.
 
 ## Reglas que aplica el motor
-- **Portada (primer cuadro)**: reloj rojo (`portada.reloj`), número en la ventana (`portada.numero`) o radio (`portada.icono`), título, pastilla «PARTE N» y gancho. Con `--escenas` no hay portada.
+- **Portada (primer cuadro)**: reloj rojo (`portada.reloj`), número en la ventana (`portada.numero`) o radio (`portada.icono`), título, pastilla «PARTE N» y gancho. Con `--escenas` no hay portada. Sin reloj, número ni icono, el título se ajusta a dos líneas (si no cabe, el gancho baja) y el fondo se oscurece. El primer cuadro de un `repaso` no lleva destello, para que la portada no salga lavada.
 - **Gancho**: los primeros 3 s llevan el texto del gancho. En esta serie, además, suena el tono de llamada.
 - **Duración**: cada parte dura al menos 60 s; un sketch, de 30 a 45 s. Si no, el render se detiene.
 - **Tarjeta final**: «PARTE N+1 EN MI PERFIL». En la última parte va «FIN» y el `cierre`. Nunca se pide comentar ni compartir.
