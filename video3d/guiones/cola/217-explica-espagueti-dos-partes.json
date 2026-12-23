@@ -1,0 +1,87 @@
+{
+  "id": "explica-espagueti-dos-partes",
+  "motor": "explica",
+  "titulo": "El espagueti no se parte en dos",
+  "categoria": "ciencia",
+  "etiquetas": ["ciencia", "comida", "cocina", "fisica", "experimento", "curiosidades"],
+  "descripcion": "Dobla un espagueti seco hasta que truene: casi siempre salen tres pedazos o más. La física tardó décadas en explicar por qué.",
+  "musica": "lofi",
+  "paleta": { "a": "#fff1c4", "b": "#e9b84e" },
+  "gancho": "Haz esta prueba en tu cocina y te va a salir mal.",
+  "picardia": "Tanta tensión acumulada nunca se suelta de un solo golpe.",
+  "escenas": [
+    {
+      "fondo": "cocina",
+      "texto": "Agarra un espagueti seco por las puntas y dóblalo hasta que truene. Casi nunca salen dos pedazos: salen tres o más.",
+      "clave": "tres o más",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "espagueti_doblado", "x": 0.5, "y": 0.385, "ancho": 880, "anim": "pop", "en": 0 },
+        { "svg": "espagueti_tres", "x": 0.5, "y": 0.62, "ancho": 880, "anim": "pop", "en": "nunca" },
+        { "numero": "3 o más", "x": 0.5, "y": 0.75, "color": "#d93427", "tam": 96, "en": "tres" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Richard Feynman, premio Nobel de Física, pasó un buen rato una noche buscándole explicación. Y no la encontró.",
+      "clave": "no la encontró",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "espagueti_tres", "x": 0.5, "y": 0.42, "ancho": 820, "anim": "pop", "en": 0 },
+        { "svg": "medalla", "x": 0.27, "y": 0.65, "ancho": 240, "anim": "pop", "en": "Nobel" },
+        { "numero": "¿?", "x": 0.68, "y": 0.65, "color": "#6b4fe0", "tam": 170, "en": "explicación" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "La respuesta llegó en 2005: cuando se rompe, las puntas dan un latigazo. Esa onda viaja por la pasta y la quiebra otra vez.",
+      "voz": "La respuesta llegó en dos mil cinco: cuando se rompe, las puntas dan un latigazo. Esa onda viaja por la pasta y la quiebra otra vez.",
+      "clave": "un latigazo",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "espagueti_onda", "x": 0.5, "y": 0.48, "ancho": 960, "anim": "pop", "en": 0 },
+        { "etiqueta": "la onda", "x": 0.22, "y": 0.62, "color": "#2f6fd0", "en": "onda" },
+        { "etiqueta": "y truena de nuevo", "x": 0.68, "y": 0.62, "color": "#d93427", "en": "otra" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "En 2018 por fin lo partieron en dos. El secreto: torcerlo casi una vuelta entera antes de doblarlo.",
+      "voz": "En dos mil dieciocho por fin lo partieron en dos. El secreto: torcerlo casi una vuelta entera antes de doblarlo.",
+      "clave": "una vuelta entera",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "espagueti_giro", "x": 0.5, "y": 0.49, "ancho": 940, "anim": "pop", "en": 0 },
+        { "numero": "casi 360°", "x": 0.5, "y": 0.67, "color": "#2f9e5a", "tam": 96, "en": "vuelta" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Para lograrlo armaron una máquina, quebraron cientos de espaguetis y los grabaron en cámara superlenta.",
+      "clave": "cientos de espaguetis",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "maquina_espagueti", "x": 0.5, "y": 0.42, "ancho": 880, "anim": "pop", "en": 0 },
+        { "svg": "camara_foto", "x": 0.5, "y": 0.65, "ancho": 340, "anim": "pop", "en": "cámara" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "La ciencia avanzó. En Italia, las abuelas todavía no los perdonan.",
+      "clave": "las abuelas",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "espagueti_doblado": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 760 380\"><path d='M130 250 Q380 -40 630 250' fill='none' stroke='#d3a63c' stroke-width='18' stroke-linecap='round'/><path d='M130 250 Q380 -40 630 250' fill='none' stroke='#f2cf6b' stroke-width='10.799999999999999' stroke-linecap='round'/><g transform='translate(120 246) scale(1 1)'><path d='M-150 70 L-60 30 L-40 110 L-150 160 Z' fill='#2f6fd0'/><path d='M-76 18 Q-30 -26 10 -22 Q40 -18 36 4 Q34 20 8 18 Q30 26 26 44 Q22 58 -2 54 Q12 70 -4 82 Q-24 94 -52 104 Q-84 90 -76 18 Z' fill='#f2c39b'/><path d='M8 18 L-24 22 M-2 54 L-28 54' stroke='#d99a72' stroke-width='6' stroke-linecap='round'/><path d='M-46 0 Q-20 -46 22 -40 Q42 -32 28 -18 Q0 -14 -18 14 Z' fill='#e8b48a'/></g><g transform='translate(640 246) scale(-1 1)'><path d='M-150 70 L-60 30 L-40 110 L-150 160 Z' fill='#2f6fd0'/><path d='M-76 18 Q-30 -26 10 -22 Q40 -18 36 4 Q34 20 8 18 Q30 26 26 44 Q22 58 -2 54 Q12 70 -4 82 Q-24 94 -52 104 Q-84 90 -76 18 Z' fill='#f2c39b'/><path d='M8 18 L-24 22 M-2 54 L-28 54' stroke='#d99a72' stroke-width='6' stroke-linecap='round'/><path d='M-46 0 Q-20 -46 22 -40 Q42 -32 28 -18 Q0 -14 -18 14 Z' fill='#e8b48a'/></g></svg>",
+    "espagueti_tres": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 760 380\"><path d='M130 260 Q190 170 262 118' fill='none' stroke='#d3a63c' stroke-width='18' stroke-linecap='round'/><path d='M130 260 Q190 170 262 118' fill='none' stroke='#f2cf6b' stroke-width='10.799999999999999' stroke-linecap='round'/><path d='M498 118 Q570 170 630 260' fill='none' stroke='#d3a63c' stroke-width='18' stroke-linecap='round'/><path d='M498 118 Q570 170 630 260' fill='none' stroke='#f2cf6b' stroke-width='10.799999999999999' stroke-linecap='round'/><g transform='rotate(-14 380 90)'><path d='M310 90 H450' fill='none' stroke='#d3a63c' stroke-width='18' stroke-linecap='round'/><path d='M310 90 H450' fill='none' stroke='#f2cf6b' stroke-width='10.799999999999999' stroke-linecap='round'/></g><path d='M276 76 L258 40 M300 70 L298 30 M470 66 L480 28 M494 80 L520 48' stroke='#ffffff' stroke-width='9' stroke-linecap='round'/><g transform='translate(120 256) scale(1 1)'><path d='M-150 70 L-60 30 L-40 110 L-150 160 Z' fill='#2f6fd0'/><path d='M-76 18 Q-30 -26 10 -22 Q40 -18 36 4 Q34 20 8 18 Q30 26 26 44 Q22 58 -2 54 Q12 70 -4 82 Q-24 94 -52 104 Q-84 90 -76 18 Z' fill='#f2c39b'/><path d='M8 18 L-24 22 M-2 54 L-28 54' stroke='#d99a72' stroke-width='6' stroke-linecap='round'/><path d='M-46 0 Q-20 -46 22 -40 Q42 -32 28 -18 Q0 -14 -18 14 Z' fill='#e8b48a'/></g><g transform='translate(640 256) scale(-1 1)'><path d='M-150 70 L-60 30 L-40 110 L-150 160 Z' fill='#2f6fd0'/><path d='M-76 18 Q-30 -26 10 -22 Q40 -18 36 4 Q34 20 8 18 Q30 26 26 44 Q22 58 -2 54 Q12 70 -4 82 Q-24 94 -52 104 Q-84 90 -76 18 Z' fill='#f2c39b'/><path d='M8 18 L-24 22 M-2 54 L-28 54' stroke='#d99a72' stroke-width='6' stroke-linecap='round'/><path d='M-46 0 Q-20 -46 22 -40 Q42 -32 28 -18 Q0 -14 -18 14 Z' fill='#e8b48a'/></g></svg>",
+    "espagueti_onda": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 760 300\"><path d='M20 190 Q90 190 130 150 T230 150 T330 150 L352 138' fill='none' stroke='#d3a63c' stroke-width='18' stroke-linecap='round'/><path d='M20 190 Q90 190 130 150 T230 150 T330 150 L352 138' fill='none' stroke='#f2cf6b' stroke-width='10.799999999999999' stroke-linecap='round'/><path d='M740 190 Q670 190 630 150 T530 150 T430 150 L408 138' fill='none' stroke='#d3a63c' stroke-width='18' stroke-linecap='round'/><path d='M740 190 Q670 190 630 150 T530 150 T430 150 L408 138' fill='none' stroke='#f2cf6b' stroke-width='10.799999999999999' stroke-linecap='round'/><path d='M380 40 L396 96 L450 84 L410 124 L440 170 L388 144 L350 190 L356 138 L304 118 L360 102 Z' fill='#ff7a2f'/><path d='M380 76 L388 112 L416 110 L394 128 L404 150 L382 136 L364 152 L368 130 L346 120 L370 112 Z' fill='#ffd23f'/><path d='M270 236 H120 M120 236 L148 218 M120 236 L148 254 M490 236 H640 M640 236 L612 218 M640 236 L612 254' stroke='#ffffff' stroke-width='11' stroke-linecap='round' fill='none'/></svg>",
+    "espagueti_giro": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 760 340\"><path d='M130 200 H630' fill='none' stroke='#d3a63c' stroke-width='26' stroke-linecap='round'/><path d='M130 200 H630' fill='none' stroke='#f2cf6b' stroke-width='15.6' stroke-linecap='round'/><path d='M206 212 L226 188 M248 212 L268 188 M290 212 L310 188 M332 212 L352 188 M374 212 L394 188 M416 212 L436 188 M458 212 L478 188 M500 212 L520 188 M542 212 L562 188' stroke='#b8842a' stroke-width='7' stroke-linecap='round'/><g transform='translate(120 196) scale(1 1)'><path d='M-150 70 L-60 30 L-40 110 L-150 160 Z' fill='#2f6fd0'/><path d='M-76 18 Q-30 -26 10 -22 Q40 -18 36 4 Q34 20 8 18 Q30 26 26 44 Q22 58 -2 54 Q12 70 -4 82 Q-24 94 -52 104 Q-84 90 -76 18 Z' fill='#f2c39b'/><path d='M8 18 L-24 22 M-2 54 L-28 54' stroke='#d99a72' stroke-width='6' stroke-linecap='round'/><path d='M-46 0 Q-20 -46 22 -40 Q42 -32 28 -18 Q0 -14 -18 14 Z' fill='#e8b48a'/></g><g transform='translate(640 196) scale(-1 1)'><path d='M-150 70 L-60 30 L-40 110 L-150 160 Z' fill='#2f6fd0'/><path d='M-76 18 Q-30 -26 10 -22 Q40 -18 36 4 Q34 20 8 18 Q30 26 26 44 Q22 58 -2 54 Q12 70 -4 82 Q-24 94 -52 104 Q-84 90 -76 18 Z' fill='#f2c39b'/><path d='M8 18 L-24 22 M-2 54 L-28 54' stroke='#d99a72' stroke-width='6' stroke-linecap='round'/><path d='M-46 0 Q-20 -46 22 -40 Q42 -32 28 -18 Q0 -14 -18 14 Z' fill='#e8b48a'/></g><path d='M300 120 Q380 40 462 104' fill='none' stroke='#ffffff' stroke-width='16' stroke-linecap='round'/><path d='M482 66 L486 132 L426 116 Z' fill='#ffffff'/></svg>",
+    "maquina_espagueti": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 760 420\"><ellipse cx='380' cy='402' rx='330' ry='10' fill='#000000' opacity='0.18'/><rect x='40' y='330' width='680' height='60' rx='14' fill='#39404d'/><rect x='40' y='330' width='680' height='18' rx='9' fill='#5b6572'/><rect x='80' y='150' width='120' height='186' rx='16' fill='#8f9aa6'/><rect x='160' y='150' width='40' height='186' rx='14' fill='#6b7683'/><rect x='560' y='150' width='120' height='186' rx='16' fill='#8f9aa6'/><rect x='640' y='150' width='40' height='186' rx='14' fill='#6b7683'/><path d='M236 210 Q380 90 524 210' fill='none' stroke='#d3a63c' stroke-width='18' stroke-linecap='round'/><path d='M236 210 Q380 90 524 210' fill='none' stroke='#f2cf6b' stroke-width='10.799999999999999' stroke-linecap='round'/><rect x='196' y='184' width='56' height='52' rx='10' fill='#e8483b'/><rect x='508' y='184' width='56' height='52' rx='10' fill='#2f6fd0'/><circle cx='140' cy='210' r='34' fill='#f5c542'/><path d='M140 186 V234 M116 210 H164' stroke='#b8842a' stroke-width='10' stroke-linecap='round'/><path d='M84 128 Q140 70 196 124' fill='none' stroke='#ffd23f' stroke-width='12' stroke-linecap='round'/><path d='M212 92 L208 146 L164 122 Z' fill='#ffd23f'/><path d='M690 116 H570 M570 116 L598 96 M570 116 L598 136' fill='none' stroke='#6fe3ff' stroke-width='12' stroke-linecap='round'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Feynman pasó parte de una noche buscando la explicación; físicos franceses la dieron en 2005; en 2018, en el MIT, lo partieron en dos girándolo casi 360 grados, con una máquina, cientos de espaguetis y cámara de hasta un millón de cuadros por segundo", "fuente": "MIT News (https://news.mit.edu/2018/mit-mathematicians-solve-age-old-spaghetti-mystery-0813)" },
+    { "dato": "Lo normal es que salgan tres pedazos o más; la primera ruptura manda una onda por la vara que la quiebra de nuevo", "fuente": "AIP Inside Science (https://www.aip.org/inside-science/scientists-crack-spaghetti-snapping-mystery); Scientific American (https://www.scientificamerican.com/podcast/episode/pasta-problem-cracked/)" }
+  ],
+  "nota": "«Casi nunca en dos» vale para espagueti seco y largo doblado por las puntas; el modelo del MIT calcula que bastan unos 270 grados de giro. El trabajo francés de 2005 ganó el premio Ig Nobel de 2006."
+}

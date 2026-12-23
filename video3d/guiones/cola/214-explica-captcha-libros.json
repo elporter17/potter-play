@@ -57,8 +57,8 @@
     },
     {
       "fondo": "cielo",
-      "texto": "Así ayudaste a pasar a digital periódicos de más de 100 años, como los del New York Times.",
-      "voz": "Así ayudaste a pasar a digital periódicos de más de cien años, como los del New York Times.",
+      "texto": "Así ayudaste a pasar a digital periódicos de más de 100 años, sin cobrar un centavo.",
+      "voz": "Así ayudaste a pasar a digital periódicos de más de cien años, sin cobrar un centavo.",
       "clave": "más de 100 años",
       "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
       "capas": [

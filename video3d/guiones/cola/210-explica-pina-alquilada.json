@@ -12,8 +12,8 @@
   "escenas": [
     {
       "fondo": "liso",
-      "texto": "En la Inglaterra de hace casi 300 años, una piña costaba tanto que había gente que la alquilaba para una cena.",
-      "voz": "En la Inglaterra de hace casi trescientos años, una piña costaba tanto que había gente que la alquilaba para una cena.",
+      "texto": "En la Inglaterra de hace más de 250 años, una piña costaba tanto que había gente que la alquilaba para una cena.",
+      "voz": "En la Inglaterra de hace más de doscientos cincuenta años, una piña costaba tanto que había gente que la alquilaba para una cena.",
       "clave": "la alquilaba",
       "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
       "capas": [

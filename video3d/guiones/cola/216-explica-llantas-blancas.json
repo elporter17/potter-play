@@ -1,0 +1,88 @@
+{
+  "id": "explica-llantas-blancas",
+  "motor": "explica",
+  "titulo": "Las llantas eran blancas",
+  "categoria": "porque",
+  "etiquetas": ["carros", "porque", "inventos", "calle", "objetos", "curiosidades"],
+  "descripcion": "El hule natural es claro, y las primeras llantas de carro eran blancas. Se volvieron negras por un polvo que las hace durar muchísimo más.",
+  "musica": "synthwave",
+  "paleta": { "a": "#e9e3d3", "b": "#8d8577" },
+  "gancho": "Las llantas de tu carro no son negras por estilo.",
+  "picardia": "Más aguante y mejor agarre. Lo que todos buscamos en la vida.",
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Las primeras llantas de carro eran blancas. Así, como tenis recién comprados.",
+      "clave": "eran blancas",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "llanta_blanca", "x": 0.5, "y": 0.5, "ancho": 640, "anim": "pop", "en": 0 },
+        { "etiqueta": "así venían", "x": 0.5, "y": 0.71, "color": "#2f6fd0", "en": "blancas" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Es que el hule natural sale de un árbol y es de color claro. El problema: esas llantas se gastaban rapidísimo.",
+      "clave": "se gastaban rapidísimo",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "arbol_hule", "x": 0.3, "y": 0.47, "ancho": 440, "anim": "pop", "en": 0 },
+        { "svg": "llanta_gastada", "x": 0.75, "y": 0.57, "ancho": 360, "anim": "pop", "en": "gastaban" },
+        { "etiqueta": "se acabó", "x": 0.75, "y": 0.7, "color": "#d93427", "en": "rapidísimo" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Entonces le echaron al hule negro de humo: un polvo finísimo de carbón, pariente del hollín de la chimenea.",
+      "clave": "negro de humo",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "llanta_blanca", "x": 0.25, "y": 0.47, "ancho": 330, "anim": "pop", "en": 0 },
+        { "svg": "mas", "x": 0.5, "y": 0.47, "ancho": 100, "anim": "pop", "en": "echaron" },
+        { "svg": "negro_humo", "x": 0.76, "y": 0.47, "ancho": 360, "anim": "pop", "en": "negro" },
+        { "svg": "llanta_negra", "x": 0.5, "y": 0.67, "ancho": 330, "anim": "pop", "en": "hollín" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Con ese polvo aguantan mejor el sol y el roce: un gran fabricante habla de unas diez veces más resistencia al desgaste.",
+      "clave": "diez veces más",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "llanta_negra", "x": 0.5, "y": 0.52, "ancho": 520, "anim": "pop", "en": 0 },
+        { "svg": "sol", "x": 0.83, "y": 0.34, "ancho": 220, "anim": "pop", "en": "sol" },
+        { "numero": "10 veces más", "x": 0.5, "y": 0.72, "color": "#2f9e5a", "tam": 92, "en": "diez" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "El cambio llegó hacia 1917. Y por ahorrar, algunos solo le pusieron el polvo a la parte que pisa: por eso los clásicos traen banda blanca.",
+      "voz": "El cambio llegó hacia mil novecientos diecisiete. Y por ahorrar, algunos solo le pusieron el polvo a la parte que pisa: por eso los clásicos traen banda blanca.",
+      "clave": "banda blanca",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "auto_clasico", "x": 0.5, "y": 0.5, "ancho": 920, "anim": "pop", "en": 0 },
+        { "etiqueta": "banda blanca", "x": 0.36, "y": 0.68, "color": "#e07b1a", "a": [0.3, 0.6], "en": "banda" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Y qué bueno: imagínate tener que lavarlas con blanqueador.",
+      "clave": "blanqueador",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "llanta_blanca": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 420\"><circle cx='210' cy='210' r='202' fill='#d8cfba'/><circle cx='210' cy='210' r='190' fill='#f7f2e6'/><path d='M412 210 L386 210 M407 255 L382 249 M392 298 L369 286 M368 336 L348 320 M336 368 L320 348 M298 392 L286 369 M255 407 L249 382 M210 412 L210 386 M165 407 L171 382 M122 392 L134 369 M84 368 L100 348 M52 336 L72 320 M28 298 L51 286 M13 255 L38 249 M8 210 L34 210 M13 165 L38 171 M28 122 L51 134 M52 84 L72 100 M84 52 L100 72 M122 28 L134 51 M165 13 L171 38 M210 8 L210 34 M255 13 L249 38 M298 28 L286 51 M336 52 L320 72 M368 84 L348 100 M392 122 L369 134 M407 165 L382 171' stroke='#bfb49a' stroke-width='9' stroke-linecap='round'/><circle cx='210' cy='210' r='150' fill='none' stroke='#d8cfba' stroke-width='7'/><circle cx='210' cy='210' r='122' fill='#5b6572'/><circle cx='210' cy='210' r='110' fill='#cfd6df'/><path d='M210 210 L316 210 M210 210 L296 272 M210 210 L243 311 M210 210 L177 311 M210 210 L124 272 M210 210 L104 210 M210 210 L124 148 M210 210 L177 109 M210 210 L243 109 M210 210 L296 148' stroke='#8f9aa6' stroke-width='12'/><circle cx='210' cy='210' r='34' fill='#8f9aa6'/><circle cx='210' cy='210' r='20' fill='#dfe6ec'/><path d='M84 116 Q120 66 176 48' fill='none' stroke='#ffffff' stroke-width='12' stroke-linecap='round' opacity='0.45'/></svg>",
+    "llanta_negra": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 420\"><circle cx='210' cy='210' r='202' fill='#191b22'/><circle cx='210' cy='210' r='190' fill='#2b2e38'/><path d='M412 210 L386 210 M407 255 L382 249 M392 298 L369 286 M368 336 L348 320 M336 368 L320 348 M298 392 L286 369 M255 407 L249 382 M210 412 L210 386 M165 407 L171 382 M122 392 L134 369 M84 368 L100 348 M52 336 L72 320 M28 298 L51 286 M13 255 L38 249 M8 210 L34 210 M13 165 L38 171 M28 122 L51 134 M52 84 L72 100 M84 52 L100 72 M122 28 L134 51 M165 13 L171 38 M210 8 L210 34 M255 13 L249 38 M298 28 L286 51 M336 52 L320 72 M368 84 L348 100 M392 122 L369 134 M407 165 L382 171' stroke='#0f1015' stroke-width='9' stroke-linecap='round'/><circle cx='210' cy='210' r='150' fill='none' stroke='#191b22' stroke-width='7'/><circle cx='210' cy='210' r='122' fill='#5b6572'/><circle cx='210' cy='210' r='110' fill='#cfd6df'/><path d='M210 210 L316 210 M210 210 L296 272 M210 210 L243 311 M210 210 L177 311 M210 210 L124 272 M210 210 L104 210 M210 210 L124 148 M210 210 L177 109 M210 210 L243 109 M210 210 L296 148' stroke='#8f9aa6' stroke-width='12'/><circle cx='210' cy='210' r='34' fill='#8f9aa6'/><circle cx='210' cy='210' r='20' fill='#dfe6ec'/><path d='M84 116 Q120 66 176 48' fill='none' stroke='#ffffff' stroke-width='12' stroke-linecap='round' opacity='0.45'/></svg>",
+    "llanta_gastada": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 420\"><path d='M210 8 Q300 4 350 66 Q420 120 404 216 Q412 310 336 356 Q270 420 190 404 Q90 408 46 326 Q-4 250 20 170 Q30 70 118 38 Q160 6 210 8 Z' fill='#d8cfba'/><path d='M210 28 Q290 24 336 80 Q396 130 384 214 Q390 296 324 340 Q264 396 192 386 Q100 388 62 314 Q16 246 38 176 Q50 86 128 54 Q168 28 210 28 Z' fill='#efe7d4'/><path d='M318 78 L352 60 L340 100 L374 104 L340 128 Z' fill='#5b5040'/><path d='M70 300 L40 318 L76 330 L60 362 L100 340 Z' fill='#9c8f72'/><path d='M150 44 L162 82 L148 100 M40 190 L76 200 L90 224 M250 392 L244 352 L262 336 M392 240 L356 250' fill='none' stroke='#9c8f72' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><circle cx='210' cy='210' r='122' fill='#5b6572'/><circle cx='210' cy='210' r='110' fill='#cfd6df'/><path d='M210 210 L316 210 M210 210 L296 272 M210 210 L243 311 M210 210 L177 311 M210 210 L124 272 M210 210 L104 210 M210 210 L124 148 M210 210 L177 109 M210 210 L243 109 M210 210 L296 148' stroke='#8f9aa6' stroke-width='12'/><circle cx='210' cy='210' r='34' fill='#8f9aa6'/><circle cx='210' cy='210' r='20' fill='#dfe6ec'/></svg>",
+    "arbol_hule": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 520\"><ellipse cx='210' cy='506' rx='150' ry='10' fill='#000000' opacity='0.18'/><ellipse cx='210' cy='110' rx='196' ry='104' fill='#2b8145'/><ellipse cx='150' cy='90' rx='116' ry='70' fill='#3fae5a'/><ellipse cx='290' cy='130' rx='90' ry='54' fill='#36984e'/><path d='M160 180 H262 L282 500 H138 Z' fill='#8a6a4a'/><path d='M224 180 H262 L282 500 H236 Z' fill='#6b4f34'/><path d='M160 260 L250 300 M156 292 L250 334 M152 324 L250 368' stroke='#4a3420' stroke-width='9' stroke-linecap='round'/><path d='M152 324 L250 368 V392' fill='none' stroke='#ffffff' stroke-width='9' stroke-linecap='round'/><path d='M250 392 Q242 408 250 414 Q258 408 250 392' fill='#ffffff'/><path d='M206 420 H296 L286 476 H216 Z' fill='#e07b1a'/><path d='M268 420 H296 L286 476 H262 Z' fill='#b86010'/><ellipse cx='251' cy='420' rx='45' ry='13' fill='#ffffff'/></svg>",
+    "negro_humo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 360\"><ellipse cx='210' cy='344' rx='180' ry='10' fill='#000000' opacity='0.18'/><path d='M110 60 Q100 30 130 24 H290 Q320 30 310 60 L336 96 V310 Q336 340 306 340 H114 Q84 340 84 310 V96 Z' fill='#d9eefc' opacity='0.92'/><path d='M96 150 Q150 124 210 146 Q270 168 324 140 V306 Q324 328 302 328 H118 Q96 328 96 306 Z' fill='#1d1d2b'/><path d='M96 150 Q150 124 210 146 Q270 168 324 140 V166 Q270 192 210 170 Q150 150 96 176 Z' fill='#39394d'/><rect x='116' y='10' width='188' height='40' rx='12' fill='#b56f33'/><rect x='260' y='10' width='44' height='40' rx='12' fill='#8f5222'/><circle cx='150' cy='214' r='6' fill='#5b5b75'/><circle cx='230' cy='246' r='7' fill='#5b5b75'/><circle cx='280' cy='206' r='5' fill='#5b5b75'/><circle cx='180' cy='286' r='6' fill='#5b5b75'/><path d='M104 110 V300' stroke='#ffffff' stroke-width='9' stroke-linecap='round' opacity='0.7'/></svg>",
+    "auto_clasico": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 760 430\"><ellipse cx='380' cy='410' rx='330' ry='10' fill='#000000' opacity='0.18'/><path d='M210 80 Q220 40 270 40 H430 Q470 40 490 84 L520 180 H200 Z' fill='#1f6f6a'/><path d='M236 92 Q244 66 276 66 H336 V166 H226 Z M358 66 H424 Q450 66 464 96 L486 166 H358 Z' fill='#bfe6f7'/><path d='M90 180 Q100 160 140 160 H640 Q700 164 706 220 V300 H70 Q66 220 90 180 Z' fill='#2f9e95'/><path d='M70 256 H706 V300 H70 Z' fill='#237a73'/><path d='M60 330 Q70 226 180 226 Q290 226 300 330 L280 330 Q270 250 180 250 Q96 250 86 330 Z M480 330 Q490 226 590 226 Q700 226 712 330 L690 330 Q680 250 590 250 Q510 250 502 330 Z' fill='#1f6f6a'/><rect x='290' y='316' width='200' height='24' rx='10' fill='#1f6f6a'/><circle cx='696' cy='206' r='26' fill='#ffe08a' stroke='#cfd6df' stroke-width='9'/><rect x='716' y='280' width='30' height='40' rx='10' fill='#cfd6df'/><rect x='30' y='280' width='36' height='40' rx='10' fill='#cfd6df'/><rect x='300' y='196' width='54' height='12' rx='6' fill='#cfd6df'/><path d='M120 184 H640' stroke='#7fd6cd' stroke-width='9' stroke-linecap='round'/><circle cx='180' cy='330' r='76' fill='#23262f'/><circle cx='180' cy='330' r='60' fill='#f7f2e6'/><circle cx='180' cy='330' r='38' fill='#23262f'/><circle cx='180' cy='330' r='30' fill='#cfd6df'/><circle cx='180' cy='330' r='12' fill='#8f9aa6'/><circle cx='592' cy='330' r='76' fill='#23262f'/><circle cx='592' cy='330' r='60' fill='#f7f2e6'/><circle cx='592' cy='330' r='38' fill='#23262f'/><circle cx='592' cy='330' r='30' fill='#cfd6df'/><circle cx='592' cy='330' r='12' fill='#8f9aa6'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Las primeras llantas eran claras por el hule natural y el óxido de zinc; el negro de humo se agregó hacia 1917; por ahorrar, algunos lo ponían solo en la banda de rodadura y quedaban costados blancos", "fuente": "Mental Floss (https://www.mentalfloss.com/transportation/cars-trucks/reason-why-car-tires-are-black)" },
+    { "dato": "Según Michelin, el negro de humo multiplicó por unas diez veces la resistencia al desgaste; también protege de los rayos ultravioleta y mejora el agarre", "fuente": "Jalopnik (https://jalopnik.com/heres-why-tires-are-black-1828925177)" }
+  ],
+  "nota": "Eran de un blanco hueso, no blanco puro: también llevaban óxido de zinc, que las aclaraba más. El negro de humo se probó en hule desde 1904 y en llantas desde 1912; 1917 es la fecha que da Michelin."
+}

@@ -1,0 +1,90 @@
+{
+  "id": "explica-wasabi-falso",
+  "motor": "explica",
+  "titulo": "Tu wasabi no es wasabi",
+  "categoria": "curiosidad",
+  "etiquetas": ["comida", "sushi", "japon", "wasabi", "cocina", "curiosidades"],
+  "descripcion": "La pasta verde del sushi casi siempre es rábano picante con mostaza y colorante. El wasabi de verdad es raro, caro y se ralla en el momento.",
+  "musica": "lofi",
+  "paleta": { "a": "#e2f3bd", "b": "#8fc93f" },
+  "gancho": "Llevas años poniéndole a tu sushi un impostor.",
+  "picardia": "Hay que darle recién hecho. Al ratito ya ni pica ni nada.",
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "Esa pasta verde que te ponen con el sushi, casi seguro, no es wasabi.",
+      "clave": "no es wasabi",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "sushi_salmon", "x": 0.29, "y": 0.55, "ancho": 430, "anim": "pop", "en": 0 },
+        { "svg": "pasta_verde", "x": 0.71, "y": 0.52, "ancho": 470, "anim": "pop", "en": 0 },
+        { "svg": "tache", "x": 0.71, "y": 0.5, "ancho": 200, "anim": "pop", "en": "no es" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Lo normal es que sea rábano picante, mostaza y colorante verde. Hay paquetes que de wasabi solo traen el nombre.",
+      "clave": "rábano picante",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "rabano_blanco", "x": 0.22, "y": 0.44, "ancho": 240, "anim": "pop", "en": "rábano" },
+        { "svg": "mostaza_bote", "x": 0.51, "y": 0.44, "ancho": 190, "anim": "pop", "en": "mostaza" },
+        { "svg": "colorante", "x": 0.79, "y": 0.44, "ancho": 190, "anim": "pop", "en": "colorante" },
+        { "svg": "pasta_verde", "x": 0.5, "y": 0.665, "ancho": 430, "anim": "pop", "en": "paquetes" }
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "El de verdad sale de esta planta: se ralla el tallo gordo, justo antes de comer, porque pierde el sabor rapidísimo.",
+      "clave": "pierde el sabor",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "wasabi_planta", "x": 0.29, "y": 0.48, "ancho": 440, "anim": "pop", "en": 0 },
+        { "etiqueta": "esto se ralla", "x": 0.27, "y": 0.67, "color": "#2f9e5a", "a": [0.28, 0.575], "en": "tallo" },
+        { "svg": "rallador", "x": 0.75, "y": 0.52, "ancho": 440, "anim": "pop", "en": "ralla" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "¿Y por qué no lo sirven siempre? Porque es una planta delicada: no aguanta el sol directo ni el calor.",
+      "clave": "delicada",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "wasabi_planta", "x": 0.33, "y": 0.52, "ancho": 460, "anim": "pop", "en": 0 },
+        { "svg": "sol", "x": 0.78, "y": 0.36, "ancho": 280, "anim": "pop", "en": "sol" },
+        { "svg": "termometro", "x": 0.78, "y": 0.6, "ancho": 110, "anim": "pop", "en": "calor" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Por eso hay poco y sale caro. Fuera de Japón, muchísimos restaurantes usan el otro.",
+      "clave": "sale caro",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "wasabi_planta", "x": 0.27, "y": 0.46, "ancho": 360, "anim": "pop", "en": 0 },
+        { "svg": "dinero_pila", "x": 0.72, "y": 0.47, "ancho": 420, "anim": "pop", "en": "caro" },
+        { "svg": "pasta_verde", "x": 0.5, "y": 0.67, "ancho": 400, "anim": "pop", "en": "otro" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Lo único auténtico en ese plato eran tus lágrimas.",
+      "clave": "tus lágrimas",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "pasta_verde": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 420 300\"><ellipse cx='210' cy='284' rx='190' ry='10' fill='#000000' opacity='0.18'/><ellipse cx='210' cy='226' rx='196' ry='56' fill='#cfd8e2'/><ellipse cx='210' cy='216' rx='196' ry='54' fill='#ffffff'/><ellipse cx='210' cy='216' rx='140' ry='36' fill='#e6ecf2'/><path d='M92 210 Q90 150 140 124 Q190 92 246 112 Q312 128 328 178 Q338 204 324 214 Q300 238 210 238 Q112 238 92 210 Z' fill='#8fc93f'/><path d='M282 124 Q318 144 328 178 Q338 204 324 214 Q300 238 210 238 Q170 238 140 232 Q262 226 286 184 Q300 156 282 124 Z' fill='#6fa62a'/><path d='M126 196 L172 124 M168 212 L222 118 M214 218 L264 130' fill='none' stroke='#79b233' stroke-width='11' stroke-linecap='round'/><path d='M112 184 Q120 154 148 140' fill='none' stroke='#cdeb8e' stroke-width='12' stroke-linecap='round'/></svg>",
+    "rabano_blanco": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 300 480\"><path d='M146 130 Q70 90 60 10 Q130 40 150 110 Z' fill='#2b8145'/><path d='M154 130 Q230 90 240 10 Q170 40 150 110 Z' fill='#2b8145'/><path d='M150 140 Q112 60 150 0 Q188 60 150 140 Z' fill='#3fae5a'/><path d='M96 130 Q150 106 206 130 Q226 190 206 280 Q190 360 172 430 Q160 480 150 476 Q142 470 130 420 Q110 340 96 280 Q76 190 96 130 Z' fill='#ecd9b0'/><path d='M176 122 Q196 124 206 130 Q226 190 206 280 Q190 360 172 430 Q160 480 150 476 Q186 330 186 230 Q190 170 176 122 Z' fill='#cdb27e'/><path d='M100 180 Q126 190 144 182 M96 236 Q116 246 130 240 M150 290 Q172 300 192 288 M122 350 Q140 358 156 350' fill='none' stroke='#b0935c' stroke-width='7' stroke-linecap='round'/><path d='M96 260 Q60 280 44 320 M200 300 Q236 320 246 356' fill='none' stroke='#cdb27e' stroke-width='9' stroke-linecap='round'/></svg>",
+    "mostaza_bote": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 220 460\"><ellipse cx='110' cy='446' rx='90' ry='10' fill='#000000' opacity='0.18'/><path d='M98 10 H122 L134 84 H86 Z' fill='#e8483b'/><rect x='66' y='80' width='88' height='36' rx='10' fill='#c23a2e'/><path d='M44 146 Q44 112 80 112 H140 Q176 112 176 146 V410 Q176 440 146 440 H74 Q44 440 44 410 Z' fill='#f5c542'/><path d='M140 112 Q176 112 176 146 V410 Q176 440 146 440 H128 Q148 430 148 400 V150 Q148 120 140 112 Z' fill='#d9a429'/><rect x='44' y='200' width='132' height='130' fill='#fff6df'/><path d='M110 218 Q124 244 110 262 Q96 244 110 218 M86 232 Q106 246 108 268 Q86 262 86 232 M134 232 Q114 246 112 268 Q134 262 134 232' fill='#e07b1a'/><rect x='104' y='266' width='12' height='44' rx='5' fill='#3fae5a'/></svg>",
+    "colorante": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 200 400\"><ellipse cx='100' cy='386' rx='76' ry='10' fill='#000000' opacity='0.18'/><path d='M84 10 H116 L122 80 H78 Z' fill='#dfe6ec'/><rect x='62' y='76' width='76' height='52' rx='10' fill='#2b8145'/><path d='M40 160 Q40 126 74 126 H126 Q160 126 160 160 V350 Q160 380 130 380 H70 Q40 380 40 350 Z' fill='#5cc93f'/><path d='M126 126 Q160 126 160 160 V350 Q160 380 130 380 H112 Q134 370 134 340 V160 Q134 134 126 126 Z' fill='#43a32b'/><rect x='40' y='200' width='120' height='100' fill='#ffffff'/><path d='M100 212 Q74 246 78 262 Q84 284 100 284 Q116 284 122 262 Q126 246 100 212 Z' fill='#5cc93f'/></svg>",
+    "wasabi_planta": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 450 560\"><path d='M210 300 Q170 200 110 150 M220 300 Q224 180 226 110 M232 300 Q290 210 340 160' fill='none' stroke='#8cc06a' stroke-width='17' stroke-linecap='round'/><g transform='translate(112 156) rotate(-28) scale(1)'><path d='M0 0 Q-20 -10 -62 -6 Q-104 -40 -76 -90 Q-40 -124 0 -96 Q40 -124 76 -90 Q104 -40 62 -6 Q20 -10 0 0 Z' fill='#3fae5a'/><path d='M0 0 V-90 M0 -10 Q-30 -40 -64 -52 M0 -10 Q30 -40 64 -52' fill='none' stroke='#2b8145' stroke-width='7' stroke-linecap='round'/></g><g transform='translate(332 168) rotate(24) scale(0.96)'><path d='M0 0 Q-20 -10 -62 -6 Q-104 -40 -76 -90 Q-40 -124 0 -96 Q40 -124 76 -90 Q104 -40 62 -6 Q20 -10 0 0 Z' fill='#36984e'/><path d='M0 0 V-90 M0 -10 Q-30 -40 -64 -52 M0 -10 Q30 -40 64 -52' fill='none' stroke='#236b38' stroke-width='7' stroke-linecap='round'/></g><g transform='translate(226 124) rotate(0) scale(1.05)'><path d='M0 0 Q-20 -10 -62 -6 Q-104 -40 -76 -90 Q-40 -124 0 -96 Q40 -124 76 -90 Q104 -40 62 -6 Q20 -10 0 0 Z' fill='#4fc06a'/><path d='M0 0 V-90 M0 -10 Q-30 -40 -64 -52 M0 -10 Q30 -40 64 -52' fill='none' stroke='#2b8145' stroke-width='7' stroke-linecap='round'/></g><path d='M172 292 Q220 270 268 292 Q288 340 276 400 Q270 480 240 530 Q222 552 204 530 Q172 480 166 400 Q152 340 172 292 Z' fill='#9cc06a'/><path d='M240 280 Q258 284 268 292 Q288 340 276 400 Q270 480 240 530 Q230 542 220 542 Q256 420 250 350 Q252 310 240 280 Z' fill='#78994a'/><path d='M166 330 l26 10 l-22 14 M164 384 l28 8 l-24 16 M174 440 l24 8 l-18 16 M278 340 l-28 12 l24 12 M276 400 l-28 10 l22 14 M262 456 l-24 8 l16 14 M206 320 l18 14 l18 -14 M208 410 l16 14 l18 -14 M210 480 l12 12 l14 -12' fill='none' stroke='#5e7a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "rallador": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 460 340\"><ellipse cx='230' cy='326' rx='200' ry='10' fill='#000000' opacity='0.18'/><path d='M60 60 Q60 30 90 30 H350 Q380 30 380 60 V240 Q380 270 350 270 H90 Q60 270 60 240 Z' fill='#b56f33' transform='skewX(-6) translate(24 0)'/><path d='M84 70 Q84 52 102 52 H338 Q356 52 356 70 V230 Q356 248 338 248 H102 Q84 248 84 230 Z' fill='#e6ecf2' transform='skewX(-6) translate(24 0)'/><g transform='skewX(-6) translate(24 0)' fill='#9aa6b3'><circle cx='108' cy='74' r='6'/><circle cx='136' cy='74' r='6'/><circle cx='164' cy='74' r='6'/><circle cx='192' cy='74' r='6'/><circle cx='220' cy='74' r='6'/><circle cx='248' cy='74' r='6'/><circle cx='276' cy='74' r='6'/><circle cx='304' cy='74' r='6'/><circle cx='332' cy='74' r='6'/><circle cx='108' cy='104' r='6'/><circle cx='136' cy='104' r='6'/><circle cx='164' cy='104' r='6'/><circle cx='192' cy='104' r='6'/><circle cx='220' cy='104' r='6'/><circle cx='248' cy='104' r='6'/><circle cx='276' cy='104' r='6'/><circle cx='304' cy='104' r='6'/><circle cx='332' cy='104' r='6'/><circle cx='108' cy='134' r='6'/><circle cx='136' cy='134' r='6'/><circle cx='164' cy='134' r='6'/><circle cx='192' cy='134' r='6'/><circle cx='220' cy='134' r='6'/><circle cx='248' cy='134' r='6'/><circle cx='276' cy='134' r='6'/><circle cx='304' cy='134' r='6'/><circle cx='332' cy='134' r='6'/><circle cx='108' cy='164' r='6'/><circle cx='136' cy='164' r='6'/><circle cx='164' cy='164' r='6'/><circle cx='192' cy='164' r='6'/><circle cx='220' cy='164' r='6'/><circle cx='248' cy='164' r='6'/><circle cx='276' cy='164' r='6'/><circle cx='304' cy='164' r='6'/><circle cx='332' cy='164' r='6'/><circle cx='108' cy='194' r='6'/><circle cx='136' cy='194' r='6'/><circle cx='164' cy='194' r='6'/><circle cx='192' cy='194' r='6'/><circle cx='220' cy='194' r='6'/><circle cx='248' cy='194' r='6'/><circle cx='276' cy='194' r='6'/><circle cx='304' cy='194' r='6'/><circle cx='332' cy='194' r='6'/><circle cx='108' cy='224' r='6'/><circle cx='136' cy='224' r='6'/><circle cx='164' cy='224' r='6'/><circle cx='192' cy='224' r='6'/><circle cx='220' cy='224' r='6'/><circle cx='248' cy='224' r='6'/><circle cx='276' cy='224' r='6'/><circle cx='304' cy='224' r='6'/><circle cx='332' cy='224' r='6'/></g><path d='M110 190 Q100 150 150 150 Q170 120 214 140 Q262 140 254 184 Q244 220 180 218 Q122 220 110 190 Z' fill='#a9cf72'/><path d='M130 184 Q150 166 176 176 M186 166 Q210 158 230 176' fill='none' stroke='#7da548' stroke-width='8' stroke-linecap='round'/><g transform='rotate(38 330 110)'><path d='M280 60 H350 Q372 64 372 104 Q372 146 350 150 H280 Q262 146 262 104 Q262 64 280 60 Z' fill='#9cc06a'/><ellipse cx='280' cy='105' rx='20' ry='45' fill='#cfe3a4'/><path d='M312 66 l10 18 l-14 14 M340 80 l8 18 l-14 14' fill='none' stroke='#5e7a36' stroke-width='7' stroke-linecap='round'/></g></svg>",
+    "dinero_pila": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 460 320\"><ellipse cx='230' cy='306' rx='210' ry='10' fill='#000000' opacity='0.18'/><path d='M40 260 L120 214 H430 L360 260 Z' fill='#5cc06a'/><path d='M40 260 H360 V292 H40 Z' fill='#3a9a4c'/><path d='M360 260 L430 214 V246 L360 292 Z' fill='#2b7a3a'/><path d='M170 260 L230 214 H290 L236 260 V292 H170 Z' fill='#f7f1d8'/><path d='M54 210 L128 164 H422 L364 210 Z' fill='#5cc06a'/><path d='M54 210 H364 V242 H54 Z' fill='#3a9a4c'/><path d='M364 210 L422 164 V196 L364 242 Z' fill='#2b7a3a'/><path d='M176 210 L234 164 H290 L240 210 V242 H176 Z' fill='#f7f1d8'/><path d='M68 160 L136 114 H414 L368 160 Z' fill='#5cc06a'/><path d='M68 160 H368 V192 H68 Z' fill='#3a9a4c'/><path d='M368 160 L414 114 V146 L368 192 Z' fill='#2b7a3a'/><path d='M182 160 L238 114 H290 L244 160 V192 H182 Z' fill='#f7f1d8'/><ellipse cx='150' cy='136' rx='28' ry='9' fill='#2f8f42'/><ellipse cx='336' cy='136' rx='28' ry='9' fill='#2f8f42'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Los sustitutos llevan rábano picante, mostaza, almidón y colorante verde, y hay paquetes sin nada de wasabi; se usa el rizoma, no soporta el sol directo, pide entre 8 y 20 °C y es raro fuera de Japón", "fuente": "Wikipedia, «Wasabi» (https://en.wikipedia.org/wiki/Wasabi)" },
+    { "dato": "El falso es rábano picante teñido de verde; el verdadero es caro y pierde el sabor pronto después de rallarlo", "fuente": "Food Republic (https://www.foodrepublic.com/1400986/fake-wasabi-ingredient-horseradish/)" }
+  ],
+  "nota": "No se da un porcentaje porque el 95 o 99 % que circula no tiene un estudio claro detrás. «Tallo gordo» es el rizoma. Hay productos que mezclan un poco de wasabi real."
+}

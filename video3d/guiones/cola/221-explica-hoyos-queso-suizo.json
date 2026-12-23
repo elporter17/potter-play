@@ -1,0 +1,88 @@
+{
+  "id": "explica-hoyos-queso-suizo",
+  "motor": "explica",
+  "titulo": "Quién le hace hoyos al queso",
+  "categoria": "porque",
+  "etiquetas": ["comida", "queso", "porque", "ciencia", "suiza", "curiosidades"],
+  "descripcion": "Los hoyos del queso suizo los hacen bacterias que sueltan gas, y ese gas se junta alrededor de partículas de heno que caen en la leche.",
+  "musica": "pop",
+  "paleta": { "a": "#fff0b0", "b": "#f5b83a" },
+  "gancho": "Los hoyos del queso no los hizo ningún ratón.",
+  "picardia": "Comen, sueltan gas y todos aplauden. A ti por lo mismo te corren.",
+  "escenas": [
+    {
+      "fondo": "plano",
+      "texto": "¿Quién le hace los hoyos al queso suizo? Unas bacterias con gases y un poquito de pasto seco.",
+      "clave": "bacterias con gases",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "queso_suizo", "x": 0.5, "y": 0.45, "ancho": 720, "anim": "pop", "en": 0 },
+        { "svg": "heno", "x": 0.5, "y": 0.68, "ancho": 340, "anim": "pop", "en": "pasto" }
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Mientras el queso madura, sus bacterias sueltan gas. Es dióxido de carbono, el mismo de las burbujas del refresco.",
+      "clave": "sueltan gas",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "bacterias_gas", "x": 0.5, "y": 0.49, "ancho": 840, "anim": "pop", "en": 0 },
+        { "etiqueta": "gas", "x": 0.87, "y": 0.345, "color": "#d93427", "a": [0.725, 0.43], "en": "gas" }
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Ese gas necesita un lugar donde juntarse. Y lo encuentra en partículas diminutas de heno que cayeron en la leche.",
+      "clave": "partículas diminutas de heno",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "heno_burbuja", "x": 0.5, "y": 0.49, "ancho": 860, "anim": "pop", "en": 0 },
+        { "etiqueta": "heno", "x": 0.2, "y": 0.68, "color": "#2f9e5a", "a": [0.24, 0.5], "en": "heno" },
+        { "etiqueta": "¡hoyo!", "x": 0.72, "y": 0.68, "color": "#d93427", "a": [0.68, 0.56], "en": "leche" }
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Por eso los hoyos venían desapareciendo: el ordeño moderno es tan limpio que casi ya no le cae heno a la leche.",
+      "clave": "tan limpio",
+      "camara": { "de": [0.5, 0.55, 1], "a": [0.5, 0.55, 1.1] },
+      "capas": [
+        { "svg": "ordeno", "x": 0.31, "y": 0.45, "ancho": 520, "anim": "pop", "en": 0 },
+        { "svg": "vaca", "x": 0.75, "y": 0.42, "ancho": 380, "anim": "pop", "en": 0 },
+        { "svg": "queso_liso", "x": 0.5, "y": 0.665, "ancho": 460, "anim": "pop", "en": "limpio" }
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "En 2015, científicos suizos hicieron la prueba: con más polvo de heno, más hoyos. Con menos, menos.",
+      "voz": "En dos mil quince, científicos suizos hicieron la prueba: con más polvo de heno, más hoyos. Con menos, menos.",
+      "clave": "más hoyos",
+      "camara": { "de": [0.5, 0.55, 1.08], "a": [0.5, 0.55, 1] },
+      "capas": [
+        { "svg": "queso_suizo", "x": 0.3, "y": 0.46, "ancho": 470, "anim": "pop", "en": "más" },
+        { "etiqueta": "con heno", "x": 0.3, "y": 0.59, "color": "#2f9e5a", "en": "más" },
+        { "svg": "queso_liso", "x": 0.72, "y": 0.46, "ancho": 430, "anim": "pop", "en": "menos" },
+        { "etiqueta": "casi sin heno", "x": 0.72, "y": 0.59, "color": "#d93427", "en": "menos" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Demasiada limpieza arruina el queso. Úsalo la próxima vez que te manden a barrer.",
+      "clave": "Demasiada limpieza",
+      "capas": []
+    }
+  ],
+  "dibujos": {
+    "queso_suizo": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 600 460\"><ellipse cx='300' cy='444' rx='260' ry='10' fill='#000000' opacity='0.18'/><path d='M40 220 L420 60 Q560 90 566 200 V400 L40 420 Z' fill='#ffd45e'/><path d='M40 220 L420 60 Q560 90 566 200 Z' fill='#ffe694'/><path d='M40 220 L566 200 V400 L40 420 Z' fill='#fcc53f'/><path d='M420 60 Q560 90 566 200 V400' fill='none' stroke='#d9962b' stroke-width='12' stroke-linecap='round'/><ellipse cx='140' cy='310' rx='40' ry='36' fill='#d99a2b'/><path d='M100 310 A40 36 0 0 1 180 310 A40 21.599999999999998 0 0 0 100 310 Z' fill='#a86f17'/><ellipse cx='270' cy='360' rx='32' ry='28' fill='#d99a2b'/><path d='M238 360 A32 28 0 0 1 302 360 A32 16.8 0 0 0 238 360 Z' fill='#a86f17'/><ellipse cx='330' cy='268' rx='46' ry='38' fill='#d99a2b'/><path d='M284 268 A46 38 0 0 1 376 268 A46 22.8 0 0 0 284 268 Z' fill='#a86f17'/><ellipse cx='460' cy='330' rx='50' ry='46' fill='#d99a2b'/><path d='M410 330 A50 46 0 0 1 510 330 A50 27.599999999999998 0 0 0 410 330 Z' fill='#a86f17'/><ellipse cx='212' cy='250' rx='20' ry='14' fill='#d99a2b'/><path d='M192 250 A20 14 0 0 1 232 250 A20 8.4 0 0 0 192 250 Z' fill='#a86f17'/><ellipse cx='400' cy='390' rx='16' ry='12' fill='#d99a2b'/><path d='M384 390 A16 12 0 0 1 416 390 A16 7.199999999999999 0 0 0 384 390 Z' fill='#a86f17'/><ellipse cx='520' cy='246' rx='20' ry='18' fill='#d99a2b'/><path d='M500 246 A20 18 0 0 1 540 246 A20 10.799999999999999 0 0 0 500 246 Z' fill='#a86f17'/><ellipse cx='84' cy='380' rx='16' ry='14' fill='#d99a2b'/><path d='M68 380 A16 14 0 0 1 100 380 A16 8.4 0 0 0 68 380 Z' fill='#a86f17'/><ellipse cx='400' cy='130' rx='38' ry='16' fill='#e0a93a'/><ellipse cx='290' cy='176' rx='26' ry='10' fill='#e0a93a'/></svg>",
+    "queso_liso": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 600 460\"><ellipse cx='300' cy='444' rx='260' ry='10' fill='#000000' opacity='0.18'/><path d='M40 220 L420 60 Q560 90 566 200 V400 L40 420 Z' fill='#ffd45e'/><path d='M40 220 L420 60 Q560 90 566 200 Z' fill='#ffe694'/><path d='M40 220 L566 200 V400 L40 420 Z' fill='#fcc53f'/><path d='M420 60 Q560 90 566 200 V400' fill='none' stroke='#d9962b' stroke-width='12' stroke-linecap='round'/><ellipse cx='230' cy='320' rx='13' ry='10' fill='#d99a2b'/><path d='M217 320 A13 10 0 0 1 243 320 A13 6 0 0 0 217 320 Z' fill='#a86f17'/><ellipse cx='430' cy='300' rx='14' ry='11' fill='#d99a2b'/><path d='M416 300 A14 11 0 0 1 444 300 A14 6.6 0 0 0 416 300 Z' fill='#a86f17'/></svg>",
+    "bacterias_gas": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 620 460\"><rect x='6' y='6' width='608' height='448' rx='40' fill='#ffd45e'/><path d='M6 380 Q160 350 310 384 T614 370 V414 Q614 454 574 454 H46 Q6 454 6 414 Z' fill='#fcc53f'/><g transform='translate(170 300) rotate(-10) scale(1)'><path d='M-64 -20 L-84 -40 M-30 -36 L-36 -62 M20 -36 L26 -62 M64 -16 L88 -34 M-60 24 L-80 44 M-10 36 L-12 62 M44 32 L56 56' stroke='#d6527f' stroke-width='9' stroke-linecap='round'/><rect x='-76' y='-38' width='152' height='76' rx='38' fill='#ff7fa8'/><path d='M-74 8 Q-60 38 -38 38 H38 Q72 36 76 4 Q50 20 0 20 Q-50 20 -74 8 Z' fill='#d6527f'/><circle cx='-22' cy='-6' r='13' fill='#ffffff'/><circle cx='22' cy='-6' r='13' fill='#ffffff'/><circle cx='-18' cy='-4' r='6' fill='#1d1d2b'/><circle cx='26' cy='-4' r='6' fill='#1d1d2b'/><path d='M-12 16 Q2 28 16 16' fill='none' stroke='#1d1d2b' stroke-width='5' stroke-linecap='round'/></g><g transform='translate(430 330) rotate(12) scale(1)'><path d='M-64 -20 L-84 -40 M-30 -36 L-36 -62 M20 -36 L26 -62 M64 -16 L88 -34 M-60 24 L-80 44 M-10 36 L-12 62 M44 32 L56 56' stroke='#3f9a66' stroke-width='9' stroke-linecap='round'/><rect x='-76' y='-38' width='152' height='76' rx='38' fill='#7fd0a0'/><path d='M-74 8 Q-60 38 -38 38 H38 Q72 36 76 4 Q50 20 0 20 Q-50 20 -74 8 Z' fill='#3f9a66'/><circle cx='-22' cy='-6' r='13' fill='#ffffff'/><circle cx='22' cy='-6' r='13' fill='#ffffff'/><circle cx='-18' cy='-4' r='6' fill='#1d1d2b'/><circle cx='26' cy='-4' r='6' fill='#1d1d2b'/><path d='M-12 16 Q2 28 16 16' fill='none' stroke='#1d1d2b' stroke-width='5' stroke-linecap='round'/></g><g transform='translate(320 190) rotate(4) scale(0.9)'><path d='M-64 -20 L-84 -40 M-30 -36 L-36 -62 M20 -36 L26 -62 M64 -16 L88 -34 M-60 24 L-80 44 M-10 36 L-12 62 M44 32 L56 56' stroke='#5a7fdc' stroke-width='9' stroke-linecap='round'/><rect x='-76' y='-38' width='152' height='76' rx='38' fill='#8fb0ff'/><path d='M-74 8 Q-60 38 -38 38 H38 Q72 36 76 4 Q50 20 0 20 Q-50 20 -74 8 Z' fill='#5a7fdc'/><circle cx='-22' cy='-6' r='13' fill='#ffffff'/><circle cx='22' cy='-6' r='13' fill='#ffffff'/><circle cx='-18' cy='-4' r='6' fill='#1d1d2b'/><circle cx='26' cy='-4' r='6' fill='#1d1d2b'/><path d='M-12 16 Q2 28 16 16' fill='none' stroke='#1d1d2b' stroke-width='5' stroke-linecap='round'/></g><circle cx='110' cy='130' r='30' fill='#fff6d6'/><circle cx='110' cy='130' r='30' fill='none' stroke='#e0a93a' stroke-width='6'/><circle cx='101' cy='119.5' r='6.6' fill='#ffffff'/><circle cx='190' cy='90' r='22' fill='#fff6d6'/><circle cx='190' cy='90' r='22' fill='none' stroke='#e0a93a' stroke-width='6'/><circle cx='183.4' cy='82.3' r='4.84' fill='#ffffff'/><circle cx='250' cy='60' r='15' fill='#fff6d6'/><circle cx='250' cy='60' r='15' fill='none' stroke='#e0a93a' stroke-width='6'/><circle cx='245.5' cy='54.75' r='3.3' fill='#ffffff'/><circle cx='470' cy='190' r='32' fill='#fff6d6'/><circle cx='470' cy='190' r='32' fill='none' stroke='#e0a93a' stroke-width='6'/><circle cx='460.4' cy='178.8' r='7.04' fill='#ffffff'/><circle cx='540' cy='130' r='24' fill='#fff6d6'/><circle cx='540' cy='130' r='24' fill='none' stroke='#e0a93a' stroke-width='6'/><circle cx='532.8' cy='121.6' r='5.28' fill='#ffffff'/><circle cx='420' cy='90' r='18' fill='#fff6d6'/><circle cx='420' cy='90' r='18' fill='none' stroke='#e0a93a' stroke-width='6'/><circle cx='414.6' cy='83.7' r='3.96' fill='#ffffff'/><circle cx='330' cy='60' r='24' fill='#fff6d6'/><circle cx='330' cy='60' r='24' fill='none' stroke='#e0a93a' stroke-width='6'/><circle cx='322.8' cy='51.6' r='5.28' fill='#ffffff'/><circle cx='90' cy='210' r='15' fill='#fff6d6'/><circle cx='90' cy='210' r='15' fill='none' stroke='#e0a93a' stroke-width='6'/><circle cx='85.5' cy='204.75' r='3.3' fill='#ffffff'/><circle cx='560' cy='230' r='14' fill='#fff6d6'/><circle cx='560' cy='230' r='14' fill='none' stroke='#e0a93a' stroke-width='6'/><circle cx='555.8' cy='225.1' r='3.08' fill='#ffffff'/></svg>",
+    "heno": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 440 300\"><ellipse cx='220' cy='284' rx='190' ry='10' fill='#000000' opacity='0.18'/><path d='M40 270 Q30 150 120 110 Q200 50 300 90 Q410 130 404 270 Z' fill='#cfa23c'/><rect x='35' y='194' width='150' height='12' rx='6' fill='#f0cc62' transform='rotate(-30 110 200)'/><rect x='95' y='144' width='170' height='12' rx='6' fill='#e3b54a' transform='rotate(24 180 150)'/><rect x='180' y='124' width='160' height='12' rx='6' fill='#fbe08a' transform='rotate(-18 260 130)'/><rect x='255' y='184' width='150' height='12' rx='6' fill='#f0cc62' transform='rotate(36 330 190)'/><rect x='130' y='214' width='180' height='12' rx='6' fill='#e3b54a' transform='rotate(-8 220 220)'/><rect x='55' y='244' width='150' height='12' rx='6' fill='#fbe08a' transform='rotate(12 130 250)'/><rect x='230' y='244' width='160' height='12' rx='6' fill='#f0cc62' transform='rotate(-14 310 250)'/><rect x='135' y='94' width='130' height='12' rx='6' fill='#e3b54a' transform='rotate(-42 200 100)'/><rect x='230' y='164' width='120' height='12' rx='6' fill='#fbe08a' transform='rotate(64 290 170)'/><rect x='40' y='234' width='100' height='12' rx='6' fill='#f0cc62' transform='rotate(-64 90 240)'/><rect x='325' y='234' width='90' height='12' rx='6' fill='#e3b54a' transform='rotate(72 370 240)'/><rect x='165' y='180' width='150' height='12' rx='6' fill='#fbe08a' transform='rotate(48 240 186)'/><rect x='15' y='134' width='90' height='12' rx='6' fill='#e3b54a' transform='rotate(-52 60 140)'/><rect x='345' y='124' width='90' height='12' rx='6' fill='#f0cc62' transform='rotate(44 390 130)'/><rect x='185' y='54' width='90' height='12' rx='6' fill='#e3b54a' transform='rotate(-70 230 60)'/></svg>",
+    "heno_burbuja": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 620 460\"><rect x='6' y='6' width='608' height='448' rx='40' fill='#fcc53f'/><ellipse cx='130' cy='240' rx='44' ry='40' fill='#ffe694' stroke='#d99a2b' stroke-width='7'/><rect x='95' y='234' width='70' height='12' rx='6' fill='#8a7a2e' transform='rotate(-28 130 240)'/><ellipse cx='290' cy='236' rx='76' ry='70' fill='#ffe694' stroke='#d99a2b' stroke-width='8'/><rect x='252' y='234' width='76' height='12' rx='6' fill='#8a7a2e' transform='rotate(-28 290 240)'/><ellipse cx='488' cy='230' rx='108' ry='102' fill='#ffefb5' stroke='#d99a2b' stroke-width='10'/><rect x='448' y='254' width='80' height='12' rx='6' fill='#8a7a2e' transform='rotate(-28 488 260)'/><path d='M420 190 Q434 150 474 142' fill='none' stroke='#ffffff' stroke-width='13' stroke-linecap='round'/><path d='M176 340 Q210 372 250 344 M356 356 Q400 392 446 362' fill='none' stroke='#ffffff' stroke-width='11' stroke-linecap='round'/><path d='M262 330 L240 358 L272 362 Z M458 346 L436 376 L470 380 Z' fill='#ffffff'/></svg>",
+    "ordeno": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 560 440\"><ellipse cx='280' cy='424' rx='250' ry='10' fill='#000000' opacity='0.18'/><rect x='250' y='60' width='280' height='330' rx='44' fill='#dfe6ec'/><path d='M450 60 H486 Q530 60 530 104 V346 Q530 390 486 390 H450 Z' fill='#b7c2cc'/><rect x='300' y='34' width='90' height='34' rx='10' fill='#8f9aa6'/><rect x='280' y='150' width='160' height='130' rx='20' fill='#9fdcf7'/><path d='M280 200 Q320 184 360 200 T440 200 V260 Q440 280 420 280 H300 Q280 280 280 260 Z' fill='#ffffff'/><path d='M276 388 V414 M500 388 V414' stroke='#8f9aa6' stroke-width='22' stroke-linecap='round'/><path d='M60 120 V60 Q60 30 92 30 H210 Q240 30 240 70 V110 H300' fill='none' stroke='#5b6572' stroke-width='22' stroke-linecap='round' stroke-linejoin='round'/><rect x='24' y='116' width='28' height='92' rx='12' fill='#cfd6df'/><rect x='66' y='116' width='28' height='92' rx='12' fill='#cfd6df'/><path d='M20 118 H98' stroke='#5b6572' stroke-width='18' stroke-linecap='round'/><rect x='20' y='206' width='36' height='22' rx='9' fill='#23262f'/><rect x='62' y='206' width='36' height='22' rx='9' fill='#23262f'/><circle cx='484' cy='130' r='18' fill='#3fae5a'/></svg>"
+  },
+  "fuentes": [
+    { "dato": "Investigadores suizos siguieron la maduración 130 días con tomografías: las partículas de heno son el punto donde nacen los hoyos, y su cantidad los controla; con el ordeño cerrado cae menos heno", "fuente": "SWI swissinfo.ch (https://www.swissinfo.ch/eng/sci-tech/mystery-solved_hay-particles-responsible-for-holes-in-swiss-cheese/41457054)" },
+    { "dato": "Agroscope, 28 de mayo de 2015: polvo de heno en la leche de quesos como el Emmental y el Appenzeller; los hoyos bajaron en los últimos 15 años con el ordeño automatizado", "fuente": "CBS News / AP (https://www.cbsnews.com/news/no-holes-in-your-swiss-cheese-heres-why)" }
+  ],
+  "nota": "Vale para quesos como el Emmental; no todos los quesos suizos tienen hoyos. Agroscope pidió no llamar «suciedad» al heno: son partículas microscópicas. En el dibujo se ven enormes."
+}
