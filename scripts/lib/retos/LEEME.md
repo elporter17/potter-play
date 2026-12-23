@@ -16,7 +16,9 @@ export const formato = {
   descripcion: '🔢 Completa la secuencia: …',  // primera parte de la descripción del post
   tags: ['retos', 'logica']               // hashtags sin # (sin cta: la petición de like y seguir la pone el tono, una sola vez)
 };
-// nivel: 0 (difícil) … 4 (GOD). usados: Set de ids ya usados (para no repetir de un banco de datos)
+// nivel: 0 (difícil) … 4 (GOD). usados: lo que ya salió (lib/memoria.mjs): elige con porAntiguedad(lista, usados)[0], o con
+// fresco(generar, usados, claveDe) si se arma al azar; nunca al azar entre todo. Devuelve id (y familia si el mismo acertijo está
+// en otro banco; claves: lo demás que haya que recordar). Se comprueba con scripts/simular-repeticiones.mjs
 // h: { azar, mezclar, entre } (azar(lista), mezclar(lista), entre(a, b) entero)
 export function crear(nivel, usados, h) {
   return {

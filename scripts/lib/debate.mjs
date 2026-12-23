@@ -236,6 +236,11 @@ const GEN = { error, divide, cuenta };
 function firma(x) { const familia = familiaDato(x); return { id: x.id, familia, claves: [familia, ...(x.claves || [])] }; }
 // Un reto de debate (tipo al azar si no se pide uno). clave: lo que scripts/comentarios.mjs necesita.
 // usados: lo que ya salió (vista de scripts/lib/memoria.mjs o un Set); quien lo usa anota d.claves
+// Cuántos de ese tipo no han salido en el último mes (con 0, quien arma el video usa otro tipo en vez de repetir)
+export function quedanDebate(tipo, usados) {
+  const v = comoVista(usados), lista = tipo === 'divide' ? BANCO.divide : tipo === 'error' ? BANCO.datos : Object.values(FIGURAS).flat();
+  return lista.filter((x) => !v.reciente(x)).length;
+}
 export function crearDebate(tipo = azar(TIPOS_DEBATE), usados) {
   const d = GEN[tipo](comoVista(usados));
   d.clave = { modo: 'debate', revelar: d.revelar };

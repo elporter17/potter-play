@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { crearDebate, figurasDebate } from './debate.mjs';
+import { crearDebate, figurasDebate, quedanDebate } from './debate.mjs';
 import { crearMemoria } from './memoria.mjs';
 
 const raiz = path.resolve(import.meta.dirname, '../..'), leer = (f) => JSON.parse(fs.readFileSync(path.join(raiz, f), 'utf8'));
@@ -19,6 +19,7 @@ test('data/retos/debate.json: campos completos, ids únicos y la equivocada dist
 test('ningún debate se repite hasta agotar su banco', () => {
   const v = crearMemoria().banco(), vistos = new Set();
   for (let i = 0; i < banco.divide.length; i++) { const d = crearDebate('divide', v); assert.ok(!vistos.has(d.familia), d.familia); vistos.add(d.familia); d.claves.forEach(v.add); }
+  assert.equal(quedanDebate('divide', v), 0); assert.ok(quedanDebate('cuenta', v) > 100);
 });
 
 // Cuenta otra vez, solo con las rayas que se dibujan (sin saber cómo se armó la figura)

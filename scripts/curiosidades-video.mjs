@@ -26,7 +26,7 @@ import { logUpload } from './tiktok-status.mjs';
 import { subirYouTube, youtubeReady } from './lib/youtube.mjs';
 import { MELODIA_IDS } from '../src/melodias.js';
 import { crearVisual, VISUALES } from './lib/retos-visuales.mjs';
-import { crearDebate } from './lib/debate.mjs';
+import { crearDebate, quedanDebate } from './lib/debate.mjs';
 import { juntarNoticias, N_REEL, misma } from './lib/noticias.mjs';
 import { yaSalieronDb, marcarPublicadas } from './lib/db.mjs';
 import { cambiosDe, noticiasConCambios, noticiasGuardadas, guardarNoticias, telegram } from './lib/control.mjs';
@@ -76,7 +76,7 @@ const CONTINENTES = {
   africa: 'MA DZ TN EG NG GH CI SN CM KE ET TZ UG ZA ZW ZM AO MZ MG CD CG RW ML NE BF SO SD ER DJ LY MR GM GN GW SL LR TG BJ GA GQ CF TD BI MW LS SZ BW NA CV ST KM SC MU',
   oceania: 'AU NZ FJ PG WS TO SB VU KI TV NR PW FM MH'
 };
-const FACILES = 'MX AR BR ES US CA JP FR IT DE CO GB PT CN KR CL PE HN'.split(' ');
+export const FACILES = 'MX AR BR ES US CA JP FR IT DE CO GB PT CN KR CL PE HN'.split(' ');
 const MEDIOS = 'BO CR CU DO EC SV GT NI PA PY UY VE IE NL BE CH SE NO GR TR IN AU EG MA ZA RU'.split(' ');
 const NOMBRE_FIJO = { CI: 'Costa de Marfil', CD: 'R. D. del Congo', CG: 'Congo', US: 'Estados Unidos', GB: 'Reino Unido' };
 const nombres = new Intl.DisplayNames(['es'], { type: 'region' });
@@ -722,7 +722,9 @@ function retosVideo() {
 // respuesta no sale en el video: el bot la publica en los comentarios unas horas después (clave «debate»)
 function debateVideo() {
   const usados = MEM.banco();
-  const tipos = mezclar(['error', 'divide', 'cuenta', 'error', azar(['divide', 'cuenta'])]), vistos = new Set(), ds = [];
+  // 2026-12-23: un solo «divide» por video (son 50 y con 3 al día se acababan en 16 días; las figuras son 219), y ninguno si
+  // todos salieron en el último mes
+  const tipos = mezclar(['error', quedanDebate('divide', usados) ? 'divide' : 'error', 'cuenta', 'error', 'cuenta']), vistos = new Set(), ds = [];
   for (const t of tipos) { let d, k = 0; do { d = crearDebate(t, usados); } while (vistos.has(d.pregunta) && ++k < 20); vistos.add(d.pregunta); d.claves.forEach((c) => usados.add(c)); ds.push(d); }
   const ESCRIBE = 2.6, PIENSA = 5, aqui = RESPUESTA_AQUI; // aqui: la respuesta se ve en el video (TikTok y YouTube no tienen bot de comentarios)
   const sonidos = (escribe, piensa) => [[0, 'whoosh'], [0.05, 'pop'], ...Array.from({ length: piensa - 1 }, (_, k) => [escribe + piensa - (k + 1), k < 2 ? 'tock' : 'tick']), [escribe + piensa, aqui ? 'bien' : 'pop']];
@@ -860,6 +862,7 @@ export function elegirFormato(o, hist) {
   return formato;
 }
 export async function armarPieza(formato, { o, hist, emojiFont = '' }) {
+  CLASICO = arranqueDe(o) === 'clasico'; RESPUESTA_AQUI = respuestaEnVideo(o);
   const base = cargarDatos();
   const hacer = { debate: debateVideo, comosehace: () => comoSeHace(hist), top10: () => top10(base, hist, o.tema), datos5: () => datos5(base, hist, o.tema), geo: () => geoVideo(hist, emojiFont, o.tema), gtaquiz: () => gtaQuiz(hist), quiz: () => quiz(base, hist), banderas: () => banderas(hist, emojiFont, o.variante), retos: retosVideo, memoria: memoriaVideo, prefieres: () => prefieresVideo(hist), emojis: () => emojisVideo(hist), noticias: () => noticiasVideo(hist), noticiashn: () => noticiasVideo(hist, 'honduras') };
   hacer.mixto = () => mixtoVideo(hist);
@@ -899,7 +902,6 @@ async function main() {
   const hist = { ids: [], retos: [], banderas: [], formatos: [], prefieres: [], emojis: [], noticias: [], total: 0, ...leer(HIST, {}) };
   const formato = elegirFormato(o, hist);
   usarMemoria(hist);
-  CLASICO = arranqueDe(o) === 'clasico'; RESPUESTA_AQUI = respuestaEnVideo(o);
   const pieza = await armarPieza(formato, { o, hist, emojiFont });
   EVITAR_TONO = hist.tonos || []; RED_TONO = redTono(o);
   const conNivel = CON_NIVEL.has(pieza.formato) || pieza.formato === 'mixto' || (RETOS[pieza.formato] && RETOS[pieza.formato].conRespuesta !== false);
