@@ -1,0 +1,87 @@
+{
+  "id": "explica-caer-en-agujero-negro",
+  "motor": "explica",
+  "titulo": "¿Y si caes a un agujero negro?",
+  "categoria": "curiosidad",
+  "etiquetas": ["quepasaria", "espacio", "agujeronegro", "nasa", "datosrandom", "curiosidades"],
+  "descripcion": "Te estirarías como espagueti. Y si fuera uno gigante, cruzarías el borde entero… por unos 12 segundos.",
+  "musica": "lofi",
+  "paleta": { "a": "#ffd98a", "b": "#1c1645" },
+  "gancho": "De esta caída no te levanta ni tu mamá con sana, sana.",
+  "picardia": "Como el grupo de WhatsApp de tu familia.",
+  "dibujos": {
+    "agujero_negro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 520\"><defs><radialGradient id=\"a\" cx=\".5\" cy=\".5\" r=\".5\"><stop offset=\".45\" stop-color=\"#ffb03a\" stop-opacity=\".9\"/><stop offset=\".7\" stop-color=\"#ff6a2a\" stop-opacity=\".45\"/><stop offset=\"1\" stop-color=\"#ff3a2a\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"400\" cy=\"260\" r=\"258\" fill=\"url(#a)\"/><path d=\"M20 300 C80 200 260 170 400 170 C540 170 720 200 780 300 C700 380 540 400 400 400 C260 400 100 380 20 300 Z\" fill=\"#ff7a2a\"/><path d=\"M70 296 C140 220 280 200 400 200 C520 200 660 220 730 296 C650 356 520 372 400 372 C280 372 150 356 70 296 Z\" fill=\"#ffc04a\"/><path d=\"M130 292 C190 240 300 226 400 226 C500 226 610 240 670 292 C600 336 500 346 400 346 C300 346 200 336 130 292 Z\" fill=\"#ffe9a0\"/><circle cx=\"400\" cy=\"250\" r=\"150\" fill=\"#ffd98a\"/><circle cx=\"400\" cy=\"250\" r=\"136\" fill=\"#08060f\"/><path d=\"M70 296 C150 356 280 372 400 372 C520 372 650 356 730 296 C660 330 540 342 400 342 C260 342 140 330 70 296 Z\" fill=\"#fff1c0\"/><path d=\"M20 300 C100 380 260 400 400 400 C540 400 700 380 780 300 C690 360 540 372 400 372 C260 372 110 360 20 300 Z\" fill=\"#ff9a3a\"/></svg>",
+    "astronauta_susto": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 460\"><rect x=\"82\" y=\"150\" width=\"136\" height=\"150\" rx=\"24\" fill=\"#8d95a3\"/><path d=\"M96 200 L34 280\" stroke=\"#e3e8f0\" stroke-width=\"44\" stroke-linecap=\"round\"/><path d=\"M204 200 L266 120\" stroke=\"#c5ccd8\" stroke-width=\"44\" stroke-linecap=\"round\"/><rect x=\"96\" y=\"290\" width=\"48\" height=\"140\" rx=\"22\" fill=\"#e3e8f0\"/><rect x=\"156\" y=\"290\" width=\"48\" height=\"140\" rx=\"22\" fill=\"#c5ccd8\"/><rect x=\"90\" y=\"410\" width=\"58\" height=\"34\" rx=\"14\" fill=\"#5a6478\"/><rect x=\"152\" y=\"410\" width=\"58\" height=\"34\" rx=\"14\" fill=\"#5a6478\"/><rect x=\"84\" y=\"160\" width=\"132\" height=\"160\" rx=\"34\" fill=\"#f4f6f8\"/><path d=\"M176 160 h6 q34 0 34 34 v92 q0 34 -34 34 h-6 Z\" fill=\"#cfd6e0\"/><rect x=\"112\" y=\"222\" width=\"76\" height=\"46\" rx=\"10\" fill=\"#4d5b73\"/><circle cx=\"130\" cy=\"245\" r=\"8\" fill=\"#e8394d\"/><circle cx=\"154\" cy=\"245\" r=\"8\" fill=\"#6be08a\"/><circle cx=\"150\" cy=\"96\" r=\"84\" fill=\"#f4f6f8\"/><path d=\"M150 12 A84 84 0 0 1 150 180 A60 84 0 0 0 150 12 Z\" fill=\"#cfd6e0\"/><rect x=\"88\" y=\"54\" width=\"124\" height=\"88\" rx=\"40\" fill=\"#1d2a4a\"/><circle cx=\"126\" cy=\"96\" r=\"13\" fill=\"#fff\"/><circle cx=\"174\" cy=\"96\" r=\"13\" fill=\"#fff\"/><circle cx=\"127\" cy=\"98\" r=\"6\" fill=\"#1d1d2b\"/><circle cx=\"173\" cy=\"98\" r=\"6\" fill=\"#1d1d2b\"/><ellipse cx=\"150\" cy=\"124\" rx=\"10\" ry=\"8\" fill=\"#e8394d\"/><circle cx=\"34\" cy=\"284\" r=\"24\" fill=\"#ff7a3c\"/><circle cx=\"266\" cy=\"116\" r=\"24\" fill=\"#ff7a3c\"/></svg>",
+    "astronauta_espagueti": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 900\"><path d=\"M108 250 C96 420 126 560 112 700 C108 780 120 830 122 880\" stroke=\"#e3e8f0\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M152 250 C164 420 134 560 146 700 C150 780 136 830 134 880\" stroke=\"#c5ccd8\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M76 190 C70 280 84 340 98 420\" stroke=\"#f4f6f8\" stroke-width=\"24\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M184 190 C190 280 176 340 162 420\" stroke=\"#cfd6e0\" stroke-width=\"24\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M84 170 H176 C184 260 166 360 160 460 H100 C94 360 76 260 84 170 Z\" fill=\"#f4f6f8\"/><path d=\"M146 170 H176 C184 260 166 360 160 460 H138 C150 360 156 260 146 170 Z\" fill=\"#cfd6e0\"/><rect x=\"104\" y=\"250\" width=\"52\" height=\"60\" rx=\"10\" fill=\"#4d5b73\"/><circle cx=\"118\" cy=\"270\" r=\"6\" fill=\"#e8394d\"/><circle cx=\"140\" cy=\"270\" r=\"6\" fill=\"#6be08a\"/><ellipse cx=\"130\" cy=\"100\" rx=\"76\" ry=\"92\" fill=\"#f4f6f8\"/><path d=\"M130 8 A76 92 0 0 1 130 192 A52 92 0 0 0 130 8 Z\" fill=\"#cfd6e0\"/><rect x=\"74\" y=\"46\" width=\"112\" height=\"104\" rx=\"44\" fill=\"#1d2a4a\"/><circle cx=\"108\" cy=\"92\" r=\"14\" fill=\"#fff\"/><circle cx=\"152\" cy=\"92\" r=\"14\" fill=\"#fff\"/><circle cx=\"109\" cy=\"96\" r=\"6\" fill=\"#1d1d2b\"/><circle cx=\"151\" cy=\"96\" r=\"6\" fill=\"#1d1d2b\"/><ellipse cx=\"130\" cy=\"126\" rx=\"10\" ry=\"14\" fill=\"#e8394d\"/></svg>",
+    "astronauta_jala": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 560\"><g transform=\"translate(30 10)\"><rect x=\"82\" y=\"150\" width=\"136\" height=\"150\" rx=\"24\" fill=\"#8d95a3\"/><path d=\"M96 200 L34 280\" stroke=\"#e3e8f0\" stroke-width=\"44\" stroke-linecap=\"round\"/><path d=\"M204 200 L266 120\" stroke=\"#c5ccd8\" stroke-width=\"44\" stroke-linecap=\"round\"/><rect x=\"96\" y=\"290\" width=\"48\" height=\"140\" rx=\"22\" fill=\"#e3e8f0\"/><rect x=\"156\" y=\"290\" width=\"48\" height=\"140\" rx=\"22\" fill=\"#c5ccd8\"/><rect x=\"90\" y=\"410\" width=\"58\" height=\"34\" rx=\"14\" fill=\"#5a6478\"/><rect x=\"152\" y=\"410\" width=\"58\" height=\"34\" rx=\"14\" fill=\"#5a6478\"/><rect x=\"84\" y=\"160\" width=\"132\" height=\"160\" rx=\"34\" fill=\"#f4f6f8\"/><path d=\"M176 160 h6 q34 0 34 34 v92 q0 34 -34 34 h-6 Z\" fill=\"#cfd6e0\"/><rect x=\"112\" y=\"222\" width=\"76\" height=\"46\" rx=\"10\" fill=\"#4d5b73\"/><circle cx=\"130\" cy=\"245\" r=\"8\" fill=\"#e8394d\"/><circle cx=\"154\" cy=\"245\" r=\"8\" fill=\"#6be08a\"/><circle cx=\"150\" cy=\"96\" r=\"84\" fill=\"#f4f6f8\"/><path d=\"M150 12 A84 84 0 0 1 150 180 A60 84 0 0 0 150 12 Z\" fill=\"#cfd6e0\"/><rect x=\"88\" y=\"54\" width=\"124\" height=\"88\" rx=\"40\" fill=\"#1d2a4a\"/><circle cx=\"126\" cy=\"96\" r=\"13\" fill=\"#fff\"/><circle cx=\"174\" cy=\"96\" r=\"13\" fill=\"#fff\"/><circle cx=\"127\" cy=\"98\" r=\"6\" fill=\"#1d1d2b\"/><circle cx=\"173\" cy=\"98\" r=\"6\" fill=\"#1d1d2b\"/><ellipse cx=\"150\" cy=\"124\" rx=\"10\" ry=\"8\" fill=\"#e8394d\"/><circle cx=\"34\" cy=\"284\" r=\"24\" fill=\"#ff7a3c\"/><circle cx=\"266\" cy=\"116\" r=\"24\" fill=\"#ff7a3c\"/></g><g fill=\"#ff4d3d\" stroke=\"#fff\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M10 120 h22 v40 h16 l-27 34 l-27 -34 h16 Z\" transform=\"translate(0 -40)\"/><path d=\"M296 330 h40 v110 h26 l-46 60 l-46 -60 h26 Z\" transform=\"translate(-8 40)\"/></g></svg>",
+    "astronauta_congelado": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 560\"><path d=\"M40 60 L120 20 H350 L390 80 L400 460 L330 540 H90 L20 470 Z\" fill=\"#a8e4ff\" opacity=\"0.55\"/><g transform=\"translate(60 50)\"><rect x=\"82\" y=\"150\" width=\"136\" height=\"150\" rx=\"24\" fill=\"#8d95a3\"/><path d=\"M96 200 L34 280\" stroke=\"#e3e8f0\" stroke-width=\"44\" stroke-linecap=\"round\"/><path d=\"M204 200 L266 120\" stroke=\"#c5ccd8\" stroke-width=\"44\" stroke-linecap=\"round\"/><rect x=\"96\" y=\"290\" width=\"48\" height=\"140\" rx=\"22\" fill=\"#e3e8f0\"/><rect x=\"156\" y=\"290\" width=\"48\" height=\"140\" rx=\"22\" fill=\"#c5ccd8\"/><rect x=\"90\" y=\"410\" width=\"58\" height=\"34\" rx=\"14\" fill=\"#5a6478\"/><rect x=\"152\" y=\"410\" width=\"58\" height=\"34\" rx=\"14\" fill=\"#5a6478\"/><rect x=\"84\" y=\"160\" width=\"132\" height=\"160\" rx=\"34\" fill=\"#f4f6f8\"/><path d=\"M176 160 h6 q34 0 34 34 v92 q0 34 -34 34 h-6 Z\" fill=\"#cfd6e0\"/><rect x=\"112\" y=\"222\" width=\"76\" height=\"46\" rx=\"10\" fill=\"#4d5b73\"/><circle cx=\"130\" cy=\"245\" r=\"8\" fill=\"#e8394d\"/><circle cx=\"154\" cy=\"245\" r=\"8\" fill=\"#6be08a\"/><circle cx=\"150\" cy=\"96\" r=\"84\" fill=\"#f4f6f8\"/><path d=\"M150 12 A84 84 0 0 1 150 180 A60 84 0 0 0 150 12 Z\" fill=\"#cfd6e0\"/><rect x=\"88\" y=\"54\" width=\"124\" height=\"88\" rx=\"40\" fill=\"#1d2a4a\"/><circle cx=\"126\" cy=\"96\" r=\"13\" fill=\"#fff\"/><circle cx=\"174\" cy=\"96\" r=\"13\" fill=\"#fff\"/><circle cx=\"127\" cy=\"98\" r=\"6\" fill=\"#1d1d2b\"/><circle cx=\"173\" cy=\"98\" r=\"6\" fill=\"#1d1d2b\"/><ellipse cx=\"150\" cy=\"124\" rx=\"10\" ry=\"8\" fill=\"#e8394d\"/><circle cx=\"34\" cy=\"284\" r=\"24\" fill=\"#ff7a3c\"/><circle cx=\"266\" cy=\"116\" r=\"24\" fill=\"#ff7a3c\"/></g><path d=\"M40 60 L120 20 H350 L390 80 L400 460 L330 540 H90 L20 470 Z\" fill=\"#d6f4ff\" opacity=\"0.42\" stroke=\"#fff\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M70 100 L60 300 M100 80 L94 170\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" opacity=\"0.9\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "oscuro",
+      "texto": "¿Y si caes a un agujero negro? Te vuelves espagueti. Y así se llama de verdad: espaguetización.",
+      "clave": "Te vuelves espagueti",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"agujero_negro","x":0.5,"y":0.62,"ancho":860,"anim":"pop","en":0},
+        {"svg":"astronauta_espagueti","x":0.5,"y":0.43,"ancho":150,"anim":"pop","idle":"balanceo","en":0},
+        {"etiqueta":"espaguetización","x":0.5,"y":0.75,"color":"#d93427","tam":54,"en":"espaguetización"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Si caes de pie, tus pies quedan más cerca y los jala más fuerte que a tu cabeza. Y ahí empieza el estirón.",
+      "clave": "más fuerte",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"astronauta_jala","x":0.5,"y":0.49,"ancho":520,"anim":"pop","en":0},
+        {"etiqueta":"jala poquito","x":0.2,"y":0.305,"color":"#2f6fd0","tam":44,"en":"cabeza"},
+        {"etiqueta":"jala muchísimo","x":0.68,"y":0.725,"color":"#d93427","tam":48,"en":"fuerte"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Si cruzas el borde, ya no hay regreso: de ahí no sale ni la luz.",
+      "clave": "no sale ni la luz",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"agujero_negro","x":0.5,"y":0.53,"ancho":940,"anim":"pop","idle":"latido","en":0},
+        {"etiqueta":"punto sin regreso","x":0.5,"y":0.7,"color":"#d93427","tam":54,"en":"regreso"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "¿Y el que te mira de lejos? Te ve caer cada vez más lento, hasta que pareces congelado.",
+      "clave": "congelado",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"agujero_negro","x":0.74,"y":0.64,"ancho":460,"anim":"pop","en":0},
+        {"svg":"astronauta_congelado","x":0.36,"y":0.49,"ancho":470,"anim":"pop","en":0},
+        {"etiqueta":"pausa","x":0.36,"y":0.7,"color":"#2f6fd0","tam":58,"en":"congelado"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Si puedes elegir, elige uno gigante, como el del centro de la galaxia: cruzas entero y te quedan unos 12 segundos.",
+      "voz": "Si puedes elegir, elige uno gigante, como el del centro de la galaxia: cruzas entero y te quedan unos doce segundos.",
+      "clave": "12 segundos",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"agujero_negro","x":0.5,"y":0.6,"ancho":960,"anim":"pop","en":0},
+        {"svg":"astronauta_susto","x":0.5,"y":0.4,"ancho":220,"anim":"pop","idle":"flotar","en":"entero"},
+        {"numero":"12 segundos","x":0.5,"y":0.755,"color":"#6b4fe0","tam":82,"en":"12"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "¿Y adentro qué hay? Nadie sabe. El que entró no dejó reseña.",
+      "clave": "Nadie sabe",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"La atracción es mayor en el lado más cercano y estira el objeto («espaguetización»); nada sale tras cruzar el horizonte, ni la luz; visto de lejos parece quedarse congelado; no se sabe qué pasa adentro","fuente":"NASA (https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/)"},
+    {"dato":"Simulación de la NASA con un agujero negro como Sagitario A*: tras cruzar el horizonte, la espaguetización llega a los 12,8 segundos; uno de masa estelar te rompe antes de llegar","fuente":"Universe Today (https://www.universetoday.com/articles/fall-into-a-black-hole-with-this-new-nasa-simulation)"}
+  ],
+  "nota": "Los 12 segundos (12,8) son de una simulación con un agujero negro de 4,3 millones de soles. En uno chico te estiras antes de cruzar el borde."
+}

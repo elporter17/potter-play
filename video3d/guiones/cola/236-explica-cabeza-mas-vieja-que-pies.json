@@ -1,0 +1,90 @@
+{
+  "id": "explica-cabeza-mas-vieja-que-pies",
+  "motor": "explica",
+  "titulo": "Tu cabeza envejece más rápido",
+  "categoria": "curiosidad",
+  "etiquetas": ["tiempo", "einstein", "fisica", "ciencia", "datosrandom", "curiosidades"],
+  "descripcion": "El tiempo pasa más rápido mientras más arriba estás. Con relojes atómicos lo midieron a solo 33 centímetros de diferencia.",
+  "musica": "lofi",
+  "paleta": { "a": "#e4dcff", "b": "#6b4fe0" },
+  "gancho": "Tu cara es más vieja que tus pies. Y se nota.",
+  "picardia": "Treinta y tres centímetros sí hacen la diferencia. Ya está medido.",
+  "dibujos": {
+    "persona_canosa": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 760\"><ellipse cx=\"230\" cy=\"742\" rx=\"130\" ry=\"14\" fill=\"#000\" opacity=\"0.18\"/><rect x=\"160\" y=\"470\" width=\"62\" height=\"250\" rx=\"26\" fill=\"#2f3e66\"/><rect x=\"238\" y=\"470\" width=\"62\" height=\"250\" rx=\"26\" fill=\"#26335a\"/><rect x=\"140\" y=\"696\" width=\"88\" height=\"40\" rx=\"18\" fill=\"#1d1d2b\"/><rect x=\"232\" y=\"696\" width=\"88\" height=\"40\" rx=\"18\" fill=\"#1d1d2b\"/><path d=\"M130 300 Q130 248 186 242 H274 Q330 248 330 300 V500 H130 Z\" fill=\"#e8554a\"/><path d=\"M274 242 Q330 248 330 300 V500 H270 Z\" fill=\"#c23a30\"/><rect x=\"88\" y=\"280\" width=\"46\" height=\"200\" rx=\"23\" fill=\"#e8554a\"/><rect x=\"326\" y=\"280\" width=\"46\" height=\"200\" rx=\"23\" fill=\"#c23a30\"/><circle cx=\"111\" cy=\"490\" r=\"25\" fill=\"#f1c7a3\"/><circle cx=\"349\" cy=\"490\" r=\"25\" fill=\"#e6b48e\"/><rect x=\"206\" y=\"206\" width=\"48\" height=\"50\" rx=\"16\" fill=\"#e6b48e\"/><circle cx=\"230\" cy=\"130\" r=\"92\" fill=\"#f1c7a3\"/><path d=\"M138 122 C140 40 190 26 230 28 C290 28 324 60 322 118 C300 84 270 76 230 78 C180 78 156 96 138 122 Z\" fill=\"#c9ced8\"/><path d=\"M160 156 C160 220 200 250 230 250 C262 250 300 220 300 156 C280 190 262 182 230 182 C198 182 180 190 160 156 Z\" fill=\"#e6eaf0\"/><path d=\"M206 206 q24 16 48 0\" stroke=\"#a83a3a\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"198\" cy=\"136\" r=\"10\" fill=\"#2a1d18\"/><circle cx=\"262\" cy=\"136\" r=\"10\" fill=\"#2a1d18\"/><path d=\"M178 108 q20 -14 38 0 M244 108 q20 -14 38 0\" stroke=\"#c9ced8\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M160 92 q70 -14 140 0\" stroke=\"#d9a47e\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "reloj_atomico_verde": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 380\"><ellipse cx=\"160\" cy=\"364\" rx=\"130\" ry=\"12\" fill=\"#000\" opacity=\"0.18\"/><rect x=\"20\" y=\"30\" width=\"280\" height=\"330\" rx=\"36\" fill=\"#2f9e5a\"/><path d=\"M230 30 h34 q36 0 36 36 v258 q0 36 -36 36 h-34 Z\" fill=\"#237a45\"/><circle cx=\"160\" cy=\"150\" r=\"98\" fill=\"#f7f4ea\"/><g stroke=\"#2b2d44\" stroke-width=\"9\" stroke-linecap=\"round\"><path d=\"M160 66 v12 M160 222 v12 M76 150 h12 M232 150 h12\"/></g><path d=\"M160 150 V92\" stroke=\"#2b2d44\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M160 150 L218 120\" stroke=\"#e8554a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"150\" r=\"12\" fill=\"#e8554a\"/><g transform=\"translate(160 308)\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\"><ellipse rx=\"52\" ry=\"18\"/><ellipse rx=\"52\" ry=\"18\" transform=\"rotate(60)\"/><ellipse rx=\"52\" ry=\"18\" transform=\"rotate(120)\"/></g><circle cx=\"160\" cy=\"308\" r=\"10\" fill=\"#ffd23f\"/></svg>",
+    "reloj_atomico_morado": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 380\"><ellipse cx=\"160\" cy=\"364\" rx=\"130\" ry=\"12\" fill=\"#000\" opacity=\"0.18\"/><rect x=\"20\" y=\"30\" width=\"280\" height=\"330\" rx=\"36\" fill=\"#6b4fe0\"/><path d=\"M230 30 h34 q36 0 36 36 v258 q0 36 -36 36 h-34 Z\" fill=\"#4f37b8\"/><circle cx=\"160\" cy=\"150\" r=\"98\" fill=\"#f7f4ea\"/><g stroke=\"#2b2d44\" stroke-width=\"9\" stroke-linecap=\"round\"><path d=\"M160 66 v12 M160 222 v12 M76 150 h12 M232 150 h12\"/></g><path d=\"M160 150 V92\" stroke=\"#2b2d44\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M160 150 L212 100\" stroke=\"#e8554a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"150\" r=\"12\" fill=\"#e8554a\"/><g transform=\"translate(160 308)\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\"><ellipse rx=\"52\" ry=\"18\"/><ellipse rx=\"52\" ry=\"18\" transform=\"rotate(60)\"/><ellipse rx=\"52\" ry=\"18\" transform=\"rotate(120)\"/></g><circle cx=\"160\" cy=\"308\" r=\"10\" fill=\"#ffd23f\"/></svg>",
+    "edificio_pisos": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 860\"><rect x=\"60\" y=\"60\" width=\"440\" height=\"780\" rx=\"14\" fill=\"#ff9f62\"/><rect x=\"60\" y=\"60\" width=\"440\" height=\"780\" rx=\"14\" fill=\"#4f8ff0\"/><path d=\"M380 60 H486 Q500 60 500 74 V840 H380 Z\" fill=\"#2f63c4\"/><rect x=\"40\" y=\"36\" width=\"480\" height=\"40\" rx=\"10\" fill=\"#2b3a5e\"/><g fill=\"#cfe6ff\"><rect x=\"100\" y=\"116\" width=\"100\" height=\"96\" rx=\"8\"/><rect x=\"360\" y=\"116\" width=\"100\" height=\"96\" rx=\"8\"/><rect x=\"100\" y=\"262\" width=\"100\" height=\"96\" rx=\"8\"/><rect x=\"230\" y=\"262\" width=\"100\" height=\"96\" rx=\"8\"/><rect x=\"360\" y=\"262\" width=\"100\" height=\"96\" rx=\"8\"/><rect x=\"100\" y=\"408\" width=\"100\" height=\"96\" rx=\"8\"/><rect x=\"230\" y=\"408\" width=\"100\" height=\"96\" rx=\"8\"/><rect x=\"360\" y=\"408\" width=\"100\" height=\"96\" rx=\"8\"/><rect x=\"100\" y=\"554\" width=\"100\" height=\"96\" rx=\"8\"/><rect x=\"230\" y=\"554\" width=\"100\" height=\"96\" rx=\"8\"/><rect x=\"360\" y=\"554\" width=\"100\" height=\"96\" rx=\"8\"/><rect x=\"100\" y=\"700\" width=\"100\" height=\"96\" rx=\"8\"/><rect x=\"360\" y=\"700\" width=\"100\" height=\"96\" rx=\"8\"/></g><g><rect x=\"230\" y=\"116\" width=\"100\" height=\"96\" rx=\"8\" fill=\"#fff1c0\"/><rect x=\"230\" y=\"700\" width=\"100\" height=\"96\" rx=\"8\" fill=\"#fff1c0\"/><circle cx=\"280\" cy=\"172\" r=\"28\" fill=\"#f1c7a3\"/><path d=\"M250 168 C252 136 308 136 310 168 C296 154 264 154 250 168 Z\" fill=\"#c9ced8\"/><path d=\"M252 212 q0 -16 28 -16 q28 0 28 16 Z\" fill=\"#e8554a\"/><circle cx=\"270\" cy=\"174\" r=\"4\" fill=\"#2a1d18\"/><circle cx=\"290\" cy=\"174\" r=\"4\" fill=\"#2a1d18\"/><circle cx=\"280\" cy=\"756\" r=\"28\" fill=\"#f1c7a3\"/><path d=\"M250 752 C252 720 308 720 310 752 C296 738 264 738 250 752 Z\" fill=\"#4a3426\"/><path d=\"M252 796 q0 -16 28 -16 q28 0 28 16 Z\" fill=\"#2f9e5a\"/><circle cx=\"270\" cy=\"758\" r=\"4\" fill=\"#2a1d18\"/><circle cx=\"290\" cy=\"758\" r=\"4\" fill=\"#2a1d18\"/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "No es insulto, es física: tu cabeza envejece más rápido que tus pies.",
+      "clave": "envejece más rápido",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"persona_canosa","x":0.42,"y":0.53,"ancho":460,"anim":"pop","en":0},
+        {"etiqueta":"más vieja","x":0.79,"y":0.4,"color":"#d93427","tam":52,"a":[0.54,0.41],"en":"cabeza"},
+        {"etiqueta":"más jóvenes","x":0.78,"y":0.69,"color":"#2f9e5a","tam":48,"a":[0.56,0.7],"en":"pies"}
+      ]
+    },
+    {
+      "fondo": "oscuro",
+      "texto": "Lo dijo Einstein: la gravedad frena el tiempo. Mientras más cerca del suelo, más lento pasa.",
+      "clave": "frena el tiempo",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"tierra","x":0.5,"y":0.62,"ancho":560,"anim":"pop","en":0},
+        {"svg":"reloj","x":0.24,"y":0.375,"ancho":200,"anim":"pop","idle":"balanceo","en":"tiempo"},
+        {"svg":"reloj","x":0.7,"y":0.44,"ancho":200,"anim":"pop","en":"cerca"},
+        {"etiqueta":"rápido","x":0.45,"y":0.34,"color":"#d93427","tam":46,"en":"tiempo"},
+        {"etiqueta":"lento","x":0.85,"y":0.52,"color":"#2f6fd0","tam":46,"en":"lento"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "En 2010 lo midieron con dos relojes atómicos: subieron uno 33 centímetros, y ese corrió más rápido.",
+      "voz": "En dos mil diez lo midieron con dos relojes atómicos: subieron uno treinta y tres centímetros, y ese corrió más rápido.",
+      "clave": "33 centímetros",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"reloj_atomico_morado","x":0.3,"y":0.58,"ancho":360,"anim":"pop","en":0},
+        {"svg":"reloj_atomico_verde","x":0.72,"y":0.45,"ancho":360,"anim":"pop","en":"subieron"},
+        {"numero":"33 cm","x":0.72,"y":0.62,"color":"#d93427","tam":84,"en":"33"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Tranquilo, es una miseria: en 79 años suma 90 milmillonésimas de segundo.",
+      "voz": "Tranquilo, es una miseria: en setenta y nueve años suma noventa milmillonésimas de segundo.",
+      "clave": "79 años",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"pastel","x":0.5,"y":0.5,"ancho":620,"anim":"pop","en":0},
+        {"numero":"79 años","x":0.27,"y":0.335,"color":"#6b4fe0","tam":66,"en":"79"},
+        {"numero":"0,00000009 s","x":0.5,"y":0.69,"color":"#d93427","tam":76,"en":"90"}
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Lo mismo con tu vecino: el que vive más arriba envejece un poquitito antes que el de abajo.",
+      "clave": "más arriba",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"edificio_pisos","x":0.42,"y":0.52,"ancho":500,"anim":"pop","en":0},
+        {"etiqueta":"más viejo","x":0.8,"y":0.37,"color":"#d93427","tam":48,"en":"arriba"},
+        {"etiqueta":"más joven","x":0.8,"y":0.69,"color":"#2f9e5a","tam":48,"en":"abajo"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que no digas que estás viejo. Di que eres alto.",
+      "clave": "eres alto",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"Dos relojes de ion de aluminio con 33 cm de diferencia de altura: el de arriba corre más rápido; la diferencia suma unas 90 milmillonésimas de segundo en 79 años","fuente":"NIST, 2010 (https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal)"},
+    {"dato":"El reloj 33 cm más alto cambia su ritmo en unas 4 × 10⁻¹⁷, como predice la relatividad general","fuente":"Physics World (https://physicsworld.com/a/relativity-with-a-human-touch/)"}
+  ],
+  "nota": "Las 90 milmillonésimas son para 33 cm. De los pies a la cabeza la diferencia es algo mayor, pero igual de imposible de notar. Vale mientras estás de pie."
+}

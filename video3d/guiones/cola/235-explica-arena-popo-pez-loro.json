@@ -1,0 +1,86 @@
+{
+  "id": "explica-arena-popo-pez-loro",
+  "motor": "explica",
+  "titulo": "La playa blanca es popó de pez",
+  "categoria": "curiosidad",
+  "etiquetas": ["pezloro", "oceano", "playa", "animales", "datosrandom", "curiosidades"],
+  "descripcion": "Buena parte de la arena blanca de Hawái y del Caribe salió por el trasero de un pez loro.",
+  "musica": "pop",
+  "paleta": { "a": "#fff3d6", "b": "#1fb8a8" },
+  "gancho": "Tu foto romántica en la playa tiene un secreto sucio.",
+  "picardia": "Entra duro y sale suavecito. Así trabaja un profesional.",
+  "dibujos": {
+    "pez_loro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 460\"><path d=\"M130 230 L20 110 Q70 230 20 350 Z\" fill=\"#ff7aa8\"/><path d=\"M130 230 L48 160 Q80 230 48 300 Z\" fill=\"#ffd23f\"/><path d=\"M230 110 C300 40 440 40 510 110 L480 140 H250 Z\" fill=\"#ff7aa8\"/><path d=\"M260 350 C310 420 400 420 440 350 Z\" fill=\"#ff7aa8\"/><path d=\"M110 230 C170 110 320 80 440 96 C560 110 640 170 640 236 C640 310 560 366 440 372 C310 378 170 346 110 230 Z\" fill=\"#1fb8a8\"/><path d=\"M110 230 C170 346 310 378 440 372 C560 366 640 310 640 236 C560 310 280 330 110 230 Z\" fill=\"#14907f\"/><g fill=\"none\" stroke=\"#7fe8d8\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\"0.85\"><path d=\"M200 190 q20 20 0 42\"/><path d=\"M250 160 q22 24 0 50\"/><path d=\"M250 240 q22 24 0 50\"/><path d=\"M306 140 q24 26 0 56\"/><path d=\"M306 220 q24 26 0 56\"/><path d=\"M364 150 q24 26 0 56\"/><path d=\"M364 236 q24 26 0 56\"/></g><path d=\"M440 96 C400 180 400 290 440 372 C560 366 640 310 640 236 C640 170 560 110 440 96 Z\" fill=\"#3fd0c0\"/><path d=\"M440 372 C560 366 640 310 640 236 C590 290 500 310 424 300 C426 330 432 350 440 372 Z\" fill=\"#25a898\"/><path d=\"M470 180 q70 -30 140 10\" stroke=\"#ff7aa8\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M462 286 q80 30 150 -10\" stroke=\"#ff7aa8\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"524\" cy=\"200\" r=\"34\" fill=\"#fff\"/><circle cx=\"532\" cy=\"202\" r=\"17\" fill=\"#1d1d2b\"/><circle cx=\"538\" cy=\"195\" r=\"6\" fill=\"#fff\"/><path d=\"M622 196 C668 200 688 220 684 238 L626 242 Z\" fill=\"#fff6dc\"/><path d=\"M626 246 L678 248 C674 272 652 288 616 284 Z\" fill=\"#e8d9ac\"/><path d=\"M646 202 V240 M664 208 V240\" stroke=\"#cdbb86\" stroke-width=\"5\"/><path d=\"M400 220 C350 220 330 260 350 300 C390 290 420 262 420 236 Z\" fill=\"#ffd23f\"/></svg>",
+    "playa_blanca": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 760\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"760\" rx=\"30\" fill=\"#8fd6f5\"/><circle cx=\"730\" cy=\"120\" r=\"66\" fill=\"#ffd23f\"/><path d=\"M0 250 H900 V470 H0 Z\" fill=\"#1f9fd0\"/><path d=\"M0 250 H900 V300 H0 Z\" fill=\"#1a86b8\"/><path d=\"M0 420 q75 -36 150 0 t150 0 t150 0 t150 0 t150 0 t150 0 V760 H0 Z\" fill=\"#fff\" opacity=\"0.85\"/><path d=\"M0 446 q75 -30 150 0 t150 0 t150 0 t150 0 t150 0 t150 0 V730 Q900 760 870 760 H30 Q0 760 0 730 Z\" fill=\"#fff3d6\"/><path d=\"M0 610 Q450 540 900 620 V730 Q900 760 870 760 H30 Q0 760 0 730 Z\" fill=\"#f2dfb0\"/><path d=\"M286 640 L330 330\" stroke=\"#a9743f\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M140 380 C160 270 260 220 350 236 C450 254 520 330 516 440 C470 400 430 398 394 416 C370 384 320 374 290 396 C250 360 190 356 140 380 Z\" fill=\"#e8394d\"/><path d=\"M350 236 C300 270 280 330 290 396 C320 374 370 384 394 416 C410 340 400 280 350 236 Z\" fill=\"#fff\"/><path d=\"M420 640 L700 610 L760 670 L470 706 Z\" fill=\"#6b4fe0\"/><path d=\"M480 634 L520 698 M600 621 L650 682\" stroke=\"#ffd23f\" stroke-width=\"16\"/><g fill=\"#d9c08a\"><circle cx=\"100\" cy=\"660\" r=\"6\"/><circle cx=\"190\" cy=\"700\" r=\"5\"/><circle cx=\"820\" cy=\"700\" r=\"6\"/><circle cx=\"380\" cy=\"730\" r=\"5\"/></g></svg>",
+    "arena_monton": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\"><ellipse cx=\"230\" cy=\"276\" rx=\"214\" ry=\"18\" fill=\"#000\" opacity=\"0.16\"/><path d=\"M20 276 C90 250 130 90 226 60 C320 90 370 250 440 276 Z\" fill=\"#fff3d6\"/><path d=\"M226 60 C320 90 370 250 440 276 H280 C320 220 290 120 226 60 Z\" fill=\"#e8d09a\"/><g fill=\"#d9b978\"><circle cx=\"180\" cy=\"180\" r=\"7\"/><circle cx=\"230\" cy=\"140\" r=\"6\"/><circle cx=\"140\" cy=\"236\" r=\"6\"/><circle cx=\"260\" cy=\"220\" r=\"7\"/><circle cx=\"204\" cy=\"246\" r=\"5\"/><circle cx=\"330\" cy=\"246\" r=\"6\"/></g><path d=\"M170 130 q24 -34 44 -44\" stroke=\"#fff\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "arena_cae": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\"><g fill=\"#fff3d6\"><circle cx=\"380\" cy=\"60\" r=\"16\"/><circle cx=\"340\" cy=\"84\" r=\"20\"/><circle cx=\"296\" cy=\"78\" r=\"14\"/><circle cx=\"300\" cy=\"120\" r=\"22\"/><circle cx=\"250\" cy=\"112\" r=\"17\"/><circle cx=\"246\" cy=\"158\" r=\"22\"/><circle cx=\"200\" cy=\"146\" r=\"15\"/><circle cx=\"192\" cy=\"196\" r=\"22\"/><circle cx=\"144\" cy=\"190\" r=\"16\"/><circle cx=\"138\" cy=\"238\" r=\"20\"/><circle cx=\"92\" cy=\"236\" r=\"14\"/><circle cx=\"84\" cy=\"274\" r=\"16\"/></g><g fill=\"#e8d09a\"><circle cx=\"360\" cy=\"96\" r=\"9\"/><circle cx=\"272\" cy=\"140\" r=\"9\"/><circle cx=\"222\" cy=\"184\" r=\"9\"/><circle cx=\"166\" cy=\"222\" r=\"9\"/><circle cx=\"112\" cy=\"262\" r=\"9\"/><circle cx=\"320\" cy=\"56\" r=\"7\"/></g></svg>",
+    "dientes_muelen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 520\"><circle cx=\"260\" cy=\"260\" r=\"246\" fill=\"#fff\"/><circle cx=\"260\" cy=\"260\" r=\"226\" fill=\"#b8455a\"/><path d=\"M260 34 A226 226 0 0 1 260 486 A180 226 0 0 0 260 34 Z\" fill=\"#96324a\"/><path d=\"M90 150 C170 110 350 110 430 150 L410 210 H110 Z\" fill=\"#e88a9a\"/><path d=\"M90 370 C170 410 350 410 430 370 L410 310 H110 Z\" fill=\"#e88a9a\"/><g fill=\"#fff6dc\" stroke=\"#d9c79a\" stroke-width=\"5\"><rect x=\"118\" y=\"172\" width=\"50\" height=\"60\" rx=\"14\"/><rect x=\"176\" y=\"172\" width=\"50\" height=\"66\" rx=\"14\"/><rect x=\"234\" y=\"172\" width=\"50\" height=\"68\" rx=\"14\"/><rect x=\"292\" y=\"172\" width=\"50\" height=\"66\" rx=\"14\"/><rect x=\"350\" y=\"172\" width=\"50\" height=\"60\" rx=\"14\"/><rect x=\"118\" y=\"288\" width=\"50\" height=\"60\" rx=\"14\"/><rect x=\"176\" y=\"282\" width=\"50\" height=\"66\" rx=\"14\"/><rect x=\"234\" y=\"280\" width=\"50\" height=\"68\" rx=\"14\"/><rect x=\"292\" y=\"282\" width=\"50\" height=\"66\" rx=\"14\"/><rect x=\"350\" y=\"288\" width=\"50\" height=\"60\" rx=\"14\"/></g><g fill=\"#ff9a6b\"><path d=\"M150 252 l24 -12 l16 20 l-20 16 Z\"/><path d=\"M216 262 l20 -14 l18 16 l-16 16 Z\"/><path d=\"M300 254 l22 -8 l10 20 l-22 10 Z\"/></g><g fill=\"#fff3d6\"><circle cx=\"276\" cy=\"262\" r=\"7\"/><circle cx=\"350\" cy=\"258\" r=\"8\"/><circle cx=\"372\" cy=\"266\" r=\"6\"/><circle cx=\"200\" cy=\"270\" r=\"6\"/><circle cx=\"338\" cy=\"272\" r=\"5\"/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "Mucha de la arena blanca de Hawái es popó de pez. Finita, bonita… pero popó.",
+      "clave": "popó de pez",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"playa_blanca","x":0.5,"y":0.53,"ancho":860,"anim":"pop","en":0},
+        {"etiqueta":"popó","x":0.62,"y":0.72,"color":"#8a5a34","tam":64,"a":[0.4,0.67],"en":"popó"}
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "El culpable es el pez loro. Con ese pico raspa las algas del coral y se lleva pedazos de paso.",
+      "clave": "el pez loro",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"arrecife","x":0.5,"y":0.68,"ancho":1000,"anim":"pop","en":0},
+        {"svg":"pez_loro","x":0.46,"y":0.48,"ancho":780,"anim":"pop","idle":"flotar","en":0},
+        {"etiqueta":"pico","x":0.84,"y":0.38,"color":"#d93427","tam":54,"a":[0.83,0.475],"en":"pico"}
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "En la garganta tiene otros dientes, y con esos muele el coral hasta hacerlo polvo.",
+      "clave": "En la garganta",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"pez_loro","x":0.42,"y":0.62,"ancho":640,"anim":"pop","en":0},
+        {"svg":"dientes_muelen","x":0.7,"y":0.42,"ancho":470,"anim":"pop","en":"dientes"},
+        {"etiqueta":"molino incluido","x":0.4,"y":0.75,"color":"#6b4fe0","tam":50,"en":"muele"}
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Lo que no digiere sale por atrás, hecho arena blanca y fina.",
+      "clave": "arena blanca",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"pez_loro","x":0.64,"y":0.42,"ancho":620,"anim":"pop","idle":"flotar","en":0},
+        {"svg":"arena_cae","x":0.27,"y":0.52,"ancho":360,"anim":"pop","en":"atrás"},
+        {"svg":"arena_monton","x":0.24,"y":0.665,"ancho":440,"anim":"pop","en":"arena"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Uno de los grandes suelta cientos de libras de arena al año. Y en el Caribe pasa lo mismo.",
+      "clave": "cientos de libras",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"arena_monton","x":0.5,"y":0.62,"ancho":760,"anim":"pop","en":0},
+        {"svg":"pez_loro","x":0.5,"y":0.41,"ancho":440,"anim":"pop","idle":"flotar","en":"grandes"},
+        {"numero":"cientos de libras","x":0.5,"y":0.755,"color":"#d93427","tam":68,"en":"cientos"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que sí, ve a la playa. Pero sacude bien la toalla.",
+      "clave": "sacude bien",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"Las playas de arena blanca de Hawái vienen en gran parte del popó del pez loro: raspa algas de rocas y coral muerto, muele el carbonato y suelta cientos de libras de arena al año","fuente":"NOAA (https://oceanservice.noaa.gov/facts/sand.html)"},
+    {"dato":"Los dientes faríngeos están en la garganta y muelen el coral; una gran parte de la arena de playas del Caribe y Hawái se formó así","fuente":"NOVA / PBS (https://www.pbs.org/wgbh/nova/nature/beaches-fish-poo.html)"}
+  ],
+  "nota": "No toda la arena blanca es del pez loro: también hay conchas y otros restos. Las cifras varían: la NOAA habla de cientos de libras al año y NOVA de más de 11.000 para el más grande; se usó la baja."
+}
