@@ -2,6 +2,8 @@
 // uno de ellos. Después cae una cortina 🙈, sale la pregunta con tres números y, al final del reloj, la cortina sube y
 // cada uno de los buscados se numera con una nota que sube (revelaEnRonda). Cada nivel con más emojis, más rápidos y
 // más parecidos. Movimiento determinista (rebote en un rectángulo, fórmula cerrada).
+import { porAntiguedad } from '../memoria.mjs';
+
 export const id = 'cuentamov';
 export const mezclable = true;
 export const conRespuesta = true;
@@ -40,7 +42,7 @@ const rebote = (v, a, b) => { const L = b - a, m = (((v - a) % (2 * L)) + 2 * L)
 
 export function crear(nivel, usados, h) {
   const nv = Math.min(4, nivel), L = NIVELES[nv];
-  let g, k = 0; do { g = h.azar(GRUPOS[nv]); } while (usados.has(g[0] + nv) && ++k < 6);
+  const { g } = porAntiguedad(GRUPOS[nv].map((x) => ({ id: x[0] + nv, g: x })), usados)[0];
   const n = h.entre(L.buscados[0], L.buscados[1]);
   // Lugares de salida repartidos en una rejilla (sin encimarse al empezar) y direcciones al azar
   const celdas = h.mezclar([...Array(20).keys()]).slice(0, L.total);

@@ -2,6 +2,8 @@
 // justo en la meta. El número exacto sale en UN solo cuadro (a 30 cuadros por segundo, cada cuadro suma 0,033 s), por
 // eso las metas son múltiplos de 0,1. Cuatro rondas: normal, a ciegas (los números se esconden), con distracciones y
 // temblando. No hay respuesta: al final de cada ronda se pregunta «¿en cuánto lo paraste?».
+import { porAntiguedad } from '../memoria.mjs';
+
 export const id = 'cronometro';
 export const mezclable = false;
 export const conRespuesta = false;
@@ -30,7 +32,7 @@ let ronda = 0;
 export function variante() { ronda = 0; return {}; }
 
 export function crear(nivel, usados, h) {
-  const R = RONDAS[ronda % RONDAS.length], meta = h.azar(R.metas), idx = ronda++;
+  const R = RONDAS[ronda % RONDAS.length], { meta } = porAntiguedad(R.metas.map((m) => ({ id: `${R.modo}-${m}`, meta: m })), usados)[0], idx = ronda++;
   const corre = meta + SIGUE, piensa = +(PREP + corre).toFixed(2);
   const sonidos = [[0, 'whoosh'], [PREP - 0.9, 'tock'], [PREP - 0.45, 'tock'], [PREP, 'pop']];
   // Tic cada segundo (no en la ronda a ciegas: ahí hay que contar por dentro)
@@ -39,7 +41,7 @@ export function crear(nivel, usados, h) {
   sonidos.push([piensa, 'zumbido', 0.4], [piensa + 0.5, 'pop']);
   const metaTxt = meta.toFixed(2);
   return {
-    piensa, sinReloj: true, fijo: true, yRemate: 1455, finExtra: FIN, pisoDur: piensa + FIN,
+    id: `${R.modo}-${meta}`, piensa, sinReloj: true, fijo: true, yRemate: 1455, finExtra: FIN, pisoDur: piensa + FIN,
     etiqueta: `RONDA ${idx + 1} · ${R.titulo}`, datos: { meta, metaTxt, modo: R.modo, oculta: R.oculta, corre }, sonidos
   };
 }

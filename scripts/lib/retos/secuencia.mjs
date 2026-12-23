@@ -1,5 +1,7 @@
 // Completa la secuencia: números con un patrón escondido; cada nivel con una regla más difícil de ver.
 // Es el ejemplo de referencia de un reto nuevo (ver LEEME.md).
+import { fresco } from '../memoria.mjs';
+
 export const id = 'secuencia';
 export const mezclable = true;
 export const conRespuesta = true;
@@ -46,13 +48,12 @@ const REGLAS = [
 ];
 
 export function crear(nivel, usados, h) {
-  let r, k = 0;
-  do { r = h.azar(REGLAS[Math.min(4, nivel)])(h); } while (usados.has(r.serie.join(',')) && ++k < 20);
+  const de = (r) => ({ id: r.serie.join(','), familia: `serie-${r.serie.join('-')}` }), r = fresco(() => h.azar(REGLAS[Math.min(4, nivel)])(h), usados, de);
   const ok = r.serie.at(-1), malas = new Set([r.trampa]);
   while (malas.size < 2 || malas.has(ok)) { malas.delete(ok); malas.add(ok + h.azar([-6, -4, -3, -2, 2, 3, 4, 6, 10])); }
   const opciones = h.mezclar([ok, ...[...malas].slice(0, 2)]).map(String);
   return {
-    id: r.serie.join(','), piensa: [5, 5, 5.5, 6, 6][Math.min(4, nivel)],
+    ...de(r), piensa: [5, 5, 5.5, 6, 6][Math.min(4, nivel)],
     pregunta: '¿Qué número sigue?', opciones, respuesta: opciones.indexOf(String(ok)),
     resp: `${ok} (${r.regla})`, datos: { serie: r.serie.slice(0, -1) }
   };

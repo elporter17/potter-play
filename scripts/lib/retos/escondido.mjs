@@ -7,6 +7,8 @@
 //   5 la más difícil: detalle más chico (reloj, cara o flecha) en cuadrícula 8 × 12 y menos tiempo
 // Todas las celdas «respiran» (laten un poco, cada una a su ritmo) para que el ojo tenga que trabajar. Al final del
 // reloj, zoom al distinto con foco y aro (revelaEnRonda: también en modo difícil).
+import { porAntiguedad } from '../memoria.mjs';
+
 export const id = 'escondido';
 export const mezclable = true;
 export const conRespuesta = true;
@@ -42,11 +44,10 @@ export function crear(nivel, usados, h) {
   const datos = { tipo: R.tipo, cols: R.cols, filas: R.filas, celda, semilla: h.entre(1, 9999) };
   let pregunta, que;
   if (R.tipo === 'letras') {
-    let par, k = 0; do { par = h.azar(LETRAS); } while (usados.has(par.join('')) && ++k < 10);
+    const { par } = porAntiguedad(LETRAS.map((p) => ({ id: p.join(''), par: p })), usados)[0];
     datos.par = par; pregunta = `Encuentra la «${par[0]}»`; que = `la ${par[0]}`;
   } else if (R.tipo === 'detalle') {
-    let det, k = 0; const lista = DETALLES.filter((x) => !(R.sin || []).includes(x));
-    do { det = h.azar(lista); } while (usados.has(det) && ++k < 10);
+    const [det] = porAntiguedad(DETALLES.filter((x) => !(R.sin || []).includes(x)), usados);
     datos.det = det; datos.fino = R.fino;
     pregunta = { reloj: 'Encuentra el reloj distinto', cara: 'Encuentra la cara distinta', engranaje: 'Encuentra el engranaje distinto', flecha: 'Encuentra la flecha distinta' }[det];
     que = { reloj: 'el reloj con otra hora', cara: 'la cara sin una ceja', engranaje: 'el engranaje con un diente de más', flecha: 'la flecha girada' }[det];

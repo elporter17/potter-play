@@ -2,6 +2,8 @@
 // Al final del reloj la sombra se llena de color con un barrido circular (revelaEnRonda: también en modo difícil).
 // Dificultad: grupos más parecidos y, en los niveles altos, la sombra volteada, girada o vista de cerca.
 import { createCanvas } from '@napi-rs/canvas';
+import { porAntiguedad } from '../memoria.mjs';
+
 export const id = 'sombra';
 export const mezclable = true;
 export const conRespuesta = true;
@@ -57,12 +59,13 @@ function silueta(emo, A) {
 
 export function crear(nivel, usados, h) {
   const L = NIVELES[Math.min(4, nivel)];
-  let gi, k = 0; do { gi = h.entre(L.grupos[0], L.grupos[1]); } while (usados.has('g' + gi) && ++k < 12);
-  const grupo = GRUPOS[gi], bueno = h.entre(0, 2), ops = h.mezclar([0, 1, 2]);
+  const { gi } = porAntiguedad(GRUPOS.map((_, i) => ({ id: 'g' + i, gi: i })).slice(L.grupos[0], L.grupos[1] + 1), usados)[0];
+  // y del grupo, el animal que hace más tiempo que no es la respuesta
+  const grupo = GRUPOS[gi], [sale] = porAntiguedad(grupo.map((g) => g[0]), usados), bueno = grupo.findIndex((x) => x[0] === sale), ops = h.mezclar([0, 1, 2]);
   const piensa = L.piensa, giro = L.giro ? (Math.random() < 0.5 ? -1 : 1) * L.giro : 0;
   const sonidos = [[0, 'whoosh'], [0.15, 'zumbido', 0.5], [piensa - 3, 'tock'], [piensa - 2, 'tick'], [piensa - 1, 'tick'], [piensa, 'brillo'], [piensa + BARRE, 'bien']];
   return {
-    id: 'g' + gi, piensa, fijo: true, finExtra: 2.0, revelaEnRonda: true, sello: `¡${grupo[bueno][1].toUpperCase()}!`, selloTras: BARRE * 0.7,
+    id: 'g' + gi, claves: [grupo[bueno][0]], piensa, fijo: true, finExtra: 2.0, revelaEnRonda: true, sello: `¡${grupo[bueno][1].toUpperCase()}!`, selloTras: BARRE * 0.7,
     pregunta: '¿De quién es la sombra?', opciones: ops.map((i) => grupo[i][1]), respuesta: ops.indexOf(bueno),
     resp: `${grupo[bueno][0]} ${grupo[bueno][1]}`,
     datos: { emo: grupo[bueno][0], espejo: L.espejo && Math.random() < 0.8, giro, cerca: L.cerca, dx: (Math.random() - 0.5) * 0.5 }, sonidos

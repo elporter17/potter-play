@@ -11,6 +11,7 @@
 import { MARCA } from './lib/marca.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { parseCli } from './lib/cli.mjs';
 import { setupNode, ROOT } from './lib/node-env.mjs';
 import { TEMAS } from './lib/tarjetas.mjs';
@@ -38,6 +39,7 @@ import { avisoExtra } from './lib/video3d-cola.mjs';
 import * as GEO from './lib/geo-retos.mjs';
 import { RETOS } from './lib/retos/index.mjs';
 import { elegirReto } from './lib/rotacion-retos.mjs';
+import { crearMemoria, elegir, fresco, unirVistos, podar } from './lib/memoria.mjs';
 import { hayArte, fondosVerticales, recortesAlAzar, CIERRE_GTA, CREDITO_GTA } from './lib/gta-arte.mjs';
 
 const DIR = path.join(ROOT, 'data', 'curiosidades');
@@ -87,10 +89,24 @@ const TODOS = Object.values(CONTINENTES).join(' ').split(' ');
 export function cargarDatos() {
   return fs.readdirSync(DIR).filter((f) => f.endsWith('.json')).flatMap((f) => leer(path.join(DIR, f), []));
 }
+// ---------- memoria (2026-12-22, lib/memoria.mjs): nada se repite hasta agotar su banco; después, lo más viejo ----------
+// hist.vistos guarda la última vez de cada cosa, por familia (el mismo acertijo en dos bancos cuenta como uno). Las listas
+// de antes (hist.retos, hist.emojis…) se siguen escribiendo y sirven de respaldo para lo que salió antes de este cambio.
+let MEM = crearMemoria();
+export function usarMemoria(hist, ahora = Date.now()) { MEM = crearMemoria(unirVistos(leer(HIST_IMG, {}).vistos, hist.vistos), { ahora }); return MEM; }
+const slug = (t) => t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+// Bancos con nombre propio en hist. Las capitales salían en dos listas distintas (geo y banderas): ahora es una sola
+const bancoDe = (hist, clave) => clave.startsWith('capitales') ? MEM.banco('', [...(hist.capitalesB || []), ...(hist.capitales || [])])
+  : clave === 'banderas' ? MEM.banco('bandera:', hist.banderas) : MEM.banco(`${clave}:`, hist[clave]);
+const itemDe = (clave, x) => clave.startsWith('capitales') ? { id: x, familia: `capital-${slug(nombrePais(x))}` } : { id: x };
+const anotar = (banco, lista) => { lista.forEach((x) => banco.add(x)); return lista; };
+
 // Datos que no salieron hace poco (en videos ni en imágenes), preferidos los cortos (se leen en 5 s)
 function disponibles(base, hist, filtro) {
   const usados = new Set([...hist.ids.slice(-Math.min(350, base.length - 60)), ...leer(HIST_IMG, { ids: [] }).ids.slice(-60)]);
-  return mezclar(base.filter((x) => x.dato && !usados.has(x.id) && filtro(x)));
+  const libres = base.filter((x) => x.dato && !usados.has(x.id) && filtro(x)), v = MEM.banco('', hist.ids);
+  const frescos = libres.filter((x) => !v.reciente(x)); // si de un tema quedan pocos sin usar en el mes, entran todos, los más viejos primero
+  return elegir(frescos.length >= 20 ? frescos : libres, v, libres.length);
 }
 function tomar(lista, n, corto) {
   const cortos = lista.filter((x) => x.dato.length <= corto), largos = lista.filter((x) => x.dato.length > corto);
@@ -142,6 +158,7 @@ function top10(base, hist, temaPedido) {
   ];
   const tags = ['curiosidades', 'sabiasque', 'datoscuriosos', 'aprende', ...(T ? T.tags : ['cultura']), 'reels', 'potterplay'];
   const texto = `🤯 10 cosas que no sabías hace 1 minuto${T ? ` · ${T.nombre}` : ''}\n\n¿Cuántas de las 10 ya sabías? Seguro hay una que te sorprendió.${OCULTAR}Las 10 de hoy:\n${datos.map((d, i) => `${i + 1}. ${d.dato}`).join('\n')}\n\n${[...new Set(tags)].map((t) => `#${t}`).join(' ')}`;
+  anotar(MEM.banco(), datos);
   return { formato: 'top10', titulo: `10 cosas que no sabías${T ? ` · ${T.nombre}` : ''}`, escenas, texto, ids: datos.map((d) => d.id) };
 }
 
@@ -167,14 +184,15 @@ function datos5(base, hist, temaPedido) {
     cierre(tema, '¿CUÁNTAS YA SABÍAS?', `Sigue a ${MARCA} para más`)
   ];
   const texto = `🤯 5 cosas ${deTema(tema)} que nadie te contó. ¿Cuántas ya sabías? 👀${OCULTAR}Las 5:\n${datos.map((d, i) => `${i + 1}. ${d.dato}`).join('\n')}\n\n${tags('curiosidades', 'sabiasque', 'datoscuriosos', 'aprende', ...(T.tags || []))}`;
+  anotar(MEM.banco(), datos);
   return { formato: 'datos5', titulo: `5 cosas ${deTema(tema)} que nadie te contó`, escenas, texto, ids: datos.map((d) => d.id), tema5: tema };
 }
 
 function quiz(base, hist) {
   const vf = tomar(disponibles(base, hist, (x) => x.falso), 3, 125);
-  const usados = new Set(hist.retos.slice(-30));
-  const reto = azar(base.filter((x) => x.tipo === 'reto' && !usados.has(x.id))) || azar(base.filter((x) => x.tipo === 'reto'));
-  const calc = calculo();
+  const [reto] = elegir(base.filter((x) => x.tipo === 'reto'), MEM.banco('', hist.retos));
+  const calc = fresco(calculo, MEM.banco('calculo:'), (c) => c.texto);
+  anotar(MEM.banco(), [...vf, reto]); MEM.banco('calculo:').add(calc.texto);
   const preguntas = [
     ...vf.slice(0, 2).map((d) => ({ tipo: 'vf', d })), { tipo: 'reto', d: reto }, { tipo: 'vf', d: vf[2] }, { tipo: 'calc', d: calc }
   ];
@@ -206,14 +224,12 @@ function quiz(base, hist) {
 }
 
 function banderasClasica(hist) {
-  const recientes = new Set(hist.banderas.slice(-80));
-  const elegir = (lista, n, ya) => mezclar(lista.filter((c) => !ya.has(c) && !recientes.has(c))).concat(mezclar(lista.filter((c) => !ya.has(c)))).filter((c, i, a) => a.indexOf(c) === i).slice(0, n);
   const ya = new Set();
   const paises = [];
   // 2026-12-05: siempre difíciles → 2 medias, 4 difíciles y 4 GOD. Antes (2026-11-10): «muy fáciles», decían en los comentarios → 2 fáciles, 3 medias, 3 difíciles y 2 GOD (de países que casi
   // nadie conoce), menos tiempo al final y la 9 pixelada
   for (const [lista, n] of [[GEO.MEDIOS.filter((c) => TODOS.includes(c)), 2], [GEO.DIFICILES.filter((c) => TODOS.includes(c)), 4], [GEO.GOD.filter((c) => TODOS.includes(c)), 4]]) {
-    for (const c of elegir(lista, n, ya)) { ya.add(c); paises.push(c); }
+    for (const c of nuevoUso(hist, 'banderas', lista, n, ya)) { ya.add(c); paises.push(c); }
   }
   const escenas = [
     { tipo: 'intro', dur: INTRO, tema: 'historia', portada: true, sonidos: introSonidos, iconos: mezclar(FACILES).slice(0, 5).map(bandera),
@@ -328,9 +344,11 @@ const SIL_FACILES = 'IT CL BR MX US AR JP IN AU ES GB FR CA RU CN EG'.split(' ')
 const SIL_MEDIOS = 'HN CU PE CO VE NO SE GR TR PH ID NZ MG PT DE UA KR VN TH ZA SA IR NG KE'.split(' ').filter(conForma);
 const SIL_DIFICILES = GEO.DIFICILES.filter(conForma), SIL_GOD = GEO.GOD.filter(conForma);
 
+// n de la lista (países, grupos…) que nunca salieron o los que hace más tiempo que no salen, y quedan anotados.
+// Antes la ventana se medía con el historial de TODAS las banderas: de una lista corta solo recordaba el último video
 function nuevoUso(hist, clave, lista, n, ya = new Set()) {
-  const recientes = new Set((hist[clave] || []).slice(-Math.max(0, lista.length - n * 2)));
-  return mezclar(lista.filter((x) => !ya.has(x) && !recientes.has(x))).concat(mezclar(lista.filter((x) => !ya.has(x)))).filter((x, i, a) => a.indexOf(x) === i).slice(0, n);
+  const b = bancoDe(hist, clave);
+  return anotar(b, elegir(lista.filter((x) => !ya.has(x)).map((x) => itemDe(clave, x)), b, n)).map((x) => x.id);
 }
 // Un reto suelto de cada tipo → { escena, respuesta (para la descripción) }
 const RETO = {
@@ -392,7 +410,9 @@ function geoVideo(hist, emojiFam, pedida) {
     texto0 = '🏛️ Capitales trampa: la respuesta NO es la ciudad más famosa. ¿Cuántas sacas de 10? 👀';
   } else {
     n = 10; titulo = '10 retos de geografía: de fácil a GOD';
-    const realDe = mezclar(conBandera([...GEO.MEDIOS, ...FACILES])).map((c) => [c, GEO.falsas(c, emojiFam)]).find(([c, fs]) => fs && !ya.has(c));
+    // La que hace más que no sale y a la que se le puedan hacer tres falsas (dibujarlas es lento: se prueban en orden)
+    let realDe = null;
+    for (const x of elegir([...GEO.MEDIOS, ...FACILES].map((c) => ({ id: c })), bancoDe(hist, 'banderas'), 99)) { const fs = GEO.banderaValida(x.id, emojiFam) && GEO.falsas(x.id, emojiFam); if (fs) { realDe = [uno('banderas', [x.id])[0], fs]; break; } }
     const gem = nuevoUso(hist, 'gemelas', GEO.GEMELAS.map((g) => g.join('-')), 1)[0].split('-'); usados.gemelas = [gem.join('-')];
     const cap = nuevoUso(hist, 'capitales', GEO.CAPITALES.map((x) => x[0]), 1)[0]; usados.capitales = [cap];
     const cont = uno('banderas', conBandera(Object.values(GEO.CONTINENTE_DIFICIL).join(' ').split(' ')))[0];
@@ -614,15 +634,17 @@ function escenaNueva(mod, r, i, n) {
   const piensa = r.piensa ?? 5;
   return { dur: piensa + (r.finExtra ?? 1.6), sonidos: cuenta(piensa, 'bien'), etiqueta: mod.conRespuesta === false ? undefined : NIVEL(i, n), ...r, tipo: 'nuevo', modulo: mod.id, piensa, idx: i, total: n, tema: r.tema || mod.formato.tema };
 }
-const usadosDe = (hist, id) => new Set((hist.retosNuevos || {})[id] || []);
+// Lo que ya salió de cada módulo. Los que traen «familia» desde crear() (acertijos) se cruzan con los otros bancos
+const usadosDe = (hist, id) => MEM.banco(`${id}:`, (hist.retosNuevos || {})[id]);
+// Anota una ronda usada: su id (o familia) y las claves sueltas que quiera recordar el módulo (r.claves)
+const usarRonda = (usados, r) => { if (r.id) usados.add(r); (r.claves || []).forEach((k) => usados.add(k)); };
 const portada = (f) => f.lineas.map((l) => ({ ...l, color: l.color === 'acento' ? TEMAS[f.tema].acento : l.color }));
 function videoReto(mod, hist) {
-  const f = { ...mod.formato, ...(mod.variante ? mod.variante(AZAR) : {}) };
+  const usados = usadosDe(hist, mod.id), nuevos = [], f = { ...mod.formato, ...(mod.variante ? mod.variante(AZAR, usados) : {}) };
   const n = (CLASICO && f.nClasico) || f.n || 8;
-  const usados = usadosDe(hist, mod.id), nuevos = [];
   const rondas = Array.from({ length: n }, (_, i) => {
     const r = mod.crear(Math.min(4, Math.floor((i * 5) / n)), usados, AZAR);
-    if (r.id) { usados.add(r.id); nuevos.push(r.id); }
+    usarRonda(usados, r); if (r.id) nuevos.push(r.id);
     return escenaNueva(mod, r, i, n);
   });
   const escenas = [
@@ -651,9 +673,9 @@ function mixtoVideo(hist) {
   let usado = 5 + 4.2 + 2.8 + (CLASICO ? 3 : 0);
   for (const mod of mods) {
     if (elegidas.length >= 8) break;
-    const i = elegidas.length, r = mod.crear(Math.min(4, Math.floor((i * 5) / 7)), usadosDe(hist, mod.id), AZAR), d = durDe(r) + 0.45;
+    const i = elegidas.length, usados = usadosDe(hist, mod.id), r = mod.crear(Math.min(4, Math.floor((i * 5) / 7)), usados, AZAR), d = durDe(r) + 0.45;
     if (usado + d > 59 && elegidas.length >= 5) continue;
-    usado += d; elegidas.push([mod, r]);
+    usado += d; elegidas.push([mod, r]); usarRonda(usados, r); // solo lo que de verdad entra al video
   }
   const n = elegidas.length;
   const rondas = elegidas.map(([mod, r], i) => {
@@ -680,7 +702,9 @@ const tags = (...t) => [...t, 'reels', 'potterplay'].map((x) => `#${x}`).join(' 
 function retosVideo() {
   // De fácil a GOD: un tipo distinto en cada nivel
   // 5 de los 6 tipos, cada uno en un nivel (el primero ya cuesta; el GOD de verdad)
-  const vs = mezclar(VISUALES).slice(0, 5).map((t, i) => crearVisual(t, Math.min(4, i + 1)));
+  const vs = mezclar(VISUALES).slice(0, 5).map((t, i) => {
+    const b = MEM.banco('visual:'), v = fresco(() => crearVisual(t, Math.min(4, i + 1)), b, (x) => x.igual || ''); if (v.igual) b.add(v.igual); return v;
+  });
   const NOMBRE_TIPO = { duplicado: 'número repetido', diferente: 'letra escondida', color: 'círculo de otro tono', fraccion: 'fracción', operacion: 'operación', nombre: 'nombre' };
   const escenas = [
     { tipo: 'intro', dur: INTRO, tema: 'matematicas', portada: true, sonidos: introSonidos, iconos: ['👀', '🔎', '🧮', '✍️', '🎨'],
@@ -697,8 +721,9 @@ function retosVideo() {
 // Los tres tipos de scripts/lib/debate.mjs mezclados (error a propósito, «aquí se cae medio mundo», «¿cuántos ves?»). La
 // respuesta no sale en el video: el bot la publica en los comentarios unas horas después (clave «debate»)
 function debateVideo() {
+  const usados = MEM.banco();
   const tipos = mezclar(['error', 'divide', 'cuenta', 'error', azar(['divide', 'cuenta'])]), vistos = new Set(), ds = [];
-  for (const t of tipos) { let d, k = 0; do { d = crearDebate(t); } while (vistos.has(d.pregunta) && ++k < 20); vistos.add(d.pregunta); ds.push(d); }
+  for (const t of tipos) { let d, k = 0; do { d = crearDebate(t, usados); } while (vistos.has(d.pregunta) && ++k < 20); vistos.add(d.pregunta); d.claves.forEach((c) => usados.add(c)); ds.push(d); }
   const ESCRIBE = 2.6, PIENSA = 5, aqui = RESPUESTA_AQUI; // aqui: la respuesta se ve en el video (TikTok y YouTube no tienen bot de comentarios)
   const sonidos = (escribe, piensa) => [[0, 'whoosh'], [0.05, 'pop'], ...Array.from({ length: piensa - 1 }, (_, k) => [escribe + piensa - (k + 1), k < 2 ? 'tock' : 'tick']), [escribe + piensa, aqui ? 'bien' : 'pop']];
   const escenas = [
@@ -714,9 +739,9 @@ function debateVideo() {
 }
 
 function prefieresVideo(hist) {
-  const base = leer(path.join(ROOT, 'data', 'prefieres.json'), []), usados = new Set(hist.prefieres.slice(-120));
-  const elegidos = mezclar(base.filter((x) => !usados.has(x.id))).concat(mezclar(base)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 8);
+  const base = leer(path.join(ROOT, 'data', 'prefieres.json'), []), b = MEM.banco('', hist.prefieres), elegidos = elegir(base, b, 8);
   if (elegidos.length < 8) return null;
+  anotar(b, elegidos);
   const escenas = [
     { tipo: 'intro', dur: INTRO, tema: 'prefieres', portada: true, sonidos: introSonidos, iconos: elegidos.slice(0, 3).flatMap((x) => [x.icono_a, x.icono_b]).slice(0, 5),
       lineas: [{ texto: '¿QUÉ', size: 150, color: TEMAS.prefieres.acento }, { texto: 'PREFIERES?', size: 130 }, { texto: '8 decisiones imposibles', size: 58, color: 'rgba(255,255,255,0.85)' }] },
@@ -730,11 +755,12 @@ function prefieresVideo(hist) {
 
 const CATEGORIA_EMOJI = { pelicula: '🎬 PELÍCULA', serie: '📺 SERIE', cancion: '🎵 CANCIÓN', pais: '🌎 PAÍS', personaje: '🦸 PERSONAJE', refran: '💬 REFRÁN' };
 function emojisVideo(hist) {
-  const base = leer(path.join(ROOT, 'data', 'emojis.json'), []), usados = new Set(hist.emojis.slice(-130));
+  const base = leer(path.join(ROOT, 'data', 'emojis.json'), []), b = MEM.banco('', hist.emojis);
   // De más fácil a más difícil
   const duros = base.filter((x) => x.dificultad >= 2);
-  const elegidos = mezclar(duros.filter((x) => !usados.has(x.id))).concat(mezclar(duros), mezclar(base)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 8).sort((a, b) => a.dificultad - b.dificultad);
+  const elegidos = elegir(duros.length >= 8 ? duros : base, b, 8).sort((x, y) => x.dificultad - y.dificultad);
   if (elegidos.length < 8) return null;
+  anotar(b, elegidos);
   const escenas = [
     { tipo: 'intro', dur: INTRO, tema: 'emojis', portada: true, sonidos: introSonidos, iconos: ['🎬', '🎵', '🌎', '🦸', '💬'],
       lineas: [{ texto: 'ADIVINA', size: 130 }, { texto: 'CON EMOJIS', size: 130, color: TEMAS.emojis.acento }, { texto: 'Películas, canciones, países…', size: 56, color: 'rgba(255,255,255,0.85)' }] },
@@ -813,17 +839,8 @@ function comoSeHace(hist) {
 }
 
 // ---------- principal ----------
-async function main() {
-  const o = parseCli({
-    formato: { type: 'string', default: 'auto' }, tema: { type: 'string' }, facebook: { type: 'string', default: 'si' },
-    historia: { type: 'boolean', default: true }, instagram: { type: 'string', default: 'si' },
-    // TikTok: draft = también como borrador (la copia con solo efectos: allí se le pone la canción del momento)
-    // arranque: auto | rapido | clasico (scripts/lib/arranque.mjs)
-    arranque: { type: 'string', default: 'auto' },
-    variante: { type: 'string' }, tiktok: { type: 'string', default: 'no' }, youtube: { type: 'string', default: 'si' }, 'dry-run': { type: 'boolean', default: false }, perfil: { type: 'boolean', default: false }, still: { type: 'string' }, 'solo-texto': { type: 'boolean', default: false }
-  });
-  const fx = setupNode(), emojiFont = fx.emoji ? `"${fx.emoji}"` : '';
-  const hist = { ids: [], retos: [], banderas: [], formatos: [], prefieres: [], emojis: [], noticias: [], total: 0, ...leer(HIST, {}) };
+// Qué formato toca: lo pedido, o el que diga la rotación
+export function elegirFormato(o, hist) {
   // Nunca dos formatos iguales seguidos (por ejemplo, después de una prueba a mano)
   let paso = hist.total;
   if (ROTACION[paso % ROTACION.length] === hist.formatos.at(-1)) paso++;
@@ -840,14 +857,50 @@ async function main() {
     formato = elegirReto({ formatos: hist.formatos, disponibles, nuevos: RETOS_NUEVOS.filter(hay), soloIG, turno: hist.total }) || masViejo(VARIADO.filter(hay));
   }
   if (formato === 'dilemas') formato = masViejo(['prefieres', ...(RETOS.eligeuno ? ['eligeuno'] : [])]);
+  return formato;
+}
+export async function armarPieza(formato, { o, hist, emojiFont = '' }) {
   const base = cargarDatos();
   const hacer = { debate: debateVideo, comosehace: () => comoSeHace(hist), top10: () => top10(base, hist, o.tema), datos5: () => datos5(base, hist, o.tema), geo: () => geoVideo(hist, emojiFont, o.tema), gtaquiz: () => gtaQuiz(hist), quiz: () => quiz(base, hist), banderas: () => banderas(hist, emojiFont, o.variante), retos: retosVideo, memoria: memoriaVideo, prefieres: () => prefieresVideo(hist), emojis: () => emojisVideo(hist), noticias: () => noticiasVideo(hist), noticiashn: () => noticiasVideo(hist, 'honduras') };
   hacer.mixto = () => mixtoVideo(hist);
   for (const m of Object.values(RETOS)) hacer[m.id] ||= () => videoReto(m, hist);
-  CLASICO = arranqueDe(o) === 'clasico'; RESPUESTA_AQUI = respuestaEnVideo(o);
   if (!hacer[formato]) throw new Error(`--formato debe ser ${Object.keys(hacer).join(', ')} o auto`);
   // Si un formato no tiene material (sin noticias frescas, por ejemplo), sale un quiz
-  const pieza = (await hacer[formato]()) || quiz(base, hist);
+  return (await hacer[formato]()) || quiz(base, hist);
+}
+// Lo que salió en este video, al historial. «vistos» (lib/memoria.mjs) manda; las listas de siempre quedan de respaldo
+export function anotarPieza(hist, pieza, frase) {
+  hist.vistos = podar(unirVistos(hist.vistos, MEM.nuevos));
+  hist.ids.push(...(pieza.ids || [])); hist.retos.push(...(pieza.retos || [])); hist.banderas.push(...(pieza.banderas || []));
+  if (pieza.comosehace) hist.comosehace = [...(hist.comosehace || []), pieza.comosehace].slice(-40);
+  hist.prefieres.push(...(pieza.prefieres || [])); hist.emojis.push(...(pieza.emojis || [])); hist.noticias.push(...(pieza.noticias || [])); hist.noticiasTitulos = [...(hist.noticiasTitulos || []), ...(pieza.noticiasTitulos || [])].slice(-150);
+  hist.prefieres = hist.prefieres.slice(-150); hist.emojis = hist.emojis.slice(-160); hist.noticias = hist.noticias.slice(-300);
+  hist.formatos.push(pieza.formato); hist.total++;
+  if (frase) hist.tonos = [...(hist.tonos || []), frase].slice(-40);
+  for (const [k, v] of Object.entries(pieza.usos || {})) hist[k] = [...(hist[k] || []), ...v].slice(-60);
+  if (pieza.formato === 'banderas' && pieza.variante) hist.banderasVar = [...(hist.banderasVar || []), pieza.variante].slice(-12);
+  if (pieza.tema5) hist.temas5 = [...(hist.temas5 || []), pieza.tema5].slice(-10);
+  for (const [k, ids] of Object.entries(pieza.retosNuevos || {})) { hist.retosNuevos ||= {}; hist.retosNuevos[k] = [...(hist.retosNuevos[k] || []), ...ids].slice(-200); }
+  if (pieza.gtaquiz) hist.gtaquiz = [...(hist.gtaquiz || []), ...pieza.gtaquiz].slice(-40);
+  if (pieza.geo) { hist.geoN = (hist.geoN || 0) + 1; for (const k of ['capitales', 'gemelas']) hist[k] = [...(hist[k] || []), ...pieza.geo[k]].slice(-60); }
+  hist.ids = hist.ids.slice(-500); hist.retos = hist.retos.slice(-60); hist.banderas = hist.banderas.slice(-150); hist.formatos = hist.formatos.slice(-100);
+}
+
+async function main() {
+  const o = parseCli({
+    formato: { type: 'string', default: 'auto' }, tema: { type: 'string' }, facebook: { type: 'string', default: 'si' },
+    historia: { type: 'boolean', default: true }, instagram: { type: 'string', default: 'si' },
+    // TikTok: draft = también como borrador (la copia con solo efectos: allí se le pone la canción del momento)
+    // arranque: auto | rapido | clasico (scripts/lib/arranque.mjs)
+    arranque: { type: 'string', default: 'auto' },
+    variante: { type: 'string' }, tiktok: { type: 'string', default: 'no' }, youtube: { type: 'string', default: 'si' }, 'dry-run': { type: 'boolean', default: false }, perfil: { type: 'boolean', default: false }, still: { type: 'string' }, 'solo-texto': { type: 'boolean', default: false }
+  });
+  const fx = setupNode(), emojiFont = fx.emoji ? `"${fx.emoji}"` : '';
+  const hist = { ids: [], retos: [], banderas: [], formatos: [], prefieres: [], emojis: [], noticias: [], total: 0, ...leer(HIST, {}) };
+  const formato = elegirFormato(o, hist);
+  usarMemoria(hist);
+  CLASICO = arranqueDe(o) === 'clasico'; RESPUESTA_AQUI = respuestaEnVideo(o);
+  const pieza = await armarPieza(formato, { o, hist, emojiFont });
   EVITAR_TONO = hist.tonos || []; RED_TONO = redTono(o);
   const conNivel = CON_NIVEL.has(pieza.formato) || pieza.formato === 'mixto' || (RETOS[pieza.formato] && RETOS[pieza.formato].conRespuesta !== false);
   const conTono = pieza.formato !== 'noticias', arranque = conTono ? arranqueDe(o) : 'clasico';
@@ -916,6 +969,9 @@ async function main() {
 
   if (o.perfil) await mandarAlPerfil({ video, pieza, duracion: r.duration });
   if (!o['dry-run'] && !o.perfil) {
+    // Antes de publicar: si la corrida se corta a medias (límite de tiempo, un error), lo que ya salió queda anotado
+    anotarPieza(hist, pieza, conTono && !pieza.sinHilo ? fraseTono(pieza) : null);
+    fs.writeFileSync(HIST, JSON.stringify(hist, null, 2) + '\n');
     const link = await publicarEnlace(video).catch((e) => { console.error(`No se pudo subir el video al almacén: ${e.message}`); return null; });
     if (link) { meta.videoUrl = link.url; meta.videoDownload = link.downloadUrl; }
     if (o.facebook !== 'no' && facebookReady()) {
@@ -955,22 +1011,8 @@ async function main() {
         usarCupoYouTube(pieza.formato); console.error(`YouTube: subido como privado (borrador) · ${meta.youtube.studio}`);
       } catch (e) { meta.youtube = { status: 'error', error: e.message }; console.error(`Aviso: YouTube: ${e.message}`); }
     }
-    hist.ids.push(...(pieza.ids || [])); hist.retos.push(...(pieza.retos || [])); hist.banderas.push(...(pieza.banderas || []));
-    if (pieza.comosehace) hist.comosehace = [...(hist.comosehace || []), pieza.comosehace].slice(-40);
-    hist.prefieres.push(...(pieza.prefieres || [])); hist.emojis.push(...(pieza.emojis || [])); hist.noticias.push(...(pieza.noticias || [])); hist.noticiasTitulos = [...(hist.noticiasTitulos || []), ...(pieza.noticiasTitulos || [])].slice(-150);
     // En la base: salieron en un Reel, en estas redes
     if (pieza.noticiasItems?.length) await marcarPublicadas(pieza.noticiasItems, { formato: 'reel', redes: [o.facebook !== 'no' && 'fb', o.instagram !== 'no' && 'ig', o.tiktok === 'draft' && 'tt', o.youtube !== 'no' && 'yt'].filter(Boolean) });
-    hist.prefieres = hist.prefieres.slice(-150); hist.emojis = hist.emojis.slice(-160); hist.noticias = hist.noticias.slice(-300);
-    hist.formatos.push(pieza.formato); hist.total++;
-    if (conTono && !pieza.sinHilo) hist.tonos = [...(hist.tonos || []), fraseTono(pieza)].slice(-40);
-    for (const [k, v] of Object.entries(pieza.usos || {})) hist[k] = [...(hist[k] || []), ...v].slice(-60);
-    if (pieza.formato === 'banderas' && pieza.variante) hist.banderasVar = [...(hist.banderasVar || []), pieza.variante].slice(-12);
-    if (pieza.tema5) hist.temas5 = [...(hist.temas5 || []), pieza.tema5].slice(-10);
-    for (const [k, ids] of Object.entries(pieza.retosNuevos || {})) { hist.retosNuevos ||= {}; hist.retosNuevos[k] = [...(hist.retosNuevos[k] || []), ...ids].slice(-200); }
-    if (pieza.gtaquiz) hist.gtaquiz = [...(hist.gtaquiz || []), ...pieza.gtaquiz].slice(-40);
-    if (pieza.geo) { hist.geoN = (hist.geoN || 0) + 1; for (const k of ['capitales', 'gemelas']) hist[k] = [...(hist[k] || []), ...pieza.geo[k]].slice(-60); }
-    hist.ids = hist.ids.slice(-500); hist.retos = hist.retos.slice(-60); hist.banderas = hist.banderas.slice(-150); hist.formatos = hist.formatos.slice(-100);
-    fs.writeFileSync(HIST, JSON.stringify(hist, null, 2) + '\n');
   }
   fs.writeFileSync(sidecar, JSON.stringify(meta, null, 2) + '\n');
   console.log(JSON.stringify({ video, duration: r.duration, facebook: meta.facebook, historia: meta.facebookStory }, null, 2));
@@ -993,4 +1035,4 @@ async function mandarAlPerfil({ video, pieza, duracion }) {
   console.error(`Perfil: ${ok ? 'enviado a Telegram' : 'no se pudo enviar el video'}`);
 }
 
-main().catch((e) => { console.error(process.env.DEBUG_RETOS ? e.stack : `Error: ${e.message}`); process.exit(1); });
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main().catch((e) => { console.error(process.env.DEBUG_RETOS ? e.stack : `Error: ${e.message}`); process.exit(1); });

@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from '../node-env.mjs';
+import { elegirNivel } from '../memoria.mjs';
 
 export const id = 'honduras';
 export const mezclable = false; // en pausa desde 2026-12-05 (el público se aburrió de lo de Honduras)
@@ -40,7 +41,7 @@ export function crear(nivel, usados, h) {
     const c = BANCO.filter((x) => Math.abs(x.nivel - nivel) === d && !usados.has(x.id)), otro = c.filter((x) => x.tipo !== ultimoTipo);
     if (c.length) q = h.azar(otro.length ? otro : c);
   }
-  q ||= h.azar(BANCO);
+  q ||= elegirNivel(BANCO, usados, nivel); // banco agotado: lo que hace más tiempo que no sale
   ultimoTipo = q.tipo;
   // Verdadero o falso siempre en ese orden; las demás, mezcladas
   const opciones = q.tipo === 'vf' ? ['Verdadero', 'Falso'] : h.mezclar([q.ok, ...q.malas]);

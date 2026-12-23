@@ -28,6 +28,7 @@ import { publishPhotoDraft } from './publish.mjs';
 import { publishInstagramSeguro, instagramReady } from './instagram.mjs';
 import { crearVisual, dibujarVisual, VISUALES, NIVELES } from './lib/retos-visuales.mjs';
 import { crearDebate } from './lib/debate.mjs';
+import { crearMemoria, elegir, fresco, unirVistos, podar } from './lib/memoria.mjs';
 import { registrarRespuesta } from './lib/respuestas.mjs';
 import { loadImage } from '@napi-rs/canvas';
 import { fotoStock, guardarStock } from './lib/stock.mjs';
@@ -44,6 +45,15 @@ export function cargarBase() {
   return fs.readdirSync(DIR).filter((f) => f.endsWith('.json')).flatMap((f) => leer(path.join(DIR, f), []));
 }
 
+// Memoria compartida con los videos (scripts/lib/memoria.mjs): lo que salió en un Reel también cuenta aquí, y al revés
+let MEM = crearMemoria();
+const HIST_VIDEO = path.join(ROOT, 'data', 'curiosidades-video-historial.json');
+const usarMemoria = (hist) => { MEM = crearMemoria(unirVistos(leer(HIST_VIDEO, {}).vistos, hist.vistos)); };
+const guardarHist = (hist) => {
+  hist.vistos = podar(unirVistos(hist.vistos, MEM.nuevos));
+  fs.mkdirSync(path.dirname(HIST), { recursive: true }); fs.writeFileSync(HIST, JSON.stringify(hist, null, 2) + '\n');
+};
+
 // Elige una curiosidad que no salió en las últimas «evitar» publicaciones, rotando el tema
 function elegirCuriosidad(base, hist, { formato, id } = {}) {
   if (id) return base.find((x) => x.id === id);
@@ -52,7 +62,9 @@ function elegirCuriosidad(base, hist, { formato, id } = {}) {
   let pool = base.filter((x) => !recientes.has(x.id) && x.tema !== ultimoTema);
   if (formato === 'reto') pool = pool.filter((x) => x.tipo === 'reto');
   else if (formato) pool = pool.filter((x) => x.tipo !== 'reto');
-  return azar(pool.length ? pool : base);
+  // Agotado lo del formato pedido: lo más viejo de ese formato (antes salía cualquier cosa de la base)
+  if (!pool.length) pool = base.filter((x) => !formato || (x.tipo === 'reto') === (formato === 'reto'));
+  return elegir(pool, MEM.banco('', hist.ids))[0];
 }
 
 // Arma la tarjeta y el texto según el formato; la respuesta siempre va en la descripción
@@ -240,11 +252,11 @@ async function carrusel(o, hist, base, emojiFont) {
       }
     }
     if (noticias.length) await marcarPublicadas(noticias, { formato: 'carrusel', redes: ['fb', ...(o.instagram !== 'no' ? ['ig'] : [])] });
-    hist.ids.push(...ids); hist.noticias.push(...noticias.map((x) => x.link)); if (tipo === 'datos') hist.temas.push(tema);
+    hist.ids.push(...ids); base.filter((x) => ids.includes(x.id)).forEach((x) => MEM.banco().add(x)); hist.noticias.push(...noticias.map((x) => x.link)); if (tipo === 'datos') hist.temas.push(tema);
     hist.ganchos = k + 1;
     if (o.red === 'tiktok') hist.carruseles = (hist.carruseles || 0) + 1; else hist.carruselesFb = (hist.carruselesFb || 0) + 1;
     hist.total++; hist.ids = hist.ids.slice(-600); hist.temas = hist.temas.slice(-50); hist.noticias = hist.noticias.slice(-300);
-    fs.mkdirSync(path.dirname(HIST), { recursive: true }); fs.writeFileSync(HIST, JSON.stringify(hist, null, 2) + '\n');
+    guardarHist(hist);
   }
   fs.writeFileSync(path.join(outDir, `carrusel-${marca}.json`), JSON.stringify(meta, null, 2) + '\n');
   console.log(JSON.stringify({ imagenes: archivos, texto, facebook: meta.facebook, instagram: meta.instagram, tiktok: meta.tiktok }, null, 2));
@@ -263,6 +275,7 @@ async function main() {
   });
   const fx = setupNode(), emojiFont = fx.emoji ? `"${fx.emoji}"` : '';
   const hist = { ids: [], temas: [], noticias: [], total: 0, ...leer(HIST, {}) };
+  usarMemoria(hist);
   const base = cargarBase();
   const aMano = o.id || o.formato || o.visual || (o.tipo !== 'auto' && !GANCHOS[o.tipo]);
   if ((o.red === 'tiktok' && +o.carrusel > 1) || (o.red === 'facebook' && !o.historia && !aMano)) return carrusel(o, hist, base, emojiFont);
@@ -279,12 +292,12 @@ async function main() {
   let visual = null;
   // Reto de debate (scripts/lib/debate.mjs): uno solo por imagen, que es lo que más comentarios junta
   if (!pieza && o.tipo === 'debate') {
-    visual = crearDebate(o.visual || undefined);
+    visual = crearDebate(o.visual || undefined, MEM.banco()); visual.claves.forEach((k) => MEM.banco().add(k));
     pieza = { formato: `debate-${visual.tipo}`, texto: visual.texto, clave: visual.clave };
   }
   if (!pieza && !o.id && (o.tipo === 'visual' || o.visual || (o.tipo === 'auto' && !o.formato && hist.total % 3 !== 2))) {
     const tipo = o.visual || VISUALES[(hist.visuales || []).length % VISUALES.length];
-    visual = crearVisual(tipo);
+    const b = MEM.banco('visual:'); visual = fresco(() => crearVisual(tipo), b, (v) => v.igual || ''); if (visual.igual) b.add(visual.igual);
     pieza = { formato: `visual-${tipo}`, texto: visual.texto, clave: visual.clave };
   }
   if (!pieza) { x = elegirCuriosidad(base, hist, { formato: o.formato, id: o.id }); pieza = armar(x, base, o.formato); }
@@ -338,11 +351,11 @@ async function main() {
       }
     }
     // Historial: lo publicado no se repite
-    if (x) { hist.ids.push(x.id); hist.temas.push(x.tema); }
+    if (x) { hist.ids.push(x.id); hist.temas.push(x.tema); MEM.banco().add(x); }
     if (noticia) { hist.noticias.push(noticia.link); await marcarPublicadas([noticia], { formato: 'imagen', redes: ['fb', ...(o.instagram !== 'no' ? ['ig'] : [])] }); }
     if (visual) hist.visuales = [...(hist.visuales || []), visual.tipo].slice(-100);
     hist.total++; hist.ids = hist.ids.slice(-600); hist.temas = hist.temas.slice(-50); hist.noticias = hist.noticias.slice(-300);
-    fs.mkdirSync(path.dirname(HIST), { recursive: true }); fs.writeFileSync(HIST, JSON.stringify(hist, null, 2) + '\n');
+    guardarHist(hist);
   }
   fs.writeFileSync(sidecar, JSON.stringify(meta, null, 2) + '\n');
   console.log(JSON.stringify({ imagenes: archivos, texto: pieza.texto, facebook: meta.facebook, tiktok: meta.tiktok }, null, 2));

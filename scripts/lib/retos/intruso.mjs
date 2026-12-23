@@ -1,6 +1,8 @@
 // Encuentra el intruso: una cuadrícula de símbolos iguales con uno casi igual escondido. Las filas van numeradas y las
 // columnas con letras, así que la respuesta es una coordenada («Fila 4, columna C»). Cada nivel: cuadrícula más grande
 // y símbolos más parecidos. Se genera al azar (no se acaba).
+import { porAntiguedad } from '../memoria.mjs';
+
 export const id = 'intruso';
 export const mezclable = true;
 export const conRespuesta = true;
@@ -33,8 +35,7 @@ const coord = (f, c) => `Fila ${f + 1}, columna ${LETRAS[c]}`;
 
 export function crear(nivel, usados, h) {
   const nv = Math.min(4, nivel), [cols, filas] = TAM[nv];
-  let par, k = 0;
-  do { par = h.azar(PARES[nv]); } while (usados.has(par.join('|')) && ++k < 20);
+  const par = porAntiguedad(PARES[nv].map((p) => ({ id: p.join('|'), p })), usados)[0].p;
   const f = h.entre(0, filas - 1), c = h.entre(0, cols - 1);
   // Dos coordenadas cerca de la buena (vecinas), distintas y dentro de la cuadrícula
   const vecinas = h.mezclar([[-1, 0], [1, 0], [0, -1], [0, 1], [-1, -1], [1, 1], [-1, 1], [1, -1], [0, 2], [2, 0], [0, -2], [-2, 0]])

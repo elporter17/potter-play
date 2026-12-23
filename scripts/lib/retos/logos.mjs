@@ -2,6 +2,7 @@
 // ni imágenes). Niveles: pista completa (fáciles, luego menos famosas), solo los colores en franjas, la forma en
 // silueta negra y, en el GOD, la pista tapada en un 60 %. Opciones: la buena y 2 del mismo rubro (trampa).
 import { Path2D } from '@napi-rs/canvas';
+import { porAntiguedad } from '../memoria.mjs';
 
 export const id = 'logos';
 export const mezclable = true;
@@ -153,9 +154,7 @@ export function crear(nivel, usados, h) {
   const vale = (m) => (modo === 'colores' ? !m.sinColores && m.col.length >= 2 : modo === 'silueta' ? m.sil !== false : true)
     && (nv === 0 ? m.f === 1 : nv === 1 ? m.f === 2 : true)
     && MARCAS.filter((o) => o.rubro === m.rubro && o.id !== m.id && (modo !== 'colores' || !parecidos(o, m))).length >= 2;
-  let pool = MARCAS.filter((m) => vale(m) && !usados.has(m.id));
-  if (!pool.length) pool = MARCAS.filter(vale);
-  const m = h.azar(pool);
+  const [m] = porAntiguedad(MARCAS.filter(vale), usados); // si todas las del nivel ya salieron, la más vieja
   // Trampas del mismo rubro; en «solo colores», con colores distintos para que la respuesta sea única
   const trampas = h.mezclar(MARCAS.filter((o) => o.rubro === m.rubro && o.id !== m.id && (modo !== 'colores' || !parecidos(o, m)))).slice(0, 2);
   const opciones = h.mezclar([m, ...trampas]);

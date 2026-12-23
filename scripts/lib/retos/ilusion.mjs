@@ -2,6 +2,8 @@
 // de color, Ponzo, pared de café, Jastrow). Al final del reloj la ilusión se desarma con una animación (las flechas se
 // van, los círculos se juntan, las figuras se encima…) y se ve la verdad (revelaEnRonda). Para que no siempre sea
 // «son iguales», a veces una sí es un poco más grande: justo la que parece más chica.
+import { porAntiguedad } from '../memoria.mjs';
+
 export const id = 'ilusion';
 export const mezclable = true;
 export const conRespuesta = true;
@@ -18,8 +20,8 @@ export const formato = {
 
 const TIPOS = ['mullerlyer', 'ebbinghaus', 'color', 'ponzo', 'cafe', 'jastrow'];
 const REV = 1.2, PIENSA = 5.5;
-let orden = [], ronda = 0;
-export function variante(h) { orden = h.mezclar([...TIPOS]); ronda = 0; return {}; }
+let orden = [];
+export function variante(h) { orden = h.mezclar([...TIPOS]); return {}; } // un video entero las trae todas
 
 const OPS = {
   vertical: ['La de arriba', 'La de abajo', 'Son iguales'],
@@ -27,8 +29,7 @@ const OPS = {
 };
 
 export function crear(nivel, usados, h) {
-  if (!orden.length) orden = h.mezclar([...TIPOS]);
-  const tipo = orden[ronda++ % orden.length], inv = Math.random() < 0.5;
+  const tipo = orden.shift() || porAntiguedad(TIPOS, usados)[0], inv = Math.random() < 0.5;
   // La que «parece» más chica (o más oscura) según el tipo: si hay diferencia de verdad, es esa
   const chica = { mullerlyer: inv ? 0 : 1, ebbinghaus: inv ? 1 : 0, color: inv ? 0 : 1, ponzo: 1, jastrow: 0, cafe: null }[tipo];
   const dif = tipo !== 'cafe' && nivel >= 1 && Math.random() < 0.4 ? 1.13 : 1;

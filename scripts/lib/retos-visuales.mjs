@@ -36,6 +36,7 @@ export const NIVELES = [
 const nv = (n) => Math.max(0, Math.min(4, n ?? 1));
 const frase = ['Fácil… o eso parece', 'Aquí ya cuesta', 'Solo para expertos', 'Casi nadie lo saca', 'Solo para genios'];
 
+// igual: qué lo hace «el mismo» reto (para no repetirlo, scripts/lib/memoria.mjs); sin él, es irrepetible (cuadrícula al azar)
 // ---------- generadores: { tipo, nivel, clave, titulo: [[texto, resaltar]], cuerpo(ctx, caja, emoji), texto } ----------
 // clave: la respuesta correcta en una forma que scripts/lib/respuestas.mjs sabe comparar con un comentario
 function duplicado(nivel) {
@@ -91,7 +92,7 @@ function diferente(nivel) {
       if (!lay) return; const cx = lay.x0 + (pos % cols + 0.5) * lay.s, cy = lay.y0 + (Math.floor(pos / cols) + 0.5) * lay.s;
       ctx.strokeStyle = ROJO; ctx.lineWidth = 8; ctx.beginPath(); ctx.arc(cx, cy, lay.s * (0.62 + 0.05 * Math.sin(t * 8)), 0, Math.PI * 2); ctx.stroke();
     },
-    tipo: 'diferente', nivel, clave: { modo: 'posicion', fila: Math.floor(pos / cols) + 1, col: pos % cols + 1 }, titulo,
+    tipo: 'diferente', igual: `diferente-${base}${raro}`, nivel, clave: { modo: 'posicion', fila: Math.floor(pos / cols) + 1, col: pos % cols + 1 }, titulo,
     cuerpo(ctx, b, emoji) {
       const s = Math.min(b.w / cols, b.h / filas), x0 = b.x + (b.w - s * cols) / 2, y0 = b.y + (b.h - s * filas) / 2;
       lay = { x0, y0, s };
@@ -139,7 +140,7 @@ function fraccion(nivel) {
   const pintadas = new Set(!sueltas ? Array.from({ length: k }, (_, i) => (inicio + i) % n) : mezclar(Array.from({ length: n }, (_, i) => i)).slice(0, k));
   return {
     corta: `¡${k}/${n}!`, revelar() {},
-    tipo: 'fraccion', nivel, clave: { modo: 'fraccion', k, n }, titulo: [['¿Qué', false], ['fracción', true], ['del círculo está', false], ['pintada?', true]],
+    tipo: 'fraccion', igual: `fraccion-${k}/${n}`, nivel, clave: { modo: 'fraccion', k, n }, titulo: [['¿Qué', false], ['fracción', true], ['del círculo está', false], ['pintada?', true]],
     cuerpo(ctx, b) {
       const r = Math.min(b.w, b.h) / 2 * 0.92, cx = b.x + b.w / 2, cy = b.y + b.h / 2;
       for (let i = 0; i < n; i++) {
@@ -179,7 +180,7 @@ function nombre(nivel) {
       if (!lay) return; ctx.fillStyle = '#14834f'; ctx.font = `400 ${Math.round(lay.s * 0.55)}px ${BLACK}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       for (let i = 0; i < L; i++) { const dada = empieza ? i < pista.length : i >= L - pista.length; if (!dada) ctx.fillText(muestra[i], lay.x0 + i * (lay.s + 12) + lay.s / 2, lay.y + lay.s / 2 + 3); }
     },
-    tipo: 'nombre', nivel, clave: { modo: 'patron', largo: L, pista, empieza }, titulo: [['Un nombre de', false], [`${L} letras`, true], [empieza ? 'que empiece con' : 'que termine en', false], [pista, true]],
+    tipo: 'nombre', igual: `nombre-${L}-${empieza ? 'empieza' : 'termina'}-${pista}`, nivel, clave: { modo: 'patron', largo: L, pista, empieza }, titulo: [['Un nombre de', false], [`${L} letras`, true], [empieza ? 'que empiece con' : 'que termine en', false], [pista, true]],
     cuerpo(ctx, b, emoji) {
       const s = Math.min(150, (b.w - 12 * (L - 1)) / L), x0 = b.x + (b.w - (s * L + 12 * (L - 1))) / 2, y = b.y + b.h * 0.22;
       lay = { x0, y, s };
@@ -222,7 +223,7 @@ function operacion(nivel) {
   }
   return {
     corta: `¡${res}!`, revelar() {},
-    tipo: 'operacion', nivel, clave: { modo: 'numero', valor: res }, titulo: [['Resuelve', false], ['sin calculadora', true]],
+    tipo: 'operacion', igual: `operacion-${expr}`, nivel, clave: { modo: 'numero', valor: res }, titulo: [['Resuelve', false], ['sin calculadora', true]],
     cuerpo(ctx, b) {
       // En una línea si cabe con letra grande; si no, en dos (cortada en el + o − más cercano a la mitad)
       const linea = `${expr} = ?`, cabe = (txt, s) => { ctx.font = `400 ${s}px ${BLACK}`; return ctx.measureText(txt).width <= b.w - 60; };

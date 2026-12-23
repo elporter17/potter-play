@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from '../node-env.mjs';
+import { porAntiguedad } from '../memoria.mjs';
 
 export const id = 'eligeuno';
 export const mezclable = false;
@@ -29,9 +30,7 @@ const PIENSA = 4.5, DUR = 6.3;
 // El nivel no aplica (no hay respuesta): cualquier grupo sin usar; que no salgan dos seguidos de la misma categoría
 let ultimaCat = null;
 export function crear(nivel, usados, h) {
-  let c = BANCO.filter((x) => !usados.has(x.id));
-  if (!c.length) c = BANCO;
-  const sinRepetir = c.filter((x) => x.cat !== ultimaCat), g = h.azar(sinRepetir.length ? sinRepetir : c);
+  const c = porAntiguedad(BANCO, usados), g = c.find((x) => x.cat !== ultimaCat) || c[0]; // nuevos primero, luego los más viejos
   ultimaCat = g.cat;
   const items = h.mezclar(g.items);
   return {

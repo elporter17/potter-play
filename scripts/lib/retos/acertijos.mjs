@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from '../node-env.mjs';
+import { elegirNivel, familiaDe } from '../memoria.mjs';
 
 export const id = 'acertijos';
 export const mezclable = true;
@@ -25,19 +26,13 @@ const BANCO = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'retos', 'acert
 // Segundos de cuenta atrás por nivel (antes del × 0.8 del modo difícil)
 const PIENSA = [7.5, 8, 8, 8.5, 9];
 
-// El del nivel pedido que no se haya usado; si no queda, del nivel más cercano; si ya salieron todos, cualquiera
-export function elegir(banco, nivel, usados, h) {
-  for (let d = 0; d <= 4; d++) {
-    const c = banco.filter((x) => Math.abs(x.nivel - nivel) === d && !usados.has(x.id));
-    if (c.length) return h.azar(c);
-  }
-  return h.azar(banco.filter((x) => x.nivel === nivel).length ? banco.filter((x) => x.nivel === nivel) : banco);
-}
+// La familia (campo opcional; si no, el id) es la misma que la del gemelo en debates, matemáticas y retos del quiz
+const CON_FAMILIA = BANCO.map((x) => ({ ...x, familia: familiaDe(x) }));
 
 export function crear(nivel, usados, h) {
-  const a = elegir(BANCO, nivel, usados, h), opciones = h.mezclar([a.ok, ...a.malas]);
+  const a = elegirNivel(CON_FAMILIA, usados, nivel), opciones = h.mezclar([a.ok, ...a.malas]);
   return {
-    id: a.id, piensa: PIENSA[Math.min(4, a.nivel)],
+    id: a.id, familia: a.familia, piensa: PIENSA[Math.min(4, a.nivel)],
     pregunta: a.p, opciones, respuesta: opciones.indexOf(a.ok),
     resp: a.explica ? `${a.ok} (${a.explica})` : a.ok,
     datos: { eq: a.eq || null, p: a.p }

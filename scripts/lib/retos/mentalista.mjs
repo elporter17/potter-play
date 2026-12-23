@@ -6,6 +6,8 @@
 //   tabla    un número de 2 cifras menos la suma de sus cifras siempre es múltiplo de 9: en la tabla todos los
 //            múltiplos de 9 tienen el mismo símbolo, y la bola lo adivina
 //   letra    del 1 al 9, ×9, suma las cifras (= 9), − 5 = 4 = D… y casi todos piensan en Dinamarca
+import { porAntiguedad } from '../memoria.mjs';
+
 export const id = 'mentalista';
 export const mezclable = false;
 export const conRespuesta = false;
@@ -27,19 +29,18 @@ const SIMBOLOS = ['⭐', '🌙', '❤️', '🍀', '🔥', '⚡', '💎', '🎈'
 const ORDEN = ['doble', 'tabla', '1089', 'letra'];
 let cola = [];
 // Se llama una vez por video: elige los tres trucos (la tabla casi siempre, es la más vistosa) y en qué orden
-export function variante(h) {
-  const otros = h.mezclar(['doble', '1089', 'letra']);
-  // La letra es la más larga: no va junto con el 1089 (no cabrían en 59 s)
-  const dos = otros[0] === 'letra' || otros[1] === 'letra' ? ['letra', 'doble'] : otros.slice(0, 2);
+export function variante(h, usados) {
+  // La letra es la más larga: no va junto con el 1089 (no cabrían en 59 s). Se turnan: sale el que hace más que no sale
+  const dos = ['doble', porAntiguedad(['1089', 'letra'], usados)[0]];
   cola = h.mezclar([...dos, 'tabla']);
   return {};
 }
 
 const PASO = 2.4, PRIMERO = 3.0, SUSPENSO = 1.5, REVELA = 2.5, TABLA = 5.5;
-function truco(tipo, h) {
+function truco(tipo, h, usados) {
   if (tipo === 'doble') {
-    const k = h.entre(3, 9);
-    return { pasos: ['Piensa un número del 1 al 10', 'Multiplícalo por 2', `Súmale ${2 * k}`, 'Divídelo entre 2', 'Réstale el número que pensaste'],
+    const k = +porAntiguedad(['3', '4', '5', '6', '7', '8', '9'], usados)[0];
+    return { clave: String(k), pasos: ['Piensa un número del 1 al 10', 'Multiplícalo por 2', `Súmale ${2 * k}`, 'Divídelo entre 2', 'Réstale el número que pensaste'],
       revela: String(k), dice: `Te dio ${k}`, voz: `Te dio ${k}.` };
   }
   if (tipo === '1089') {
@@ -51,21 +52,21 @@ function truco(tipo, h) {
       vozPasos: { 4: 'Conviértelo en letra: uno es A, dos es B.' }, revela: '🇩🇰', dice: '¿Pensaste en Dinamarca?', voz: '¿Pensaste en Dinamarca?', bandera: true };
   }
   // Tabla: los múltiplos de 9 (9 a 90) con el mismo símbolo; los demás, al azar entre los otros
-  const sim = h.azar(SIMBOLOS), otros = SIMBOLOS.filter((s) => s !== sim);
+  const [sim] = porAntiguedad(SIMBOLOS, usados), otros = SIMBOLOS.filter((s) => s !== sim);
   const tabla = Array.from({ length: 100 }, (_, i) => (i % 9 === 0 && i >= 9 && i <= 90 ? sim : h.azar(otros)));
   return { pasos: ['Piensa un número de 2 cifras', 'Réstale la suma de sus dos cifras', 'Busca el resultado en la tabla y memoriza su símbolo'],
-    tabla, revela: sim, dice: 'Este es tu símbolo', voz: 'Tu símbolo es este.', simbolo: true };
+    clave: sim, tabla, revela: sim, dice: 'Este es tu símbolo', voz: 'Tu símbolo es este.', simbolo: true };
 }
 
 export function crear(nivel, usados, h) {
-  const tipo = cola.shift() || h.azar(ORDEN), tr = truco(tipo, h);
+  const tipo = cola.shift() || h.azar(ORDEN), tr = truco(tipo, h, usados);
   // Tiempos: cada paso entra en su segundo; la tabla se queda TABLA segundos
   const t = [0.2]; tr.pasos.forEach((_, i) => { if (i) t.push(t[i - 1] + (i === 1 ? PRIMERO : PASO)); });
   const finPasos = t.at(-1) + (tr.tabla ? TABLA : PASO), piensa = +(finPasos + SUSPENSO).toFixed(2);
   const sonidos = [[0, 'whoosh'], ...t.map((x) => [x, 'pop']), [finPasos, 'redoble', SUSPENSO - 0.1], [piensa, 'tada'], [piensa, 'boom']];
   if (tr.tabla) sonidos.push([t.at(-1) + 0.3, 'brillo']);
   return {
-    piensa, sinReloj: true, fijo: true, yRemate: 1455, finExtra: REVELA, pisoDur: piensa + REVELA,
+    id: tipo, claves: tr.clave ? [tr.clave] : [], piensa, sinReloj: true, fijo: true, yRemate: 1455, finExtra: REVELA, pisoDur: piensa + REVELA,
     etiqueta: `TRUCO ${['DEL DOBLE', 'DE LA TABLA', 'DEL 1089', 'DEL PAÍS'][ORDEN.indexOf(tipo)]} 🔮`,
     voz: [...tr.pasos.map((p, i) => tr.vozPasos?.[i] || `${p}.`), tr.voz], vozEn: [...t.map((x) => x + 0.1), piensa + 0.25],
     datos: { tipo, ...tr, t, finPasos }, sonidos
