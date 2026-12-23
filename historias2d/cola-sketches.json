@@ -1,0 +1,8 @@
+{
+  "nota": "Sketches aprobados, en el orden en que salen (uno por día, el mismo en las 4 redes). Para aprobar uno del banco: su slug al final de «sketches». «publicados» dice en qué redes ya salió a mano ({ \"slug\": [\"tt\"] }; redes: fb, ig, tt, yt): ahí no se repite, y si está en las 4 se salta entero. node scripts/serie2d.mjs --tipo sketch --cola dice qué queda.",
+  "sketches": ["sketch-fiado", "sketch-ya-voy-llegando"],
+  "publicados": {
+    "sketch-fiado": ["tt"],
+    "sketch-ya-voy-llegando": ["tt"]
+  }
+}

@@ -1,0 +1,64 @@
+// node --test (npm test): la cola de sketches (uno por día, con lo ya publicado a mano)
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { COLAS, DIR, REDES, partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas, leerCola, leerPublicados, aMano, enBanco, textoPost, tituloYouTube, nombreDe } from './serie2d-cola.mjs';
+import { PIEZAS, EXTRAS, NOMBRES, NOMBRE_PIEZA, claveDe, redesDe } from './horario.mjs';
+
+const C = COLAS.sketch, sk = (slug) => ({ slug, tipo: 'sketch', titulo: slug.toUpperCase(), gancho: 'G', descripcion: 'D.', hashtags: ['honduras', 'comedia'] });
+const TRES = [sk('a'), sk('b'), sk('c')], pub = (...rs) => Object.fromEntries(rs.map((r) => [r, { ok: true }])), dia = (clave, redes = {}) => ({ clave, slug: clave.split('#')[0], url: 'https://x/v.mp4', redes });
+const manual = { ok: false, omitido: true, status: 'a-mano' };
+
+test('la cola real: solo existen sketches y los que ya están en TikTok quedan pendientes en fb, ig y yt', () => {
+  const publicados = leerPublicados(DIR, C), partes = partesDeCola(leerCola(DIR, C), publicados);
+  assert.ok(partes.every((p) => p.tipo === 'sketch' && p.partes === 1));
+  for (const slug of ['sketch-fiado', 'sketch-ya-voy-llegando']) {
+    assert.ok(partes.some((p) => p.clave === `${slug}#1`), slug);
+    assert.deepEqual(REDES.filter((r) => aMano(publicados, slug, r)), ['tt']);
+  }
+  for (const [slug, redes] of Object.entries(publicados)) assert.ok(redes.every((r) => REDES.includes(r)), slug);
+});
+
+test('uno por día, en orden, sin saltar ni repetir', () => {
+  const partes = partesDeCola(TRES), estado = { dias: {} }, orden = [];
+  for (let i = 1; i <= 4; i++) {
+    const f = `2026-12-0${i}`, { item } = parteDelDia(partes, estado, f); orden.push(item?.clave || null);
+    if (item) estado.dias[f] = dia(item.clave, i === 2 ? { fb: { ok: false, status: 'error' } } : pub('fb', 'ig')); // el día 2 falla
+  }
+  assert.deepEqual(orden, ['a#1', 'b#1', 'b#1', 'c#1']);
+  assert.equal(parteDelDia(partes, estado, '2026-12-05').item, null); assert.equal(diasRestantes(partes, estado, '2026-12-05'), 0);
+});
+
+test('publicado a mano en una red: ahí no se repite, en las demás sí sale y la cola avanza', () => {
+  const partes = partesDeCola(TRES, { a: ['tt'] }); assert.equal(partes[0].clave, 'a#1');
+  const e = { dias: { '2026-12-01': dia('a#1', { tt: manual }) } };
+  assert.deepEqual(pendientesDeRed(e, 'tt', '2026-12-01'), []); assert.equal(pendientesDeRed(e, 'fb', '2026-12-01').length, 1);
+  assert.ok(!salidas(e).has('a#1'), 'lo de a mano no cuenta como salido: si fallan las demás, se reintenta');
+  assert.equal(parteDelDia(partes, e, '2026-12-02').item.clave, 'a#1');
+  e.dias['2026-12-01'].redes.fb = { ok: true }; assert.equal(parteDelDia(partes, e, '2026-12-02').item.clave, 'b#1');
+});
+
+test('publicado a mano en las 4 redes: se salta entero', () => {
+  assert.deepEqual(partesDeCola(TRES, { a: REDES }).map((p) => p.clave), ['b#1', 'c#1']);
+});
+
+test('el banco lista los sketches que no están en la cola', () => {
+  const banco = enBanco(), cola = JSON.parse(fs.readFileSync(path.join(DIR, C.archivo), 'utf8')).sketches;
+  assert.ok(banco.every((s) => !cola.includes(s)) && !banco.some((s) => s.startsWith('cola')));
+});
+
+test('su estado y su archivo no son los de las series', () => {
+  for (const k of ['kv', 'archivo', 'pieza', 'lista']) assert.notEqual(COLAS.serie[k], C[k]); assert.equal(COLAS.serie.kv, 'serie2d:estado');
+});
+
+test('textos: título, descripción y hashtags, sin «Parte» ni pedir comentarios', () => {
+  const p = partesDeCola(TRES)[0]; assert.equal(textoPost(p), 'A\n\nD.\n\n#honduras #comedia'); assert.equal(tituloYouTube(p), 'A #Shorts'); assert.equal(nombreDe(p), 'A');
+  assert.ok(tituloYouTube({ ...p, titulo: 'x'.repeat(150) }).length <= 100);
+});
+
+test('las piezas del horario apuntan a sketch2d.yml', () => {
+  assert.equal(PIEZAS.sketch2d.workflow, 'sketch2d.yml'); assert.equal(claveDe({ workflow: 'sketch2d.yml', inputs: { modo: 'render' } }), 'rendersketch2d');
+  assert.deepEqual(redesDe('sketch2d.yml', { modo: 'publicar', redes: 'fb' }), ['fb']); assert.deepEqual(redesDe('sketch2d.yml', EXTRAS.rendersketch2d.inputs), []);
+  assert.ok(NOMBRES['sketch2d.yml'] && NOMBRE_PIEZA.sketch2d);
+});

@@ -6,6 +6,8 @@
 //                                                      comprime (≤ 24 MB) y la deja en el almacén (Vercel Blob o Supabase)
 //   node scripts/serie2d.mjs --publicar --redes fb,ig  publica la parte del día en esas redes (si aún no hay video, lo hace)
 //   node scripts/serie2d.mjs --cola                    cuántos días de cola quedan y qué salió en cada red
+// --tipo sketch: lo mismo con los sketches de comedia (sketch2d.yml): uno por día de historias2d/cola-sketches.json, con su
+// propio estado; lo marcado en «publicados» no se repite en esa red
 // --dry-run: todo en local (estado en out/serie2d-estado.json, sin subir ni publicar nada) · --fecha AAAA-MM-DD ·
 // --parte slug#n (con --render --dry-run: renderiza esa parte) · --redes fb,ig,tt,yt
 import fs from 'node:fs';
@@ -28,19 +30,24 @@ import { avisoExtra } from './lib/video3d-cola.mjs';
 import { cargarProgramacion } from './lib/programacion.mjs';
 import { delDia, ahoraHN, minutos } from './lib/horario.mjs';
 import {
-  DIR, REDES, MAX_SEG, AVISO_DIAS, leerCola, partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas,
-  leerEstado, guardarEstado, cambiarEstado, hoyHN, textoPost, tituloYouTube, HASHTAGS
+  COLAS, DIR, REDES, MAX_SEG, AVISO_DIAS, leerCola, partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas,
+  leerEstado, guardarEstado, cambiarEstado, hoyHN, textoPost, tituloYouTube, etiquetas, nombreDe,
+  leerPublicados, aMano, enBanco
 } from './lib/serie2d-cola.mjs';
 
 const o = parseCli({
   render: { type: 'boolean', default: false }, publicar: { type: 'boolean', default: false }, cola: { type: 'boolean', default: false },
-  redes: { type: 'string', default: '' }, fecha: { type: 'string' }, parte: { type: 'string' }, 'dry-run': { type: 'boolean', default: false }
+  redes: { type: 'string', default: '' }, fecha: { type: 'string' }, parte: { type: 'string' }, tipo: { type: 'string', default: 'serie' }, 'dry-run': { type: 'boolean', default: false }
 });
-const seco = o['dry-run'], local = { local: seco }, fecha = o.fecha || hoyHN();
-const SALIDA = path.join(ROOT, 'out', 'serie2d');
+const C = COLAS[o.tipo]; if (!C) { console.error(`--tipo es ${Object.keys(COLAS).join(' o ')}`); process.exit(1); }
+const esSketch = C.tipo === 'sketch', seco = o['dry-run'], local = { local: seco, cola: C }, fecha = o.fecha || hoyHN();
+const SALIDA = path.join(ROOT, 'out', C.pieza);
 const log = (m) => process.stderr.write(m);
 const NOMBRE = { fb: 'Facebook', ig: 'Instagram', tt: 'TikTok', yt: 'YouTube' };
-const partes = () => partesDeCola(leerCola());
+const publicados = leerPublicados(DIR, C);
+const partes = () => partesDeCola(leerCola(DIR, C), publicados);
+// Los sketches escritos que esperan aprobación, para el aviso de cola corta
+const banco = () => { if (!esSketch) return ''; const b = enBanco(); return b.length ? ` En el banco esperan ${b.length}: ${b.map((s) => s.replace('sketch-', '')).join(', ')}.` : ' El banco está vacío: hay que escribir más.'; };
 
 // Comprime a ≤ 24 MB (H.264 en dos pasadas, AAC 128k): IG, FB y TikTok suben más rápido y fallan menos. Con ~1,8 Mbps
 // los subtítulos y el dibujo plano se ven igual que el original (revisado a ojo con la parte de 99,6 s)
@@ -63,15 +70,15 @@ const resumenCola = (estado) => { const n = diasRestantes(partes(), estado, fech
 async function asegurarVideo() {
   let estado = await leerEstado(local);
   let { item, nueva } = parteDelDia(partes(), estado, fecha);
-  if (o.parte && seco) { item = partes().find((p) => p.clave === o.parte); if (!item) throw new Error(`No existe la parte ${o.parte} en la cola`); nueva = !estado.dias[fecha]; }
-  if (!item) { avisoExtra(`📭 Series 2D: la cola está vacía (${fecha}); hoy no sale ninguna parte. Agrega una serie a historias2d/cola.json.`); log('Cola vacía\n'); return null; }
+  if (o.parte && seco) { item = partes().find((p) => p.clave === o.parte || (esSketch && p.slug === o.parte)); if (!item) throw new Error(`No existe la parte ${o.parte} en la cola`); nueva = !estado.dias[fecha]; }
+  if (!item) { avisoExtra(esSketch ? `📭 Sketches: la cola está vacía (${fecha}); hoy no sale ninguno.${banco()}` : `📭 Series 2D: la cola está vacía (${fecha}); hoy no sale ninguna parte. Agrega una serie a historias2d/cola.json.`); log('Cola vacía\n'); return null; }
   if (nueva || (o.parte && seco)) {
     // El avance del día se guarda UNA vez, antes de renderizar: un render de respaldo o una red que llega tarde ven la misma parte
-    estado = await cambiarEstado((e) => { e.dias[fecha] = { clave: item.clave, slug: item.slug, parte: item.parte, partes: item.partes, titulo: item.titulo, gancho: item.gancho, final: item.final, asignada: new Date().toISOString(), redes: {} }; }, local);
+    estado = await cambiarEstado((e) => { e.dias[fecha] = { clave: item.clave, slug: item.slug, parte: item.parte, partes: item.partes, titulo: item.titulo, gancho: item.gancho, final: item.final, ...(esSketch ? { tipo: 'sketch', descripcion: item.descripcion, hashtags: item.hashtags } : {}), asignada: new Date().toISOString(), redes: {} }; }, local);
     log(`Parte de ${fecha}: ${item.titulo} ${item.parte}/${item.partes} (${item.clave})\n`);
   }
   const d = estado.dias[fecha];
-  if (await enlaceVivo(d)) { log(`Ya está lista: ${d.titulo} parte ${d.parte} (${d.mb} MB)\n`); return d; }
+  if (await enlaceVivo(d)) { log(`Ya está lista: ${nombreDe(d)} (${d.mb} MB)\n`); return d; }
   // La misma parte ya renderizada otro día (no salió en ninguna red y se repite): se reusa su video si sigue en el almacén
   const otro = Object.values(estado.dias).find((x) => x !== d && x.clave === d.clave && x.url);
   if (otro && await enlaceVivo(otro)) {
@@ -84,15 +91,15 @@ async function asegurarVideo() {
   fs.rmSync(mp4, { force: true }); // el original (~100 MB) no va a los artefactos de la corrida
   log(`Comprimido: ${c.mb} MB (${c.kbps} kbps) · ${meta.duracion} s · render ${Math.round((Date.now() - ti) / 60000)} min\n`);
   const datos = { duracion: meta.duracion, mb: c.mb, render_s: Math.round((Date.now() - ti) / 1000), voz_respaldo: !!meta.voz_respaldo };
-  if (meta.voz_respaldo) avisoExtra(`⚠️ Series 2D: «${d.titulo}» parte ${d.parte} salió con la voz de respaldo (Kokoro no respondió).`);
+  if (meta.voz_respaldo) avisoExtra(`⚠️ ${C.nombre}: «${d.titulo}»${esSketch ? '' : ` parte ${d.parte}`} salió con la voz de respaldo (Kokoro no respondió).`);
   if (seco) {
     estado = await cambiarEstado((e) => { Object.assign(e.dias[fecha], datos, { url: `file://${final}`, archivo: final }); }, local);
     return estado.dias[fecha];
   }
   const enlace = await publicarEnlace(final, { days: 3 });
-  estado = await cambiarEstado((e) => { Object.assign(e.dias[fecha], datos, { url: enlace.url, download: enlace.downloadUrl, render_at: new Date().toISOString() }); });
+  estado = await cambiarEstado((e) => { Object.assign(e.dias[fecha], datos, { url: enlace.url, download: enlace.downloadUrl, render_at: new Date().toISOString() }); }, local);
   const quedan = diasRestantes(partes(), estado, fecha);
-  if (quedan - 1 <= AVISO_DIAS) avisoExtra(`📚 Series 2D: después de hoy quedan ${Math.max(0, quedan - 1)} día(s) de cola. Pídeme otra serie para no quedarnos sin partes.`);
+  if (quedan - 1 <= AVISO_DIAS) avisoExtra(`📚 ${C.nombre}: después de hoy quedan ${Math.max(0, quedan - 1)} día(s) de cola. ${C.pedir}${banco()}`);
   return estado.dias[fecha];
 }
 
@@ -111,7 +118,7 @@ async function publicarEn(red, d, file) {
   const texto = textoPost(d), at = new Date().toISOString();
   if (d.duracion > MAX_SEG[red]) {
     const motivo = `dura ${Math.round(d.duracion)} s y ${NOMBRE[red]} acepta hasta ${MAX_SEG[red]} s por la API`;
-    avisoExtra(`⚠️ Series 2D: «${d.titulo}» parte ${d.parte} no va a ${NOMBRE[red]}: ${motivo}.`);
+    avisoExtra(`⚠️ ${C.nombre}: «${d.titulo}»${esSketch ? '' : ` parte ${d.parte}`} no va a ${NOMBRE[red]}: ${motivo}.`);
     return { ok: false, omitido: true, status: 'omitido', motivo, at };
   }
   if (seco) { log(`[dry-run] ${NOMBRE[red]}: ${d.clave} (${path.basename(file)})\n${red === 'yt' ? `Título: ${tituloYouTube(d)}\n` : ''}${texto}\n\n`); return { ok: true, status: 'dry-run', at }; }
@@ -129,12 +136,12 @@ async function publicarEn(red, d, file) {
     if (red === 'tt') {
       // Borrador: el dueño termina la publicación en la app con la descripción que le llega por Telegram
       const r = await publishVideo({ video: file, mode: 'draft', coverMs: 0 });
-      logUpload({ at, title: `${d.titulo} · Parte ${d.parte}`, publish_id: r.publish_id || null, status: r.status, run: process.env.GITHUB_RUN_ID || null });
+      logUpload({ at, title: esSketch ? d.titulo : `${d.titulo} · Parte ${d.parte}`, publish_id: r.publish_id || null, status: r.status, run: process.env.GITHUB_RUN_ID || null });
       return { ok: ['SEND_TO_USER_INBOX', 'PUBLISH_COMPLETE'].includes(r.status) || r.duplicado === true, status: r.status, id: r.publish_id || null, at };
     }
     if (red === 'yt') {
       if (!youtubeReady()) return { ok: false, status: 'sin-credenciales', at };
-      const r = await subirYouTube({ file, titulo: tituloYouTube(d), descripcion: `${texto}\n\n🔔 Sigue a Potter Play: una parte nueva cada día.`, etiquetas: [...HASHTAGS(d.parte), 'historias de suspenso', 'shorts', 'potter play'] });
+      const r = await subirYouTube({ file, titulo: tituloYouTube(d), descripcion: `${texto}\n\n🔔 Sigue a Potter Play: ${esSketch ? 'un sketch nuevo' : 'una parte nueva'} cada día.`, etiquetas: [...etiquetas(d), esSketch ? 'humor hondureño' : 'historias de suspenso', 'shorts', 'potter play'] });
       return { ok: !!r.id || r.duplicado === true, status: r.estado || r.status, id: r.id || null, url: r.url || null, studio: r.studio || null, at };
     }
   } catch (e) {
@@ -154,7 +161,7 @@ async function redesVencidas(estado) {
   try {
     await cargarProgramacion();
     const ahora = ahoraHN().min, hoy = estado.dias[fecha];
-    return [...new Set(delDia(fecha).filter((s) => s.pieza === 'serie2d' && minutos(s.hora) <= ahora).flatMap((s) => (s.inputs?.redes || '').split(',').filter(Boolean)))]
+    return [...new Set(delDia(fecha).filter((s) => s.pieza === C.pieza && minutos(s.hora) <= ahora).flatMap((s) => (s.inputs?.redes || '').split(',').filter(Boolean)))]
       .filter((r) => !hoy?.redes?.[r]?.ok && !hoy?.redes?.[r]?.omitido);
   } catch (e) { log(`Aviso: programación: ${e.message}\n`); return []; }
 }
@@ -172,32 +179,37 @@ async function publicar() {
   if (vencidas.some((r) => !pedidas.includes(r))) log(`También publico en ${vencidas.filter((r) => !pedidas.includes(r)).map((r) => NOMBRE[r]).join(', ')}: su hora ya pasó y no la tenía\n`);
   const hechos = [];
   for (const red of redes) for (const d of pendientesDeRed(estado, red, fecha)) {
+    // Ya salió a mano en esta red: se anota como omitido (no se repite, y no cuenta como publicado por el sistema)
+    if (aMano(publicados, d.slug, red)) {
+      estado = await cambiarEstado((e) => { e.dias[d.fecha].redes = { ...(e.dias[d.fecha].redes || {}), [red]: { ok: false, omitido: true, status: 'a-mano', at: new Date().toISOString() } }; }, local);
+      log(`${NOMBRE[red]}: ${nombreDe(d)} ya está publicado a mano; no se repite\n`); continue;
+    }
     if (!seco && !(await enlaceVivo(d))) { log(`Aviso: el video de ${d.clave} (${d.fecha}) ya no está en el almacén\n`); continue; }
-    anotarFormato({ formato: 'serie2d', subformato: d.slug, guion_id: d.clave, titulo: `${d.titulo} · Parte ${d.parte}`, duracion: d.duracion, parte: d.parte, fecha_parte: d.fecha });
+    anotarFormato({ formato: C.pieza, subformato: d.slug, guion_id: d.clave, titulo: esSketch ? d.titulo : `${d.titulo} · Parte ${d.parte}`, duracion: d.duracion, parte: d.parte, fecha_parte: d.fecha });
     const file = await archivoDe(d), r = await publicarEn(red, d, file);
     estado = await cambiarEstado((e) => { e.dias[d.fecha].redes = { ...(e.dias[d.fecha].redes || {}), [red]: r }; }, local);
     hechos.push({ red, clave: d.clave, fecha: d.fecha, ...r });
-    log(`${NOMBRE[red]}: ${d.titulo} parte ${d.parte} → ${r.status}${r.ok ? '' : r.omitido ? ' (omitido)' : ' (NO salió)'}\n`);
+    log(`${NOMBRE[red]}: ${nombreDe(d)} → ${r.status}${r.ok ? '' : r.omitido ? ' (omitido)' : ' (NO salió)'}\n`);
   }
   if (!hechos.length) log(`Nada que publicar en ${redes.map((r) => NOMBRE[r]).join(', ')}: ya tienen la parte de hoy\n`);
   // Para el aviso de Telegram (borrador de TikTok con su descripción, YouTube privado): mismo formato que los demás videos
   const porClave = Object.groupBy(hechos, (h) => h.clave);
   for (const [clave, hs] of Object.entries(porClave)) {
     const d = Object.values(estado.dias).find((x) => x.clave === clave), tt = hs.find((h) => h.red === 'tt'), yt = hs.find((h) => h.red === 'yt');
-    const meta = { kind: 'serie2d', title: `${d.titulo} · Parte ${d.parte}`, duration: d.duracion, videoUrl: d.url, videoDownload: d.download, post: { text: textoPost(d) }, createdAt: new Date().toISOString(),
+    const meta = { kind: C.pieza, title: esSketch ? d.titulo : `${d.titulo} · Parte ${d.parte}`, duration: d.duracion, videoUrl: d.url, videoDownload: d.download, post: { text: textoPost(d) }, createdAt: new Date().toISOString(),
       ...(tt ? { tiktok: [{ status: tt.status, publish_id: tt.id, fail_reason: tt.error || null }] } : {}), ...(yt?.ok && yt.status === 'private' ? { youtube: { id: yt.id, studio: yt.studio } } : yt && !yt.ok && !yt.omitido ? { youtube: { error: yt.error || yt.status } } : {}) };
-    if (!seco) { fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true }); fs.writeFileSync(path.join(ROOT, 'out', `serie2d-${clave.replace('#', '-')}.json`), JSON.stringify(meta, null, 2) + '\n'); }
+    if (!seco) { fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true }); fs.writeFileSync(path.join(ROOT, 'out', `${C.pieza}-${clave.replace('#', '-')}.json`), JSON.stringify(meta, null, 2) + '\n'); }
   }
   const quedan = diasRestantes(partes(), estado, fecha);
-  console.log(JSON.stringify({ fecha, hechos: hechos.map(({ red, clave, status, ok, omitido, motivo }) => ({ red, clave, status, ok, ...(omitido ? { omitido, motivo } : {}) })), cola: `${quedan} parte(s) por salir (contando la de hoy si aún no salió en ninguna red)` }, null, 2));
+  console.log(JSON.stringify({ fecha, hechos: hechos.map(({ red, clave, status, ok, omitido, motivo }) => ({ red, clave, status, ok, ...(omitido ? { omitido, motivo } : {}) })), cola: `${quedan} ${esSketch ? 'sketch(es)' : 'parte(s)'} por salir (contando la de hoy si aún no salió en ninguna red)` }, null, 2));
 }
 
 async function mostrarCola() {
   const estado = await leerEstado(local), ps = partes(), hechas = salidas(estado);
-  console.log(`Cola de series 2D (${fecha}): quedan ${resumenCola(estado)} contando hoy si aún no salió`);
+  console.log(`Cola de ${esSketch ? 'sketches' : 'series 2D'} (${fecha}): quedan ${resumenCola(estado)} contando hoy si aún no salió`);
   for (const p of ps) {
     const dias = Object.entries(estado.dias).filter(([, d]) => d.clave === p.clave);
-    const redes = REDES.map((r) => { const x = dias.map(([, d]) => d.redes?.[r]).find((v) => v?.ok || v?.omitido); return `${r}:${x?.ok ? '✓' : x?.omitido ? '–' : '·'}`; }).join(' ');
+    const redes = REDES.map((r) => { const x = dias.map(([, d]) => d.redes?.[r]).find((v) => v?.ok || v?.omitido); return `${r}:${x?.ok ? '✓' : x?.omitido || aMano(publicados, p.slug, r) ? '–' : '·'}`; }).join(' ');
     console.log(`${hechas.has(p.clave) ? '✓' : ' '} ${p.clave.padEnd(24)} ${dias.map(([f]) => f).join(',').padEnd(12)} ${redes}`);
   }
 }
@@ -205,4 +217,4 @@ async function mostrarCola() {
 if (o.cola) await mostrarCola();
 else if (o.render) { const d = await asegurarVideo(); console.log(JSON.stringify(d ? { fecha, clave: d.clave, duracion: d.duracion, mb: d.mb, url: d.url, cola: resumenCola(await leerEstado(local)) } : { fecha, cola: 'vacía' }, null, 2)); }
 else if (o.publicar) await publicar();
-else { console.error('Uso: node scripts/serie2d.mjs --render | --publicar --redes fb,ig,tt,yt | --cola  [--dry-run] [--fecha AAAA-MM-DD]'); process.exit(1); }
+else { console.error('Uso: node scripts/serie2d.mjs --render | --publicar --redes fb,ig,tt,yt | --cola  [--tipo sketch] [--dry-run] [--fecha AAAA-MM-DD]'); process.exit(1); }

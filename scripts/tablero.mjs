@@ -29,6 +29,7 @@ const WF = {
   'como-se-hace.yml': { que: 'Cómo se hace', detalle: 'La fábrica en 2D en un solo plano, con fotos reales; 60 productos, más de 1 minuto', fb: 'Reel', ig: 'Reel', reel: true },
   'video3d.yml': { que: 'Video 3D de datos', detalle: 'Remotion + Three.js: render de madrugada y publicación al mediodía; cola de 30 guiones', fb: 'Reel', ig: 'Reel', tt: 'Borrador', yt: 'Privado', reel: true },
   'serie2d.yml': { que: 'Series 2D de suspenso', detalle: 'Motor 2D sin IA: una parte por día en orden (historias2d/cola.json), render de madrugada y cada red a su hora', fb: 'Reel', ig: 'Reel', tt: 'Borrador', yt: 'Short', reel: true },
+  'sketch2d.yml': { que: 'Sketches de comedia', detalle: 'Motor 2D sin IA: uno por día en orden (historias2d/cola-sketches.json), render de madrugada y cada red a su hora', fb: 'Reel', ig: 'Reel', tt: 'Borrador', yt: 'Short', reel: true },
   'youtube-largo.yml': { que: 'Video largo de YouTube', detalle: 'Cómo se hacen 6 cosas: 8 a 10 min en horizontal, con capítulos; mar, jue y sáb', yt: 'Privado' },
   'metas.yml': { que: 'Metas semanales', detalle: 'Completa las fotos e historias que pide el Panel para creadores', fb: 'Fotos + historias' },
   'comentarios.yml': { que: 'Respuestas a comentarios', detalle: 'Hasta 25 por corrida, en Facebook e Instagram', fb: 'Responde', ig: 'Responde', mantenimiento: true },
