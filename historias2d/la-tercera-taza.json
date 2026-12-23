@@ -266,9 +266,7 @@
   {
    "parte": 1,
    "titulo": "La tercera taza",
-   "portada": {
-    "reloj": "8:05"
-   },
+   "portada": {},
    "gancho": "La abuela sirve tres tazas. Solo viven dos.",
    "descripcion": "Mamá Chela es ciega y cada noche sirve tres tazas de café. En su casa solo viven dos personas.",
    "hashtags": [
@@ -800,9 +798,7 @@
   {
    "parte": 2,
    "titulo": "La tercera taza",
-   "portada": {
-    "reloj": "8:05"
-   },
+   "portada": {},
    "gancho": "La voz del cuarto cerrado sabía su nombre",
    "descripcion": "Alguien le habló a Nora desde el cuarto que lleva diecinueve años cerrado. Su abuela dice que sabe quién es.",
    "hashtags": [
@@ -1362,9 +1358,7 @@
   {
    "parte": 3,
    "titulo": "La tercera taza",
-   "portada": {
-    "reloj": "8:05"
-   },
+   "portada": {},
    "gancho": "El hombre del cuarto no es su papá",
    "descripcion": "El hombre del cuarto cerrado no es el papá de Nora. Y la única llave está en el delantal de su abuela.",
    "hashtags": [
@@ -1940,9 +1934,7 @@
   {
    "parte": 4,
    "titulo": "La tercera taza",
-   "portada": {
-    "reloj": "8:05"
-   },
+   "portada": {},
    "gancho": "Nora quedó encerrada con él",
    "sello": "PARTE 4 · FINAL",
    "cierre": "¿Tú abrirías la puerta?",
