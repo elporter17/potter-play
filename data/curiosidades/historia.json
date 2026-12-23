@@ -55,6 +55,7 @@
   },
   {
     "id": "historia-007",
+    "familia": "pais-mas-grande",
     "tema": "historia",
     "icono": "🕰️",
     "dato": "Rusia, el país más grande del mundo, abarca 11 husos horarios.",
@@ -91,6 +92,7 @@
   },
   {
     "id": "historia-011",
+    "familia": "capital-australia",
     "tema": "historia",
     "icono": "🦘",
     "dato": "La capital de Australia es Canberra, una ciudad planificada para ese fin.",
@@ -541,6 +543,7 @@
   },
   {
     "id": "historia-063",
+    "familia": "llegada-luna",
     "tema": "historia",
     "icono": "🚀",
     "dato": "Los primeros seres humanos caminaron sobre la Luna en julio de 1969, con la misión Apolo 11.",
@@ -622,6 +625,7 @@
   },
   {
     "id": "historia-072",
+    "familia": "oceano-mas-grande",
     "tema": "historia",
     "icono": "🌊",
     "dato": "El océano Pacífico es el océano más grande del planeta.",

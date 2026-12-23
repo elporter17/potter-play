@@ -9,8 +9,14 @@
 // (clave { modo: 'debate', revelar }), y mientras tanto contesta sin decir quién tiene razón. En TikTok y
 // YouTube no hay bot: ahí el video la enseña al acabarse cada reloj (titular y explica).
 // Solo matemáticas, lógica y datos curiosos sin riesgo: nunca salud, noticias ni nada que confunda si se lee suelto.
+// Preguntas: data/retos/debate.json ({ datos, divide }: id, familia opcional, pregunta, bien, malo, explica).
+// Memoria (2026-12-22, scripts/lib/memoria.mjs): crearDebate(tipo, usados) elige lo que nunca salió o lo más viejo, y
+// devuelve id, familia y claves (lo que hay que anotar en el historial al usarlo).
+import fs from 'node:fs';
+import path from 'node:path';
 import { MARCA } from './marca.mjs';
 import { createCanvas } from '@napi-rs/canvas';
+import { elegir, fresco, comoVista } from './memoria.mjs';
 
 export const TIPOS_DEBATE = ['error', 'divide', 'cuenta'];
 const MANO = '"Kalam", "IBM Plex Sans", sans-serif', BLACK = '"Archivo Black", Impact, sans-serif', SANS = '"IBM Plex Sans", system-ui, sans-serif';
@@ -26,44 +32,32 @@ const fmt = (n) => String(n).replace('.', ',').replace('-', '−');
 
 // ---------- «Error a propósito» ----------
 // Datos: la respuesta equivocada es la que mucha gente cree (así más gente se siente segura para corregir)
-const DATOS = [
-  ['¿Cuál es la capital de Australia?', 'Sídney', 'Canberra', 'Sídney es la ciudad más grande, pero la capital es Canberra desde 1913.'],
-  ['¿Cuál es la capital de Canadá?', 'Toronto', 'Ottawa', 'Toronto es la más grande; la capital es Ottawa.'],
-  ['¿Cuántos corazones tiene un pulpo?', '1', '3', 'Tiene 3: dos bombean sangre a las branquias y uno al resto del cuerpo.'],
-  ['¿Cuál es el planeta más caliente?', 'Mercurio', 'Venus', 'Mercurio está más cerca del Sol, pero Venus es más caliente: su atmósfera atrapa el calor (unos 465 °C).'],
-  ['¿En qué museo está la Mona Lisa?', 'El Prado', 'El Louvre', 'Está en el Museo del Louvre, en París.'],
-  ['¿Las arañas son insectos?', 'Sí', 'No', 'Son arácnidos: tienen 8 patas y los insectos tienen 6.'],
-  ['¿Qué guardan los camellos en la joroba?', 'Agua', 'Grasa', 'Guardan grasa, que les sirve de energía cuando no hay comida.'],
-  ['¿Cuántos huesos tiene un adulto?', '300', '206', 'Un adulto tiene 206; los bebés nacen con unos 300 que se van uniendo.'],
-  ['¿Cuál es el animal terrestre más rápido?', 'El león', 'El guepardo', 'El guepardo llega a unos 110 km/h.'],
-  ['¿Cuál es el océano más grande?', 'El Atlántico', 'El Pacífico', 'El Pacífico es el más grande: cubre casi un tercio del planeta.'],
-  ['¿En qué año llegó el ser humano a la Luna?', '1972', '1969', 'Fue el 20 de julio de 1969, con el Apolo 11 (en 1972 fue la última misión).'],
-  ['¿Cuántos minutos tiene un día?', '1.240', '1.440', '24 horas × 60 minutos = 1.440.'],
-  ['¿Honduras tiene costa en el océano Pacífico?', 'No', 'Sí', 'Sí: en el Golfo de Fonseca, además de su costa en el Caribe.'],
-  ['¿Cuántas patas tiene un insecto?', '8', '6', 'Los insectos tienen 6 patas; las de 8 son arácnidos.'],
-  ['¿Cuál es el río más largo de América?', 'El Misisipi', 'El Amazonas', 'El Amazonas, con unos 7.000 km.'],
-  ['¿Los murciélagos son ciegos?', 'Sí', 'No', 'Ven, y además se orientan con ecolocalización.'],
-  ['¿Un rayo puede caer dos veces en el mismo lugar?', 'Nunca', 'Sí', 'Puede, y pasa: al Empire State le caen unos 20 rayos al año.'],
-  ['¿Cuántos lados tiene un hexágono?', '8', '6', 'Hexa = 6. El de 8 lados es el octágono.'],
-  ['¿Cuál es el país más grande del mundo?', 'China', 'Rusia', 'Rusia, con unos 17 millones de km²; China es el cuarto.'],
-  ['¿Cuántos continentes tocan el ecuador?', '2', '3', 'América, África y Asia (por Indonesia).']
-];
-export function errorMate() {
-  const t = entre(0, 7);
+const BANCO = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../data/retos/debate.json'), 'utf8'));
+// Cuentas con el error más común. 2026-12-22: más números en los tipos que solo tenían 4 a 8 cuentas distintas
+const FRACCIONES = [[2, 3], [2, 5], [3, 4], [2, 4], [3, 5], [2, 7], [3, 7], [4, 5], [4, 7], [5, 6], [5, 7], [6, 7]];
+const DECIMALES = [2, 3, 4, 5, 6, 7].flatMap((a) => [15, 25, 35, 45, 55, 65].filter((b) => 10 * a + b < 100).map((b) => [a, b]));
+const PORCIENTOS = [10, 20, 25, 30, 40].flatMap((p) => [40, 50, 60, 80, 120, 160, 200].map((n) => [p, n]));
+export function errorMate(t = entre(0, 7)) {
   if (t === 0) { const a = entre(2, 9), b = entre(2, 9), c = entre(2, 9); return [`${a} + ${b} × ${c} =`, fmt((a + b) * c), fmt(a + b * c), `Primero la multiplicación: ${b} × ${c} = ${b * c}, y después ${a} + ${b * c} = ${a + b * c}.`]; }
   if (t === 1) { const a = entre(12, 30), b = entre(2, 9), c = entre(2, 9); return [`${a} − ${b} + ${c} =`, fmt(a - (b + c)), fmt(a - b + c), `Suma y resta van de izquierda a derecha: ${a} − ${b} = ${a - b}, y ${a - b} + ${c} = ${a - b + c}.`]; }
-  if (t === 2) { const [a, b] = azar([[2, 3], [2, 5], [3, 4], [2, 4], [3, 5]]), n = a + b, d = a * b; return [`1/${a} + 1/${b} =`, `2/${a + b}`, `${n}/${d}`, `No se suman los de abajo: 1/${a} + 1/${b} = ${b}/${d} + ${a}/${d} = ${n}/${d}.`]; }
-  if (t === 3) { const a = entre(3, 9); return [`${a}² =`, fmt(2 * a), fmt(a * a), `Al cuadrado es ${a} × ${a} = ${a * a}, no ${a} × 2.`]; }
-  if (t === 4) { const a = entre(2, 9); return [`(−${a})² =`, fmt(-a * a), fmt(a * a), `Es (−${a}) × (−${a}), y negativo por negativo da positivo: ${a * a}.`]; }
-  if (t === 5) { const [a, b] = azar([[5, 25], [2, 15], [4, 35], [3, 45]]); return [`0,${a} + 0,${b} =`, `0,${a + b}`, fmt((a / 10 + b / 100).toFixed(2)), `0,${a} es 0,${a}0; 0,${a}0 + 0,${b} = ${fmt((a / 10 + b / 100).toFixed(2))}.`]; }
-  if (t === 6) { const p = azar([10, 20, 25, 30]), n = azar([40, 50, 60, 80]); return [`El ${p} % de ${n} =`, fmt(p), fmt((p * n) / 100), `${p} % de ${n} = ${n} × ${p} ÷ 100 = ${(p * n) / 100}.`]; }
-  const a = entre(3, 9); return [`${a} × 0 + ${a} =`, '0', fmt(a), `Primero ${a} × 0 = 0, y después 0 + ${a} = ${a}.`];
+  if (t === 2) { const [a, b] = azar(FRACCIONES), n = a + b, d = a * b; return [`1/${a} + 1/${b} =`, `2/${a + b}`, `${n}/${d}`, `No se suman los de abajo: 1/${a} + 1/${b} = ${b}/${d} + ${a}/${d} = ${n}/${d}.`]; }
+  if (t === 3) { const a = entre(3, 12); return [`${a}² =`, fmt(2 * a), fmt(a * a), `Al cuadrado es ${a} × ${a} = ${a * a}, no ${a} × 2.`]; }
+  if (t === 4) { const a = entre(2, 12); return [`(−${a})² =`, fmt(-a * a), fmt(a * a), `Es (−${a}) × (−${a}), y negativo por negativo da positivo: ${a * a}.`]; }
+  if (t === 5) { const [a, b] = azar(DECIMALES); return [`0,${a} + 0,${b} =`, `0,${a + b}`, fmt((a / 10 + b / 100).toFixed(2)), `0,${a} es 0,${a}0; 0,${a}0 + 0,${b} = ${fmt((a / 10 + b / 100).toFixed(2))}.`]; }
+  if (t === 6) { const [p, n] = azar(PORCIENTOS); return [`El ${p} % de ${n} =`, fmt(p), fmt((p * n) / 100), `${p} % de ${n} = ${n} × ${p} ÷ 100 = ${(p * n) / 100}.`]; }
+  const a = entre(3, 15); return [`${a} × 0 + ${a} =`, '0', fmt(a), `Primero ${a} × 0 = 0, y después 0 + ${a} = ${a}.`];
 }
-function error() {
-  const mate = Math.random() < 0.55, [pregunta, malo, bien, explica] = mate ? errorMate() : azar(DATOS);
+// Una cuenta que no haya salido, del tipo de cuenta que hace más tiempo que no sale (que no caigan dos «² =» seguidas)
+function mateNueva(usados) {
+  const [clase] = elegir([0, 1, 2, 3, 4, 5, 6, 7].map((t) => ({ id: `mate-tipo-${t}`, t })), usados);
+  const [pregunta, malo, bien, explica] = fresco(() => errorMate(clase.t), usados, ([p]) => `mate-${p}`);
+  return { id: `mate-${pregunta}`, pregunta, malo, bien, explica, claves: [clase.id] };
+}
+function error(usados) {
+  const mate = Math.random() < 0.55, x = mate ? mateNueva(usados) : elegir(BANCO.datos, usados)[0], { pregunta, malo, bien, explica } = x;
   const sello = rng(pregunta + malo);
   return {
-    tipo: 'error', gancho: [['Mi profe me lo marcó', false], ['MAL', true], ['y yo digo que está', false], ['BIEN', true]],
+    ...firma(x), tipo: 'error', gancho: [['Mi profe me lo marcó', false], ['MAL', true], ['y yo digo que está', false], ['BIEN', true]],
     voz: 'Mi profe me marcó esto mal. Yo digo que está bien. ¿Quién tiene razón?',
     correcta: bien, comun: malo, explica, titular: `El profe tenía razón: ${bien}`, pregunta: mate ? `${pregunta} ${bien}` : pregunta,
     texto: `😤 Mi profe me lo marcó MAL… y yo digo que está BIEN. ¿Quién tiene razón: yo o el profe? 🤔${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #tarea #profe`,
@@ -96,28 +90,12 @@ function error() {
 }
 
 // ---------- «Aquí se cae medio mundo» ----------
-export const DIVIDE = [
-  ['100 − 50 ÷ 2 = ?', '75', '25', 'Primero la división: 50 ÷ 2 = 25. Después 100 − 25 = 75.'],
-  ['Una camisa de $100 sube 20 % y después baja 20 %. ¿Cuánto cuesta ahora?', '$96', '$100', 'Sube a $120, y el 20 % de $120 es $24: queda en $96.'],
-  ['1 + 1 + 1 + 1 + 1 + 1 × 0 + 1 = ?', '6', '0', 'Primero la multiplicación: 1 × 0 = 0. Queda 1 + 1 + 1 + 1 + 1 + 0 + 1 = 6.'],
-  ['3 − 3 × 6 + 2 = ?', '−13', '2', 'Primero 3 × 6 = 18. Después 3 − 18 + 2 = −13.'],
-  ['Un caracol en un pozo de 10 metros sube 3 cada día y resbala 2 cada noche. ¿Qué día sale?', 'El 8', 'El 10', 'Gana 1 metro por día: tras 7 noches va en 7, y el día 8 sube 3 y sale.'],
-  ['7 + 7 ÷ 7 + 7 × 7 − 7 = ?', '50', '56', '7 ÷ 7 = 1 y 7 × 7 = 49. Queda 7 + 1 + 49 − 7 = 50.'],
-  ['50 + 50 − 25 × 0 + 2 + 2 = ?', '104', '4', '25 × 0 = 0. Queda 50 + 50 − 0 + 2 + 2 = 104.'],
-  ['2 + 2 × 2 − 2 ÷ 2 = ?', '5', '3', '2 × 2 = 4 y 2 ÷ 2 = 1. Queda 2 + 4 − 1 = 5.'],
-  ['Un bate y una pelota cuestan $1.10. El bate cuesta $1 más que la pelota. ¿Cuánto cuesta la pelota?', '$0.05', '$0.10', 'Si la pelota costara $0.10, el bate costaría $1.10 y juntos $1.20. Con $0.05: bate $1.05 + pelota $0.05 = $1.10.'],
-  ['5 máquinas hacen 5 piezas en 5 minutos. ¿Cuánto tardan 100 máquinas en hacer 100 piezas?', '5 min', '100 min', 'Cada máquina hace 1 pieza en 5 minutos, así que 100 máquinas hacen 100 piezas en los mismos 5 minutos.'],
-  ['Unas algas se duplican cada día y cubren el lago en 48 días. ¿En cuántos días cubren la mitad?', '47', '24', 'Si se duplican cada día, un día antes de cubrirlo todo cubrían la mitad: el día 47.'],
-  ['Un granjero tiene 17 ovejas. Todas menos 9 se escapan. ¿Cuántas le quedan?', '9', '8', '«Todas menos 9 se escapan»: se quedan 9.'],
-  ['¿Cuántos meses del año tienen al menos 28 días?', '12', '1', 'Todos llegan a 28 días: los 12. Febrero es el único que a veces no pasa de ahí.'],
-  ['En una carrera adelantas al que va de segundo. ¿En qué lugar quedas?', 'Segundo', 'Primero', 'Si lo adelantas, ocupas su lugar: quedas de segundo.'],
-  ['Si 3 gatos cazan 3 ratones en 3 minutos, ¿cuántos gatos cazan 99 ratones en 99 minutos?', '3', '99', 'Cada gato caza 1 ratón cada 3 minutos: 33 en 99 minutos. Con 3 gatos, 99.']
-];
-function divide() {
-  const [pregunta, bien, malo, explica] = azar(DIVIDE), sello = rng(pregunta), opciones = Math.random() < 0.5 ? [bien, malo] : [malo, bien];
+export const DIVIDE = BANCO.divide.map((x) => [x.pregunta, x.bien, x.malo, x.explica]); // como lista, para las pruebas
+function divide(usados) {
+  const [x] = elegir(BANCO.divide, usados), { pregunta, bien, malo, explica } = x, sello = rng(pregunta), opciones = Math.random() < 0.5 ? [bien, malo] : [malo, bien];
   const corta = pregunta.length < 40;
   return {
-    tipo: 'divide', gancho: [['Aquí se cae', false], ['medio mundo.', true], ['¿Y tú?', true]],
+    ...firma(x), tipo: 'divide', gancho: [['Aquí se cae', false], ['medio mundo.', true], ['¿Y tú?', true]],
     voz: corta ? 'Aquí se cae medio mundo. ¿Cuánto te da?' : 'Con este se cae medio mundo. ¿Tú qué dices?',
     correcta: bien, comun: malo, explica, titular: `La respuesta: ${bien}`, pregunta,
     texto: `🤯 Aquí se cae medio mundo: ${pregunta}\n¿${opciones[0]} o ${opciones[1]}? 🤔${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #logica #acertijo`,
@@ -146,35 +124,86 @@ function divide() {
 }
 
 // ---------- «¿Cuántos ves?» ----------
-function cuenta() {
-  const t = azar(['cuadrados', 'cuadrados', 'triangulos', 'rectangulos']);
-  let lineas, total, comun, explica, que;
-  if (t === 'cuadrados') {
-    const n = azar([3, 4, 4, 5]); que = 'cuadrados';
-    total = Array.from({ length: n }, (_, k) => (k + 1) ** 2).reduce((a, c) => a + c, 0); comun = n * n;
-    explica = `No son solo los ${n * n} pequeños: ${Array.from({ length: n }, (_, k) => `${(n - k) ** 2} de ${k + 1}×${k + 1}`).join(', ')}. En total ${total}.`;
-    lineas = [];
-    for (let i = 0; i <= n; i++) { lineas.push([[i / n, 0], [i / n, 1]]); lineas.push([[0, i / n], [1, i / n]]); }
-  } else if (t === 'rectangulos') {
-    const [a, c] = azar([[2, 3], [2, 4], [3, 3]]); que = 'rectángulos';
-    total = (a * (a + 1) / 2) * (c * (c + 1) / 2); comun = a * c;
-    explica = `Cada rectángulo se forma eligiendo 2 líneas verticales y 2 horizontales: ${(c * (c + 1)) / 2} × ${(a * (a + 1)) / 2} = ${total} (los cuadrados también cuentan).`;
-    lineas = [];
-    for (let i = 0; i <= c; i++) lineas.push([[i / c, 0.15], [i / c, 0.85]]);
-    for (let j = 0; j <= a; j++) lineas.push([[0, 0.15 + (0.7 * j) / a], [1, 0.15 + (0.7 * j) / a]]);
-  } else {
-    const m = azar([3, 4]), h = azar([1, 2]); que = 'triángulos';
-    total = (h + 1) * (m * (m + 1)) / 2; comun = m * (h + 1);
-    explica = `Con ${m + 1} líneas desde la punta se forman ${(m * (m + 1)) / 2} triángulos por cada franja, y hay ${h + 1} franjas: ${total}.`;
-    const A = [0.5, 0], base = (y) => [[0.5 - 0.5 * y, y], [0.5 + 0.5 * y, y]];
-    lineas = [];
-    for (let i = 0; i <= m; i++) lineas.push([A, [i / m, 1]]);
-    lineas.push(base(1));
-    for (let k = 1; k <= h; k++) { const y = 0.35 + (0.4 * k) / h; lineas.push(base(y)); }
+// 2026-12-22: antes eran 10 figuras en total y salen 2 o 3 al día. Ahora hay más de 150 con el mismo dibujo de rayas:
+//   cuadrados    cuadrícula de f × c, entera o con «huecos» (una esquina interior borrada: 4 cuadritos se vuelven uno de 2×2)
+//   rectangulos  lo mismo, contando rectángulos
+//   triangulos   rayas desde la punta y franjas; algunas rayas de adentro no llegan hasta abajo
+// La respuesta siempre se calcula contando la figura que se dibuja (debate.test.mjs la compara con otro conteo).
+const dobles = (n) => (n * (n - 1)) / 2;
+// ¿Está dibujado el tramo de una unidad? Los huecos [x, y] borran los 4 tramos que tocan esa esquina
+const hayH = (hs, x, y) => !hs.some(([a, b]) => b === y && (a === x || a === x + 1));
+const hayV = (hs, x, y) => !hs.some(([a, b]) => a === x && (b === y || b === y + 1));
+function contar({ f, c, huecos }, soloCuadrados) {
+  const porLado = {}; let total = 0;
+  for (let x = 0; x < c; x++) for (let y = 0; y < f; y++) for (let w = 1; x + w <= c; w++) for (let h = 1; y + h <= f; h++) {
+    if (soloCuadrados && w !== h) continue;
+    let ok = true;
+    for (let k = 0; k < w && ok; k++) ok = hayH(huecos, x + k, y) && hayH(huecos, x + k, y + h);
+    for (let k = 0; k < h && ok; k++) ok = hayV(huecos, x, y + k) && hayV(huecos, x + w, y + k);
+    if (ok) { total++; if (w === h) porLado[w] = (porLado[w] || 0) + 1; }
   }
-  const sello = rng(que + total);
+  return { total, porLado };
+}
+// Los tramos seguidos se unen en una sola raya, para que se dibuje de un trazo
+function rayas({ f, c, huecos }) {
+  const out = [];
+  const une = (n, hay, punto) => { for (let k = 0; k < n; k++) if (hay(k)) { let j = k; while (j + 1 < n && hay(j + 1)) j++; out.push([punto(k), punto(j + 1)]); k = j; } };
+  for (let x = 0; x <= c; x++) une(f, (y) => hayV(huecos, x, y), (y) => [x, y]);
+  for (let y = 0; y <= f; y++) une(c, (x) => hayH(huecos, x, y), (x) => [x, y]);
+  return out;
+}
+const esquinas = (f, c) => Array.from({ length: (f - 1) * (c - 1) }, (_, i) => [1 + (i % (c - 1)), 1 + Math.floor(i / (c - 1))]);
+const lejos = ([a, b], [x, y]) => Math.max(Math.abs(a - x), Math.abs(b - y)) >= 2; // dos huecos que no se tocan
+function mallas(que, tams, conHuecos, max) {
+  const una = (f, c, huecos) => ({ id: `${que}-${f}x${c}${huecos.map((h) => `-${h.join('')}`).join('')}`, f, c, huecos });
+  return [...tams.map(([f, c]) => una(f, c, [])), ...conHuecos.flatMap(([f, c]) => {
+    const e = esquinas(f, c); return [...e.map((h) => una(f, c, [h])), ...e.flatMap((h, i) => e.slice(i + 1).filter((g) => lejos(h, g)).map((g) => una(f, c, [h, g])))];
+  })].filter((x) => contar(x, que === 'cuadrados').total <= max);
+}
+const FIGURAS = {
+  cuadrados: mallas('cuadrados', [[3, 3], [4, 4], [5, 5], [3, 4], [4, 3], [3, 5], [5, 3], [4, 5], [5, 4], [4, 6], [6, 4]], [[4, 4], [4, 5], [5, 4]], 55),
+  rectangulos: mallas('rectangulos', [[2, 3], [2, 4], [3, 3], [3, 2], [4, 2], [2, 5], [5, 2]], [[3, 3], [3, 4], [4, 3], [2, 5]], 45),
+  // corta[i]: hasta qué franja llega cada raya de adentro (h: hasta abajo)
+  triangulos: [[3, 1], [3, 2], [4, 1], [4, 2], [5, 1]].flatMap(([m, h]) => {
+    let op = [[]]; for (let i = 1; i < m; i++) op = op.flatMap((o) => Array.from({ length: h + 1 }, (_, k) => [...o, h - k]));
+    return op.map((corta) => ({ id: `triangulos-${m}-${h}${corta.every((k) => k === h) ? '' : `-${corta.join('')}`}`, m, h, corta }));
+  }).filter((x) => contarTriangulos(x).total >= 12 && contarTriangulos(x).llegan.at(-1) >= 3) // abajo llega al menos una de adentro
+};
+function contarTriangulos({ m, h, corta }) {
+  const llegan = Array.from({ length: h + 1 }, (_, k) => 2 + corta.filter((x) => x >= k).length), partes = llegan.map(dobles);
+  return { partes, llegan, total: partes.reduce((a, c) => a + c, 0) };
+}
+export const figurasDebate = () => FIGURAS;
+
+function cuenta(usados) {
+  const t = azar(['cuadrados', 'cuadrados', 'triangulos', 'rectangulos']), [x] = elegir(FIGURAS[t], usados);
+  const que = { cuadrados: 'cuadrados', triangulos: 'triángulos', rectangulos: 'rectángulos' }[t];
+  let lineas, total, comun, explica;
+  if (t === 'triangulos') {
+    const { m, h, corta } = x, r = contarTriangulos(x), alto = (k) => (k === h ? 1 : 0.35 + (0.4 * (k + 1)) / h);
+    total = r.total; comun = r.llegan.reduce((a, c) => a + c - 1, 0);
+    explica = corta.every((k) => k === h)
+      ? `Con ${m + 1} líneas desde la punta se forman ${dobles(m + 1)} triángulos por cada franja, y hay ${h + 1} franjas: ${total}.`
+      : `En cada línea de lado a lado se cuentan las parejas de rayas que llegan: ${r.partes.join(' + ')} = ${total}.`;
+    lineas = [];
+    for (let i = 0; i <= m; i++) { const y = i === 0 || i === m ? 1 : alto(corta[i - 1]); lineas.push([[0.5, 0], [0.5 + (i / m - 0.5) * y, y]]); }
+    for (let k = h; k >= 0; k--) { const y = alto(k); lineas.push([[0.5 - 0.5 * y, y], [0.5 + 0.5 * y, y]]); }
+  } else {
+    const { f, c, huecos } = x, r = contar(x, t === 'cuadrados'), lado = Math.max(f, c); total = r.total;
+    if (t === 'cuadrados') {
+      comun = r.porLado[1];
+      explica = `No son solo los ${comun} pequeños: ${Object.entries(r.porLado).map(([k, n]) => `${n} de ${k}×${k}`).join(', ')}. En total ${total}.`;
+      lineas = rayas(x).map((l) => l.map(([a, b]) => [(a + (lado - c) / 2) / lado, (b + (lado - f) / 2) / lado]));
+    } else {
+      const entera = dobles(c + 1) * dobles(f + 1); comun = f * c - 3 * huecos.length;
+      explica = huecos.length ? `Con todas las líneas serían ${entera}, pero en medio faltan algunas: quedan ${total} (los cuadrados también cuentan).`
+        : `Cada rectángulo se forma eligiendo 2 líneas verticales y 2 horizontales: ${dobles(c + 1)} × ${dobles(f + 1)} = ${total} (los cuadrados también cuentan).`;
+      lineas = rayas(x).map((l) => l.map(([a, b]) => [a / c, 0.15 + (0.7 * b) / f]));
+    }
+  }
+  const sello = rng(x.id);
   return {
-    tipo: 'cuenta', gancho: [['¿Cuántos', false], [que, true], ['ves?', false]],
+    ...firma(x), tipo: 'cuenta', lineas, gancho: [['¿Cuántos', false], [que, true], ['ves?', false]],
     voz: `¿Cuántos ${que} ves? Casi nadie acierta.`,
     correcta: String(total), comun: String(comun), explica, titular: `Son ${total} ${que}`, pregunta: `¿Cuántos ${que} hay?`,
     texto: `👀 ¿Cuántos ${que} ves? Casi nadie los ve todos a la primera 👀${OCULTAR}La respuesta la doy en los comentarios en unas horas 👀\n\n${TAGS} #observacion #cuantosves`,
@@ -195,9 +224,12 @@ function cuenta() {
 }
 
 const GEN = { error, divide, cuenta };
-// Un reto de debate (tipo al azar si no se pide uno). clave: lo que scripts/comentarios.mjs necesita
-export function crearDebate(tipo = azar(TIPOS_DEBATE)) {
-  const d = GEN[tipo]();
+// Lo que identifica al reto: id, familia (compartida con sus gemelos de otros bancos) y todo lo que se anota al usarlo
+function firma(x) { const familia = x.familia || x.id; return { id: x.id, familia, claves: [familia, ...(x.claves || [])] }; }
+// Un reto de debate (tipo al azar si no se pide uno). clave: lo que scripts/comentarios.mjs necesita.
+// usados: lo que ya salió (vista de scripts/lib/memoria.mjs o un Set); quien lo usa anota d.claves
+export function crearDebate(tipo = azar(TIPOS_DEBATE), usados) {
+  const d = GEN[tipo](comoVista(usados));
   d.clave = { modo: 'debate', revelar: d.revelar };
   d.imagen = (opts) => dibujarDebate(d, opts);
   return d;

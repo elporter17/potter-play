@@ -199,6 +199,7 @@
   },
   {
     "id": "matematicas-023",
+    "familia": "suma-1-a-100",
     "tema": "matematicas",
     "icono": "🧒",
     "dato": "Se cuenta que Gauss, de niño, sumó del 1 al 100 en segundos: formó 50 parejas que suman 101 y obtuvo 5050.",
@@ -285,6 +286,7 @@
   },
   {
     "id": "matematicas-032",
+    "familia": "gatos-ratones",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🐱",
@@ -299,6 +301,7 @@
   },
   {
     "id": "matematicas-033",
+    "familia": "bate-y-pelota",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "⚾",
@@ -313,6 +316,7 @@
   },
   {
     "id": "matematicas-034",
+    "familia": "edad-hermana",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "👧",
@@ -327,6 +331,7 @@
   },
   {
     "id": "matematicas-035",
+    "familia": "sube-y-baja",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🛒",
@@ -341,6 +346,7 @@
   },
   {
     "id": "matematicas-036",
+    "familia": "nenufar",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🐸",
@@ -355,6 +361,7 @@
   },
   {
     "id": "matematicas-037",
+    "familia": "tres-orden",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🧠",
@@ -369,6 +376,7 @@
   },
   {
     "id": "matematicas-038",
+    "familia": "entre-medio",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "➗",
@@ -383,6 +391,7 @@
   },
   {
     "id": "matematicas-039",
+    "familia": "caracol-pozo",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🐌",
@@ -397,6 +406,7 @@
   },
   {
     "id": "matematicas-040",
+    "familia": "maquinas",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🔩",
@@ -425,6 +435,7 @@
   },
   {
     "id": "matematicas-042",
+    "familia": "lunes-100",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "📆",
@@ -439,6 +450,7 @@
   },
   {
     "id": "matematicas-043",
+    "familia": "cuadrados-2x2",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🟦",
@@ -453,6 +465,7 @@
   },
   {
     "id": "matematicas-044",
+    "familia": "campanadas",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🔔",
@@ -579,6 +592,7 @@
   },
   {
     "id": "matematicas-053",
+    "familia": "serie-factoriales",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🚀",
@@ -593,6 +607,7 @@
   },
   {
     "id": "matematicas-054",
+    "familia": "nueves",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "📒",
@@ -607,6 +622,7 @@
   },
   {
     "id": "matematicas-055",
+    "familia": "angulo-330",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🕞",
@@ -649,6 +665,7 @@
   },
   {
     "id": "matematicas-058",
+    "familia": "ladrillo",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🧱",
@@ -663,6 +680,7 @@
   },
   {
     "id": "matematicas-059",
+    "familia": "cifras-invertidas",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🔁",
@@ -733,6 +751,7 @@
   },
   {
     "id": "matematicas-064",
+    "familia": "fila-5",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🚶",
@@ -747,6 +766,7 @@
   },
   {
     "id": "matematicas-065",
+    "familia": "edad-papa-doble",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "👨",
@@ -775,6 +795,7 @@
   },
   {
     "id": "matematicas-067",
+    "familia": "serie-2-4-8-14-22-32",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🤔",

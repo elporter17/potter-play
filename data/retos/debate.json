@@ -1,0 +1,41 @@
+{
+  "datos": [
+    {"id":"dato-capital-australia","familia":"capital-australia","pregunta":"¿Cuál es la capital de Australia?","malo":"Sídney","bien":"Canberra","explica":"Sídney es la ciudad más grande, pero la capital es Canberra desde 1913."},
+    {"id":"dato-capital-canada","familia":"capital-canada","pregunta":"¿Cuál es la capital de Canadá?","malo":"Toronto","bien":"Ottawa","explica":"Toronto es la más grande; la capital es Ottawa."},
+    {"id":"dato-pulpo-corazones","familia":"pulpo-corazones","pregunta":"¿Cuántos corazones tiene un pulpo?","malo":"1","bien":"3","explica":"Tiene 3: dos bombean sangre a las branquias y uno al resto del cuerpo."},
+    {"id":"dato-planeta-mas-caliente","familia":"planeta-mas-caliente","pregunta":"¿Cuál es el planeta más caliente?","malo":"Mercurio","bien":"Venus","explica":"Mercurio está más cerca del Sol, pero Venus es más caliente: su atmósfera atrapa el calor (unos 465 °C)."},
+    {"id":"dato-museo-mona-lisa","familia":"museo-mona-lisa","pregunta":"¿En qué museo está la Mona Lisa?","malo":"El Prado","bien":"El Louvre","explica":"Está en el Museo del Louvre, en París."},
+    {"id":"dato-aranas-no-insectos","familia":"aranas-no-insectos","pregunta":"¿Las arañas son insectos?","malo":"Sí","bien":"No","explica":"Son arácnidos: tienen 8 patas y los insectos tienen 6."},
+    {"id":"dato-camello-joroba","familia":"camello-joroba","pregunta":"¿Qué guardan los camellos en la joroba?","malo":"Agua","bien":"Grasa","explica":"Guardan grasa, que les sirve de energía cuando no hay comida."},
+    {"id":"dato-huesos-adulto","familia":"huesos-adulto","pregunta":"¿Cuántos huesos tiene un adulto?","malo":"300","bien":"206","explica":"Un adulto tiene 206; los bebés nacen con unos 300 que se van uniendo."},
+    {"id":"dato-guepardo-mas-rapido","familia":"guepardo-mas-rapido","pregunta":"¿Cuál es el animal terrestre más rápido?","malo":"El león","bien":"El guepardo","explica":"El guepardo llega a unos 110 km/h."},
+    {"id":"dato-oceano-mas-grande","familia":"oceano-mas-grande","pregunta":"¿Cuál es el océano más grande?","malo":"El Atlántico","bien":"El Pacífico","explica":"El Pacífico es el más grande: cubre casi un tercio del planeta."},
+    {"id":"dato-llegada-luna","familia":"llegada-luna","pregunta":"¿En qué año llegó el ser humano a la Luna?","malo":"1972","bien":"1969","explica":"Fue el 20 de julio de 1969, con el Apolo 11 (en 1972 fue la última misión)."},
+    {"id":"dato-minutos-dia","familia":"minutos-dia","pregunta":"¿Cuántos minutos tiene un día?","malo":"1.240","bien":"1.440","explica":"24 horas × 60 minutos = 1.440."},
+    {"id":"dato-honduras-pacifico","familia":"honduras-pacifico","pregunta":"¿Honduras tiene costa en el océano Pacífico?","malo":"No","bien":"Sí","explica":"Sí: en el Golfo de Fonseca, además de su costa en el Caribe."},
+    {"id":"dato-insectos-patas","familia":"insectos-patas","pregunta":"¿Cuántas patas tiene un insecto?","malo":"8","bien":"6","explica":"Los insectos tienen 6 patas; las de 8 son arácnidos."},
+    {"id":"dato-rio-mas-largo-america","familia":"rio-mas-largo-america","pregunta":"¿Cuál es el río más largo de América?","malo":"El Misisipi","bien":"El Amazonas","explica":"El Amazonas, con unos 7.000 km."},
+    {"id":"dato-murcielagos-ciegos","familia":"murcielagos-ciegos","pregunta":"¿Los murciélagos son ciegos?","malo":"Sí","bien":"No","explica":"Ven, y además se orientan con ecolocalización."},
+    {"id":"dato-rayo-dos-veces","familia":"rayo-dos-veces","pregunta":"¿Un rayo puede caer dos veces en el mismo lugar?","malo":"Nunca","bien":"Sí","explica":"Puede, y pasa: al Empire State le caen unos 20 rayos al año."},
+    {"id":"dato-hexagono-lados","familia":"hexagono-lados","pregunta":"¿Cuántos lados tiene un hexágono?","malo":"8","bien":"6","explica":"Hexa = 6. El de 8 lados es el octágono."},
+    {"id":"dato-pais-mas-grande","familia":"pais-mas-grande","pregunta":"¿Cuál es el país más grande del mundo?","malo":"China","bien":"Rusia","explica":"Rusia, con unos 17 millones de km²; China es el cuarto."},
+    {"id":"dato-continentes-ecuador","familia":"continentes-ecuador","pregunta":"¿Cuántos continentes tocan el ecuador?","malo":"2","bien":"3","explica":"América, África y Asia (por Indonesia)."}
+  ],
+  "divide": [
+    {"id":"divide-orden-100-50-2","familia":"orden-100-50-2","pregunta":"100 − 50 ÷ 2 = ?","bien":"75","malo":"25","explica":"Primero la división: 50 ÷ 2 = 25. Después 100 − 25 = 75."},
+    {"id":"divide-sube-y-baja","familia":"sube-y-baja","pregunta":"Una camisa de $100 sube 20 % y después baja 20 %. ¿Cuánto cuesta ahora?","bien":"$96","malo":"$100","explica":"Sube a $120, y el 20 % de $120 es $24: queda en $96."},
+    {"id":"divide-unos-por-cero","familia":"unos-por-cero","pregunta":"1 + 1 + 1 + 1 + 1 + 1 × 0 + 1 = ?","bien":"6","malo":"0","explica":"Primero la multiplicación: 1 × 0 = 0. Queda 1 + 1 + 1 + 1 + 1 + 0 + 1 = 6."},
+    {"id":"divide-orden-3-3-6-2","familia":"orden-3-3-6-2","pregunta":"3 − 3 × 6 + 2 = ?","bien":"−13","malo":"2","explica":"Primero 3 × 6 = 18. Después 3 − 18 + 2 = −13."},
+    {"id":"divide-caracol-pozo","familia":"caracol-pozo","pregunta":"Un caracol en un pozo de 10 metros sube 3 cada día y resbala 2 cada noche. ¿Qué día sale?","bien":"El 8","malo":"El 10","explica":"Gana 1 metro por día: tras 7 noches va en 7, y el día 8 sube 3 y sale."},
+    {"id":"divide-orden-sietes","familia":"orden-sietes","pregunta":"7 + 7 ÷ 7 + 7 × 7 − 7 = ?","bien":"50","malo":"56","explica":"7 ÷ 7 = 1 y 7 × 7 = 49. Queda 7 + 1 + 49 − 7 = 50."},
+    {"id":"divide-orden-50-50-25-0","familia":"orden-50-50-25-0","pregunta":"50 + 50 − 25 × 0 + 2 + 2 = ?","bien":"104","malo":"4","explica":"25 × 0 = 0. Queda 50 + 50 − 0 + 2 + 2 = 104."},
+    {"id":"divide-orden-doses","familia":"orden-doses","pregunta":"2 + 2 × 2 − 2 ÷ 2 = ?","bien":"5","malo":"3","explica":"2 × 2 = 4 y 2 ÷ 2 = 1. Queda 2 + 4 − 1 = 5."},
+    {"id":"divide-bate-y-pelota","familia":"bate-y-pelota","pregunta":"Un bate y una pelota cuestan $1.10. El bate cuesta $1 más que la pelota. ¿Cuánto cuesta la pelota?","bien":"$0.05","malo":"$0.10","explica":"Si la pelota costara $0.10, el bate costaría $1.10 y juntos $1.20. Con $0.05: bate $1.05 + pelota $0.05 = $1.10."},
+    {"id":"divide-maquinas","familia":"maquinas","pregunta":"5 máquinas hacen 5 piezas en 5 minutos. ¿Cuánto tardan 100 máquinas en hacer 100 piezas?","bien":"5 min","malo":"100 min","explica":"Cada máquina hace 1 pieza en 5 minutos, así que 100 máquinas hacen 100 piezas en los mismos 5 minutos."},
+    {"id":"divide-nenufar","familia":"nenufar","pregunta":"Unas algas se duplican cada día y cubren el lago en 48 días. ¿En cuántos días cubren la mitad?","bien":"47","malo":"24","explica":"Si se duplican cada día, un día antes de cubrirlo todo cubrían la mitad: el día 47."},
+    {"id":"divide-ovejas","familia":"ovejas","pregunta":"Un granjero tiene 17 ovejas. Todas menos 9 se escapan. ¿Cuántas le quedan?","bien":"9","malo":"8","explica":"«Todas menos 9 se escapan»: se quedan 9."},
+    {"id":"divide-meses-28","familia":"meses-28","pregunta":"¿Cuántos meses del año tienen al menos 28 días?","bien":"12","malo":"1","explica":"Todos llegan a 28 días: los 12. Febrero es el único que a veces no pasa de ahí."},
+    {"id":"divide-carrera-segundo","familia":"carrera-segundo","pregunta":"En una carrera adelantas al que va de segundo. ¿En qué lugar quedas?","bien":"Segundo","malo":"Primero","explica":"Si lo adelantas, ocupas su lugar: quedas de segundo."},
+    {"id":"divide-gatos-ratones","familia":"gatos-ratones","pregunta":"Si 3 gatos cazan 3 ratones en 3 minutos, ¿cuántos gatos cazan 99 ratones en 99 minutos?","bien":"3","malo":"99","explica":"Cada gato caza 1 ratón cada 3 minutos: 33 en 99 minutos. Con 3 gatos, 99."}
+  ]
+}

@@ -37,6 +37,7 @@
   },
   {
     "id": "ciencia-005",
+    "familia": "planeta-mas-caliente",
     "tema": "ciencia",
     "icono": "🔥",
     "dato": "Venus es el planeta más caliente del sistema solar, con unos 465 °C, aunque Mercurio está más cerca del Sol.",
@@ -631,6 +632,7 @@
   },
   {
     "id": "ciencia-071",
+    "familia": "huesos-adulto",
     "tema": "ciencia",
     "icono": "👶",
     "dato": "Un bebé nace con más huesos que un adulto: muchos se fusionan al crecer hasta quedar en 206.",

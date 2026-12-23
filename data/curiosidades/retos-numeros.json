@@ -1,6 +1,7 @@
 [
   {
     "id": "retos-numeros-001",
+    "familia": "serie-1-4-9-16-25-36",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🔢",
@@ -15,6 +16,7 @@
   },
   {
     "id": "retos-numeros-002",
+    "familia": "serie-1-2-3-5-8-13-21",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🐚",
@@ -197,6 +199,7 @@
   },
   {
     "id": "retos-numeros-015",
+    "familia": "serie-2-3-5-7-11-13",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🔍",
@@ -379,6 +382,7 @@
   },
   {
     "id": "retos-numeros-028",
+    "familia": "reloj-atrasa",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "⏰",
@@ -505,6 +509,7 @@
   },
   {
     "id": "retos-numeros-037",
+    "familia": "suma-1-a-100",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🧮",

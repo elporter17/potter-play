@@ -1,6 +1,7 @@
 [
   {
     "id": "retos-logica-001",
+    "familia": "ovejas",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🐑",
@@ -15,6 +16,7 @@
   },
   {
     "id": "retos-logica-002",
+    "familia": "carrera-segundo",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🏃",
@@ -29,6 +31,7 @@
   },
   {
     "id": "retos-logica-003",
+    "familia": "anteayer-jueves",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "📅",
@@ -43,6 +46,7 @@
   },
   {
     "id": "retos-logica-004",
+    "familia": "plumas-hierro",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "⚖️",
@@ -57,6 +61,7 @@
   },
   {
     "id": "retos-logica-005",
+    "familia": "agujas-cruzan",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🕐",
@@ -99,6 +104,7 @@
   },
   {
     "id": "retos-logica-008",
+    "familia": "hermanas-hermano",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "👨‍👧",
@@ -127,6 +133,7 @@
   },
   {
     "id": "retos-logica-010",
+    "familia": "cuadrados-3x3",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🟦",
@@ -295,6 +302,7 @@
   },
   {
     "id": "retos-logica-022",
+    "familia": "calcetines",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🧦",
@@ -435,6 +443,7 @@
   },
   {
     "id": "retos-logica-032",
+    "familia": "manzanas-tomas",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🍎",
@@ -463,6 +472,7 @@
   },
   {
     "id": "retos-logica-034",
+    "familia": "tren-humo",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🚆",
@@ -533,6 +543,7 @@
   },
   {
     "id": "retos-logica-039",
+    "familia": "cifras-invertidas",
     "tema": "matematicas",
     "tipo": "reto",
     "icono": "🔢",
