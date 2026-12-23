@@ -100,6 +100,7 @@ test('un guion 3D pide una sola vez, cierra sin pedir y lleva un remate a la mit
   }
   // Con remate propio (picardia.mjs) no se suma el del hilo: lo pega video3d-preparar.mjs
   const p = guion('pulpo', 6); assert.ok(!JSON.stringify(guionConTono(p)).includes(momentosDe('pulpo', opTono(p)).medio));
+  assert.equal(opTono({ id: 'explica-mundo-svalbard-cementerio', categoria: 'mundo' }).suave, true);
   for (const cat of ['historia', 'honduras', 'noticia', 'minihistoria']) for (const c of claves) assert.ok(!['negro', 'doble'].includes(momentosDe(c, opTono({ id: c, categoria: cat })).registro));
 });
 

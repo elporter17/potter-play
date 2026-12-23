@@ -343,13 +343,13 @@ export function nivelReto(clave) {
   const [voz, texto] = de(NIVEL_RETO, hash(`${clave}|nivel`) >>> 2);
   return { voz, texto: `😏 ${texto}` };
 }
-// El tono de un guion 3D o explicador: los temas delicados (historia, Honduras, noticias, minihistorias y los ids de abajo, donde
-// hay muertos o desastres reales cerca) van sin humor negro ni doble sentido; noticias y minihistorias, solo coloquial
+// El tono de un guion 3D o explicador: los temas delicados (historia, Honduras, noticias, minihistorias) van sin humor negro ni
+// doble sentido; noticias, minihistorias y los ids de abajo (hay muertos o desastres reales cerca), solo coloquial
 const DELICADOS = new Set(['explica-mundo-svalbard-cementerio', 'explica-como-se-forma-huracan', 'explica-ciudades-sin-humanos', 'explica-si-se-derrite-el-hielo']);
 export function opTono(g) {
-  const delicado = ['historia', 'honduras', 'noticia', 'minihistoria'].includes(g.categoria) || DELICADOS.has(g.id);
+  const delicado = ['historia', 'honduras', 'noticia', 'minihistoria'].includes(g.categoria);
   const tipo = { comofunciona: 'proceso', minihistoria: 'historia' }[g.categoria] || 'dato';
-  return { suave: g.categoria === 'noticia' || g.categoria === 'minihistoria', tipo, sin: delicado ? ['negro', 'doble'] : [] };
+  return { suave: g.categoria === 'noticia' || g.categoria === 'minihistoria' || DELICADOS.has(g.id), tipo, sin: delicado ? ['negro', 'doble'] : [] };
 }
 // Un guion 3D completo con su tono: gancho, conector y remate a la mitad, una sola petición y el cierre con su chiste.
 // El remate de la mitad es el escrito para ese dato (picardia.mjs), que pega video3d-preparar.mjs; si no tiene, va el del hilo
