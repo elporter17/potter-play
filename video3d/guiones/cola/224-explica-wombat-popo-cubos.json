@@ -1,0 +1,95 @@
+{
+  "id": "explica-wombat-popo-cubos",
+  "motor": "explica",
+  "titulo": "El animal que hace popó en cubos",
+  "categoria": "curiosidad",
+  "etiquetas": ["wombat", "animales", "australia", "ciencia", "datosrandom", "curiosidades"],
+  "descripcion": "El wombat hace popó en forma de cubos: entre 80 y 100 al día. El molde lo lleva en el intestino.",
+  "musica": "pop",
+  "paleta": { "a": "#ffe3c2", "b": "#c98a55" },
+  "gancho": "Hay un animal que va al baño y le salen dados.",
+  "picardia": "Y tú quejándote por una enchilada.",
+  "dibujos": {
+    "wombat": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 440\"><ellipse cx=\"310\" cy=\"418\" rx=\"250\" ry=\"16\" fill=\"#000\" opacity=\"0.16\"/><path d=\"M150 300 h60 v96 q0 20 -20 20 h-30 q-20 0 -20 -20 Z\" fill=\"#6e5140\"/><path d=\"M400 300 h60 v96 q0 20 -20 20 h-30 q-20 0 -20 -20 Z\" fill=\"#6e5140\"/><path d=\"M60 250 C55 130 150 80 280 84 C420 84 510 130 520 240 C526 330 450 372 300 372 C140 372 64 340 60 250 Z\" fill=\"#94705a\"/><path d=\"M60 250 C64 340 140 372 300 372 C450 372 526 330 520 240 C480 310 400 330 290 330 C170 330 90 310 60 250 Z\" fill=\"#7d5c48\"/><path d=\"M92 320 h70 v78 q0 20 -20 20 h-34 q-20 0 -20 -20 Z\" fill=\"#866350\"/><path d=\"M340 320 h70 v78 q0 20 -20 20 h-34 q-20 0 -20 -20 Z\" fill=\"#866350\"/><path d=\"M382 100 q-14 -56 24 -60 q34 4 36 56 Z\" fill=\"#7d5c48\"/><path d=\"M500 100 q0 -56 34 -52 q34 14 6 68 Z\" fill=\"#7d5c48\"/><path d=\"M396 96 q-6 -36 14 -40 q18 6 18 38 Z\" fill=\"#d6a08c\"/><path d=\"M360 190 C356 110 410 76 474 80 C552 84 594 140 592 212 C590 280 540 306 474 304 C400 302 362 262 360 190 Z\" fill=\"#a98068\"/><ellipse cx=\"528\" cy=\"222\" rx=\"56\" ry=\"44\" fill=\"#c79e86\"/><path d=\"M506 192 q30 -20 58 0 q2 26 -29 32 q-31 -6 -29 -32 Z\" fill=\"#3a2a26\"/><ellipse cx=\"524\" cy=\"194\" rx=\"9\" ry=\"5\" fill=\"#8a746c\"/><path d=\"M535 224 v18 M510 250 q14 14 25 -6 q12 20 28 6\" stroke=\"#3a2a26\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"452\" cy=\"164\" r=\"17\" fill=\"#2a1d18\"/><circle cx=\"458\" cy=\"158\" r=\"6\" fill=\"#fff\"/><circle cx=\"556\" cy=\"156\" r=\"14\" fill=\"#2a1d18\"/><circle cx=\"561\" cy=\"151\" r=\"5\" fill=\"#fff\"/><path d=\"M130 150 q60 -36 130 -34\" stroke=\"#b08a72\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "cubos_popo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 330\"><ellipse cx=\"210\" cy=\"306\" rx=\"190\" ry=\"16\" fill=\"#000\" opacity=\"0.18\"/><path d=\"M30 190 l70 -24.5 l70 24.5 l-70 26.6 Z\" fill=\"#a8754a\"/><path d=\"M30 190 l70 26.6 v70 l-70 -26.6 Z\" fill=\"#8a5a34\"/><path d=\"M170 190 l-70 26.6 v70 l70 -26.6 Z\" fill=\"#6b4224\"/><path d=\"M230 196 l70 -24.5 l70 24.5 l-70 26.6 Z\" fill=\"#a8754a\"/><path d=\"M230 196 l70 26.6 v70 l-70 -26.6 Z\" fill=\"#8a5a34\"/><path d=\"M370 196 l-70 26.6 v70 l70 -26.6 Z\" fill=\"#6b4224\"/><path d=\"M130 80 l72 -25.2 l72 25.2 l-72 27.36 Z\" fill=\"#a8754a\"/><path d=\"M130 80 l72 27.36 v72 l-72 -27.36 Z\" fill=\"#8a5a34\"/><path d=\"M274 80 l-72 27.36 v72 l72 -27.36 Z\" fill=\"#6b4224\"/><g stroke=\"#8fcf5a\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.9\"><path d=\"M70 120 q-16 -20 0 -38 q16 -20 0 -40\"/><path d=\"M350 130 q-16 -20 0 -38 q16 -20 0 -40\"/></g></svg>",
+    "cubo_popo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 220\"><ellipse cx=\"110\" cy=\"198\" rx=\"92\" ry=\"14\" fill=\"#000\" opacity=\"0.18\"/><path d=\"M24 72 l86 -30.099999999999998 l86 30.099999999999998 l-86 32.68 Z\" fill=\"#a8754a\"/><path d=\"M24 72 l86 32.68 v86 l-86 -32.68 Z\" fill=\"#8a5a34\"/><path d=\"M196 72 l-86 32.68 v86 l86 -32.68 Z\" fill=\"#6b4224\"/><path d=\"M52 76 l56 -20\" stroke=\"#c4946a\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>",
+    "intestino_cubos": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 520\"><path d=\"M60 90 H540 Q640 90 640 170 Q640 250 540 250 H170 Q70 250 70 335 Q70 420 170 420 H690\" stroke=\"#c9596b\" stroke-width=\"112\" fill=\"none\" stroke-linecap=\"butt\"/><path d=\"M60 90 H540 Q640 90 640 170 Q640 250 540 250 H170 Q70 250 70 335 Q70 420 170 420 H690\" stroke=\"#f2a0a8\" stroke-width=\"88\" fill=\"none\"/><path d=\"M60 90 H540 Q640 90 640 170 Q640 250 540 250 H300\" stroke=\"#a5834a\" stroke-width=\"46\" fill=\"none\"/><path d=\"M60 90 H420\" stroke=\"#c4a45e\" stroke-width=\"46\" fill=\"none\"/><path d=\"M260 250 H170 Q70 250 70 335 Q70 372 98 396\" stroke=\"#7d5530\" stroke-width=\"42\" fill=\"none\" stroke-linecap=\"round\" stroke-dasharray=\"46 40\"/><path d=\"M180 412 l27 -9.45 l27 9.45 l-27 10.26 Z\" fill=\"#a8754a\"/><path d=\"M180 412 l27 10.26 v27 l-27 -10.26 Z\" fill=\"#8a5a34\"/><path d=\"M234 412 l-27 10.26 v27 l27 -10.26 Z\" fill=\"#6b4224\"/><path d=\"M290 412 l27 -9.45 l27 9.45 l-27 10.26 Z\" fill=\"#a8754a\"/><path d=\"M290 412 l27 10.26 v27 l-27 -10.26 Z\" fill=\"#8a5a34\"/><path d=\"M344 412 l-27 10.26 v27 l27 -10.26 Z\" fill=\"#6b4224\"/><path d=\"M400 412 l27 -9.45 l27 9.45 l-27 10.26 Z\" fill=\"#a8754a\"/><path d=\"M400 412 l27 10.26 v27 l-27 -10.26 Z\" fill=\"#8a5a34\"/><path d=\"M454 412 l-27 10.26 v27 l27 -10.26 Z\" fill=\"#6b4224\"/><path d=\"M510 412 l27 -9.45 l27 9.45 l-27 10.26 Z\" fill=\"#a8754a\"/><path d=\"M510 412 l27 10.26 v27 l-27 -10.26 Z\" fill=\"#8a5a34\"/><path d=\"M564 412 l-27 10.26 v27 l27 -10.26 Z\" fill=\"#6b4224\"/><path d=\"M620 412 l27 -9.45 l27 9.45 l-27 10.26 Z\" fill=\"#a8754a\"/><path d=\"M620 412 l27 10.26 v27 l-27 -10.26 Z\" fill=\"#8a5a34\"/><path d=\"M674 412 l-27 10.26 v27 l27 -10.26 Z\" fill=\"#6b4224\"/><path d=\"M120 62 H470\" stroke=\"#fff\" stroke-width=\"8\" opacity=\"0.4\" stroke-linecap=\"round\"/></svg>",
+    "intestino_aprieta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 560\"><circle cx=\"280\" cy=\"280\" r=\"220\" fill=\"#c9596b\"/><path d=\"M280 60 A220 220 0 0 1 500 280 H420 A140 140 0 0 0 280 140 Z\" fill=\"#a83a50\"/><path d=\"M280 500 A220 220 0 0 1 60 280 H140 A140 140 0 0 0 280 420 Z\" fill=\"#a83a50\"/><circle cx=\"280\" cy=\"280\" r=\"166\" fill=\"#f2a0a8\"/><rect x=\"178\" y=\"178\" width=\"204\" height=\"204\" rx=\"22\" fill=\"#8a5a34\"/><path d=\"M382 200 V360 Q382 382 360 382 H200 L382 200 Z\" fill=\"#6b4224\"/><path d=\"M206 206 h90\" stroke=\"#b98556\" stroke-width=\"12\" stroke-linecap=\"round\"/><g fill=\"#fff\" stroke=\"#1d1d2b\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M462 98 l-66 24 l42 42 Z\"/><path d=\"M98 462 l66 -24 l-42 -42 Z\"/><path d=\"M98 98 l66 24 l-42 42 Z\"/><path d=\"M462 462 l-66 -24 l42 -42 Z\"/></g></svg>",
+    "roca_cubos": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 420\"><ellipse cx=\"320\" cy=\"396\" rx=\"290\" ry=\"20\" fill=\"#000\" opacity=\"0.18\"/><path d=\"M40 392 L96 250 L200 190 L460 184 L560 256 L610 392 Z\" fill=\"#8d95a3\"/><path d=\"M460 184 L560 256 L610 392 H420 L390 270 Z\" fill=\"#6c7483\"/><path d=\"M96 250 L200 190 L460 184 L390 270 L190 280 Z\" fill=\"#b3bac6\"/><path d=\"M190 280 L160 392\" stroke=\"#727a89\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M190 160 l42 -14.7 l42 14.7 l-42 15.96 Z\" fill=\"#a8754a\"/><path d=\"M190 160 l42 15.96 v42 l-42 -15.96 Z\" fill=\"#8a5a34\"/><path d=\"M274 160 l-42 15.96 v42 l42 -15.96 Z\" fill=\"#6b4224\"/><path d=\"M312 166 l42 -14.7 l42 14.7 l-42 15.96 Z\" fill=\"#a8754a\"/><path d=\"M312 166 l42 15.96 v42 l-42 -15.96 Z\" fill=\"#8a5a34\"/><path d=\"M396 166 l-42 15.96 v42 l42 -15.96 Z\" fill=\"#6b4224\"/><path d=\"M250 112 l42 -14.7 l42 14.7 l-42 15.96 Z\" fill=\"#a8754a\"/><path d=\"M250 112 l42 15.96 v42 l-42 -15.96 Z\" fill=\"#8a5a34\"/><path d=\"M334 112 l-42 15.96 v42 l42 -15.96 Z\" fill=\"#6b4224\"/><g fill=\"#5aa84a\"><path d=\"M20 396 q10 -50 26 -4 q8 -64 26 0 q14 -40 22 4 Z\"/><path d=\"M560 396 q10 -40 22 -2 q12 -56 26 2 Z\"/></g></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "cielo",
+      "texto": "El wombat hace popó en cubos. Sí: con todo y esquinas.",
+      "clave": "en cubos",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"wombat","x":0.5,"y":0.47,"ancho":760,"anim":"pop","en":0},
+        {"svg":"cubos_popo","x":0.3,"y":0.7,"ancho":330,"anim":"pop","en":"cubos"},
+        {"etiqueta":"con esquinas","x":0.72,"y":0.7,"color":"#8a5a34","tam":52,"en":"esquinas"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Vive en Australia, pesa hasta 35 kilos y deja entre 80 y 100 cubos al día.",
+      "voz": "Vive en Australia, pesa hasta treinta y cinco kilos y deja entre ochenta y cien cubos al día.",
+      "clave": "cubos al día",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"wombat","x":0.5,"y":0.44,"ancho":640,"anim":"pop","en":0},
+        {"svg":"cubo_popo","x":0.2,"y":0.64,"ancho":190,"anim":"pop","en":"cubos"},
+        {"svg":"cubo_popo","x":0.4,"y":0.64,"ancho":190,"anim":"pop","en":"cubos"},
+        {"svg":"cubo_popo","x":0.6,"y":0.64,"ancho":190,"anim":"pop","en":"cubos"},
+        {"svg":"cubo_popo","x":0.8,"y":0.64,"ancho":190,"anim":"pop","en":"cubos"},
+        {"numero":"80 a 100 al día","x":0.5,"y":0.745,"color":"#d93427","tam":76,"en":"80"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "¿Cómo le sale así? Tiene hasta 9 metros de intestino, y el cubo se arma en el último tramo.",
+      "voz": "¿Cómo le sale así? Tiene hasta nueve metros de intestino, y el cubo se arma en el último tramo.",
+      "clave": "último tramo",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"intestino_cubos","x":0.5,"y":0.5,"ancho":860,"anim":"pop","en":0},
+        {"numero":"9 metros","x":0.3,"y":0.325,"color":"#6b4fe0","tam":72,"en":"9"},
+        {"etiqueta":"aquí se arma","x":0.68,"y":0.7,"color":"#d93427","tam":50,"en":"último"}
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Ahí la pared tiene partes duras y partes blandas. Al apretar, le va sacando las esquinas.",
+      "clave": "sacando las esquinas",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"intestino_aprieta","x":0.5,"y":0.49,"ancho":660,"anim":"pop","idle":"latido","en":0},
+        {"etiqueta":"parte dura","x":0.76,"y":0.31,"color":"#a83a50","tam":46,"en":"duras"},
+        {"etiqueta":"parte blanda","x":0.24,"y":0.31,"color":"#d0637a","tam":46,"en":"blandas"},
+        {"etiqueta":"sale un cubo","x":0.5,"y":0.72,"color":"#8a5a34","tam":52,"en":"esquinas"}
+      ]
+    },
+    {
+      "fondo": "cielo",
+      "texto": "Los deja sobre piedras y troncos, como recado para otros wombats. Se cree que, cuadrados, ruedan menos.",
+      "clave": "ruedan menos",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"roca_cubos","x":0.5,"y":0.56,"ancho":860,"anim":"pop","en":0},
+        {"svg":"burbuja","x":0.74,"y":0.36,"ancho":300,"anim":"pop","en":"recado"},
+        {"etiqueta":"no se ruedan","x":0.5,"y":0.745,"color":"#2f9e5a","tam":54,"en":"cuadrados"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Tú dejas en visto. El wombat deja evidencia.",
+      "clave": "deja evidencia",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"El wombat común (Vombatus ursinus) produce de 80 a 100 heces cúbicas al día; pesa de 20 a 35 kg y su intestino mide de 6 a 9 m","fuente":"Yang et al., «Intestines of non-uniform stiffness mold the corners of wombat feces», Soft Matter, 2021 (https://hu.gatech.edu/wp-content/uploads/2021/01/Hu21-wombat.pdf)"},
+    {"dato":"Los cubos se forman en el último 17 % del intestino; la pared alterna zonas rígidas y blandas y las contracciones marcan las esquinas","fuente":"Yang et al., Soft Matter, 2021, doi 10.1039/D0SM01230K"},
+    {"dato":"Los usan para comunicarse; que la forma evite que rueden es una explicación popular, aún sin probar","fuente":"Gizmodo (https://gizmodo.com/scientists-learn-even-more-about-wombats-and-their-beau-1846159392); Yang et al., 2021"}
+  ],
+  "nota": "Lo de que ruedan menos es una hipótesis: por eso el texto dice «se cree». El dibujo del intestino está simplificado."
+}

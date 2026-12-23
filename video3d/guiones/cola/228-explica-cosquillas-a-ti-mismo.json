@@ -1,0 +1,86 @@
+{
+  "id": "explica-cosquillas-a-ti-mismo",
+  "motor": "explica",
+  "titulo": "No puedes hacerte cosquillas solo",
+  "categoria": "curiosidad",
+  "etiquetas": ["cerebro", "cosquillas", "cuerpohumano", "ciencia", "datosrandom", "curiosidades"],
+  "descripcion": "Tu cerebelo adivina lo que vas a sentir cuando te tocas tú, y le baja el volumen. Con un robot, la cosa cambia.",
+  "musica": "pop",
+  "paleta": { "a": "#ffe0ec", "b": "#ff7aa8" },
+  "gancho": "Hay algo que jamás vas a poder hacerte tú solito.",
+  "picardia": "Sin sorpresa no hay emoción. Eso aplica para casi todo.",
+  "dibujos": {
+    "cerebelo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 520\"><path d=\"M400 360 q-8 90 30 150 h-70 q-26 -70 -30 -140 Z\" fill=\"#e88aa6\"/><path d=\"M70 270 C30 200 70 120 150 110 C170 50 270 20 340 50 C410 20 500 50 520 120 C590 150 600 240 550 290 C540 350 470 370 410 360 C360 392 270 390 230 356 C160 380 80 340 70 270 Z\" fill=\"#ff9dbb\"/><g stroke=\"#d9668c\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M130 180 q50 -40 100 0 t90 -10\"/><path d=\"M110 260 q50 30 90 -10 t100 10\"/><path d=\"M280 90 q20 50 70 40\"/><path d=\"M400 90 q-20 60 40 80\"/><path d=\"M360 230 q50 -40 90 0\"/><path d=\"M250 320 q50 -30 100 0\"/></g><path d=\"M400 346 C400 300 470 280 530 296 C590 312 596 380 552 414 C500 446 420 430 400 380 Z\" fill=\"#ffd23f\"/><g stroke=\"#c98f10\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M430 330 q60 -20 128 14\"/><path d=\"M420 360 q70 -20 146 10\"/><path d=\"M430 392 q60 -14 112 6\"/></g></svg>",
+    "robot_pluma": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 520\"><ellipse cx=\"150\" cy=\"500\" rx=\"130\" ry=\"14\" fill=\"#000\" opacity=\"0.18\"/><rect x=\"50\" y=\"400\" width=\"200\" height=\"96\" rx=\"20\" fill=\"#4d5b73\"/><rect x=\"50\" y=\"450\" width=\"200\" height=\"46\" rx=\"20\" fill=\"#39455a\"/><circle cx=\"100\" cy=\"426\" r=\"12\" fill=\"#6be08a\"/><circle cx=\"136\" cy=\"426\" r=\"12\" fill=\"#ffd23f\"/><path d=\"M150 400 L190 220\" stroke=\"#dfe5ee\" stroke-width=\"54\" stroke-linecap=\"round\"/><path d=\"M164 402 L204 222\" stroke=\"#b7c1d0\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M190 200 L430 130\" stroke=\"#dfe5ee\" stroke-width=\"46\" stroke-linecap=\"round\"/><path d=\"M194 216 L432 146\" stroke=\"#b7c1d0\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"208\" r=\"44\" fill=\"#ff7a3c\"/><circle cx=\"190\" cy=\"208\" r=\"18\" fill=\"#c94f17\"/><circle cx=\"440\" cy=\"130\" r=\"34\" fill=\"#ff7a3c\"/><circle cx=\"440\" cy=\"130\" r=\"14\" fill=\"#c94f17\"/><path d=\"M452 150 L500 260\" stroke=\"#4d5b73\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M500 250 C470 300 474 380 520 440 C560 380 556 300 524 246 Z\" fill=\"#fff\"/><path d=\"M512 250 L520 436\" stroke=\"#c9d2de\" stroke-width=\"7\"/><path d=\"M524 246 C556 300 560 380 520 440 L512 250 Z\" fill=\"#e3e9f1\"/></svg>",
+    "pluma": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 460\"><path d=\"M100 10 C20 100 20 280 96 400 C180 290 180 110 100 10 Z\" fill=\"#fff\"/><path d=\"M100 10 C180 110 180 290 96 400 Z\" fill=\"#dfe6f0\"/><path d=\"M100 60 L96 450\" stroke=\"#a9b4c4\" stroke-width=\"9\" stroke-linecap=\"round\"/><g stroke=\"#c4ccd8\" stroke-width=\"6\" stroke-linecap=\"round\"><path d=\"M98 160 l-44 -34\"/><path d=\"M98 220 l-52 -36\"/><path d=\"M98 280 l-42 -32\"/><path d=\"M98 160 l46 -34\"/><path d=\"M98 220 l52 -36\"/><path d=\"M98 280 l44 -32\"/></g></svg>",
+    "volumen_bajo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 360\"><path d=\"M30 130 H120 L230 40 V320 L120 230 H30 Q10 230 10 210 V150 Q10 130 30 130 Z\" fill=\"#f4f6f8\"/><path d=\"M230 40 V320 L120 230 V180 Z\" fill=\"#cfd6e0\"/><rect x=\"280\" y=\"210\" width=\"44\" height=\"90\" rx=\"12\" fill=\"#6be08a\"/><rect x=\"346\" y=\"160\" width=\"44\" height=\"140\" rx=\"12\" fill=\"#8892a4\"/><rect x=\"412\" y=\"110\" width=\"44\" height=\"190\" rx=\"12\" fill=\"#8892a4\"/><rect x=\"478\" y=\"60\" width=\"44\" height=\"240\" rx=\"12\" fill=\"#8892a4\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "liso",
+      "texto": "Cosquillas. Inténtalo: por más que le busques, no funciona igual.",
+      "clave": "Cosquillas",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"pie","x":0.46,"y":0.55,"ancho":720,"anim":"pop","en":0},
+        {"svg":"pluma","x":0.8,"y":0.47,"ancho":170,"anim":"pop","idle":"balanceo","rot":20,"en":"Inténtalo"},
+        {"etiqueta":"nada…","x":0.3,"y":0.7,"color":"#1d1d2b","tam":60,"en":"funciona"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "La culpa es del cerebelo, la parte de atrás del cerebro. Su trabajo es adivinar lo que vas a sentir.",
+      "clave": "del cerebelo",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"cerebelo","x":0.48,"y":0.5,"ancho":760,"anim":"pop","en":0},
+        {"etiqueta":"cerebelo","x":0.74,"y":0.67,"color":"#b87a14","tam":56,"en":"cerebelo"},
+        {"etiqueta":"¡ya sabía!","x":0.28,"y":0.335,"color":"#6b4fe0","tam":52,"en":"adivinar"}
+      ]
+    },
+    {
+      "fondo": "cocina",
+      "texto": "Como sabe dónde va a tocar tu mano, le baja el volumen a la sensación.",
+      "clave": "le baja el volumen",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"mano_lisa","x":0.26,"y":0.52,"ancho":330,"anim":"pop","en":0},
+        {"svg":"volumen_bajo","x":0.68,"y":0.52,"ancho":500,"anim":"pop","en":"volumen"},
+        {"etiqueta":"aviso previo","x":0.27,"y":0.7,"color":"#6b4fe0","tam":44,"en":"mano"}
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "Unos científicos hicieron la prueba: un robot repetía el toque de la persona, pero con un poquito de retraso.",
+      "clave": "un robot",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"robot_pluma","x":0.42,"y":0.47,"ancho":680,"anim":"pop","en":0},
+        {"svg":"mano_lisa","x":0.65,"y":0.65,"ancho":230,"anim":"pop","en":"toque"},
+        {"svg":"reloj","x":0.8,"y":0.35,"ancho":200,"anim":"pop","en":"retraso"}
+      ]
+    },
+    {
+      "fondo": "liso",
+      "texto": "Y mientras más tardaba el robot, más cosquillas daba. El cerebro ya no se la esperaba.",
+      "clave": "más cosquillas",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"persona_tunel_tierra","x":0.72,"y":0.53,"ancho":340,"anim":"pop","idle":"sacudir","en":"cosquillas"},
+        {"svg":"robot_pluma","x":0.34,"y":0.5,"ancho":560,"anim":"pop","en":0},
+        {"etiqueta":"¡ja, ja, ja!","x":0.72,"y":0.72,"color":"#d93427","tam":56,"en":"cosquillas"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Así que sí se puede solo. Pero vas a necesitar un robot.",
+      "clave": "un robot",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"El cerebelo predice la sensación de tus propios movimientos y esa predicción apaga la respuesta; con robots, a mayor retraso, más cosquillas","fuente":"Scientific American (https://www.scientificamerican.com/article/why-cant-a-person-tickle/)"},
+    {"dato":"Un toque hecho por uno mismo se siente menos «cosquilloso» que el mismo toque hecho desde afuera; el cerebelo da la señal que lo cancela","fuente":"Blakemore, Wolpert y Frith, Nature Neuroscience, 1998 (https://web.math.princeton.edu/~sswang/autism/blakemore_frith98_NN.pdf)"}
+  ],
+  "nota": "El experimento usó una pieza de espuma sobre la palma de la mano; la pluma del dibujo es solo para que se entienda."
+}

@@ -1,0 +1,89 @@
+{
+  "id": "explica-camaron-mantis-golpe",
+  "motor": "explica",
+  "titulo": "El camarón que rompe peceras",
+  "categoria": "curiosidad",
+  "etiquetas": ["camaronmantis", "oceano", "animales", "ciencia", "datosrandom", "curiosidades"],
+  "descripcion": "El camarón mantis pega a unos 80 km/h en menos de tres milésimas de segundo. Puede romper el vidrio de un acuario.",
+  "musica": "pop",
+  "paleta": { "a": "#c9f5dc", "b": "#2fa36a" },
+  "gancho": "Cabe en tu mano, pero no le busques pleito.",
+  "picardia": "Se aguanta, se aguanta y explota. Como tú en la cena familiar.",
+  "dibujos": {
+    "camaron_mantis": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 440\"><path d=\"M96 250 C40 210 14 160 20 120 C60 130 96 160 120 206 Z\" fill=\"#e8554a\"/><path d=\"M96 262 C40 270 14 300 8 340 C54 346 100 324 126 290 Z\" fill=\"#2f9ed2\"/><path d=\"M90 256 C44 240 14 236 0 236 C10 268 50 286 100 278 Z\" fill=\"#f2a33a\"/><path d=\"M100 240 C150 140 330 110 470 130 C540 142 580 180 580 226 C580 280 520 304 430 308 C300 316 170 320 100 280 Z\" fill=\"#2fa36a\"/><path d=\"M100 280 C170 320 300 316 430 308 C520 304 580 280 580 226 C520 268 260 280 100 262 Z\" fill=\"#1f7f52\"/><g stroke=\"#1a6a45\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M176 180 q-20 60 0 120\"/><path d=\"M238 154 q-22 76 0 158\"/><path d=\"M302 140 q-22 88 0 174\"/><path d=\"M366 132 q-20 94 0 178\"/></g><g stroke=\"#e8554a\" stroke-width=\"18\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M200 312 l-18 56\"/><path d=\"M262 316 l-14 60\"/><path d=\"M326 314 l-6 62\"/><path d=\"M400 310 l6 62\"/><path d=\"M450 306 l18 56\"/></g><path d=\"M430 128 C500 118 590 140 612 200 C600 246 540 262 470 252 Z\" fill=\"#49c386\"/><g fill=\"#f2d14a\"><circle cx=\"470\" cy=\"170\" r=\"10\"/><circle cx=\"500\" cy=\"196\" r=\"9\"/><circle cx=\"462\" cy=\"212\" r=\"8\"/></g><path d=\"M556 146 l24 -54\" stroke=\"#49c386\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M598 160 l40 -40\" stroke=\"#49c386\" stroke-width=\"16\" stroke-linecap=\"round\"/><ellipse cx=\"584\" cy=\"78\" rx=\"26\" ry=\"34\" fill=\"#7a5fe0\"/><ellipse cx=\"650\" cy=\"106\" rx=\"26\" ry=\"34\" fill=\"#7a5fe0\"/><path d=\"M560 78 h48 M626 106 h48\" stroke=\"#2a1d58\" stroke-width=\"10\"/><circle cx=\"578\" cy=\"66\" r=\"6\" fill=\"#fff\"/><circle cx=\"644\" cy=\"94\" r=\"6\" fill=\"#fff\"/><path d=\"M612 180 q60 -30 100 -90 M612 190 q60 -10 104 -40\" stroke=\"#e8554a\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M520 260 C540 330 580 350 620 320\" stroke=\"#e07a2a\" stroke-width=\"34\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"642\" cy=\"296\" rx=\"44\" ry=\"34\" fill=\"#e8394d\"/><path d=\"M602 306 q40 36 82 0 q-10 28 -42 24 q-32 0 -40 -24 Z\" fill=\"#b8263a\"/><ellipse cx=\"630\" cy=\"284\" rx=\"14\" ry=\"8\" fill=\"#ff8a95\"/></svg>",
+    "pecera_rota": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 620\"><rect x=\"10\" y=\"10\" width=\"500\" height=\"600\" rx=\"26\" fill=\"#2b3a4e\"/><rect x=\"38\" y=\"38\" width=\"444\" height=\"544\" rx=\"10\" fill=\"#8fd3f0\"/><path d=\"M38 330 H482 V572 Q482 582 472 582 H48 Q38 582 38 572 Z\" fill=\"#5fb8e0\"/><path d=\"M260 210 L300 250 L360 236 L336 296 L380 340 L316 350 L300 420 L254 368 L190 396 L204 330 L146 296 L212 276 Z\" fill=\"#17324d\"/><g stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"><path d=\"M260 210 L236 130 L262 60\"/><path d=\"M360 236 L420 170 L470 150\"/><path d=\"M380 340 L440 366 L478 420\"/><path d=\"M300 420 L330 500 L312 574\"/><path d=\"M190 396 L130 460 L112 540\"/><path d=\"M146 296 L90 280 L44 300\"/><path d=\"M212 276 L150 190 L70 140\"/><path d=\"M236 130 L170 90\"/><path d=\"M420 170 L410 90\"/><path d=\"M130 460 L60 440\"/></g><path d=\"M70 70 L150 70 L70 200 Z\" fill=\"#fff\" opacity=\"0.35\"/></svg>",
+    "cangrejo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 380\"><ellipse cx=\"280\" cy=\"356\" rx=\"200\" ry=\"14\" fill=\"#000\" opacity=\"0.16\"/><g stroke=\"#c23a2a\" stroke-width=\"22\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M150 260 q-70 10 -86 74\"/><path d=\"M170 290 q-50 20 -56 62\"/><path d=\"M410 260 q70 10 86 74\"/><path d=\"M390 290 q50 20 56 62\"/><path d=\"M130 210 q-60 -20 -62 -84\"/><path d=\"M430 210 q60 -20 62 -84\"/></g><path d=\"M70 140 C6 120 6 40 60 22 C56 56 76 66 96 52 C112 24 120 24 124 44 C130 100 110 140 70 140 Z\" fill=\"#e8554a\"/><path d=\"M490 140 C554 120 554 40 500 22 C504 56 484 66 464 52 C448 24 440 24 436 44 C430 100 450 140 490 140 Z\" fill=\"#c9402f\"/><path d=\"M110 240 C110 160 190 130 280 130 C370 130 450 160 450 240 C450 310 370 334 280 334 C190 334 110 310 110 240 Z\" fill=\"#ee6a4e\"/><path d=\"M280 130 C370 130 450 160 450 240 C450 310 370 334 280 334 C360 300 390 200 280 130 Z\" fill=\"#d9503a\"/><path d=\"M240 140 v-40 M320 140 v-40\" stroke=\"#ee6a4e\" stroke-width=\"14\"/><circle cx=\"240\" cy=\"92\" r=\"26\" fill=\"#fff\"/><circle cx=\"320\" cy=\"92\" r=\"26\" fill=\"#fff\"/><circle cx=\"244\" cy=\"98\" r=\"12\" fill=\"#2a1d18\"/><circle cx=\"316\" cy=\"98\" r=\"12\" fill=\"#2a1d18\"/><path d=\"M246 262 q34 -28 68 0\" stroke=\"#7a2418\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><g fill=\"#ff9a80\"><circle cx=\"170\" cy=\"210\" r=\"12\"/><circle cx=\"200\" cy=\"184\" r=\"8\"/></g></svg>",
+    "golpe_resorte": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 400\"><rect x=\"30\" y=\"120\" width=\"60\" height=\"180\" rx=\"16\" fill=\"#1f7f52\"/><path d=\"M90 210 L130 130 L170 290 L210 130 L250 290 L290 130 L330 290 L370 210\" stroke=\"#f2d14a\" stroke-width=\"22\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M90 210 L130 130 L170 290 L210 130 L250 290 L290 130 L330 290 L370 210\" stroke=\"#c79a1c\" stroke-width=\"7\" fill=\"none\" stroke-linejoin=\"round\"/><rect x=\"360\" y=\"170\" width=\"150\" height=\"80\" rx=\"36\" fill=\"#e07a2a\"/><path d=\"M360 214 h150 v0 q0 36 -36 36 h-78 q-36 0 -36 -36 Z\" fill=\"#b85c18\"/><path d=\"M490 210 C490 130 560 110 620 118 C690 130 706 180 700 220 C694 280 640 306 590 302 C530 298 490 270 490 210 Z\" fill=\"#e8394d\"/><path d=\"M700 220 C694 280 640 306 590 302 C530 298 490 270 490 210 C540 262 640 264 700 220 Z\" fill=\"#b8263a\"/><ellipse cx=\"570\" cy=\"158\" rx=\"34\" ry=\"16\" fill=\"#ff8a95\"/><g stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\" opacity=\"0.9\"><path d=\"M400 120 h70\"/><path d=\"M380 90 h50\"/><path d=\"M400 300 h70\"/><path d=\"M380 330 h50\"/></g></svg>",
+    "destello": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><path d=\"M200 0 L236 116 L342 58 L284 164 L400 200 L284 236 L342 342 L236 284 L200 400 L164 284 L58 342 L116 236 L0 200 L116 164 L58 58 L164 116 Z\" fill=\"#ffd23f\"/><path d=\"M200 80 L222 156 L286 114 L244 178 L320 200 L244 222 L286 286 L222 244 L200 320 L178 244 L114 286 L156 222 L80 200 L156 178 L114 114 L178 156 Z\" fill=\"#fff6c9\"/></svg>"
+  },
+  "escenas": [
+    {
+      "fondo": "mar",
+      "texto": "Este camarón mantis pega tan duro que puede romper el vidrio de una pecera.",
+      "clave": "romper el vidrio",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"camaron_mantis","x":0.36,"y":0.55,"ancho":640,"anim":"pop","en":0},
+        {"svg":"pecera_rota","x":0.8,"y":0.56,"ancho":340,"anim":"pop","en":"romper"}
+      ]
+    },
+    {
+      "fondo": "plano",
+      "texto": "Su golpe llega a unos 80 kilómetros por hora en menos de tres milésimas de segundo.",
+      "voz": "Su golpe llega a unos ochenta kilómetros por hora en menos de tres milésimas de segundo.",
+      "clave": "80 kilómetros por hora",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"camaron_mantis","x":0.46,"y":0.52,"ancho":760,"anim":"pop","en":0},
+        {"svg":"destello","x":0.84,"y":0.6,"ancho":210,"anim":"pop","idle":"latido","en":"golpe"},
+        {"numero":"80 km/h","x":0.5,"y":0.365,"color":"#d93427","tam":96,"en":"80"},
+        {"etiqueta":"más rápido que un parpadeo","x":0.5,"y":0.71,"color":"#1d1d2b","tam":46,"en":"milésimas"}
+      ]
+    },
+    {
+      "fondo": "fabrica",
+      "texto": "El secreto es un resorte en el brazo: lo traba, junta fuerza y lo suelta de golpe.",
+      "clave": "un resorte",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"golpe_resorte","x":0.5,"y":0.5,"ancho":860,"anim":"pop","en":0},
+        {"etiqueta":"resorte","x":0.32,"y":0.36,"color":"#a87c10","tam":52,"en":"resorte"},
+        {"etiqueta":"¡suelta!","x":0.76,"y":0.67,"color":"#d93427","tam":56,"en":"suelta"}
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Va tan rápido que el agua de enfrente hierve y hace burbujas. Al reventar, sueltan hasta un destello de luz.",
+      "clave": "destello de luz",
+      "camara": {"de":[0.5,0.55,1],"a":[0.5,0.55,1.1]},
+      "capas": [
+        {"svg":"camaron_mantis","x":0.36,"y":0.6,"ancho":600,"anim":"pop","en":0},
+        {"burbujas":true,"x":0.76,"y":0.56,"ancho":360,"alto":420,"n":16,"en":"burbujas"},
+        {"svg":"destello","x":0.78,"y":0.5,"ancho":280,"anim":"pop","idle":"latido","en":"destello"},
+        {"etiqueta":"burbujas","x":0.76,"y":0.71,"color":"#1f6fb0","tam":48,"en":"burbujas"}
+      ]
+    },
+    {
+      "fondo": "mar",
+      "texto": "Lo usa para abrir cangrejos. Y uno de diez centímetros, llamado Tyson, se escapó rompiendo su vidrio.",
+      "clave": "llamado Tyson",
+      "camara": {"de":[0.5,0.55,1.08],"a":[0.5,0.55,1]},
+      "capas": [
+        {"svg":"cangrejo","x":0.27,"y":0.42,"ancho":400,"anim":"pop","en":0},
+        {"svg":"camaron_mantis","x":0.6,"y":0.61,"ancho":600,"anim":"pop","en":"diez"},
+        {"etiqueta":"Tyson","x":0.5,"y":0.73,"color":"#d93427","tam":62,"en":"Tyson"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Moraleja: al más chaparrito de la fiesta nunca lo hagas enojar.",
+      "clave": "más chaparrito",
+      "capas": []
+    }
+  ],
+  "fuentes": [
+    {"dato":"El borde del mazo va a unos 80 km/h (50 mph), el golpe termina en menos de tres milésimas de segundo, las burbujas de cavitación dan destellos de luz y Tyson, de unos 10 cm, rompió el vidrio de su acuario","fuente":"National Geographic (https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch)"},
+    {"dato":"Hasta 50 mph en 2,7 milésimas de segundo; puede romper el vidrio de un acuario; cavitación","fuente":"University of Texas Marine Science Institute (https://utmsi.utexas.edu/science-and-the-sea/print-article/a-simply-smashing-shrimp/)"}
+  ],
+  "nota": "Se llama camarón mantis, pero no es un camarón de los que se comen en ceviche ni una mantis: es un estomatópodo. Solo golpean así las especies «rompedoras»; otras arponean."
+}
