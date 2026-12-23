@@ -9,15 +9,22 @@ import { normalizar, PELOS, ROPAS, ACCESORIOS, EDADES, PIELES } from './personaj
 import { FONDOS, NOMBRES_OBJETOS } from './fondos.mjs';
 import { NOMBRES_SONIDOS, AMBIENTES, cambiarTono, recortar, filtrarVoz, FILTROS_VOZ } from './sonido.mjs';
 import { PANTALLAS, INSERTOS } from './pantallas.mjs';
+import { EMOTES } from './comedia.mjs';
 import { SR, hash, azar } from './util.mjs';
 import { narrar, hayVozLocal, VOZ_DEFECTO } from '../voz.mjs';
 
 export const DURACION_MIN = 60;
+// Sketch (comedia de una sola parte): 30–45 s, voz seguida, sin portada, sin pastilla y sin tarjeta final
+export const DURACION_SKETCH = [30, 45];
+export const TIPOS = ['serie', 'historia', 'sketch'];
+export const limites = (g) => (g.tipo === 'sketch' ? DURACION_SKETCH : [DURACION_MIN, Infinity]);
+// Ritmo por defecto: silencio antes y después de cada línea, cola de la escena y segundos por palabra (para estimar sin voz)
+const RITMO = { normal: { primera: 0, antes: 0.28, pausa: 0.3, cola: 0.6, palabra: 0.4, extra: 0.2 }, sketch: { primera: 0, antes: 0.04, pausa: 0.12, cola: 0.12, palabra: 0.31, extra: 0.25 } };
+const ritmoDe = (g) => (g.tipo === 'sketch' ? RITMO.sketch : RITMO.normal);
 export const TRANSICIONES = ['corte', 'flash', 'negro', 'fundido', 'iris'];
-export const PLANOS = { general: 1, completo: 1.12, medio: 1.75, primer: 2.6, detalle: 3.4 };
-export const EFECTOS = ['relampago', 'sacudida', 'apagon', 'encender', 'flash', 'golpe', 'puerta', 'subida', 'corte', 'incendio'];
+export const PLANOS = { general: 1, completo: 1.12, medio: 1.75, primer: 2.6, detalle: 3.4, dos: 1.3, busto: 2.05 };
+export const EFECTOS = ['relampago', 'sacudida', 'apagon', 'encender', 'flash', 'golpe', 'puerta', 'subida', 'corte', 'incendio', 'zoom_seco', 'rayas'];
 export const MIRADAS = ['frente', 'camara', 'izq', 'der', 'arriba', 'abajo'];
-const SEG_POR_PALABRA = 0.4;
 
 const palabrasDe = (s) => String(s).trim().split(/\s+/).filter(Boolean);
 
@@ -26,7 +33,7 @@ export function cargar(archivo) {
   const g = JSON.parse(fs.readFileSync(archivo, 'utf8'));
   if (!g.slug) g.slug = path.basename(archivo).replace(/\.json$/, '');
   if (!g.tipo) g.tipo = g.episodios ? 'serie' : 'historia';
-  if (g.tipo === 'historia' && !g.episodios) g.episodios = [{ parte: 1, titulo: g.titulo, gancho: g.gancho, portada: g.portada, descripcion: g.descripcion, hashtags: g.hashtags, escenas: g.escenas }];
+  if ((g.tipo === 'historia' || g.tipo === 'sketch') && !g.episodios) g.episodios = [{ parte: 1, titulo: g.titulo, gancho: g.gancho, portada: g.portada, descripcion: g.descripcion, hashtags: g.hashtags, escenas: g.escenas }];
   return g;
 }
 
@@ -35,7 +42,9 @@ export function cargar(archivo) {
 export function validar(g) {
   const E = [], A = [], ids = new Set(Object.keys(g.personajes || {}));
   if (!g.titulo) E.push('Falta «titulo».');
-  if (!['serie', 'historia'].includes(g.tipo)) E.push(`«tipo» debe ser serie o historia (es «${g.tipo}»).`);
+  if (!TIPOS.includes(g.tipo)) E.push(`«tipo» debe ser serie, historia o sketch (es «${g.tipo}»).`);
+  const R = ritmoDe(g), sketch = g.tipo === 'sketch', [min, max] = limites(g);
+  if (sketch && g.episodios?.length > 1) E.push('Un sketch tiene una sola parte.');
   if (!Array.isArray(g.episodios) || !g.episodios.length) E.push('No hay episodios ni escenas.');
   const voz = (v, donde) => { if (!v) return; const s = typeof v === 'string' ? v : v.voz; if (s && !/^(kokoro|piper|sapi):.+/.test(s)) E.push(`${donde}: voz «${s}» no es kokoro:…, piper:… ni sapi:….`); };
   voz(g.narrador, 'narrador');
@@ -56,7 +65,7 @@ export function validar(g) {
     if (!ep.gancho) E.push(`${P}: falta «gancho» (texto de los primeros 3 s).`);
     else if (palabrasDe(ep.gancho).length > 12) A.push(`${P}: el gancho tiene ${palabrasDe(ep.gancho).length} palabras; mejor ≤ 10 para leerlo en 3 s.`);
     if (!Array.isArray(ep.escenas) || !ep.escenas.length) { E.push(`${P}: no tiene escenas.`); continue; }
-    let palabras = 0, pausas = 0;
+    let palabras = 0, pausas = 0, dichas = 0;
     ep.escenas.forEach((es, k) => {
       const S = `${P}, escena ${k + 1}`;
       const enEscena = new Set(), fondoDe = {};
@@ -76,16 +85,20 @@ export function validar(g) {
       if (!Array.isArray(es.lineas) || !es.lineas.length) A.push(`${S}: no tiene líneas (solo dura su «cola»).`);
       for (const [j, l] of (es.lineas || []).entries()) {
         const L = `${S}, línea ${j + 1}`;
-        if (!l.texto || !String(l.texto).trim()) E.push(`${L}: sin texto.`);
+        if (l.silencio != null) { if (!(l.silencio > 0 && l.silencio <= 4)) E.push(`${L}: «silencio» va en segundos (0 a 4).`); if (l.texto) E.push(`${L}: una pausa («silencio») no lleva texto.`); }
+        else if (!l.texto || !String(l.texto).trim()) E.push(`${L}: sin texto.`);
         if (l.quien && l.quien !== 'narrador' && !ids.has(l.quien)) E.push(`${L}: «${l.quien}» no es narrador ni un personaje.`);
         if (l.quien && l.quien !== 'narrador' && !l.fuera && !enEscena.has(l.quien)) A.push(`${L}: habla «${l.quien}» pero no está en «actores» de la escena (no se le moverá la boca).`);
         if (l.filtro && !FILTROS_VOZ.includes(l.filtro)) E.push(`${L}: filtro «${l.filtro}» no existe (${FILTROS_VOZ.join(', ')}).`);
         if (/[←-⇿≈\p{Extended_Pictographic}]/u.test(l.texto || '')) E.push(`${L}: el texto tiene flechas, ≈ o emojis (salen como cuadros en los subtítulos).`);
-        palabras += palabrasDe(l.texto || '').length; pausas += (l.pausa ?? 0.3) + (l.antes ?? 0.25);
+        const np = palabrasDe(l.texto || '').length;
+        if (sketch) { palabras += np / (l.velocidad ?? vozDe(g, l.quien).velocidad); if (np) dichas++; pausas += l.silencio ?? (l.pausa ?? R.pausa) + (l.antes ?? (j ? R.antes : R.primera)); }
+        else { palabras += np; pausas += (l.pausa ?? 0.3) + (l.antes ?? 0.25) + (l.silencio ?? 0); }
         for (const ac of l.acciones || []) {
           const T = `${L}, acción`;
-          if (typeof ac.en === 'string' && ac.en.startsWith('@') && !palabrasDe(l.texto).some((w) => limpia(w) === limpia(ac.en.slice(1)))) E.push(`${T}: «${ac.en}» no es una palabra de la línea.`);
+          if (typeof ac.en === 'string' && ac.en.startsWith('@') && !palabrasDe(l.texto || '').some((w) => limpia(w) === limpia(ac.en.slice(1)))) E.push(`${T}: «${ac.en}» no es una palabra de la línea.`);
           if (ac.quien) { if (!enEscena.has(ac.quien)) E.push(`${T}: «${ac.quien}» no está en «actores» de la escena.`); revisarEstado(ac, T, ac.quien, E, fondoDe[ac.quien]); }
+          if (ac.emote && !(EMOTES.includes(ac.emote) && ac.quien)) E.push(`${T}: «emote» lleva «quien» y uno de estos: ${EMOTES.join(', ')} (es «${ac.emote}»).`);
           if (ac.efecto && !EFECTOS.includes(ac.efecto)) E.push(`${T}: efecto «${ac.efecto}» no existe (${EFECTOS.join(', ')}).`);
           if (ac.sonido && !NOMBRES_SONIDOS.includes(ac.sonido)) E.push(`${T}: sonido «${ac.sonido}» no existe (${NOMBRES_SONIDOS.join(', ')}).`);
           if (ac.camara) camara(ac.camara, T, enEscena, E);
@@ -94,15 +107,26 @@ export function validar(g) {
           if (ac.cambia) { const vs = [es, es.reflejo, ...(es.dividida || [])].filter(Boolean), hay = new Set(vs.flatMap((v) => [...(FONDOS[v.fondo]?.fijos || []), ...(v.objetos || [])]).map((o) => o.id)); for (const id of Object.keys(ac.cambia)) if (!hay.has(id)) E.push(`${T}: «cambia» apunta a «${id}», que no es un objeto de la escena.`); }
         }
       }
-      pausas += es.cola ?? 0.6;
+      pausas += es.cola ?? R.cola;
       if (es.video && es.video.hora && !/^\d\d:\d\d(:\d\d)?$/.test(es.video.hora)) E.push(`${S}: «video.hora» va como 03:16:58.`);
       if (es.rotulo && /[←-⇿≈\p{Extended_Pictographic}]/u.test(es.rotulo)) E.push(`${S}: el rótulo tiene flechas, ≈ o emojis.`);
     });
-    const est = palabras * SEG_POR_PALABRA + pausas + (g.tipo === 'serie' ? 3.2 : 2.4);
+    const est = palabras * R.palabra + dichas * R.extra + pausas + (sketch ? 0 : g.tipo === 'serie' ? 3.2 : 2.4);
     ep._estimado = est;
-    if (est < DURACION_MIN) E.push(`${P}: dura unos ${est.toFixed(0)} s estimados; el mínimo es ${DURACION_MIN} s (agrega ~${Math.ceil((DURACION_MIN - est) / SEG_POR_PALABRA)} palabras).`);
+    if (est < min) E.push(`${P}: dura unos ${est.toFixed(0)} s estimados; el mínimo es ${min} s (agrega ~${Math.ceil((min - est) / R.palabra)} palabras).`);
+    if (est > max) E.push(`${P}: dura unos ${est.toFixed(0)} s estimados; el máximo de un sketch es ${max} s (quita ~${Math.ceil((est - max) / R.palabra)} palabras).`);
+    if (sketch) revisarSketch(ep, P, E, A);
   }
   return { errores: E, avisos: A };
+}
+// Reglas propias del sketch: conflicto desde la primera línea, una sola petición de «like y seguir» y nada de pedir comentarios
+function revisarSketch(ep, P, E, A) {
+  const ls = ep.escenas.flatMap((e) => e.lineas || []), con = ls.filter((l) => l.texto), pide = con.filter((l) => /(?<!\p{L})like(?!\p{L})/iu.test(l.texto) && /(?<!\p{L})(s[ií]g(a|an|ue|uen)(nos|me|l[ao]s?)?|segu(í|i|ime|inos|il[ao]s?|ir|irnos))(?!\p{L})/iu.test(l.texto));
+  if (!ls[0]?.texto || (ls[0].antes ?? 0) > 0.3) E.push(`${P}: el sketch arranca con alguien hablando (la primera línea lleva texto y «antes» ≤ 0,3).`);
+  if (pide.length !== 1) E.push(`${P}: la petición de like y seguir va una sola vez, dicha por un personaje (hay ${pide.length}).`);
+  else if (con.indexOf(pide[0]) < con.length / 3) E.push(`${P}: la petición de like y seguir va después de haber dado risa, no al principio.`);
+  for (const l of con) if (/(?<!\p{L})(coment(a|á|en|e|ame|anos|enme)(?!\p{L})|etiquet|compart(e|í|an|ilo|elo|ime)(?!\p{L})|m[aá]nd(á|a|e|en)sel[oa])/iu.test(l.texto)) E.push(`${P}: «${l.texto}» pide comentar, etiquetar o compartir.`);
+  if (new Set(con.map((l) => l.quien || 'narrador')).size < 2) A.push(`${P}: habla un solo personaje; la comedia de situación funciona mejor con dos.`);
 }
 const limpia = (w) => String(w).toLocaleLowerCase('es').replace(/[^\p{L}\p{N}]/gu, '');
 function revisarEstado(o, donde, id, E, fondo) {
@@ -135,10 +159,12 @@ export function motorDeVoz(spec, { respaldo = process.env.MOTOR2D_RESPALDO ?? 's
   return null;
 }
 // «pronunciar»: { "3:17": "tres diecisiete" } → lo que dice la voz; el subtítulo conserva el texto escrito
-export function pronunciado(g, texto) { let x = String(texto); for (const [a, b] of Object.entries(g.pronunciar || {})) x = x.split(a).join(b); return x; }
+// En los sketches se sesea («decime» → «desime»): la voz local lee el español con la z de España y aquí los personajes son hondureños
+const sesear = (x) => x.replace(/c(?=[eiéí])/g, 's').replace(/C(?=[eiéí])/g, 'S').replace(/z/g, 's').replace(/Z/g, 'S');
+export function pronunciado(g, texto) { let x = String(texto); for (const [a, b] of Object.entries(g.pronunciar || {})) x = x.split(a).join(b); return g.tipo === 'sketch' ? sesear(x) : x; }
 function sintetizar(lineas, g, cacheDir, log) {
   const grupos = new Map();
-  for (const l of lineas) { const sp = motorDeVoz(vozDe(g, l.quien)); l.vozUsada = sp; if (!sp) continue; const k = JSON.stringify([sp.voz, sp.velocidad]); if (!grupos.has(k)) grupos.set(k, { sp, ls: [] }); grupos.get(k).ls.push(l); }
+  for (const l of lineas) { if (!l.texto) continue; const base = vozDe(g, l.quien); if (l.velocidad) base.velocidad = l.velocidad; if (l.tono != null) base.tono += l.tono; const sp = motorDeVoz(base); l.vozUsada = sp; if (!sp) continue; const k = JSON.stringify([sp.voz, sp.velocidad]); if (!grupos.has(k)) grupos.set(k, { sp, ls: [] }); grupos.get(k).ls.push(l); }
   fs.mkdirSync(cacheDir, { recursive: true });
   for (const { sp, ls } of grupos.values()) {
     const falta = [];
@@ -182,29 +208,31 @@ function tiempos(texto, dur, audio) {
 export function compilar(g, n, { voz = true, cacheDir, log = (m) => process.stderr.write(m), soloEscenas = null } = {}) {
   let ep = g.episodios[n - 1]; if (!ep) throw new Error(`No existe la parte ${n}.`);
   const fragmento = !!soloEscenas;
+  const R = ritmoDe(g), sketch = g.tipo === 'sketch';
   if (fragmento) ep = { ...ep, portada: null, escenas: soloEscenas.map((i) => { const es = ep.escenas[i - 1]; if (!es) throw new Error(`La parte ${n} no tiene escena ${i}.`); return es; }) };
-  const personajes = Object.fromEntries(Object.entries(g.personajes || {}).map(([id, d]) => [id, normalizar(id, d)]));
+  const personajes = Object.fromEntries(Object.entries(g.personajes || {}).map(([id, d]) => [id, normalizar(id, d, { comico: sketch })]));
   const lineas = [];
   ep.escenas.forEach((es, k) => (es.lineas || []).forEach((l, j) => lineas.push({ ...l, quien: l.quien || 'narrador', escena: k, j })));
   PRON = g.pronunciar || {};
   if (voz) sintetizar(lineas, g, cacheDir, log);
   for (const l of lineas) { const fl = l.filtro || (l.quien !== 'narrador' && vozDe(g, l.quien).filtro); if (l.audio && fl) l.audio = filtrarVoz(l.audio, fl); }
-  const usoRespaldo = lineas.some((l) => l.vozUsada?.respaldo), sinVoz = lineas.some((l) => !l.audio);
+  const usoRespaldo = lineas.some((l) => l.vozUsada?.respaldo), sinVoz = lineas.some((l) => l.texto && !l.audio);
   const escenas = []; let t = 0;
   for (const [k, es] of ep.escenas.entries()) {
     const tr = es.transicion || (k === 0 ? 'corte' : 'negro'), ini = t;
-    t += k === 0 ? 0.25 : tr === 'corte' ? 0.25 : tr === 'flash' ? 0.3 : 0.7;
+    t += sketch ? (k === 0 ? 0.06 : tr === 'corte' || tr === 'flash' ? 0.03 : 0.5) : k === 0 ? 0.25 : tr === 'corte' ? 0.25 : tr === 'flash' ? 0.3 : 0.7;
     const ls = lineas.filter((l) => l.escena === k);
     for (const l of ls) {
-      t += l.antes ?? (l === ls[0] ? 0 : 0.28);
-      const d = l.audio ? l.audio.length / SR : palabrasDe(l.texto).length * SEG_POR_PALABRA + 0.2;
+      if (l.silencio != null) { l.ini = t; l.fin = t + l.silencio; l.palabras = []; l.texto = ''; t = l.fin; continue; } // pausa cómica: nadie habla y la música se corta
+      t += l.antes ?? (l === ls[0] ? R.primera : R.antes);
+      const d = l.audio ? l.audio.length / SR : palabrasDe(l.texto).length * R.palabra + R.extra;
       l.ini = t; l.fin = t + d; l.palabras = tiempos(l.texto, d, l.audio).map((w) => ({ ...w, start: w.start + t, end: w.end + t }));
-      t = l.fin + (l.pausa ?? 0.3);
+      t = l.fin + (l.pausa ?? R.pausa);
     }
-    t += es.cola ?? 0.6;
+    t += es.cola ?? R.cola;
     escenas.push({ k, spec: es, ini, fin: t, transicion: tr, fondo: FONDOS[es.fondo] });
   }
-  const finHistoria = t, tarjeta = fragmento ? 0.4 : g.tipo === 'serie' ? 3.2 : 2.4, dur = finHistoria + tarjeta;
+  const finHistoria = t, tarjeta = sketch ? 0 : fragmento ? 0.4 : g.tipo === 'serie' ? 3.2 : 2.4, dur = finHistoria + tarjeta;
   // Acciones → eventos con tiempo absoluto
   const efectos = [], relampagos = [], eventos = [];
   const tiempoDe = (l, en) => {
@@ -228,17 +256,19 @@ export function compilar(g, n, { voz = true, cacheDir, log = (m) => process.stde
     if (ac.efecto === 'puerta' && ac.abrir !== 0) efectos.push({ t: ta, nombre: 'puerta', v: 0.8 });
   }
   if (ep.portada?.relampago) { relampagos.push(0.02); efectos.push({ t: 0.6, nombre: 'trueno', v: 0.8 }); }
-  if (!fragmento) efectos.push({ t: finHistoria + 0.05, nombre: 'cierre', v: 0.9 });
+  if (!fragmento && !sketch) efectos.push({ t: finHistoria + 0.05, nombre: 'cierre', v: 0.9 });
   // Ambiente por escena (+ lluvia) y música (intensidad por escena, con rampa)
   const ambientes = [];
   for (const e of escenas) {
     const sp = e.spec, a = e.ini, b = e.fin + (e === escenas.at(-1) ? tarjeta : 0.3);
-    ambientes.push({ a, b, tipo: sp.ambiente || ({ cuarto_noche: 'cuarto', sala: 'cuarto',  dormitorio: 'cuarto', estudio: 'cuarto', pasillo: 'cuarto', cocina: 'zumbido', escalera: 'cuarto', ventana_lluvia: 'cuarto', oficina: 'zumbido', hospital: 'monitor', atico: 'viento', casa_noche: 'grillos', bosque: 'viento', carretera: 'viento', sotano: 'zumbido' })[sp.fondo] || 'cuarto', v: 0.9 });
+    ambientes.push({ a, b, tipo: sp.ambiente || e.fondo?.ambiente || ({ cuarto_noche: 'cuarto', sala: 'cuarto',  dormitorio: 'cuarto', estudio: 'cuarto', pasillo: 'cuarto', cocina: 'zumbido', escalera: 'cuarto', ventana_lluvia: 'cuarto', oficina: 'zumbido', hospital: 'monitor', atico: 'viento', casa_noche: 'grillos', bosque: 'viento', carretera: 'viento', sotano: 'zumbido' })[sp.fondo] || 'cuarto', v: 0.9 });
     if (sp.lluvia) ambientes.push({ a, b, tipo: 'lluvia', v: typeof sp.lluvia === 'number' ? sp.lluvia : 1 });
   }
   const niveles = escenas.map((e) => ({ a: e.ini, b: e.fin, v: e.spec.musica === 'silencio' ? -1 : e.spec.musica ?? 0.35 }));
   const cambiosMusica = eventos.filter((e) => e.musica != null).map((e) => ({ t: e.t, v: e.musica === 'silencio' ? -1 : e.musica }));
+  const mudos = lineas.filter((l) => l.silencio != null && l.musica !== true).map((l) => [l.ini, l.fin]);
   const intensidad = (tt) => {
+    if (mudos.some(([a, b]) => tt >= a && tt < b)) return -1;
     if (tt > finHistoria) return 0.9;
     let v = niveles.find((x) => tt >= x.a && tt < x.b)?.v ?? 0.3;
     for (const c of cambiosMusica) if (tt >= c.t && c.t >= (niveles.find((x) => tt >= x.a && tt < x.b)?.a ?? 0)) v = c.v;

@@ -3,6 +3,7 @@
 // susurro, subida) y la mezcla final con la voz (la música y el ambiente bajan cuando alguien habla).
 import { SR, azar, clamp } from './util.mjs';
 import { pistaSuspenso } from '../musica.mjs';
+import { SONIDOS_COMICOS, AMBIENTES_COMICOS, pistaComica } from './sonido-comico.mjs';
 
 const ruidoBlanco = (r) => r() * 2 - 1;
 function env(x, a, d) { return Math.min(1, x / Math.max(1e-4, a)) * Math.exp(-x / d); }
@@ -136,6 +137,7 @@ export const SONIDOS = {
     for (let i = 0; i < n && s + i < buf.length; i++) { const x = i / SR, k = x / dur, w = ruidoBlanco(r); lp += 0.06 * (w - lp); fase += 2 * Math.PI * (90 - 40 * k) / SR; const cerca = Math.exp(-((k - 0.5) ** 2) / 0.03);
       buf[s + i] += v * cerca * (0.5 * lp + 0.25 * Math.sin(fase)) + v * 0.05 * Math.sin(2 * Math.PI * (1900 - 300 * k) * x) * (k < 0.3 ? 1 - k / 0.3 : 0); } }
 };
+Object.assign(SONIDOS, SONIDOS_COMICOS);
 export const NOMBRES_SONIDOS = Object.keys(SONIDOS);
 
 /* ---------- ambientes (se suman bajo todo, por escena) ---------- */
@@ -151,6 +153,7 @@ export const AMBIENTES = {
     for (let t = a + 0.7; t < b; t += 1.6 + r() * 2.5) { const s = Math.floor(t * SR), n = Math.floor(0.09 * SR), f = 3200 + r() * 1200; for (let i = 0; i < n && s + i < buf.length; i++) buf[s + i] += v * 0.02 * Math.sin(2 * Math.PI * (f + 900 * i / n) * i / SR) * Math.sin(Math.PI * i / n); } },
   silencio() {}
 };
+Object.assign(AMBIENTES, AMBIENTES_COMICOS);
 // Ambiente por defecto de cada fondo (más «lluvia» si la escena tiene lluvia)
 export const AMBIENTE_FONDO = { sala_ventanal: 'cuarto', edificio_noche: 'viento', ventana_cerca: 'viento', porteria: 'cuarto', depto_vacio: 'viento', entretecho: 'viento', calle_noche: 'viento', sala_vieja: 'cuarto', cocina_vieja: 'zumbido', panaderia: 'calle', calle_barrio: 'calle', cruce_escuela: 'calle', depto_moderno: 'calle', casa_quemada: 'viento', comedor: 'cuarto', dormitorio: 'cuarto', estudio: 'cuarto', pasillo: 'cuarto', cocina: 'zumbido', escalera: 'cuarto', ventana_lluvia: 'cuarto', oficina: 'zumbido', hospital: 'monitor', atico: 'viento', casa_noche: 'grillos', bosque: 'viento', carretera: 'viento', sotano: 'zumbido' };
 
@@ -216,12 +219,13 @@ export const FILTROS_VOZ = ['telefono', 'pared', 'eco', 'casete', 'radio'];
 
 /* ---------- mezcla ---------- */
 // voces: [{ t, audio }] · efectos: [{ t, nombre, v }] · ambientes: [{ a, b, tipo, v }] · intensidad(t) para la música
-export function mezclar({ dur, voces, efectos, ambientes, intensidad, semilla = 7, musica = true }) {
+export function mezclar({ dur, voces, efectos, ambientes, intensidad, semilla = 7, musica = true, comica = false }) {
   const n = Math.ceil(dur * SR), voz = new Float32Array(n), fondo = new Float32Array(n), mus = new Float32Array(n);
   for (const v of voces) { const s = Math.floor(v.t * SR); for (let i = 0; i < v.audio.length && s + i < n; i++) if (s + i >= 0) voz[s + i] += v.audio[i] * (v.v ?? 1); }
   for (const a of ambientes) (AMBIENTES[a.tipo] || AMBIENTES.silencio)(fondo, a.a, a.b, (a.v ?? 1) * 0.8);
   for (const e of efectos) if (SONIDOS[e.nombre]) SONIDOS[e.nombre](fondo, e.t, e.v ?? 1, undefined, e);
-  if (musica) pistaSuspenso(mus, dur, { semilla, SR, intensidad, volumen: 0.8 });
+  if (musica && comica) pistaComica(mus, dur, { semilla, SR, intensidad, volumen: 0.75 });
+  else if (musica) pistaSuspenso(mus, dur, { semilla, SR, intensidad, volumen: 0.8 });
   // Agachar música y ambiente bajo la voz (seguidor de envolvente con ataque rápido y salida lenta)
   const out = new Float32Array(n); let seg = 0;
   for (let i = 0; i < n; i++) { const a = Math.abs(voz[i]); seg = a > seg ? seg + (a - seg) * 0.01 : seg * 0.99993; const k = 1 - 0.5 * clamp(seg * 4); out[i] = voz[i] + (mus[i] * 0.55 + fondo[i] * 0.8) * k + fondo[i] * 0.2 * (1 - k); }
