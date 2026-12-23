@@ -3,7 +3,7 @@
   "titulo": "La dieta empieza el lunes",
   "gancho": "Cuando estás a dieta, pero hay baleadas",
   "descripcion": "Una sencilla, por favor. Bueno, casi. Humor catracho con personajes inventados.",
-  "fondo": "calle_barrio",
+  "fondo": "puesto_baleadas",
   "personajes": ["oscar", "lupe"],
   "lineas": [
     "oscar (orgullo): Lupe, estoy a dieta. Deme una baleada *sencilla*.",

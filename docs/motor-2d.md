@@ -248,6 +248,14 @@ El validador rechaza un sketch si:
 | `bus` | puerta, izq, centro, der, fondo | paisaje_bus (`parado`), asientos_bus, barra_bus |
 | `sala_dia` | puerta, centro, izq, der, sofa | ninguno; `equipaje` (maletas y gallina) se agrega con `"nuevo": true` |
 | `velorio` | izq, centro, der, fondo | ninguno |
+| `puesto_baleadas` | mostrador, cliente, centro | `mesa_baleadas` (plancha con humo, masa y frijoles) |
+| `puesto_frutas` | mostrador, cliente, centro | `mesa_frutas` |
+| `gimnasio` | centro, izq, der | ninguno |
+| `salon` (de belleza) | centro, izq, der | ninguno |
+
+En los puestos, quien vende va detrás de la mesa: el que tenga oficio vendedor, cocinero o pulpero, o el que lleve `"puesto": "casa"`. Objetos sueltos para la raíz del guion corto: `perro`, `zapato_regalo` y `bola_cristal`, p. ej. `"objetos": [{ "id": "perro", "x": 0.5, "y": 0.87, "delante": true }]`.
+
+La primera toma se acomoda sola para que la etiqueta del gancho no pise el rótulo del fondo (tabla `LETRERO` de `corto.mjs`: si agregas un fondo con rótulo alto, ponlo ahí).
 
 Un objeto con `capa` (0–1) se dibuja entre los actores según su `z`: quien tenga una `z` mayor queda detrás (por ejemplo, la señora detrás del mostrador).
 

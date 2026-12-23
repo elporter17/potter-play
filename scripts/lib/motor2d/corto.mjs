@@ -7,7 +7,8 @@ import { FONDOS } from './fondos.mjs';
 import { OBJETOS_MANO } from './comedia.mjs';
 import { CICLOS } from './poses.mjs';
 import { resolverElenco, oficioDe } from './elenco.mjs';
-import { azar, hash } from './util.mjs';
+import { azar, hash, H } from './util.mjs';
+import { PLANOS } from './guion.mjs';
 
 export const HASHTAGS_SKETCH = ['honduras', 'humorcatracho', 'catrachos', 'comedia', 'sketch'];
 const PRONUNCIAR = { like: 'laik' };
@@ -55,7 +56,12 @@ const LUGARES = {
   banco: { casa: { x: 0.68, z: 0.62, de: ['cajero', 'jefe', 'oficinista'] }, otros: { 1: [[0.3, 0.16]], 2: [[0.13, 0.1], [0.4, 0.22]], 3: [[0.08, 0.1], [0.26, 0.24], [0.45, 0.12]] } },
   oficina_dia: { casa: { x: 0.76, z: 0.28, de: ['jefe', 'abogado'] }, otros: { 1: [[0.33, 0.18]], 2: [[0.24, 0.2], [0.5, 0.08]], 3: [[0.14, 0.24], [0.34, 0.08], [0.54, 0.2]] } }
 };
+for (const f of ['puesto_baleadas', 'puesto_frutas']) LUGARES[f] = { ...LUGARES.pulperia, casa: { ...LUGARES.pulperia.casa, de: ['vendedor', 'cocinero', 'pulpero'] } };
 const BUS = [[0.24, 0.08, false], [0.47, 0.2, true], [0.76, 0.22, true], [0.93, 0.5, true]];
+// Letreros del fondo que la etiqueta del gancho (y 195–365 en pantalla) taparía a medias en la primera toma: «baja», la
+// toma baja y el letrero (que empieza en ese y) queda entre la etiqueta y las cabezas; «sube», termina en ese y y queda encima
+const LETRERO = { pulperia: { baja: 462 }, puesto_baleadas: { baja: 462 }, puesto_frutas: { baja: 462 }, oficina_dia: { sube: 530 } };
+const libra = (fondo, plano) => { const l = LETRERO[fondo], z = PLANOS[plano]; return l && z < 1.5 ? { y: +(((l.baja ?? l.sube) + (H / 2 - (l.baja ? 400 : 196)) / z) / H).toFixed(4) } : {}; };
 const FUERTES = new Set(['reclamar', 'brazos_abiertos', 'negar', 'señalar', 'manos_cintura']);
 
 const sinTilde = (s) => s.toLocaleLowerCase('es').replace(/[áéíóúñ]/g, (c) => 'aeioun'['áéíóúñ'.indexOf(c)]);
@@ -176,7 +182,7 @@ function dirigir(es, g, donde, { ultima, r }) {
     else if (I.plano === 'primer' || I.plano === 'busto') c = cerca(q, I.plano);
     else if (I.plano === 'amplio' || cerrados >= 2 || (remate && cerrados > 0)) c = abierto(q, oye);
     else c = cerca(q);
-    if (i === 0) c = { ...c, acercar: 0.25 };
+    if (i === 0) c = { ...c, acercar: 0.25, ...libra(es.fondo, c.plano) };
     // Quien habla
     if (!lejos) {
       const lleva = l.con || (P[q].lleva ?? null), suelta = !l.con && mano[q] && mano[q] !== P[q].lleva; if (l.con) mano[q] = l.con; else if (suelta) mano[q] = P[q].lleva || null;
