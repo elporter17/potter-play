@@ -1,5 +1,5 @@
 {
-  "nota": "Sketches aprobados, en el orden en que salen (uno por día, el mismo en las 4 redes). Para aprobar uno del banco: su slug al final de «sketches». «publicados» dice en qué redes ya salió a mano ({ \"slug\": [\"tt\"] }; redes: fb, ig, tt, yt): ahí no se repite, y si está en las 4 se salta entero. node scripts/serie2d.mjs --tipo sketch --cola dice qué queda.",
+  "nota": "Sketches aprobados, en el orden en que salen (uno por día, el mismo en las 4 redes). Para aprobar uno del banco: su slug al final de «sketches». «publicados» dice en qué redes ya salió a mano ({ \"slug\": [\"tt\"] }; redes: fb, ig, tt, yt): ahí no se repite, y si está en las 4 se salta entero. «fechas» fija el único día de un sketch ({ \"slug\": \"AAAA-MM-DD\" }): sale ese día o no sale; los demás rellenan los días libres. node scripts/serie2d.mjs --tipo sketch --cola dice qué queda.",
   "horaTikTok": "20:45",
   "sketches": [
     "sketch-fiado",
@@ -16,8 +16,16 @@
     "sketch-la-direccion",
     "sketch-el-aumento",
     "sketch-la-dieta",
-    "sketch-la-abuela-y-el-banco"
+    "sketch-la-abuela-y-el-banco",
+    "sketch-fin-de-ano",
+    "sketch-regreso-a-la-chamba",
+    "sketch-dia-de-reyes"
   ],
+  "fechas": {
+    "sketch-fin-de-ano": "2027-01-01",
+    "sketch-regreso-a-la-chamba": "2027-01-04",
+    "sketch-dia-de-reyes": "2027-01-05"
+  },
   "publicados": {
     "sketch-fiado": ["tt"],
     "sketch-ya-voy-llegando": ["tt"],

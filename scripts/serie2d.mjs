@@ -36,7 +36,7 @@ import { delDia, ahoraHN, minutos } from './lib/horario.mjs';
 import {
   COLAS, DIR, REDES, MAX_SEG, AVISO_DIAS, leerCola, partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas,
   leerEstado, guardarEstado, cambiarEstado, hoyHN, textoPost, tituloYouTube, etiquetas, nombreDe,
-  leerPublicados, aMano, enBanco, COLA_TELEGRAM, faltaTelegram, fechasPrevistas, fechaLarga, horaTikTok
+  leerPublicados, leerFechas, aMano, enBanco, COLA_TELEGRAM, faltaTelegram, fechasPrevistas, fechaLarga, horaTikTok
 } from './lib/serie2d-cola.mjs';
 
 const o = parseCli({
@@ -49,7 +49,7 @@ const SALIDA = path.join(ROOT, 'out', C.pieza);
 const log = (m) => process.stderr.write(m);
 const NOMBRE = { fb: 'Facebook', ig: 'Instagram', tt: 'TikTok', yt: 'YouTube' };
 const publicados = leerPublicados(DIR, C);
-const partes = () => partesDeCola(leerCola(DIR, C), publicados);
+const partes = () => partesDeCola(leerCola(DIR, C), publicados, leerFechas(DIR, C));
 // Los sketches escritos que esperan aprobación, para el aviso de cola corta
 const banco = () => { if (!esSketch) return ''; const b = enBanco(); return b.length ? ` En el banco esperan ${b.length}: ${b.map((s) => s.replace('sketch-', '')).join(', ')}.` : ' El banco está vacío: hay que escribir más.'; };
 
@@ -124,7 +124,7 @@ async function prepararVideo() {
   if (!item) { avisoExtra(esSketch ? `📭 Sketches: la cola está vacía (${fecha}); hoy no sale ninguno.${banco()}` : `📭 Series 2D: la cola está vacía (${fecha}); hoy no sale ninguna parte. Agrega una serie a historias2d/cola.json.`); log('Cola vacía\n'); return null; }
   if (nueva || (o.parte && seco)) {
     // El avance del día se guarda UNA vez, antes de renderizar: un render de respaldo o una red que llega tarde ven la misma parte
-    estado = await cambiarEstado((e) => { e.dias[fecha] = { clave: item.clave, slug: item.slug, parte: item.parte, partes: item.partes, titulo: item.titulo, gancho: item.gancho, final: item.final, ...(esSketch ? { tipo: 'sketch', descripcion: item.descripcion, hashtags: item.hashtags } : {}), asignada: new Date().toISOString(), redes: {} }; }, local);
+    estado = await cambiarEstado((e) => { e.dias[fecha] = { clave: item.clave, slug: item.slug, parte: item.parte, partes: item.partes, titulo: item.titulo, gancho: item.gancho, final: item.final, ...(esSketch ? { tipo: 'sketch', descripcion: item.descripcion, hashtags: item.hashtags } : {}), ...(item.fija ? { fija: item.fija } : {}), asignada: new Date().toISOString(), redes: {} }; }, local);
     log(`Parte de ${fecha}: ${item.titulo} ${item.parte}/${item.partes} (${item.clave})\n`);
   }
   const d = estado.dias[fecha];
@@ -252,12 +252,12 @@ async function publicar() {
 }
 
 async function mostrarCola() {
-  const estado = await leerEstado(local), ps = partes(), hechas = salidas(estado);
+  const estado = await leerEstado(local), ps = partes(), hechas = salidas(estado), previstas = fechasPrevistas(ps, estado, fecha);
   console.log(`Cola de ${esSketch ? 'sketches' : 'series 2D'} (${fecha}): quedan ${resumenCola(estado)} contando hoy si aún no salió`);
   for (const p of ps) {
     const dias = Object.entries(estado.dias).filter(([, d]) => d.clave === p.clave);
     const redes = REDES.map((r) => { const x = dias.map(([, d]) => d.redes?.[r]).find((v) => v?.ok || v?.omitido); return `${r}:${x?.ok ? '✓' : x?.omitido || aMano(publicados, p.slug, r) ? '–' : '·'}`; }).join(' ');
-    console.log(`${hechas.has(p.clave) ? '✓' : ' '} ${p.clave.padEnd(24)} ${dias.map(([f]) => f).join(',').padEnd(12)} ${redes}`);
+    console.log(`${hechas.has(p.clave) ? '✓' : ' '} ${p.clave.padEnd(24)} ${(dias.map(([f]) => f).join(',') || previstas[p.clave] || 'perdido').padEnd(12)} ${redes}${p.fija ? '  (día fijo)' : ''}`);
   }
 }
 

@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { COLAS, DIR, REDES, partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas, leerCola, leerPublicados, aMano, enBanco, textoPost, tituloYouTube, nombreDe, etiquetas, faltaTelegram, fechasPrevistas, fechaLarga, COLA_TELEGRAM } from './serie2d-cola.mjs';
+import { COLAS, DIR, REDES, partesDeCola, parteDelDia, pendientesDeRed, diasRestantes, salidas, leerCola, leerPublicados, leerFechas, aMano, enBanco, textoPost, tituloYouTube, nombreDe, etiquetas, faltaTelegram, fechasPrevistas, fechaLarga, COLA_TELEGRAM } from './serie2d-cola.mjs';
 import { PIEZAS, EXTRAS, NOMBRES, NOMBRE_PIEZA, claveDe, redesDe } from './horario.mjs';
 
 const C = COLAS.sketch, sk = (slug) => ({ slug, tipo: 'sketch', titulo: slug.toUpperCase(), gancho: 'G', descripcion: 'D.', hashtags: ['honduras', 'comedia'] });
@@ -42,6 +42,41 @@ test('publicado a mano en una red: ahí no se repite, en las demás sí sale y l
 
 test('publicado a mano en las 4 redes: se salta entero', () => {
   assert.deepEqual(partesDeCola(TRES, { a: REDES }).map((p) => p.clave), ['b#1', 'c#1']);
+});
+
+const FIJO = { b: '2027-01-01' };
+test('día fijo: sale solo su día, delante de los demás, que rellenan los libres', () => {
+  const partes = partesDeCola([sk('a'), sk('b'), sk('c'), sk('d')], {}, FIJO), estado = { dias: {} }, orden = [];
+  for (const f of ['2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03']) { const { item } = parteDelDia(partes, estado, f); orden.push(item?.clave || null); if (item) estado.dias[f] = dia(item.clave, pub('fb')); }
+  assert.deepEqual(orden, ['a#1', 'b#1', 'c#1', 'd#1']);
+});
+
+test('día fijo perdido: se salta y nunca sale tarde, ni entero ni en la red que faltó', () => {
+  const partes = partesDeCola(TRES, {}, FIJO), a = { '2026-12-31': dia('a#1', pub('fb', 'ig')) };
+  assert.equal(parteDelDia(partes, { dias: a }, '2027-01-02').item.clave, 'c#1'); // ese día no corrió nada
+  const fallo = { dias: { ...a, '2027-01-01': { ...dia('b#1', { fb: { ok: false, status: 'error' } }), fija: '2027-01-01' } } };
+  assert.equal(parteDelDia(partes, fallo, '2027-01-02').item.clave, 'c#1'); // corrió y falló en todas
+  assert.equal(pendientesDeRed(fallo, 'ig', '2027-01-01').length, 1); assert.deepEqual(pendientesDeRed(fallo, 'ig', '2027-01-02'), []);
+  assert.equal(parteDelDia(partes, { dias: { ...a, '2027-01-02': dia('c#1', pub('fb')) } }, '2027-01-03').item, null);
+  assert.equal(diasRestantes(partes, { dias: a }, '2027-01-02'), 1); // el perdido no cuenta
+});
+
+test('día fijo: el sketch normal que falló la víspera espera al siguiente día libre', () => {
+  const partes = partesDeCola(TRES, {}, FIJO), estado = { dias: { '2026-12-31': dia('a#1') } };
+  assert.equal(parteDelDia(partes, estado, '2027-01-01').item.clave, 'b#1');
+  estado.dias['2027-01-01'] = { ...dia('b#1', pub('fb')), fija: '2027-01-01' }; assert.equal(parteDelDia(partes, estado, '2027-01-02').item.clave, 'a#1');
+});
+
+test('día fijo: las fechas previstas lo dejan en su día y no lo prevén si ya pasó', () => {
+  const partes = partesDeCola(TRES, {}, FIJO);
+  assert.deepEqual(fechasPrevistas(partes, { dias: {} }, '2026-12-31'), { 'b#1': '2027-01-01', 'a#1': '2026-12-31', 'c#1': '2027-01-02' });
+  assert.deepEqual(fechasPrevistas(partes, { dias: {} }, '2027-01-02'), { 'a#1': '2027-01-02', 'c#1': '2027-01-03' });
+});
+
+test('los días fijos de la cola real existen, están en la cola y no se repiten', () => {
+  const fechas = leerFechas(DIR, C), slugs = leerCola(DIR, C).map((g) => g.slug), dias = Object.values(fechas);
+  assert.ok(Object.keys(fechas).every((s) => slugs.includes(s))); assert.ok(dias.every((f) => /^\d{4}-\d\d-\d\d$/.test(f) && !Number.isNaN(Date.parse(f)))); assert.equal(new Set(dias).size, dias.length);
+  assert.equal(fechas['sketch-dia-de-reyes'], '2027-01-05');
 });
 
 test('el banco lista los sketches que no están en la cola', () => {

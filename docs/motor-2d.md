@@ -339,6 +339,7 @@ Un sketch por día, el mismo en las 4 redes, con el mismo código y las mismas r
 
 - **Cola**: `historias2d/cola-sketches.json`. Los `sketch-*.json` que no están en `sketches` son el **banco**: esperan aprobación y no salen. Aprobar uno es agregar su slug al final de la lista.
 - **Ya publicado a mano**: `"publicados": { "sketch-fiado": ["tt"] }`. En esas redes no se repite; en las demás sí sale. Con las 4 redes, se salta entero.
+- **Día fijo**: `"fechas": { "sketch-dia-de-reyes": "2027-01-05" }` (además de estar en `sketches`). Ese día sale delante de los demás, que rellenan los días libres. Si el día se pierde, entero o en una red, ahí ya no sale: nunca tarde. `--cola` muestra la fecha prevista de cada uno.
 - **TikTok, a mano**: TikTok no acepta publicación directa (falta la auditoría de Direct Post, `docs/AUDITORIA-DIRECT-POST.md`). El render del día manda por Telegram el video y, aparte, el texto para copiar con la fecha y la hora sugeridas (`horaTikTok` en la cola). `--telegram --cuantos 7` manda de una vez los próximos 7 para programar la semana en TikTok Studio. No se manda lo que ya consta en TikTok ni lo ya enviado (kv `sketch2d:telegram`). Si Telegram falla, la publicación sigue y lo reintenta la siguiente corrida.
 - **Piezas**: `rendersketch2d` (madrugada), `sketch2d` (un renglón por red: fb, ig y yt) y `telegramsketch2d` (la tanda, un renglón por semana).
 - **Estado**: kv `sketch2d:estado`.
