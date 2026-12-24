@@ -64,6 +64,8 @@ function sensible(texto = '') {
   return null;
 }
 const RE_CORRIGE = /\b(falso|fake|mentira|mientes|no es cierto|no es verdad|no es asi|esta(n|ba|ban)? mal|error|equivocad\w*|incorrect\w*|no creo|no coincide|exager\w*|invent\w*|depende|en realidad|corrijo|correccion|deberias)\b/;
+// Dice que algo del video está mal: broma y además Telegram, por si tiene razón (lo pidió el dueño, 2026-12-24)
+const RE_ERROR = /\b(falso|fake|mentira|no es cierto|no es verdad|no es asi|esta(n|ba|ban)? mal|error|equivocad\w*|incorrect\w*)\b/;
 // Lo que se manda por Telegram (antes de 2026-11-06 a un «¿Seguro?» le llegó un «¡gracias!»). Se usa también con lo
 // que alguien sigue escribiendo debajo de una respuesta de la cuenta
 export function delicado(texto = '') {
@@ -143,7 +145,7 @@ export function tipoCharla(texto, clave = { modo: 'charla' }, contexto = '') {
   if (RE.gracias.test(t)) return 'gracias';
   if (RE.aprendi.test(t)) return 'aprendi';
   if (formato === 'cronometro' && /\b(si pude|pude|logre|lo hice|clavad[oa]|exacto|a la primera|10([.,]0+)?)\b/.test(t)) return 'logro';
-  if (formato === 'prefieres' && esEleccion(t)) return 'eleccion';
+  if (formato === 'prefieres' && esEleccion(t)) return /^([a-d]\b[\s,.;:)-]*){2,}$/.test(t) ? 'elecciones' : 'eleccion';
   if (RE.elogio.test(t) && !/\b(no|ni|ningun[oa]?|nada)\b/.test(t)) return 'elogio';
   return 'generico';
 }
@@ -208,7 +210,7 @@ export function evaluar(clave, texto) {
 }
 
 // Qué hacer con un comentario: { accion: 'responder', v, tipo } | { accion: 'like', tipo } | { accion: 'telegram',
-// motivo } | { accion: 'nada', motivo }. red: 'facebook' | 'instagram' (en Facebook los emojis sueltos solo llevan
+// motivo, v? } (con v, además se contesta) | { accion: 'nada', motivo }. red: 'facebook' | 'instagram' (en Facebook los emojis sueltos solo llevan
 // «me gusta»: así contesta una persona; en Instagram la API no deja dar «me gusta» a un comentario).
 // contexto: el título del video (en «¿Qué prefieres?», «Pizza» es una elección)
 export function decidir(texto, clave = { modo: 'charla' }, { red, contexto = '' } = {}) {
@@ -221,7 +223,8 @@ export function decidir(texto, clave = { modo: 'charla' }, { red, contexto = '' 
   if (corto) return red === 'facebook' ? { accion: 'like', tipo: 'emoji' } : { accion: 'responder', v: { charla: true, tipo: 'emoji', animo: /[😂🤣😆😹💀☠]/u.test(limpio) ? 'risa' : /[😭😢😔😞🥲😩😫😓🤯]|😮‍💨/u.test(limpio) ? 'pena' : 'bien' }, tipo: 'emoji' };
   if (FAMILIA.test(norm(limpio)) && !BENDICION.test(norm(limpio)) && !RE.saludo.test(norm(limpio))) return { accion: 'telegram', motivo: 'habla de su familia' };
   // Una duda o corrección no es un caso de broma, aunque traiga sus palabras
-  const caso = /\?/.test(limpio) || limpio.length > 140 || RE_CORRIGE.test(norm(limpio)) ? null : casoDe(limpio);
+  let caso = limpio.length > 140 || RE_CORRIGE.test(norm(limpio)) ? null : casoDe(limpio);
+  if (caso && !caso.preguntas && /\?/.test(limpio)) caso = null;
   // Una respuesta al reto (acierto, fallo, puntaje, un nombre que cumple)
   if (!['charla', 'debate'].includes(clave.modo)) {
     const v = evaluar(clave, limpio);
@@ -233,7 +236,8 @@ export function decidir(texto, clave = { modo: 'charla' }, { red, contexto = '' 
     // En los debates casi todo es la respuesta de la persona (aunque lleve «?» o diga «está mal»): se le contesta sin
     // decir quién tiene razón; los comentarios largos sí van por Telegram
     if (clave.modo === 'debate' && !/largo/.test(tipo)) return { accion: 'responder', v: { debate: true }, tipo: 'debate' };
-    return { accion: 'telegram', motivo: tipo.slice(9) };
+    const motivo = tipo.slice(9), broma = motivo === 'corrección o desacuerdo' && limpio.length <= 140 && RE_ERROR.test(norm(limpio));
+    return { accion: 'telegram', motivo, ...(broma ? { v: { charla: true, tipo: 'correccion' } } : {}) };
   }
   if (clave.modo === 'debate' && ['generico', 'facil', 'dificil'].includes(tipo)) return { accion: 'responder', v: { debate: true }, tipo: 'debate' };
   // No se entendió: nada de frases de relleno. En Facebook, un «me gusta»; en Instagram te llega para que contestes tú

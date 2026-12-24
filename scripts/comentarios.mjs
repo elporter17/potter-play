@@ -6,7 +6,8 @@
 // cuenta (data/respuestas-usadas.json), ni a la misma persona (data/respuestas-por-persona.json); como mucho 2
 // respuestas por persona en cada corrida. Al final imprime cuántos comentarios hubo de cada tipo (solo números).
 // Cada comentario se mira una sola vez (data/comentarios-respondidos.json) y no se contesta lo que no es una respuesta.
-// Los delicados (dudas, correcciones, temas sensibles…: delicado() en lib/respuestas.mjs) y lo que alguien sigue
+// Las frases están en data/respuestas-banco.json. Lo que no se entiende, los delicados (dudas, temas sensibles…:
+// delicado() en lib/respuestas.mjs; a las correcciones además se les contesta con broma) y lo que alguien sigue
 // escribiendo debajo de una respuesta de la cuenta NO se contestan solos: llegan por Telegram y los contestas tú
 // (respondes al mensaje del bot; api/telegram.js lo deja en la cola y esta corrida lo publica).
 // Permisos del token: pages_read_user_content y pages_manage_engagement (Facebook), instagram_manage_comments.
@@ -114,12 +115,12 @@ async function enlaceDe(p, c) {
   return null;
 }
 let avisosHoy = 0; // como mucho 6 avisos por corrida (los demás, en la siguiente)
-async function avisarDelicado(p, c, { motivo, raiz, sigue }) {
+async function avisarDelicado(p, c, { motivo, raiz, sigue, broma }) {
   if (avisosHoy >= 6) return false;
   const enlace = await enlaceDe(p, raiz || c), red = p.red === 'facebook' ? 'fb' : 'ig';
   // En los videos 3D: una respuesta sugerida con las fuentes del guion (video3d/guiones/cola)
   const sugerencia = sugerirRespuesta(guionDe({ id: p.clave?.guion, titulo: p.titulo }), c.texto, red === 'ig' ? c.usuario || '' : '');
-  const texto = `💬 <b>Comentario para que contestes tú</b> (${esc(motivo)})\n📍 ${NOMBRE_RED[p.red]} · ${enlace ? `<a href="${esc(enlace)}">${esc(p.titulo || 'la publicación')}</a>` : esc(p.titulo || 'una publicación')}\n${sigue ? `🧵 Sigue la conversación con ${esc(c.usuario || 'alguien')}. Antes la cuenta le dijo: «${esc((raiz.propias.at(-1) || '').slice(0, 160))}»\n` : ''}👤 ${esc(c.usuario || 'Alguien')}\n«${esc(c.texto.slice(0, 600))}»${sugerencia ? `\n\n💡 Respuesta sugerida (con las fuentes del video):\n«${esc(sugerencia)}»` : ''}\n\n↩️ <b>Responde a este mensaje</b> con tu texto y lo publico (en unos minutos)${sugerencia ? ', o toca «Usar la sugerida»' : ''}.\n🆔 ${red} ${(raiz || c).id}${red === 'ig' && c.usuario ? ` ${c.usuario}` : ''}`;
+  const texto = `💬 <b>Comentario para que contestes tú</b> (${esc(motivo)})\n📍 ${NOMBRE_RED[p.red]} · ${enlace ? `<a href="${esc(enlace)}">${esc(p.titulo || 'la publicación')}</a>` : esc(p.titulo || 'una publicación')}\n${sigue ? `🧵 Sigue la conversación con ${esc(c.usuario || 'alguien')}. Antes la cuenta le dijo: «${esc((raiz.propias.at(-1) || '').slice(0, 160))}»\n` : ''}👤 ${esc(c.usuario || 'Alguien')}\n«${esc(c.texto.slice(0, 600))}»${sugerencia ? `\n\n💡 Respuesta sugerida (con las fuentes del video):\n«${esc(sugerencia)}»` : ''}${broma ? '\n\n🤡 El bot le contesta con una broma. Si tiene razón, contéstale tú también.' : ''}\n\n↩️ <b>Responde a este mensaje</b> con tu texto y lo publico (en unos minutos)${sugerencia ? ', o toca «Usar la sugerida»' : ''}.\n🆔 ${red} ${(raiz || c).id}${red === 'ig' && c.usuario ? ` ${c.usuario}` : ''}`;
   const teclado = { inline_keyboard: [...(sugerencia ? [[{ text: '✅ Usar la sugerida', callback_data: `cm|s|${red}|${(raiz || c).id}` }]] : []), [...(p.red === 'facebook' ? [{ text: '👍 Me gusta', callback_data: `cm|l|${red}|${c.id}` }] : []), { text: '🙈 Ocultar', callback_data: `cm|o|${red}|${c.id}` }, { text: '✅ Ignorar', callback_data: 'cm|i' }]] };
   if (await telegram(texto, { teclado })) { avisados.add(c.id); avisosHoy++; return true; }
   return false;
@@ -192,7 +193,12 @@ for (const p of publicaciones) {
     const d = decidir(c.texto, p.clave, { red: p.red, contexto: p.titulo });
     tipos[d.tipo || d.accion] = (tipos[d.tipo || d.accion] || 0) + 1;
     // Dudas, correcciones, temas delicados, críticas…: no se contestan solos, te llegan por Telegram (una vez)
-    if (d.accion === 'telegram') { if (!avisados.has(c.id) && !o['dry-run']) await avisarDelicado(p, c, { motivo: d.motivo }); console.log(`${p.red} · ${p.titulo} → para ti (${d.motivo})`); continue; }
+    if (d.accion === 'telegram') {
+      if (!avisados.has(c.id) && !o['dry-run']) await avisarDelicado(p, c, { motivo: d.motivo, broma: !!d.v });
+      console.log(`${p.red} · ${p.titulo} → para ti (${d.motivo})`);
+      // Una corrección además se contesta con broma, pero solo si el aviso te llegó (si no, se intenta en la próxima)
+      if (!d.v || (!avisados.has(c.id) && !o['dry-run'])) continue;
+    }
     if (d.accion === 'nada') { vistos.add(c.id); console.log(`${p.red} · ${p.titulo} → sin respuesta (${d.motivo})`); continue; }
     // Como mucho 2 respuestas por persona en cada corrida (lo demás, en la próxima): nadie recibe una ráfaga
     const persona = c.autor ? `${p.red}:${c.autor}` : null;

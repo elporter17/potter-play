@@ -1,6 +1,30 @@
 {
-  "_nota": "Banco de respuestas a comentarios. Tono elegido por el dueño (2026-12-24): broma y picar un poco, con cariño; se vale «alv», «we» y «maje», no «no jodas» ni «carajo». «casos»: si el comentario trae una de esas palabras (sin tildes, tal cual), se usa una de esas frases. {n} y {max}: puntaje; {lugar}: de dónde saludan. Nunca pedir que comenten, compartan o etiqueten. Lo que no encaja en nada te llega por Telegram.",
+  "_nota": "Banco de respuestas a comentarios. Tono elegido por el dueño (2026-12-24): broma y picar un poco, con cariño; se vale «alv», «we» y «maje», no «no jodas» ni «carajo». «casos»: si el comentario trae una de esas palabras (sin tildes, tal cual), se usa una de esas frases («preguntas»: true = también si lo pregunta). {n} y {max}: puntaje; {lugar}: de dónde saludan. Nunca pedir que comenten, compartan o etiqueten. «correccion»: se contesta con broma y además te llega por Telegram. Lo que no encaja en nada solo te llega por Telegram.",
   "casos": [
+    { "id": "no-entendio",
+      "palabras": ["no entendi","no entiendo","no le entendi","no le entiendo","no entendi nada","no se entiende"],
+      "frases": [
+        "Nosotros tampoco, pero quedó bonito 🤣",
+        "Míralo otra vez, sin parpadear 👀😂",
+        "Dale otra vuelta, a la segunda cae 😂",
+        "Tranqui, a la primera nadie entiende nada, we 🤣"
+      ] },
+    { "id": "ia", "preguntas": true,
+      "palabras": ["es ia","es una ia","es pura ia","hace una ia","hace la ia","hecho con ia","hecha con ia","hechos con ia","hecho por ia","con ia","voz de ia","usan ia","inteligencia artificial"],
+      "frases": [
+        "La IA no sufre tanto como nosotros 😭🤣",
+        "La voz sí; las malas ideas son nuestras 😂",
+        "Bip bop, no sé de qué hablas 🤖😂",
+        "La voz es de robot, la vergüenza es nuestra 🤖🤣"
+      ] },
+    { "id": "de-donde", "preguntas": true,
+      "palabras": ["de donde son","de donde eres","de donde sos","de que pais son","de que pais eres","de que pais es","de donde es la pagina","de donde es esta pagina"],
+      "frases": [
+        "De Honduras, maje 🇭🇳😎",
+        "Del país de las baleadas 🇭🇳😋",
+        "De Honduras, donde la baleada es religión 🇭🇳😂",
+        "Catrachos, a mucha honra 🇭🇳💙"
+      ] },
     { "id": "velocidad",
       "palabras": ["x2","x 2","doble velocidad","velocidad 2"],
       "frases": [
@@ -154,8 +178,18 @@
     "{N}, aprobado 😌",
     "{N} entra perfecto ✅"
   ],
-  "eleccion": [
+  "elecciones": [
     "Dos de esas te las discuto 👀",
+    "Elegiste sin pensarlo, ¿verdad? 🤣",
+    "Con esa lista ya sabemos todo de ti 👀😂",
+    "Ibas bien hasta la última 😂",
+    "Alguien aquí no está de acuerdo contigo 👀",
+    "Lista guardada como evidencia 🤣",
+    "Alv, ni una dudaste 😂",
+    "Hay una ahí que no te perdonamos, we 👀🤣",
+    "No juzgamos… bueno, tantito 😂"
+  ],
+  "eleccion": [
     "Elegiste sin pensarlo, ¿verdad? 🤣",
     "Con esa elección ya sabemos todo de ti 👀😂",
     "Valiente, we 😂",
@@ -200,6 +234,14 @@
       "Al final del video salen todas. No vale adelantar 🤣"
     ]
   },
+  "correccion": [
+    "Uy, lo mandamos a revisión 👀😂",
+    "Alv, ahorita lo revisamos 👀",
+    "Llamando al VAR 📺😂",
+    "Ya pusimos a alguien a revisar eso, we 🤓",
+    "Si nos equivocamos, fue el pasante 😂 Lo revisamos",
+    "Queda bajo investigación 🕵️😂"
+  ],
   "critica": [
     "Y aun así te quedaste a comentar 👀😂",
     "Auch 😭😂 anotado",

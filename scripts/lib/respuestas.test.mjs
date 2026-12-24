@@ -46,7 +46,7 @@ const CASOS = [
   ['Siguen igual de fáciles xddd', PUNTAJE12, 'Banderas', 'instagram', 'responder', 'facil'],
   ['Re facil, con x2 lo hize', PUNTAJE12, 'Banderas', 'instagram', 'responder', 'velocidad'],
   ['Si pude 10', CHARLA, 'Detén el video en 10.00', 'instagram', 'responder', 'logro'],
-  ['D, B, D, C, D, B, A, A.', CHARLA, 'Elige uno, elimina uno', 'instagram', 'responder', 'eleccion'],
+  ['D, B, D, C, D, B, A, A.', CHARLA, 'Elige uno, elimina uno', 'instagram', 'responder', 'elecciones'],
   ['las única 2 que elijjo es pausar el tiempo y retroceder al pasado', CHARLA, '¿Qué prefieres?', 'instagram', 'responder', 'eleccion'],
   ['3/ los refranes no me se ni 1', PUNTAJE8, 'Adivina con emojis', 'instagram', 'responder', 'puntaje'],
   ['no es nada fácil', PUNTAJE8, 'x', 'instagram', 'responder', 'dificil'],
@@ -54,6 +54,9 @@ const CASOS = [
   ['mi primo vive por ahí', CHARLA, 'x', 'instagram', 'telegram', 'no lo entendí bien'],
   ['mi primo vive por ahí', CHARLA, 'x', 'facebook', 'like', 'generico'],
   ['8/8 y no hice trampa', PUNTAJE8, 'x', 'instagram', 'responder', 'puntaje'],
+  ['No entendí 😅', PUNTAJE8, 'x', 'instagram', 'responder', 'no-entendio'],
+  ['¿Esto lo hace una IA?', CHARLA, 'x', 'instagram', 'responder', 'ia'],
+  ['¿De dónde son?', CHARLA, 'x', 'instagram', 'responder', 'de-donde'],
   ['no me gustó', PUNTAJE8, 'x', 'instagram', 'responder', 'critica'],
   ['soy muy malo para esto', PUNTAJE8, 'x', 'instagram', 'responder', 'dificil'],
   ['mi hijo de 5 años sacó 6', PUNTAJE8, 'x', 'instagram', 'telegram', 'habla de su familia'],
@@ -97,6 +100,12 @@ test('el puntaje usa el número que dijo la persona', () => {
   const d = decidir('saqué 7 de 10', PUNTAJE10, { red: 'instagram' });
   assert.deepEqual(d.v, { puntaje: 7 });
   for (let i = 0; i < 20; i++) { const m = mensaje(d.v, PUNTAJE10); assert.ok(!/\{|\}/.test(m), m); }
+});
+
+test('una corrección se contesta con broma y además te llega; una duda solo te llega', () => {
+  const d = decidir('La 3 está mal', PUNTAJE8, { red: 'instagram' });
+  assert.equal(d.accion, 'telegram'); assert.ok(BANCO.correccion.includes(mensaje(d.v, PUNTAJE8)));
+  for (const t of ['¿Por qué la 3 es la B?', 'depende de cómo lo veas', 'no entendí, ¿por qué es la B?']) { const x = decidir(t, PUNTAJE8, { red: 'instagram' }); assert.equal(x.accion, 'telegram', t); assert.equal(x.v, undefined, t); }
 });
 
 test('puntajes como los escribe la gente', () => {
