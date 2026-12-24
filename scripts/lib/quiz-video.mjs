@@ -153,10 +153,11 @@ function marca(ctx, tema, y) {
 }
 // Etiqueta tipo píldora (formato de la pregunta)
 function pildora(ctx, texto, y, tema, s = 1) {
-  ctx.font = font(400, 42, BLACK); const w = ctx.measureText(texto).width + 70;
+  ctx.font = font(400, 42, BLACK); for (let t = 42; ctx.measureText(texto).width > W - 200 && t > 26;) ctx.font = font(400, (t -= 2), BLACK); // que nunca se salga de la pantalla
+  const w = ctx.measureText(texto).width + 70;
   escala(ctx, s, W / 2, y + 40, () => {
     caja(ctx, (W - w) / 2, y, w, 80, 40, tema.acento);
-    ctx.fillStyle = '#111'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = font(400, 42, BLACK); ctx.fillText(texto, W / 2, y + 43);
+    ctx.fillStyle = '#111'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(texto, W / 2, y + 43);
   });
 }
 // Cuenta atrás: un círculo que se vacía con el número en el centro
