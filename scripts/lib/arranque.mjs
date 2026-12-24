@@ -51,7 +51,7 @@ export function hiloCorto(clave, op = {}, { maxInicio = Infinity } = {}) {
 export const rondaDelMedio = (n) => (n < 3 ? -1 : Math.min(n - 2, Math.max(1, Math.ceil(n / 2) - 1)));
 // Cuándo entra el remate en su ronda: al acabarse el reloj (no quita tiempo de pensar); si la ronda revela la respuesta con
 // una animación, cuando termina de revelarla
-export const inicioRemate = (e) => (e.revelaEnRonda || (e.piensa != null && e.sinReloj && e.fijo) || e.piensa == null ? Math.max(e.dur - 0.25, 0.5) : (e.escribe || 0) + e.piensa + (e.muestra ? 1.1 : 0.2));
+export const inicioRemate = (e) => (e.revelaEnRonda || e.revelaTras || (e.piensa != null && e.sinReloj && e.fijo) || e.piensa == null ? Math.max(e.dur - 0.25, 0.5) : (e.escribe || 0) + e.piensa + (e.muestra ? 1.1 : 0.2));
 
 // ---------- el arranque rápido ----------
 const CUADRO = 1 / 30, aCuadro = (t) => Math.round(t / CUADRO) * CUADRO;

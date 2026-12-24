@@ -393,7 +393,7 @@ const ESCENAS = {
       } else bloque(ctx, fit(ctx, e.texto, W - 220, 320, { from: 70, to: 38, peso: 700 }), W / 2, 445, 320);
       yOp = 830;
     }
-    if (sin) sinOpciones(ctx, e, lt, e.geo || e.bandera ? 1090 : 960);
+    if (sin) sinOpciones(ctx, e, lt, e.geo || e.bandera ? 1110 : 960); // al revelar, ahí mismo sale la respuesta
     else e.opciones.forEach((op, i) => {
       const y = yOp + i * 150, ok = i === e.respuesta, s0 = back((lt - 0.15 - i * 0.08) / 0.35);
       const s = s0 * (revela && ok ? 1 + 0.06 * back(rt / 0.3) : 1);
@@ -406,6 +406,7 @@ const ESCENAS = {
     });
     alfa(ctx, 1);
     if (!revela && !e.sinReloj) reloj(ctx, W / 2, 1335 + (e.bandera || e.geo ? 25 : 0), 62, e.piensa - lt, e.piensa, e.tema);
+    else if (sin) FX.confeti(ctx, W / 2, 1100, rt, { n: 45, semilla: (e.idx || 0) + 3 });
     else sello(ctx, `¡ES LA ${'ABC'[e.respuesta]}!`, VERDE, rt, 1335 + (e.bandera || e.geo ? 25 : 0));
   },
   // Elegir entre banderas: gemelas («¿cuál es Rumania?») o «¿cuál es la real?» (las otras están al revés, en espejo o
@@ -608,9 +609,11 @@ const ESCENAS = {
     else {
       const s = back(rt / 0.35);
       escala(ctx, s, W / 2, 1060, () => {
-        caja(ctx, 70, 950, W - 140, 220, 40, VERDE, '#fff', 5);
-        bloque(ctx, fit(ctx, e.respuesta, W - 220, 170, { from: 76, to: 40, peso: 700 }), W / 2, 975, 170);
+        caja(ctx, 70, 940, W - 140, 250, 48, VERDE, '#fff', 6);
+        ctx.font = font(700, 40); ctx.fillStyle = 'rgba(255,255,255,0.92)'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('LA RESPUESTA ES', W / 2, 985);
+        bloque(ctx, fit(ctx, e.respuesta, W - 220, 150, { from: 88, to: 40, peso: 400, fam: BLACK }), W / 2, 1022, 150);
       });
+      FX.confeti(ctx, W / 2, 1060, rt, { n: 45, semilla: (e.idx || 0) + 3 });
     }
   },
   // Noticia: categoría, titular grande y, debajo, el resumen corto (entra un poco después); medio y fecha al pie
@@ -683,17 +686,20 @@ const ESCENAS = {
       ctx.restore();
     }
     if (oculto) {
-      const w = (W - 140 - 48) / 3;
+      const w = (W - 140 - 48) / 3, revela = lt >= e.piensa && !e.ocultar;
       e.opciones.forEach((op, i) => {
         const sx = back((rt - 0.3 - i * 0.08) / 0.3); if (sx <= 0.01) return;
-        const x = 70 + i * (w + 24);
-        escala(ctx, sx, x + w / 2, 1290, () => {
-          caja(ctx, x, 1240, w, 100, 50, 'rgba(255,255,255,0.16)', null);
+        const x = 70 + i * (w + 24), ok = revela && i === e.respuesta;
+        alfa(ctx, revela && !ok ? 0.3 : 1);
+        escala(ctx, sx * (ok ? 1 + 0.06 * back((lt - e.piensa) / 0.3) : 1), x + w / 2, 1290, () => {
+          caja(ctx, x, 1240, w, 100, 50, ok ? VERDE : 'rgba(255,255,255,0.16)', ok ? '#fff' : null, 4);
           const t = `${'ABC'[i]}) ${op}`; let k = 44; ctx.font = font(700, k); while (ctx.measureText(t).width > w - 30 && k > 24) { k -= 2; ctx.font = font(700, k); }
           ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(t, x + w / 2, 1292);
         });
       });
-      reloj(ctx, W / 2, 1400, 46, e.piensa - lt, e.piensa - e.ver, e.tema);
+      alfa(ctx, 1);
+      if (!revela) reloj(ctx, W / 2, 1400, 46, e.piensa - lt, e.piensa - e.ver, e.tema);
+      else sello(ctx, `¡ES LA ${'ABC'[e.respuesta]}!`, VERDE, lt - e.piensa, 1425);
     }
   },
   // Retos nuevos (scripts/lib/retos/*.mjs): el módulo dibuja el contenido; aquí van la píldora de nivel, el reloj y el sello
@@ -710,7 +716,7 @@ const ESCENAS = {
       // opciones no son las de los vasos); con confeti al revelar
       // e.selloTras: el sello espera a que termine la animación de la revelación (la chispa de las cuerdas, el zoom…)
       const rs = lt - e.piensa - (e.selloTras || 0);
-      if (rs >= 0) { FX.confeti(ctx, W / 2, y, rs, { n: 45, semilla: (e.idx || 0) + 3 }); sello(ctx, e.sello || `¡ES LA ${'ABCD'[e.respuesta]}!`, VERDE, rs, y); }
+      if (rs >= 0) { FX.confeti(ctx, W / 2, y, rs, { n: 45, semilla: (e.idx || 0) + 3 }); if (!e.sinOpciones) sello(ctx, e.sello || `¡ES LA ${'ABCD'[e.respuesta]}!`, VERDE, rs, y); }
     } else if (m.conRespuesta === false) sello(ctx, e.sello || '¿CUÁL ELEGISTE?', '#7b4bb7', lt - e.piensa, y);
   },
   cierre(ctx, e, lt) {
@@ -730,8 +736,17 @@ function forma(ctx, tipo, color, cx, cy, r) {
   ctx.fillStyle = color; ctx.fill(); ctx.lineJoin = 'round'; ctx.lineWidth = Math.max(4, r * 0.1); ctx.strokeStyle = '#1d1d2b'; ctx.stroke();
 }
 // Opciones A/B/C(/D) una debajo de otra (las usan los retos nuevos); con la respuesta en verde si no es modo difícil
-// Modo «sin opciones» (2026-12-05): en lugar de A/B/C, un letrero; las respuestas salen todas al final del video
+// Modo «sin opciones» (2026-12-05): en lugar de A/B/C, un letrero; al acabarse el tiempo, ahí mismo sale la respuesta en verde
 function sinOpciones(ctx, e, lt, y) {
+  if (lt >= e.piensa && !e.ocultar) {
+    escala(ctx, back((lt - e.piensa) / 0.3), W / 2, y, () => {
+      caja(ctx, 70, y - 95, W - 140, 235, 48, VERDE, '#fff', 6);
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.font = font(700, 40); ctx.fillStyle = 'rgba(255,255,255,0.92)'; ctx.fillText('LA RESPUESTA ES', W / 2, y - 53);
+      bloque(ctx, fit(ctx, e.opciones[e.respuesta], W - 220, 160, { from: 92, to: 40, peso: 400, fam: BLACK }), W / 2, y - 30, 160);
+    });
+    return alfa(ctx, 1);
+  }
   const s = back((lt - 0.2) / 0.4); if (s <= 0.01) return;
   escala(ctx, s, W / 2, y, () => {
     caja(ctx, 130, y - 95, W - 260, 190, 48, 'rgba(0,0,0,0.35)', e.tema.acento, 5);
@@ -1119,7 +1134,7 @@ function prepararVoz(escenas, log, { voz = true, estimar = false } = {}) {
 function colocarVoz(e) {
   const ps = e._piezas.filter((p) => !p.fuera), propias = ps.filter((p) => p.clase === 'escena');
   if (e.tipo === 'linea') { e.pisoVoz = propias.length ? e._piezas.length * (VOZ_PASO + Math.max(...propias.map((p) => p.largo)) + 1.8) : 0; e.dur = Math.max(e._durBase, e.pisoVoz); return; }
-  if (e.arranque) { const g = ps.find((p) => p.clase === 'gancho'); e.arranque.dice = g?.largo; e._arr = tiempoArranque(e, { voz: g?.largo, propia: propias.length > 0 }); }
+  if (e.arranque) { const g = ps.find((p) => p.clase === 'gancho'); e.arranque.dice = g?.largo; e._arr = tiempoArranque(e, { voz: g?.largo, propia: propias.length > 0 && !e.revelaTras }); }
   const corre = e._arr?.corre || 0, T = e._arr ? e._arr.T + 0.03 : 0;
   e.dur = e._durBase + corre;
   let fin = 0, cola = 0;

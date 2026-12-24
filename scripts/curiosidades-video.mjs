@@ -35,6 +35,7 @@ import { hoyHN } from './lib/video3d-cola.mjs';
 import { ponerFondos, guardarStock } from './lib/stock.mjs';
 import { textoConTono, vozConTono, tonoDe, nivelReto } from './lib/tono.mjs';
 import { arranqueDe, respuestaEnVideo, PORTADA_MAX, INICIO_MAX, redTono, hiloCorto, rondaDelMedio, inicioRemate } from './lib/arranque.mjs';
+import { dichoDe } from './lib/dicho.mjs';
 import { avisoExtra } from './lib/video3d-cola.mjs';
 import * as GEO from './lib/geo-retos.mjs';
 import { RETOS } from './lib/retos/index.mjs';
@@ -529,7 +530,8 @@ function memoriaVideo() {
 
 // ---------- modo difícil (2026-11-29: «dijeron que estaban muy fáciles») ----------
 // A todos los retos: intro «subimos el nivel», menos tiempo, ningún nivel FÁCIL, la última «nivel dios», las
-// respuestas NO salen en cada pregunta sino todas juntas al final (para que vean hasta el final) y un marcador al cierre.
+// respuesta sale al acabarse el tiempo de cada pregunta, grande y dicha por la voz (pedido del 2026-12-24), y un marcador al
+// cierre. RESPUESTAS_AL_FINAL=1 vuelve a lo de antes: escondidas y todas juntas al final (2026-11-29 a 2026-12-24).
 // RETOS_FACILES=1 lo apaga.
 const CON_NIVEL = new Set(['banderas', 'geo', 'retos', 'quiz', 'emojis', 'gtaquiz', 'memoria']);
 const SUBE = { 'FÁCIL 🟢': 'DIFÍCIL 🟠', 'MEDIO 🟡': 'DIFÍCIL 🟠', 'DIFÍCIL 🟠': 'IMPOSIBLE 🔴' };
@@ -554,6 +556,7 @@ const opTonoDe = (p) => ({ tipo: tipoTono(p), evitar: EVITAR_TONO, red: RED_TONO
 const fraseTono = (p) => tonoDe(claveTono(p), opTonoDe(p)).frase;
 const ganchoVoz = (p) => { const f = fraseTono(p).replace(/…$/, ''); return /[?!.]$/.test(f) ? f : `${f}.`; };
 function subirNivel(p, rapido = false) {
+  const alFinal = process.env.RESPUESTAS_AL_FINAL === '1';
   const intro = p.escenas.find((e) => e.tipo === 'intro'), fin = p.escenas.findIndex((e) => e.tipo === 'cierre');
   const c = p.escenas.filter((e) => e.piensa != null && ['vf', 'opciones', 'cuadros', 'emoji', 'visual', 'memoria', 'nuevo'].includes(e.tipo));
   if (!intro || fin < 0 || c.length < 3) return p;
@@ -563,22 +566,26 @@ function subirNivel(p, rapido = false) {
   intro._nivel = true;
   // La portada dice una sola frase; «subimos el nivel» y «respuestas al final» van escritos
   intro.voz = [ganchoVoz(p)];
-  intro.lineas = [...intro.lineas.filter((l) => l.size > 60), { texto: 'SUBIMOS EL NIVEL', size: 84, color: acento }, { texto: 'Respuestas al final 👀', size: 54, color: 'rgba(255,255,255,0.85)' }];
+  intro.lineas = [...intro.lineas.filter((l) => l.size > 60), { texto: 'SUBIMOS EL NIVEL', size: 84, color: acento }, { texto: alFinal ? 'Respuestas al final 👀' : '¿Cuántas sacas? 👀', size: 54, color: 'rgba(255,255,255,0.85)' }];
   // Trivias, banderas, geo, GTA, Honduras, logos y acertijos (no las de cálculo ni las visuales): sin opciones; solo la
-  // pregunta y el reloj, y la respuesta en el repaso del final (pedido del 2026-12-05). RETOS_CON_OPCIONES=1 las regresa.
+  // pregunta y el reloj, y después la respuesta (pedido del 2026-12-05). RETOS_CON_OPCIONES=1 las regresa.
   const TRIVIA = ['honduras', 'logos', 'acertijos'];
   if (process.env.RETOS_CON_OPCIONES !== '1') for (const e of c) if ((e.opciones?.length ?? 0) > 2 && ((e.tipo === 'opciones' && e.tema !== 'matematicas') || (e.tipo === 'nuevo' && TRIVIA.includes(e.modulo)))) e.sinOpciones = true;
   const sinOps = c.some((e) => e.sinOpciones);
-  if (sinOps) { intro.lineas[intro.lineas.length - 1].texto = 'Sin opciones 😈 · respuestas al final'; }
+  if (sinOps) { intro.lineas[intro.lineas.length - 1].texto = alFinal ? 'Sin opciones 😈 · respuestas al final' : 'Todo sin opciones 😈'; }
+  // Segundos para ver la respuesta (los retos que la animan traen los suyos)
+  if (!alFinal) for (const e of c) e.finExtra ??= e.tipo === 'visual' ? 2 : 1.6;
   // Difícil: 20 % menos de tiempo. Sin portada sobran unos segundos y vuelven al reloj (10 % menos), si el video cabe con su remate y su cierre
   const conReloj = (e, k) => e.tipo === 'memoria' || (e.tipo === 'nuevo' && (e.relojDesde || e.fijo)) ? e.piensa : Math.max(2.5, Math.round(e.piensa * k * 2) / 2);
-  const cabe = (k) => c.reduce((a, e) => a + conReloj(e, k) + (e.finExtra ?? 0.8), 0) + (p.sinRepaso ? 0 : 1.7 + 0.45 * c.length) + 10.5 <= 59, factor = rapido && cabe(0.9) ? 0.9 : 0.8;
+  const cabe = (k) => c.reduce((a, e) => a + conReloj(e, k) + (e.finExtra ?? 0.8), 0) + (p.sinRepaso || !alFinal ? 0 : 1.7 + 0.45 * c.length) + 10.5 <= 59, factor = rapido && cabe(0.9) ? 0.9 : 0.8;
   c.forEach((e, i) => {
     e.resp = respuestaDe(e);
     if (e.etiqueta) { const [niv, ...resto] = e.etiqueta.split(' · '); e.etiqueta = [SUBE[niv] || niv, ...resto].join(' · '); }
     if (i === c.length - 1) e.etiqueta = ['NIVEL DIOS 💀', ...String(e.etiqueta || '').split(' · ').slice(1)].join(' · ');
-    if (e.tipo !== 'memoria' && !(e.tipo === 'nuevo' && (e.relojDesde || e.fijo))) { e.piensa = conReloj(e, factor); e.sonidos = cuenta(e.piensa, 'pop'); }
-    e.dur = e.piensa + (e.finExtra ?? 0.8); e.ocultar = true; e.avisa = !p.sinRepaso && i < 2;
+    if (e.tipo !== 'memoria' && !(e.tipo === 'nuevo' && (e.relojDesde || e.fijo))) { e.piensa = conReloj(e, factor); e.sonidos = cuenta(e.piensa, alFinal ? 'pop' : 'bien'); }
+    e.dur = e.piensa + (e.finExtra ?? 0.8);
+    if (alFinal) { e.ocultar = true; e.avisa = !p.sinRepaso && i < 2; }
+    else if (!e.revelaEnRonda) { e.revelaTras = true; e.voz = dichoDe(e.resp, i, { mayusculas: e.tipo === 'visual' }); e.vozEn = [e.piensa + 0.15]; if (e.tipo === 'emoji') e.yRemate = 1330; }
   });
   const n = c.length, paso = 0.45, a = Math.floor(n * 0.4);
   p.escenas.splice(fin, 1,
@@ -586,11 +593,11 @@ function subirNivel(p, rapido = false) {
     { tipo: 'cierre', dur: 4.2, tema: intro.tema, y0: 470, sonidos: [[0, 'final']], 
       lineas: [{ texto: '¿CUÁNTAS SACASTE?', size: 96, color: acento }, { texto: `0 a ${a}: normal 😅`, size: 60 }, { texto: `${a + 1} a ${n - 1}: genio 🧠`, size: 60 }, { texto: `${n} de ${n}: mientes 🤥`, size: 60 }] });
   // Retos que ya revelan en cada ronda (vasos, cuerdas…: formato.sinRepaso): sin la escena de respuestas del final
-  if (p.sinRepaso) p.escenas.splice(fin, 1);
+  if (p.sinRepaso || !alFinal) p.escenas.splice(fin, 1);
   // Que las respuestas van al final se dice sobre la primera ronda (no la tapa ni le quita tiempo al reloj)
-  if (!rapido && !p.sinRepaso && !c[0].voz && c[0].tipo !== 'memoria') c[0].voz = 'Las respuestas, hasta el final.';
+  if (alFinal && !rapido && !p.sinRepaso && !c[0].voz && c[0].tipo !== 'memoria') c[0].voz = 'Las respuestas, hasta el final.';
   if (p.sinRepaso) { intro.lineas[intro.lineas.length - 1].texto = '¿Hasta qué nivel llegas? 👀'; }
-  const aviso = [rapido ? '' : nv.texto, p.sinRepaso ? '' : 'Las respuestas, al final del video.'].filter(Boolean).join(' ');
+  const aviso = [rapido ? '' : nv.texto, p.sinRepaso ? '' : alFinal ? 'Las respuestas, al final del video.' : 'La respuesta sale después de cada una.'].filter(Boolean).join(' ');
   if (aviso) p.texto = `${aviso}\n${p.texto}`;
   return p;
 }
@@ -607,7 +614,7 @@ function montarRapido(p, titulo, frase) {
   e.arranque = e.propio ? { frase } : { frase, titulo };
   // La cuenta atrás completa empieza cuando se va el gancho (los retos con tiempos propios ya la traen aparte)
   if (!e.fijo && !e.relojDesde && e.piensa != null && !['memoria', 'debate'].includes(e.tipo)) {
-    const mas = 1.1; e.arranqueEn = mas; e.piensa += mas; e.dur += mas; e.sonidos = (e.sonidos || []).map(([t, ...x]) => [t < 0.3 ? t : t + mas, ...x]);
+    const mas = 1.1; e.arranqueEn = mas; e.piensa += mas; e.dur += mas; if (e.revelaTras) e.vozEn = [e.vozEn[0] + mas]; e.sonidos = (e.sonidos || []).map(([t, ...x]) => [t < 0.3 ? t : t + mas, ...x]);
   }
   return true;
 }
@@ -666,14 +673,14 @@ function videoReto(mod, hist) {
 function mixtoVideo(hist) {
   const mods = mezclar(Object.values(RETOS).filter((m) => m.mezclable && m.conRespuesta !== false));
   if (mods.length < 4) return null;
-  // Se agregan rondas mientras quepan en 59 s (en modo difícil: intro 5 s, repaso 2,8 s + 0,45 por ronda y cierre 4,2 s);
+  // Se agregan rondas mientras quepan en 59 s (en modo difícil: intro 5 s, 1,8 s para ver y oír cada respuesta y cierre 4,2 s);
   // las largas (vasos, acertijos) dejan lugar a menos rondas. Entre 5 y 8.
-  const nuevos = {}, elegidas = [], durDe = (r) => (r.relojDesde || r.fijo ? r.piensa : Math.max(2.5, Math.round((r.piensa ?? 5) * 0.8 * 2) / 2)) + (r.finExtra ?? 0.8);
+  const nuevos = {}, elegidas = [], durDe = (r) => (r.relojDesde || r.fijo ? r.piensa : Math.max(2.5, Math.round((r.piensa ?? 5) * 0.8 * 2) / 2)) + (r.finExtra ?? 1.8);
   // Con portada (3,5 s) se apartan además 4,5 s para el remate y el cierre hablados
-  let usado = 5 + 4.2 + 2.8 + (CLASICO ? 3 : 0);
+  let usado = 5 + 4.2 + (CLASICO ? 3 : 0);
   for (const mod of mods) {
     if (elegidas.length >= 8) break;
-    const i = elegidas.length, usados = usadosDe(hist, mod.id), r = mod.crear(Math.min(4, Math.floor((i * 5) / 7)), usados, AZAR), d = durDe(r) + 0.45;
+    const i = elegidas.length, usados = usadosDe(hist, mod.id), r = mod.crear(Math.min(4, Math.floor((i * 5) / 7)), usados, AZAR), d = durDe(r);
     if (usado + d > 59 && elegidas.length >= 5) continue;
     usado += d; elegidas.push([mod, r]); usarRonda(usados, r); // solo lo que de verdad entra al video
   }
