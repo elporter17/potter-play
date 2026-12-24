@@ -586,6 +586,11 @@ function subirNivel(p, rapido = false) {
     e.dur = e.piensa + (e.finExtra ?? 0.8);
     if (alFinal) { e.ocultar = true; e.avisa = !p.sinRepaso && i < 2; }
     else if (!e.revelaEnRonda) { e.revelaTras = true; e.voz = dichoDe(e.resp, i, { mayusculas: e.tipo === 'visual' }); e.vozEn = [e.piensa + 0.15]; if (e.tipo === 'emoji') e.yRemate = 1330; }
+    // Los que muestran la respuesta con su animación (vasos, sombras…): se dice cuando ya se ve
+    else if (!e.voz) {
+      e.revelaTras = true; e.voz = /AQUÍ/.test(e.sello || '') ? 'Aquí está.' : dichoDe(e.resp, i, { solo: e.modulo === 'sombra' });
+      e.vozEn = [e.piensa + (e.selloTras ?? (e.finExtra > 3 ? e.finExtra - 1.3 : 0.6))];
+    }
   });
   const n = c.length, paso = 0.45, a = Math.floor(n * 0.4);
   p.escenas.splice(fin, 1,
