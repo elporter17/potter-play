@@ -7,8 +7,8 @@
 //             { modo: 'debate', revelar } (retos de debate, scripts/lib/debate.mjs: la respuesta la publica
 //             scripts/comentarios.mjs unas horas después)
 // 2. decidir() mira cada comentario y dice qué hacer: responder (con su tipo), solo «me gusta» (Facebook, emojis
-//    sueltos), mandarlo por Telegram para que lo contestes tú (preguntas, correcciones, temas sensibles, insultos…) o
-//    nada (spam, vacío).
+//    sueltos), mandarlo por Telegram para que lo contestes tú (preguntas, correcciones, temas sensibles, insultos… y
+//    desde 2026-12-24 todo lo que no se entiende: antes recibía un «Un saludo grande» sin relación) o nada (spam, vacío).
 // 3. mensaje() arma la respuesta con un banco grande por tipo (saludo, risa, elogio, nostalgia, puntaje…), reconoce lo
 //    que dijo la persona y no repite frases: ni en el mismo video, ni las últimas de toda la cuenta, ni las que ya le
 //    dijo a esa misma persona (comentarios.mjs pasa todas en «usadas»). Nunca pide comentar, compartir ni «juega
@@ -31,6 +31,7 @@ export function registrarRespuesta({ red, id, clave, titulo }) {
 // los demás se contestan como charla)
 export function inferirClave(descripcion = '') {
   const t = norm(descripcion);
+  if (t.includes('12 banderas')) return { modo: 'puntaje', max: 12 };
   if (t.includes('adivina las 10 banderas') || t.includes('10 cosas que no sabias')) return { modo: 'puntaje', max: 10 };
   if (t.includes('adivina con emojis')) return { modo: 'puntaje', max: 8 };
   if (t.includes('5 preguntas') || t.includes('5 retos visuales') || t.includes('de facil a god')) return { modo: 'puntaje', max: 5 };
@@ -58,10 +59,11 @@ function sensible(texto = '') {
   const t = norm(texto).replace(BENDICION, ' ');
   if (/\b(sexo|sexy|desnud\w*|nudes?|porno?|xxx|pack|culo|tetas|verga)\b/.test(t)) return 'contenido sexual';
   if (/\b(africa|pobre|pobreza|hambre|muere|muert\w*|murio|asesin\w*|enferm\w*|cancer|guerra|politic\w*|gobierno|president\w*|diputad\w*|alcald\w*|eleccion\w*|partido (nacional|liberal|libre)|religion|dios|iglesia|aborto|racis\w*|droga\w*|suicid\w*|violen\w*|abuso|robo|estafa|denuncia|reporta\w*|migra\w*|deport\w*)\b/.test(t)) return 'tema delicado';
-  if (/\b(estupid\w*|idiota\w*|tont[oa]s?|basura|porquer\w*|asco|mierda|puta\w*|put[oa]s?|pendej\w*|culer\w*|maric\w*|hdp|chinga\w*|malparid\w*|imbecil\w*|burr[oa]|feo|fea|aburrido|aburre|malo|mala calidad|no sirve)\b/.test(t)) return 'insulto o crítica';
+  if (/\b(estupid\w*|idiota\w*|tont[oa]s?|basura|porquer\w*|asco|mierda|puta\w*|put[oa]s?|pendej\w*|culer\w*|maric\w*|hdp|chinga\w*|malparid\w*|imbecil\w*|burr[oa]|feo|fea)\b/.test(t)) return 'insulto o crítica';
   if (/@potter\.?play\b|potter play/.test(t)) return 'te mencionan';
   return null;
 }
+const RE_CORRIGE = /\b(falso|fake|mentira|mientes|no es cierto|no es verdad|no es asi|esta(n|ba|ban)? mal|error|equivocad\w*|incorrect\w*|no creo|no coincide|exager\w*|invent\w*|depende|en realidad|corrijo|correccion|deberias)\b/;
 // Lo que se manda por Telegram (antes de 2026-11-06 a un «¿Seguro?» le llegó un «¡gracias!»). Se usa también con lo
 // que alguien sigue escribiendo debajo de una respuesta de la cuenta
 export function delicado(texto = '') {
@@ -69,10 +71,17 @@ export function delicado(texto = '') {
   if (!t) return null;
   const s = sensible(texto); if (s) return s;
   if (/\?|^(seguro|en serio|neta|de verdad|por que|que pasa|y si)\b/.test(t)) return 'pregunta o duda';
-  if (/\b(falso|fake|mentira|mientes|no es cierto|no es verdad|no es asi|esta mal|estan mal|error|equivocad\w*|incorrect\w*|no creo|no coincide|exager\w*|invent\w*|depende|en realidad|corrijo|correccion|deberias)\b/.test(t)) return 'corrección o desacuerdo';
+  if (RE_CORRIGE.test(t)) return 'corrección o desacuerdo';
   if (t.length > 140) return 'comentario largo';
   return null;
 }
+
+// Crítica al video, sin insultos: se contesta con broma (lo pidió el dueño, 2026-12-24). Con insulto, Telegram
+const CRITICA = /\b(aburrid[oa]s?|aburren?|que malo|muy malo|mala calidad|no sirven?|siempre (lo mismo|suben lo mismo|es lo mismo)|puro relleno|ya cansan?|no me (gust|encant)\w*)\b/;
+// Habla de sí misma («soy muy malo para esto»), no del video
+const DE_SI = /\b(soy|estoy|me siento)\b/;
+// Habla de su familia: ahí no se bromea en automático (te llega por Telegram), salvo que sea un saludo o una bendición
+const FAMILIA = /\bmis? (hij|niet|sobrin|herman|abuel|mama|papa|madre|padre|nin[oa]|bebe|espos|novi)\w*/;
 
 // ---------- qué tipo de comentario es ----------
 const soloEmoji = (s) => s.trim().length > 0 && !/[\p{L}\p{N}]/u.test(s);
@@ -81,14 +90,16 @@ const RE = {
   primero: /^(primer[oa]?|1ro|1ero|1st|first)\b/,
   risa: /\b(ja(ja)+\w*|je(je)+\w*|ji(ji)+\w*|ha(ha)+\w*|xd+|lol|lmao|jsjs\w*|kkk+)\b|🤣|😂|😆|😹/u,
   pedido: /\b(haz (uno|una|otro|otra|mas|de)|hagan (uno|una|otro|otra|mas|de)|pueden hacer|podrias hacer|podrian hacer|suban? (mas|uno|otro)|quiero ver|ojala (hagan|saquen|suban|pongan)|deberian (hacer|poner|subir|sacar)|para cuando|pongan (mas|uno|otro)|saquen (uno|otro|mas))\b/,
-  facil: /\b(muy facil|facilisim\w*|demasiado facil|que facil|super facil|bien facil|ez|easy|pan comido|regalad[oa]s?)\b/,
-  dificil: /\b(muy dificil|dificilisim\w*|bien dificil|imposible|no pude|no supe|no le atine|no atine|me fue mal|que dificil|super dificil|me quemo|me exploto la cabeza|me perdi)\b/,
+  facil: /\b(fac+i+l(es)?|facilit[oa]s?|facilon\w*|facilisim\w*|ez|easy|pan comido|regalad[oa]s?)\b/,
+  dificil: /\b(dificil(es)?|dificilisim\w*|(no|nada) (es |son |esta |estaba |estan |estaban )?(tan )?facil(es)?|imposible|perdi en la|me quede en la|no pude|no supe|no le atine|no atine|me fue mal|me quemo|me exploto la cabeza|me perdi)\b/,
   nostalgia: /\b(que tiempos|recuerdos?|mi infancia|de nin[oa]s?|cuando era nin[oa]|cuando estaba (en la escuela|pequen[oa])|yo (lo |la |los |las )?tenia|lo tuve|la tuve|los tuve|las tuve|que nostalgia|nostalgi\w*|extran[oa]|epoca|vieja escuela|old school|los 2000|los dosmil)\b/,
   aprendi: /\b(no (lo )?sabia|aprendi|ahora (ya )?(lo )?se|ni idea|que interesante|interesante|buen dato|sabia que|wow no sabia)\b/,
   saludo: /^(hola+|holi\w*|buenas|buen dia|buenos dias|buenas (tardes|noches)|saludos|que onda|q onda|que tal|hey|hi|hello)\b|\bsaludos (desde|a todos|de)\b/,
   gracias: /\b(gracias|grax|thx)\b/,
-  elogio: /\b(me encant\w*|encanta|buenisim\w*|genial\w*|excelente|que bueno|que buena|muy bueno|muy buena|bien hecho|crack|top|10\/10|10 de 10|increible|el mejor|los mejores|la mejor|me gusta|me gusto|lo maximo|bacan\w*|chever\w*|chido|macizo|brutal|tremendo|epico|hermos[oa]|bonit[oa]|lind[oa]|wow|uff|que chivo|chivo|buen contenido|buen video|sigan asi|siga asi|wao|guau)\b|❤|😍|🔥|👏|💯|🥰|💜|💙|🙌/u
+  elogio: /\b(me encant\w*|encanta|buenisim\w*|genial\w*|excelente|que bueno|que buena|muy bueno|muy buena|bien hecho|crack|top|10\/10|10 de 10|increible|el mejor|los mejores|la mejor|me gusta|me gusto|lo maximo|bacan\w*|chever\w*|chido|macizo|brutal|tremendo|epico|hermos[oa]|bonit[oa]|lind[oa]|wow|uff|que chivo|chivo|buen contenido|buen video|sigan asi|siga asi|wao|guau)\b/
 };
+// Como escribe la gente: «fasil», «dificl», «facil·les»… se leen igual que bien escritos
+const legible = (texto) => norm(texto).replace(/\bfasil/g, 'facil').replace(/\bdifisil|\bdificl\b|\bdificil?l\b/g, 'dificil').trim();
 const EN = /\b(the|you|your|this|is|it's|its|so|nice|cool|amazing|awesome|love|great|beautiful|good|guys|what|omg|very|thanks|thank|bro|really|funny|best)\b/g;
 const PT = /\b(muito|voce|obrigad[oa]|nao|parabens|demais|kkk+|que massa|eu|tambem|gostei|legal|esse|isso|vc)\b/g;
 const ES = /\b(que|el|la|los|las|de|del|es|muy|yo|mi|tu|por|para|con|no|si|bien|pero|como|una|uno|esta|eso|ya|mas|jaja\w*|gracias|hola)\b/g;
@@ -106,37 +117,62 @@ export function lugarDe(texto = '') {
 // Un comentario que solo menciona a una o dos personas (y quizá unas palabras): la gente etiqueta a sus amigos
 const soloMencion = (texto) => /^\s*(@[\w.]+\s*){1,2}(\S+\s*){0,4}$/u.test(texto);
 
+// En «¿Qué prefieres?» y «Elige uno»: «A», «D, B, D, C», «yo elijo volar», «Pizza»
+const esEleccion = (t) => /^([a-d]\b[\s,.;:)-]*)+$/.test(t) || /\b(elijo|elij+o|elegiria|prefiero|escojo|me quedo con|elimino|la primera|la segunda|el primero|el segundo)\b/.test(t) || (t.match(/\p{L}+/gu) || []).length <= 2;
+
 // Tipo de un comentario de charla (o 'telegram:<motivo>' si eso lo contestas tú)
-export function tipoCharla(texto, clave = { modo: 'charla' }) {
-  const t = norm(texto).trim();
+export function tipoCharla(texto, clave = { modo: 'charla' }, contexto = '') {
+  const t = legible(texto), formato = formatoDe(contexto);
   if (soloEmoji(texto)) return 'emoji';
   if (RE.respuestas.test(t) && clave.modo !== 'charla') return 'respuestas';
   if (BENDICION.test(t)) return 'bendicion';
   const lengua = idioma(texto); if (lengua !== 'es') return lengua;
   if (soloMencion(texto)) return 'mencion';
+  if (CRITICA.test(t) && !/\?/.test(t)) return DE_SI.test(t) ? 'dificil' : 'critica';
   if (RE.primero.test(t)) return 'primero';
   if (RE.pedido.test(t)) return 'pedido';
-  if (RE.facil.test(t)) return 'facil';
-  if (RE.dificil.test(t)) return 'dificil';
-  if (RE.risa.test(t) && t.replace(RE.risa, '').trim().length < 25) return 'risa';
+  // «no es fácil» es difícil, no fácil; «no sé, muy fácil» con una duda detrás no se contesta aquí
+  if (!/\?/.test(t) && RE.dificil.test(t)) return 'dificil';
+  if (!/\?/.test(t) && RE.facil.test(t)) return 'facil';
+  // Solo la risa (o casi): si además cuenta algo, no basta con reírse
+  if (RE.risa.test(t) && t.replace(new RegExp(RE.risa.source, 'gu'), '').replace(/[^\p{L}\p{N}]/gu, '').length < 12) return 'risa';
   if (RE.nostalgia.test(t)) return 'nostalgia';
   // «Hola, ¿cómo están?» es un saludo, no una pregunta que haya que contestar a mano
   const d = delicado(t.replace(/\s*(como (estan|estas|les va|te va|va todo)|que tal)\s*\?*/g, ' ')); if (d) return `telegram:${d}`;
   if (RE.saludo.test(t)) return lugarDe(texto) ? 'saludo-lugar' : 'saludo';
   if (RE.gracias.test(t)) return 'gracias';
   if (RE.aprendi.test(t)) return 'aprendi';
-  if (RE.elogio.test(t)) return 'elogio';
-  if (RE.risa.test(t)) return 'risa';
+  if (formato === 'cronometro' && /\b(si pude|pude|logre|lo hice|clavad[oa]|exacto|a la primera|10([.,]0+)?)\b/.test(t)) return 'logro';
+  if (formato === 'prefieres' && esEleccion(t)) return 'eleccion';
+  if (RE.elogio.test(t) && !/\b(no|ni|ningun[oa]?|nada)\b/.test(t)) return 'elogio';
   return 'generico';
 }
 
-// Puntaje solo si el número está dicho como puntaje («8», «8/10», «saqué 8», «8 de 10», «tengo 8»…) o el comentario
-// es corto: «¿por qué la 3 era la B?» no es un 3 de puntaje
-function numeroDePuntaje(texto, max) {
-  const t = norm(texto).trim();
-  const m = t.match(/(\d+)\s*(?:\/|de|out of)\s*(\d+)/) || t.match(/\b(?:saque|saco|tengo|llevo|hice|me salieron|acerte|adivine|van|fueron|puntaje|score)\s*:?\s*(\d+)/) || t.match(/\b(\d+)\s*(?:puntos|bien|buenas|correctas|aciertos|de\b)/);
-  const n = m ? +m[1] : (t.split(/\s+/).length <= 4 && !/\?/.test(t) ? +((t.match(/\d+/) || [])[0] ?? NaN) : NaN);
-  return Number.isFinite(n) && n <= max ? n : null;
+// Puntaje que dijo la persona, como lo dicen de verdad: «8», «8/10», «12\12», «saqué 8», «las 8, lo juro», «todas»,
+// «cinco», «todas menos una», «fallé 2», «ninguna»… o null. «La 3 estaba mal» habla de la pregunta 3, no es un 3.
+// Devuelve { n, max }: el máximo es el que dijo la persona si lo dijo («12/12»), o el del reto
+const NUMEROS = { cero: 0, una: 1, uno: 1, dos: 2, tres: 3, cuatro: 4, cinco: 5, seis: 6, siete: 7, ocho: 8, nueve: 9, diez: 10, once: 11, doce: 12 };
+export function puntajeDe(texto, max) {
+  const t = norm(texto).trim().replace(/\b(cero|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)\b/g, (p) => NUMEROS[p]);
+  const da = (n, m = max) => (Number.isFinite(n) && n >= 0 && n <= m && m <= 50 ? { n, max: m } : null);
+  const f = t.match(/(\d+)\s*(?:\/|\\|de|out of)\s*(\d+)/); if (f) return da(+f[1], +f[2] >= max ? +f[2] : max);
+  if (/\?|\b(mal|error|equivocada|incorrecta)\b/.test(t) && !/\d+\s*(bien|mal)\b/.test(t)) return null;
+  // Los fallos: cuántos dijo que falló
+  const casi = t.match(/\btod[oa]s (?:menos|excepto)\s+(una?|\d+|la|el)\b/) || t.match(/\b(?:falle|me equivoque|erre)\s+(?:solo\s+)?(?:en\s+)?(?:solo\s+)?(una?|\d+|la|el)\b/);
+  if (casi) return / y (la |el )?\S+/.test(t.slice(casi.index)) ? null : da(max - (/^\d/.test(casi[1]) ? +casi[1] : 1));
+  if (/^(ninguna?|0)\b/.test(t) && t.split(/\s+/).length <= 4 || /\bno (?:le )?(?:saque|atine|adivine|acerte|supe) (?:a )?ningun/.test(t)) return da(0);
+  // Todas: «todas», «saqué todas», «las 8» cuando son 8
+  if (!/\b(casi|no|ni)\b/.test(t)) {
+    if (/^tod[oa]s( (las|los|bien|buenas|correctas|perfectas|faciles|facil|obvio|\d+|we|alv|ja\w+))*$/.test(t.replace(/[^a-z0-9 ]/g, '').trim()) || /\b(saque|acerte|adivine|hice|tuve|supe)\b.{0,12}\btod[oa]s\b/.test(t)) return da(max);
+    if (new RegExp(`\\bl[ao]s ${max}\\b`).test(t)) return da(max);
+  }
+  const m = t.match(/\b(?:saque|saco|tengo|llevo|hice|me salieron|acerte|adivine|van|fueron|puntaje|score)\s*:?\s*(\d+)/) || t.match(/\b(\d+)\s*(?:puntos|bien|buenas|correctas|aciertos)/) || t.match(/^(\d+)\s*[/\\]/);
+  // «tengo 8 perros» no es un puntaje: después del número solo valen palabras de puntaje
+  if (/\d+\s+(?!puntos|pts|bien|buenas|correctas|aciertos|de\b|y\b|pero|solo|nomas|nada|facil|we\b|alv|bro|ja|xd|los\b|las\b|muy|con\b|sin\b|por)[a-z]/.test(t)) return null;
+  if (m) return da(+m[1]);
+  const nums = t.match(/\d+/g) || [];
+  if (nums.length !== 1 || t.split(/\s+/).length > 4 || /\b(la|el|pregunta|numero|nivel|en|parte)\s+\d/.test(t)) return null;
+  return da(+nums[0]);
 }
 
 // 'bien' | 'mal' | { puntaje } | { bien: nombre } | { charla } | { debate } | null (no es una respuesta al reto)
@@ -164,7 +200,7 @@ export function evaluar(clave, texto) {
       if (m) return m[1].toUpperCase() === clave.letra ? 'bien' : 'mal';
       return clave.texto && t.includes(norm(clave.texto)) ? 'bien' : null;
     }
-    case 'puntaje': { const n = numeroDePuntaje(texto, clave.max); return n == null ? null : { puntaje: n }; }
+    case 'puntaje': { const p = puntajeDe(texto, clave.max); return p && (p.max === clave.max ? { puntaje: p.n } : { puntaje: p.n, max: p.max }); }
     case 'charla': return comentarioNormal(texto) ? { charla: true } : null;
     case 'debate': return comentarioNormal(texto) ? { debate: true } : null;
     default: return null;
@@ -173,21 +209,26 @@ export function evaluar(clave, texto) {
 
 // Qué hacer con un comentario: { accion: 'responder', v, tipo } | { accion: 'like', tipo } | { accion: 'telegram',
 // motivo } | { accion: 'nada', motivo }. red: 'facebook' | 'instagram' (en Facebook los emojis sueltos solo llevan
-// «me gusta»: así contesta una persona; en Instagram la API no deja dar «me gusta» a un comentario)
-export function decidir(texto, clave = { modo: 'charla' }, { red } = {}) {
+// «me gusta»: así contesta una persona; en Instagram la API no deja dar «me gusta» a un comentario).
+// contexto: el título del video (en «¿Qué prefieres?», «Pizza» es una elección)
+export function decidir(texto, clave = { modo: 'charla' }, { red, contexto = '' } = {}) {
   const limpio = String(texto || '').trim();
   if (!limpio) return { accion: 'nada', motivo: 'vacío' };
   const sp = spam(limpio); if (sp) return { accion: 'nada', motivo: `spam (${sp})` };
   const s = sensible(limpio); if (s) return { accion: 'telegram', motivo: s };
   // Emojis sueltos o un «ok», «sí», «va»: en Facebook basta un «me gusta»; en Instagram, una respuesta cortita
   const corto = soloEmoji(limpio) || (clave.modo === 'charla' && /^(ok|okey|oki|si|sip|no|va|ya|aja|ajam|mmm+|uh|ah|eh|wow|ok+)[.!]*$/.test(norm(limpio)));
-  if (corto) return red === 'facebook' ? { accion: 'like', tipo: 'emoji' } : { accion: 'responder', v: { charla: true, tipo: 'emoji' }, tipo: 'emoji' };
+  if (corto) return red === 'facebook' ? { accion: 'like', tipo: 'emoji' } : { accion: 'responder', v: { charla: true, tipo: 'emoji', animo: /[😂🤣😆😹💀☠]/u.test(limpio) ? 'risa' : /[😭😢😔😞🥲😩😫😓🤯]|😮‍💨/u.test(limpio) ? 'pena' : 'bien' }, tipo: 'emoji' };
+  if (FAMILIA.test(norm(limpio)) && !BENDICION.test(norm(limpio)) && !RE.saludo.test(norm(limpio))) return { accion: 'telegram', motivo: 'habla de su familia' };
+  // Una duda o corrección no es un caso de broma, aunque traiga sus palabras
+  const caso = /\?/.test(limpio) || limpio.length > 140 || RE_CORRIGE.test(norm(limpio)) ? null : casoDe(limpio);
   // Una respuesta al reto (acierto, fallo, puntaje, un nombre que cumple)
   if (!['charla', 'debate'].includes(clave.modo)) {
     const v = evaluar(clave, limpio);
     if (v) return { accion: 'responder', v, tipo: v === 'bien' ? 'bien' : v === 'mal' ? 'mal' : v.puntaje != null ? 'puntaje' : 'nombre' };
   }
-  const tipo = tipoCharla(limpio, clave);
+  if (caso && clave.modo !== 'debate') return { accion: 'responder', v: { caso: caso.id }, tipo: caso.id };
+  const tipo = tipoCharla(limpio, clave, contexto);
   if (tipo.startsWith('telegram:')) {
     // En los debates casi todo es la respuesta de la persona (aunque lleve «?» o diga «está mal»): se le contesta sin
     // decir quién tiene razón; los comentarios largos sí van por Telegram
@@ -195,82 +236,46 @@ export function decidir(texto, clave = { modo: 'charla' }, { red } = {}) {
     return { accion: 'telegram', motivo: tipo.slice(9) };
   }
   if (clave.modo === 'debate' && ['generico', 'facil', 'dificil'].includes(tipo)) return { accion: 'responder', v: { debate: true }, tipo: 'debate' };
+  // No se entendió: nada de frases de relleno. En Facebook, un «me gusta»; en Instagram te llega para que contestes tú
+  if (tipo === 'generico') return red === 'facebook' ? { accion: 'like', tipo } : { accion: 'telegram', motivo: 'no lo entendí bien' };
   const lugar = tipo === 'saludo-lugar' ? lugarDe(limpio) : undefined;
   return { accion: 'responder', v: { charla: true, tipo, ...(lugar ? { lugar } : {}) }, tipo };
 }
 
 // ---------- el banco de respuestas ----------
-// Frases completas (con su emoji cuando lo necesitan). {n} {max}: puntaje · {N} {L} {modo} {pista}: nombre que cumple ·
-// {lugar}: de dónde saludan. Sin «comenta», «comparte» ni «juega otro»: se contesta a lo que dijo la persona.
-export const BANCO = {
-  perfecto: ['¡{n} de {max}! No se te escapó ni una', '¡Pleno! {n} de {max}, qué nivel 🏆', 'Todas bien, eso no lo saca cualquiera', '{n}/{max}, impecable 👏', '¡Perfecto! Se nota que sabes', '¡{max} de {max}! Me quito el sombrero 🎩', 'Ni una mala, qué crack 🔥', 'Pleno total. ¿Cuál fue la que más te hizo dudar?', '{n} de {max}, ¡de lujo!', 'Puntaje perfecto, respeto 🫡'],
-  alto: ['{n} de {max}, ¡muy bien!', '{n}/{max} está buenísimo 🔥', 'Casi pleno con {n}, se te fue por poquito', '{n} de {max}, eso es tener buen ojo 👀', 'Con {n} ya estás entre los que más saben', '{n}, ¡nada mal! 💪', '{n} de {max}, te faltó un pelito', '¡Uff, {n}! Muy buen puntaje', '{n} de {max}, ¡bien ahí! 👏', 'Con {n} de {max} ya puedes presumir 😎'],
-  medio: ['{n} de {max}, ¡bien ahí!', '{n}/{max}, nada mal 👍', '{n} de {max}, y no estaba fácil', 'Con {n} ya pasaste la prueba', '{n}, buen puntaje 👏', '{n} de {max}, ¡bien jugado!', 'Bien con esos {n}, había varias tramposas', '{n} de {max}, respetable 💪', '{n} está bien, la mitad eran para engañar 😅'],
-  bajo: ['Esta estaba pesada, no eres el único 😅', 'Lo importante es que te animaste 💪', 'Había varias tramposas, tranqui', 'Nadie nace sabiendo 😄', 'Esas engañan a cualquiera', 'Con que te hayas divertido, ya ganaste 🙌', 'Ni yo me las sabía todas la primera vez 😅', 'Tranqui, esta salió difícil de verdad', 'Hey, sin pena: estaba complicada 😅'],
-  bien: ['¡Correcto! ✅', '¡Exacto, esa era!', 'Bien visto 👀', '¡Esa es! Pocos la sacan', 'Sí, esa era 🎯', '¡Justo esa!', 'Tienes buen ojo, esa es', '¡Bingo! 🎯', 'Correctísimo ✅', '¡Esa mera!', 'Le atinaste 🎯', 'Exacto, muy bien 👏'],
-  mal: ['Uy, casi. Era otra 😅', 'Esa no era, pero estuvo cerca', 'Mmm, esa no. ¡Estaba tramposa!', 'Casi casi, pero no 😅', 'No era esa; esa engañó a muchos', 'Cerca, pero no 👀', 'Esa no, pero buen intento 💪', 'Uy, no era esa. Estaba difícil'],
-  nombre: ['{N} cumple: {L} letras y {modo} {pista}', '{N}, perfecto, cumple con todo', 'Sí, {N} tiene {L} letras ✅', '{N} va perfecto', '{N}, ese no lo había pensado 👀', '{N}, ¡muy bien!', 'Claro, {N} 🎯', '{N} entra perfecto ✅'],
-  debate: ['Anotado 📝 En unas horas sale la respuesta', 'Interesante… a ver qué dicen los demás 👀', 'Esa respuesta divide a todos', 'Buena defensa 👏', 'Guardo tu respuesta para cuando salga la solución', 'Uy, aquí hay debate 🔥', 'Ya veremos en unas horas quién acertó', '¿Y cómo llegaste a eso? 🤔', 'Hay quien piensa distinto… en unas horas lo vemos', 'Tomo nota 📝'],
-  respuestas: {
-    debate: ['Salen aquí en los comentarios en unas horas 👀', 'En unas horas las publico aquí mismo', 'Paciencia, en unas horas salen aquí abajo 😉'],
-    otras: ['Están al final del video y en la descripción (toca «más») 😉', 'Las tienes en la descripción, toca «más» 👀', 'Al final del video salen todas, y también en la descripción']
-  },
-  bendicion: ['¡Amén! Bendiciones para ti también 🙏', '¡Igualmente! Bendiciones 🙏', 'Muchas bendiciones para ti y tu familia 🙏', 'Gracias, igualmente 🙏💜', 'Amén, un abrazo 🙏'],
-  en: ['Thanks for watching! 🙌', 'Glad you liked it! 😄', 'Thanks for stopping by! ✨', 'Appreciate it, thank you! 💜', 'Thanks a lot! 🙌', 'Happy to have you here! 😄'],
-  pt: ['Valeu por assistir! 🙌', 'Que bom que você curtiu! 😄', 'Obrigado pelo carinho! 💜', 'Valeu demais! ✨', 'Que bom ter você por aqui! 🙌'],
-  primero: ['¡Llegaste antes que nadie! 🥇', '¡El primero de todos! 🥇', 'Medalla de oro para ti 🥇', 'Puntualito 🥇', 'Ni el video se había enfriado 😄🥇'],
-  mencion: ['Jaja, a ver qué dice 👀', 'Que lo vea, que lo vea 😄', 'Ojalá le guste también 😄', 'Uy, lo llamaste a la mesa 👀', 'Aquí hay espacio para todos 😄', 'Jaja, ya lo llamaste 👀'],
-  risa: ['Jajaja 😂', 'Jaja, me alegra sacarte una risa', 'Jajaja, ¿verdad? 😄', 'Jaja, eso mismo pensé', 'Jajaja, qué bueno que te hizo reír', '😂😂', 'Jaja, así es esto 😅', 'Jajaja, me ganaste la risa 😂', 'Jaja, ¡qué bueno! 😄'],
-  pedido: ['¡Buena idea! Gracias por proponerla 🙌', 'Me gusta esa idea 👀', 'Uh, buena propuesta 💡', 'Qué buena idea, gracias', 'Esa idea suena muy bien 💡', 'Interesante propuesta, gracias por decirla 🙌'],
-  aprendi: ['¿Verdad que sorprende? 🤯', 'A mí también me sorprendió cuando lo supe 🤯', 'Uno aprende algo nuevo cada día 🤓', 'Ahora ya lo sabes 😎', 'Dato para presumir en la familia 😎', 'Está bueno, ¿verdad? 🤓', 'Pocos lo saben, ahora tú sí 😎'],
-  facil: ['¡Vas sobrado! 😎', 'Para ti estaba fácil, se nota que sabes', 'Jaja, demasiado fácil para ti 😎', 'Ok, ok, eres de los que saben 😎', 'Tomamos nota: hay que subir el nivel 😅', 'Eso es tener nivel 💪'],
-  dificil: ['Uff, esa estaba pesada, no eres el único 😅', 'Sí, había varias tramposas', 'Esa engañó a mucha gente, tranqui', 'Era difícil de verdad 😅', 'No pasa nada, a todos nos pasa', 'Sí, esta salió complicada 😅'],
-  nostalgia: ['¡Qué recuerdos! 📼', 'Esos sí eran buenos tiempos', 'Uff, qué nostalgia 🥹', 'Eso nos marcó a todos 📼', 'Qué tiempos aquellos', 'Hay cosas que no se olvidan 💜', 'La mejor época 📼', 'Quién pudiera volver un ratito 🥹'],
-  saludo: ['¡Hola! Qué bueno verte por aquí 👋', '¡Buenas! Un saludo grande 👋', '¡Saludos! 🙌', '¡Hola, hola! 👋', '¡Hey! Qué gusto verte por aquí', '¡Buenas, buenas! 🙌', '¡Hola! Un abrazo 👋'],
-  'saludo-lugar': ['¡Saludos hasta {lugar}! 👋', 'Un abrazo hasta {lugar} 🙌', 'Saludos para toda la gente de {lugar} 👋', '¡Hasta {lugar} llegamos! Saludos 🙌', '¡Qué bien! Saludos para {lugar} 💜'],
-  gracias: ['¡A ti por verlo! 🙌', '¡Gracias a ti por estar aquí! 💜', 'Con mucho gusto 😄', '¡Gracias a ti! 🙌', 'Para eso estamos 😄', 'Un placer 🙌'],
-  elogio: ['¡Gracias! Qué bueno que te gustó 😄', 'Muchas gracias, se aprecia un montón 💜', '¡Gracias! Eso nos anima a seguir', 'Qué bonito leer esto, gracias 🙌', '¡Mil gracias! 🙌', 'Gracias por el apoyo 💜', 'Uff, gracias, nos alegraste el día', 'Gracias, de verdad 💜', 'Nos alegra mucho que te guste 😄'],
-  emoji: ['🙌', '💜', '😄🙌', '🔥🙌', '¡Gracias! 💜', '😎🙌', '🫶'],
-  generico: {
-    prefieres: ['Buena elección 👌', 'Difícil decidir, ¿verdad?', 'Esa la discutimos un buen rato 😅', 'Respetable elección', 'Hay opiniones para todo 😄', 'Tremendo dilema 😅', 'Yo también dudé con esa'],
-    banderas: ['Hay banderas que se parecen demasiado 😅', 'Las del final engañan a cualquiera', 'Gracias por pasarte 🙌', 'Qué bueno verte por aquí 👋'],
-    noticias: ['Gracias por leer 🙌', 'Interesante, ¿verdad?', 'Gracias por pasarte por las noticias 📰', 'Así está el día 📰'],
-    recuerdas: null, // usa «nostalgia»
-    general: ['¡Gracias por pasarte! 🙌', 'Qué bueno tenerte por aquí 💜', 'Un saludo grande 👋', 'Gracias por comentar 😄', 'Aquí andamos, gracias por estar 🙌', 'Se aprecia que te pases por aquí', 'Gracias por la buena vibra 🙌', 'Un abrazo 🙌']
-  }
-};
-const ABRE = ['', '', '', '', '', 'Uff, ', 'Oye, ', 'Mira nada más: ', 'Wow, '];
+// Las frases viven en data/respuestas-banco.json (para agregar una no se toca el código; ahí está explicado el tono)
+export const BANCO = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'respuestas-banco.json'), 'utf8'));
+// El caso de «casos» que trae una de sus palabras, o null («no hice trampa» no es «hice trampa»)
+const casoDe = (texto) => { const t = legible(texto).replace(/[^a-z0-9ñ ]+/g, ' ').replace(/\s+/g, ' '); return BANCO.casos.find((c) => c.palabras.some((p) => ` ${t} `.replace(new RegExp(`\\b(no|ni|sin|nunca) (le |lo |me |la )?${p}\\b`, 'g'), ' ').includes(` ${p} `))) || null; };
 const cap = (s) => s && s[0].toUpperCase() + s.slice(1);
 const llenar = (s, d) => s.replace(/\{(\w+)\}/g, (_, k) => d[k] ?? '');
 // La «firma» de una respuesta (sin nombres, emojis ni signos) para comparar si ya se usó
-export const firma = (s) => norm(s).replace(/@\S+/g, '').replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim();
-export const formatoDe = (contexto = '') => { const t = norm(contexto); return t.includes('recuerdas') ? 'recuerdas' : t.includes('bandera') ? 'banderas' : t.includes('prefieres') || t.includes('elige uno') ? 'prefieres' : t.includes('noticia') ? 'noticias' : 'general'; };
+export const firma = (s) => norm(s).replace(/@\S+/g, '').replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim() || String(s).trim(); // las de solo emojis se comparan tal cual
+export const formatoDe = (contexto = '') => { const t = norm(contexto); return t.includes('prefieres') || t.includes('elige uno') ? 'prefieres' : t.includes('10.00') ? 'cronometro' : 'general'; };
 
-function bancoDe(v, clave, contexto) {
-  if (v === 'bien') return [BANCO.bien, {}, true];
-  if (v === 'mal') return [BANCO.mal, {}, false];
-  if (v.debate) return [BANCO.debate, {}, false];
-  if (v.bien) return [BANCO.nombre, { N: cap(v.bien.toLowerCase()), L: clave.largo, modo: clave.empieza ? 'empieza con' : 'termina en', pista: clave.pista }, false];
-  if (v.puntaje != null) { const r = v.puntaje / clave.max; return [r === 1 ? BANCO.perfecto : r >= 0.7 ? BANCO.alto : r >= 0.4 ? BANCO.medio : BANCO.bajo, { n: v.puntaje, max: clave.max }, r >= 0.7]; }
+function bancoDe(v, clave) {
+  if (v === 'bien') return [BANCO.bien, {}];
+  if (v === 'mal') return [BANCO.mal, {}];
+  if (v.debate) return [BANCO.debate, {}];
+  if (v.caso) return [BANCO.casos.find((c) => c.id === v.caso)?.frases || null, {}];
+  if (v.bien) return [BANCO.nombre, { N: cap(v.bien.toLowerCase()), L: clave.largo, modo: clave.empieza ? 'empieza con' : 'termina en', pista: clave.pista }];
+  if (v.puntaje != null) { const max = v.max || clave.max, r = v.puntaje / max; return [r === 0 ? BANCO.cero : r === 1 ? BANCO.perfecto : r >= 0.7 ? BANCO.alto : r >= 0.4 ? BANCO.medio : BANCO.bajo, { n: v.puntaje, max }]; }
   if (v.charla) {
-    const tipo = v.tipo || 'generico';
-    if (tipo === 'respuestas') return [clave.modo === 'debate' ? BANCO.respuestas.debate : BANCO.respuestas.otras, {}, false];
-    if (tipo === 'generico') { const f = formatoDe(contexto); return [f === 'recuerdas' ? BANCO.nostalgia : BANCO.generico[f], {}, false]; }
-    return [BANCO[tipo] || BANCO.generico.general, { lugar: v.lugar }, false];
+    if (v.tipo === 'respuestas') return [clave.modo === 'debate' ? BANCO.respuestas.debate : BANCO.respuestas.otras, {}];
+    if (v.tipo === 'emoji') return [BANCO.emoji[v.animo || 'bien'], {}];
+    return [Array.isArray(BANCO[v.tipo]) ? BANCO[v.tipo] : null, { lugar: v.lugar }];
   }
   return [null];
 }
 
 // usadas: firmas que no se pueden repetir (de ese video, recientes de la cuenta y las que ya recibió esa persona; se le
 // agrega la nueva). usuario: «@nombre» (Instagram) o nombre de pila (Facebook). null si no hay qué decir
-export function mensaje(v, clave = { modo: 'charla' }, { usadas = new Set(), usuario = null, contexto = '' } = {}) {
-  const [banco, datos, abre] = bancoDe(v, clave, contexto);
+export function mensaje(v, clave = { modo: 'charla' }, { usadas = new Set(), usuario = null } = {}) {
+  const [banco, datos] = bancoDe(v, clave);
   if (!banco) return null;
   const libres = banco.filter((f) => !usadas.has(firma(llenar(f, datos))));
   const base = llenar(azar(libres.length ? libres : banco), datos);
   let s = base;
-  // Una apertura a veces (solo en aciertos y puntajes altos, y nunca dos exclamaciones seguidas)
-  if (abre && Math.random() < 0.3 && !/^[¡¿]/.test(s)) s = azar(ABRE) + s[0].toLowerCase() + s.slice(1);
   // A veces se nombra a la persona, como haría alguien que contesta a mano (nunca en los que son solo emojis)
   if (usuario && !/^[\p{Emoji_Presentation}\s]+$/u.test(s) && Math.random() < 0.35) {
     s = usuario.startsWith('@') ? `${usuario} ${s}` : `${usuario}, ${/^[¡¿]/.test(s) ? s : s[0].toLowerCase() + s.slice(1)}`;

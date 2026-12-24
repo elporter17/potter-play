@@ -1,0 +1,360 @@
+{
+  "_nota": "Banco de respuestas a comentarios. Tono elegido por el dueño (2026-12-24): broma y picar un poco, con cariño; se vale «alv», «we» y «maje», no «no jodas» ni «carajo». «casos»: si el comentario trae una de esas palabras (sin tildes, tal cual), se usa una de esas frases. {n} y {max}: puntaje; {lugar}: de dónde saludan. Nunca pedir que comenten, compartan o etiqueten. Lo que no encaja en nada te llega por Telegram.",
+  "casos": [
+    { "id": "velocidad",
+      "palabras": ["x2","x 2","doble velocidad","velocidad 2"],
+      "frases": [
+        "En x2 y todavía presume 😭🤣",
+        "¿En x2? Ya salió el presumido 🤣",
+        "A ver si en x3 sigues igual de valiente 👀",
+        "En x2, alv, deja algo para los demás 😂"
+      ] },
+    { "id": "trampa",
+      "palabras": ["hice trampa","pause el video","pausando","le puse pausa","con pausa","pausandolo"],
+      "frases": [
+        "Confesar ya es media victoria 😂",
+        "La pausa también cansa, te entendemos 🤣",
+        "Se agradece la honestidad, we 😂",
+        "Eso no cuenta… pero tampoco vimos nada 👀"
+      ] },
+    { "id": "confusion",
+      "palabras": ["decia yo","yo decia","yo pense","pense que","crei que","yo dije","yo puse","jure que","juraba que"],
+      "frases": [
+        "También sonaba lógico, no te culpo 😂",
+        "Tu respuesta tenía más sentido, la verdad 🤣",
+        "El cerebro haciendo de las suyas 😭😂",
+        "Casi nos convences de cambiarla 👀😂",
+        "Estuviste cerca… en tu corazón 🤣"
+      ] },
+    { "id": "rapido",
+      "palabras": ["muy rapido","no da tiempo","no me dio tiempo","no alcance","mas tiempo","mas lento","mas despacio"],
+      "frases": [
+        "El reloj no tiene amigos 😂",
+        "Parpadeaste, ¿verdad? 👀🤣",
+        "El tiempo también juega en tu contra 😈",
+        "Ni para respirar da, we 😂"
+      ] },
+    { "id": "siguiente",
+      "palabras": ["parte 2","parte dos","segunda parte","la siguiente parte","siguiente parte","la otra parte","que siga","continuacion"],
+      "frases": [
+        "Ya te picaste, ¿verdad? 👀",
+        "Te dejamos en lo mejor, perdón (no) 😂",
+        "Paciencia, que lo bueno se cocina lento 😈",
+        "Esa intriga era el plan 🤣"
+      ] },
+    { "id": "miedo",
+      "palabras": ["que miedo","me dio miedo","da miedo","me asuste","que susto","no voy a dormir","no duermo","escalofrios"],
+      "frases": [
+        "Hoy duermes con la luz prendida 😂",
+        "Revisa debajo de la cama, por si acaso 👀",
+        "Nosotros tampoco dormimos, we 😭🤣",
+        "Y eso que lo viste con luz 😈"
+      ] },
+    { "id": "ya-sabia",
+      "palabras": ["ya lo sabia","ya la sabia","ya sabia","eso ya se sabe","eso todos lo saben"],
+      "frases": [
+        "Ok, profe, siéntese adelante 🤣",
+        "Tú no viniste a aprender, viniste a presumir 😂",
+        "Ya salió el que sabe 👀😂",
+        "Guarda algo para los demás, we 🤣"
+      ] },
+    { "id": "cabeza",
+      "palabras": ["me dolio la cabeza","me duele la cabeza","me exploto","me quemo","mi cerebro","mi cabeza","mis neuronas","mi neurona"],
+      "frases": [
+        "Una neurona menos, pero con honor 🫡😂",
+        "Era eso o hacer tarea 🤣",
+        "Descansa a la pobre, ya cumplió 😭😂",
+        "Señal de que todavía funciona 👀"
+      ] }
+  ],
+  "perfecto": [
+    "Ajá, ¿y sin pausar? 👀😂",
+    "No te creo nada 🤣",
+    "{n} de {max}… alguien pausó el video 👀",
+    "Te salió lo Einstein 😤🤣",
+    "{n}/{max}, alv, deja algo para los demás 😂",
+    "¿{n} de {max}? Queremos pruebas, we 🤣",
+    "Todas, dice… y nosotros le creemos 😌😂",
+    "{n} de {max}. Ya puedes ponerlo en el currículum 😂",
+    "Pleno. Ahora hazlo sin café ☕🤣",
+    "{n}/{max}, maje, qué nivel 🏆",
+    "Ok, ok, {n} de {max}. Te ganaste el respeto 🫡",
+    "{n} de {max} y ni sudó 😮‍💨🔥"
+  ],
+  "alto": [
+    "{n} de {max}, casi presumes completo 😂",
+    "{n} de {max}… esa que falta duele, ¿verdad? 👀",
+    "Con {n} ya puedes presumir, pero bajito 🤣",
+    "{n}/{max}, alv, casi casi 🔥",
+    "{n} de {max}. Te faltó un pelito, we 😭",
+    "{n}, muy bien… no diremos nada de lo que falló 👀😂",
+    "{n} de {max}, digno de foto familiar 😂",
+    "{n}/{max}: listo, pero humano 😌",
+    "Con {n} te dejamos presumir hasta mañana 🤣",
+    "{n} de {max}, qué buen ojo 👏"
+  ],
+  "medio": [
+    "{n} de {max}, ni tan tan ni muy muy 😂",
+    "{n}/{max}: pasaste raspando, pero pasaste 🤣",
+    "{n} de {max}. La otra mitad la dejamos entre nosotros 👀",
+    "{n}, decente, we 😂",
+    "{n} de {max}, vas calentando 🔥",
+    "Con {n} no te corren de la casa 🤣",
+    "{n}/{max}, tu mamá estaría orgullosa… creo 😂",
+    "{n} de {max}. Había tramposas, te la pasamos 😌",
+    "{n}, ahí la llevas, maje 💪"
+  ],
+  "bajo": [
+    "Alv, ¿con los ojos cerrados? 🤣",
+    "{n} son {n}, peor es nada 😂",
+    "Aquí nadie te juzga… bueno, poquito 👀",
+    "{n} de {max}, pero con actitud 💪😂",
+    "Lo importante es la salud, we 🤣",
+    "{n} de {max}. Digamos que estabas distraído 😌",
+    "Fue el internet, ¿verdad? 👀🤣",
+    "{n}/{max}, el video tuvo la culpa 😂",
+    "Con {n} también se vive feliz 🤣",
+    "Hoy no era el día, maje 😭😂"
+  ],
+  "cero": [
+    "Cero, pero con dignidad 🫡😂",
+    "Alv, ¿ni una por accidente? 🤣",
+    "Hasta para fallar todas hay que tener talento 😂",
+    "Aquí nadie te juzga… bueno, poquito 👀",
+    "Cero es un número muy redondito 😌🤣",
+    "Lo tuyo fue venir a acompañarnos, we 😂"
+  ],
+  "bien": [
+    "Esa mera 🎯",
+    "Exacto… ¿o ya sabías? 👀",
+    "Correcto, y sin despeinarte 😎",
+    "Esa era, we 🎯",
+    "Le diste, alv 🔥",
+    "Correcto. Ya presume tranquilo 😂",
+    "Esa es, qué ojo 👀",
+    "Bien ahí, maje 👏",
+    "Sí, señor, esa era ✅",
+    "Correcto. ¿Fue suerte? No preguntamos 🤣"
+  ],
+  "mal": [
+    "Casi… pero no 😂",
+    "Uy, no. Pero con qué seguridad lo dijiste 🤣",
+    "Esa no era, we 😭",
+    "Cerca… en otro universo 😂",
+    "Te agarró la trampa 😈",
+    "No, pero nos hiciste dudar 👀",
+    "Alv, no 🤣",
+    "Esa no, pero se respeta la confianza 😂"
+  ],
+  "nombre": [
+    "{N}, válido ✅",
+    "{N} pasa, ni modo 😂",
+    "{N}, ese no lo teníamos 👀",
+    "{N} cumple, bien ahí 👏",
+    "{N}, aprobado 😌",
+    "{N} entra perfecto ✅"
+  ],
+  "eleccion": [
+    "Dos de esas te las discuto 👀",
+    "Elegiste sin pensarlo, ¿verdad? 🤣",
+    "Con esa elección ya sabemos todo de ti 👀😂",
+    "Valiente, we 😂",
+    "Alguien aquí no está de acuerdo contigo 👀",
+    "Eso dices ahorita, a ver mañana 🤣",
+    "No juzgamos… bueno, tantito 😂",
+    "Polémico, pero va 🤣",
+    "Alv, qué seguridad para elegir 😂",
+    "Yo que tú lo pensaba otra vez 👀",
+    "Ni dudaste, qué miedo 😂",
+    "Eso no se dice en voz alta, maje 🤣"
+  ],
+  "logro": [
+    "¿A la primera? Ajá 👀😂",
+    "No te creo nada 🤣",
+    "Pulso de cirujano, alv 🎯",
+    "Suerte de principiante, we 😂",
+    "Ahora con los ojos cerrados 😈",
+    "Clavadito 🎯 ¿y cuántos intentos no nos cuentas? 👀"
+  ],
+  "debate": [
+    "Anotado 📝 En unas horas vemos quién tenía razón 👀",
+    "Con qué seguridad lo dices 😂 En unas horas sale",
+    "Aquí se armó 🔥 La respuesta sale en unas horas",
+    "Uy, hay gente jurando lo contrario 👀",
+    "Guardamos tu respuesta como evidencia 🤣",
+    "Te vemos en unas horas, we 😈",
+    "Interesante… no decimos nada todavía 🤐",
+    "Buena defensa, abogado 😂",
+    "Alv, qué convencido 🤣 Ya veremos",
+    "Nos quedamos callados para no arruinarlo 🤐😂"
+  ],
+  "respuestas": {
+    "debate": [
+      "En unas horas las ponemos aquí abajo 😈",
+      "Aguanta, salen aquí en unas horas 👀",
+      "Paciencia, we, en unas horas salen aquí 😂"
+    ],
+    "otras": [
+      "Están al final del video y en la descripción, toca «más» 😉",
+      "En la descripción, toca «más»… sin hacer trampa 👀😂",
+      "Al final del video salen todas. No vale adelantar 🤣"
+    ]
+  },
+  "critica": [
+    "Y aun así te quedaste a comentar 👀😂",
+    "Auch 😭😂 anotado",
+    "Nos dolió, pero sobrevivimos 🤣",
+    "Tan aburrido que hasta reseña nos dejaste 😂",
+    "Uy, hoy venimos bravos 👀🤣",
+    "Ok, crítico de cine 🍿😂",
+    "Lo consultaremos con la almohada, we 😂",
+    "Tomamos nota… llorando, pero tomamos nota 😭🤣"
+  ],
+  "bendicion": [
+    "¡Amén! Bendiciones para ti también 🙏",
+    "¡Igualmente! Bendiciones 🙏",
+    "Muchas bendiciones para ti y tu familia 🙏",
+    "Gracias, igualmente 🙏💜",
+    "Amén, un abrazo 🙏"
+  ],
+  "en": [
+    "Thanks for watching! 🙌",
+    "Glad you liked it! 😄",
+    "You have great taste 😌😂",
+    "Appreciate it, thank you! 💜",
+    "Thanks a lot! 🙌",
+    "Happy to have you here! 😄"
+  ],
+  "pt": [
+    "Valeu por assistir! 🙌",
+    "Que bom que você curtiu! 😄",
+    "Valeu pelo carinho! 💜",
+    "Valeu demais! ✨",
+    "Que bom ter você por aqui! 🙌"
+  ],
+  "primero": [
+    "Medalla de oro y ni un trabajo 🥇😂",
+    "¿Vives aquí o qué? 🤣🥇",
+    "Primero, alv, ni el video había terminado 😂",
+    "Puntualito para lo que importa 🥇😂",
+    "Primero aquí, tarde a clases 🤣"
+  ],
+  "mencion": [
+    "Uy, ya lo exhibiste 👀😂",
+    "Eso fue una indirecta, ¿verdad? 🤣",
+    "Ya lo echaste al agua 😂",
+    "A ver si contesta 👀",
+    "Aquí esperamos el pleito 🍿😂"
+  ],
+  "risa": [
+    "🤣🤣",
+    "😂😂😂",
+    "Jajaja no puede ser 🤣",
+    "Jajaja ya somos dos 😂",
+    "Te vas a ir al infierno por reírte, we 🤣",
+    "Jajaja alv 😂",
+    "Se vale reír, aquí no juzgamos 😂",
+    "Jajaja a nosotros también nos ganó 🤣"
+  ],
+  "pedido": [
+    "Buena idea, y ni te vamos a cobrar 😂",
+    "Anotado, jefe 📝🤣",
+    "Esa idea está buena, we 👀",
+    "Nos gusta cómo piensas 😈",
+    "Anotado 📝 Luego no te quejes 😂",
+    "Alv, buena idea 🔥"
+  ],
+  "aprendi": [
+    "Y luego dicen que perder el tiempo aquí no sirve 😌",
+    "Ya tienes tema para la cena 😂",
+    "Úsalo para presumir, we 😎",
+    "Dato inútil desbloqueado 🔓🤣",
+    "A nosotros también nos voló la cabeza 🤯",
+    "De nada, ahora cuéntalo como si siempre lo supiste 🤣"
+  ],
+  "facil": [
+    "Ya salió el presumido 🤣",
+    "Ok, eres de los que saben 😎",
+    "Ajá, «fácil»… ¿y las sacaste todas? 👀",
+    "Fácil, dice 😂 El próximo viene con todo 😈",
+    "Alv, bájale dos rayitas 🤣",
+    "Eso dijeron varios y mira 👀😂",
+    "Ok, genio, te tenemos en la mira 😈",
+    "Lo guardamos para cuando falles uno, we 🤣",
+    "Fácil para ti, que tienes las dos neuronas activas 😂",
+    "Qué humilde, maje 🤣"
+  ],
+  "dificil": [
+    "Era la idea 😈",
+    "Alv, sí nos pasamos un poquito 😂",
+    "Tranqui, a varios les pasó 👀😂",
+    "Lloramos juntos, we 😭🤣",
+    "Con esa se cayeron los valientes 😈",
+    "Duele, pero enseña 😂",
+    "Nos declaramos culpables 🤣",
+    "Nadie dijo que iba a ser bonito 😂"
+  ],
+  "nostalgia": [
+    "Uff, ya nos sentimos viejos 😭😂",
+    "Si lo recuerdas, ya te truena la rodilla 🤣",
+    "Qué tiempos, we 🥹",
+    "Eso sí era vida 📼",
+    "Alv, qué recuerdos 🥹",
+    "No digas la edad, no digas la edad 👀😂",
+    "La mejor época, no se discute 📼"
+  ],
+  "saludo": [
+    "¡Qué onda! Pásale, estás en tu casa 👋",
+    "¡Buenas! Ya te estábamos esperando 😌",
+    "¡Hola, hola! 👋😄",
+    "¡Qué onda, we! 👋",
+    "¡Buenas! ¿Vienes a sufrir con los retos? 😂",
+    "¡Hey! Al fin llegaste 👀😂"
+  ],
+  "saludo-lugar": [
+    "¡Saludos hasta {lugar}! 👋",
+    "Un abrazo hasta {lugar} 🙌",
+    "{lugar} presente, ahora sí empezó la fiesta 🎉",
+    "¡Hasta {lugar} llegamos! 😎🙌",
+    "{lugar} en la casa 🔥"
+  ],
+  "gracias": [
+    "A ti, por aguantarnos 😂",
+    "A ti, we 🙌",
+    "De nada, la cuenta te llega después 🤣",
+    "Para eso estamos 😌",
+    "Gracias a ti por quedarte 💜"
+  ],
+  "elogio": [
+    "Y a nosotros la gente con buen gusto 😌",
+    "Gracias, se aprecia un montón 💜",
+    "Ya me hiciste el día, alv 🥹",
+    "Se nota que sabes de calidad 😌😂",
+    "Gracias, we, de verdad 💜",
+    "Lo vamos a enmarcar 🥹😂",
+    "Tú sí sabes 😎",
+    "Ya nos pusimos rojos 😳😂",
+    "Gracias, maje, así da gusto 🙌"
+  ],
+  "emoji": {
+    "risa": [
+      "🤣🤣",
+      "😂😂😂",
+      "💀😂",
+      "😂🤣"
+    ],
+    "pena": [
+      "🥲🫂",
+      "Ánimo, we 😂",
+      "😭😂",
+      "🫂😅"
+    ],
+    "bien": [
+      "🙌",
+      "💜",
+      "😎🔥",
+      "🫶",
+      "🔥🙌"
+    ]
+  }
+}

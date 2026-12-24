@@ -138,7 +138,7 @@ if (o.diagnostico) {
     if (m.comments_count) {
       try {
         for (const c of await comentarios({ red: 'instagram', id: m.id })) {
-          const d = decidir(c.texto, r.clave, { red: 'instagram' });
+          const d = decidir(c.texto, r.clave, { red: 'instagram', contexto: r.titulo || m.caption });
           const k = c.respondido ? 'ya-respondido' : d.accion === 'responder' ? d.tipo : d.accion === 'telegram' ? 'para-ti' : d.accion === 'nada' ? 'ignorado' : d.accion;
           cuenta[k] = (cuenta[k] || 0) + 1;
         }
@@ -189,7 +189,7 @@ for (const p of publicaciones) {
     if (c.respondido || vistos.has(c.id)) continue;
     revisados++;
     // Qué es (lib/respuestas.mjs): respuesta al reto, saludo, risa, elogio, nostalgia…; spam; o algo que contestas tú
-    const d = decidir(c.texto, p.clave, { red: p.red });
+    const d = decidir(c.texto, p.clave, { red: p.red, contexto: p.titulo });
     tipos[d.tipo || d.accion] = (tipos[d.tipo || d.accion] || 0) + 1;
     // Dudas, correcciones, temas delicados, críticas…: no se contestan solos, te llegan por Telegram (una vez)
     if (d.accion === 'telegram') { if (!avisados.has(c.id) && !o['dry-run']) await avisarDelicado(p, c, { motivo: d.motivo }); console.log(`${p.red} · ${p.titulo} → para ti (${d.motivo})`); continue; }
@@ -204,7 +204,7 @@ for (const p of publicaciones) {
     }
     // Sin repetir: lo dicho en este video, lo reciente de la cuenta y todo lo que ya se le dijo a esta persona
     const yaDichas = persona ? porPersona[persona] || [] : [];
-    const msg = mensaje(d.v, p.clave, { usadas: new Set([...usadas, ...yaDichas]), usuario: c.usuario, contexto: p.titulo });
+    const msg = mensaje(d.v, p.clave, { usadas: new Set([...usadas, ...yaDichas]), usuario: c.usuario });
     if (!msg) { vistos.add(c.id); continue; }
     // Sin el texto ni el nombre de quien comentó: los registros son públicos
     console.log(`${p.red} · ${p.titulo} → ${c.usuario ? msg.replace(c.usuario, '[nombre]') : msg}`);

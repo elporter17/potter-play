@@ -1,8 +1,9 @@
 // Ejemplos de comentarios → qué hace el bot y qué contesta (node --test)
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { decidir, mensaje, firma, BANCO, lugarDe, idioma } from './respuestas.mjs';
+import { decidir, mensaje, puntajeDe, firma, BANCO, lugarDe, idioma } from './respuestas.mjs';
 
+const PUNTAJE8 = { modo: 'puntaje', max: 8 }, PUNTAJE12 = { modo: 'puntaje', max: 12 };
 const PUNTAJE10 = { modo: 'puntaje', max: 10 }, CHARLA = { modo: 'charla' }, DEBATE = { modo: 'debate', revelar: '✅ Las respuestas…' };
 const LETRA = { modo: 'letra', letra: 'B', texto: 'Tegucigalpa' };
 // Lo que una respuesta nunca dice: pedir que comenten, compartan, etiqueten, sigan o jueguen otro
@@ -35,14 +36,42 @@ const CASOS = [
   ['¿y las respuestas?', { modo: 'puntaje', max: 5 }, 'Quiz', 'instagram', 'responder', 'respuestas'],
   ['¿y las respuestas?', DEBATE, '5 retos que dividen a internet', 'facebook', 'responder', 'respuestas'],
   ['1) 9 2) B 3) 12', DEBATE, '5 retos que dividen a internet', 'facebook', 'responder', 'debate'],
-  ['Pizza', CHARLA, '¿Qué prefieres?', 'instagram', 'responder', 'generico'],
+  ['Pizza', CHARLA, '¿Qué prefieres?', 'instagram', 'responder', 'eleccion'],
+  // Comentarios reales de Instagram (diciembre de 2026) que recibían un «Un saludo grande» o «Un abrazo»
+  ['Las 8 100 por ciento real lo juro', PUNTAJE8, 'Sigue la bolita', 'instagram', 'responder', 'puntaje'],
+  ['12\\12 👏👏', PUNTAJE12, 'Adivina las 12 banderas en 2 segundos', 'instagram', 'responder', 'puntaje'],
+  ['High School Musical decía yo que era el último 😂', PUNTAJE8, 'Adivina con emojis', 'instagram', 'responder', 'confusion'],
+  ['Fácil y son ver las opcciones', PUNTAJE8, '¿De quién es la sombra?', 'instagram', 'responder', 'facil'],
+  ['Todo q fasil', PUNTAJE8, 'Cuerdas', 'instagram', 'responder', 'facil'],
+  ['Siguen igual de fáciles xddd', PUNTAJE12, 'Banderas', 'instagram', 'responder', 'facil'],
+  ['Re facil, con x2 lo hize', PUNTAJE12, 'Banderas', 'instagram', 'responder', 'velocidad'],
+  ['Si pude 10', CHARLA, 'Detén el video en 10.00', 'instagram', 'responder', 'logro'],
+  ['D, B, D, C, D, B, A, A.', CHARLA, 'Elige uno, elimina uno', 'instagram', 'responder', 'eleccion'],
+  ['las única 2 que elijjo es pausar el tiempo y retroceder al pasado', CHARLA, '¿Qué prefieres?', 'instagram', 'responder', 'eleccion'],
+  ['3/ los refranes no me se ni 1', PUNTAJE8, 'Adivina con emojis', 'instagram', 'responder', 'puntaje'],
+  ['no es nada fácil', PUNTAJE8, 'x', 'instagram', 'responder', 'dificil'],
+  // Lo que no se entiende: por Telegram en Instagram, «me gusta» en Facebook
+  ['mi primo vive por ahí', CHARLA, 'x', 'instagram', 'telegram', 'no lo entendí bien'],
+  ['mi primo vive por ahí', CHARLA, 'x', 'facebook', 'like', 'generico'],
+  ['8/8 y no hice trampa', PUNTAJE8, 'x', 'instagram', 'responder', 'puntaje'],
+  ['no me gustó', PUNTAJE8, 'x', 'instagram', 'responder', 'critica'],
+  ['soy muy malo para esto', PUNTAJE8, 'x', 'instagram', 'responder', 'dificil'],
+  ['mi hijo de 5 años sacó 6', PUNTAJE8, 'x', 'instagram', 'telegram', 'habla de su familia'],
+  ['Saludos de mi mamá', CHARLA, 'x', 'instagram', 'responder', 'saludo'],
+  ['Todas mis amigas fallaron', PUNTAJE8, 'x', 'instagram', 'telegram', 'no lo entendí bien'],
+  ['Yo tengo 8 perros', PUNTAJE8, 'x', 'instagram', 'telegram', 'no lo entendí bien'],
+  ['ninguna me gusta', CHARLA, 'x', 'instagram', 'telegram', 'no lo entendí bien'],
+  ['la 3 estaba mal', PUNTAJE8, 'x', 'instagram', 'telegram', 'corrección o desacuerdo'],
+  ['yo pensé que la 3 estaba mal', PUNTAJE8, 'x', 'instagram', 'telegram', 'corrección o desacuerdo'],
+  ['Siempre suben lo mismo, qué aburrido', CHARLA, 'x', 'instagram', 'responder', 'critica'],
+  ['Qué aburrido, son unos idiotas', CHARLA, 'x', 'instagram', 'telegram', 'insulto o crítica'],
   ['🔥🔥🔥', CHARLA, 'x', 'facebook', 'like', 'emoji'],
   ['🔥🔥🔥', CHARLA, 'x', 'instagram', 'responder', 'emoji'],
   ['ok', CHARLA, 'x', 'facebook', 'like', 'emoji'],
   // Lo que contestas tú (Telegram) y lo que no se toca
   ['Eso es falso, el dato está mal', CHARLA, 'x', 'instagram', 'telegram', 'corrección o desacuerdo'],
   ['Que asco de gobierno', CHARLA, 'x', 'facebook', 'telegram', 'tema delicado'],
-  ['Qué video tan aburrido', CHARLA, 'x', 'facebook', 'telegram', 'insulto o crítica'],
+  ['Qué video tan aburrido', CHARLA, 'x', 'facebook', 'responder', 'critica'],
   ['Eres un idiota', PUNTAJE10, 'x', 'facebook', 'telegram', 'insulto o crítica'],
   ['Mándame tu pack', CHARLA, 'x', 'instagram', 'telegram', 'contenido sexual'],
   ['Gana dinero desde casa, escríbeme al WhatsApp', CHARLA, 'x', 'facebook', 'nada', 'spam (promoción)'],
@@ -53,11 +82,11 @@ const CASOS = [
 
 test('cada comentario de ejemplo cae en lo esperado y, si se contesta, la respuesta no pide nada', () => {
   for (const [texto, clave, titulo, red, accion, tipo] of CASOS) {
-    const d = decidir(texto, clave, { red });
+    const d = decidir(texto, clave, { red, contexto: titulo });
     assert.equal(d.accion, accion, `«${texto}»: ${JSON.stringify(d)}`);
     assert.equal(d.tipo || d.motivo, tipo, `«${texto}»: ${JSON.stringify(d)}`);
     if (d.accion === 'responder') {
-      const m = mensaje(d.v, clave, { contexto: titulo });
+      const m = mensaje(d.v, clave);
       assert.ok(m && m.length > 0, `«${texto}» sin respuesta`);
       assert.doesNotMatch(m, PIDE, `«${texto}» → «${m}»`);
     }
@@ -68,6 +97,25 @@ test('el puntaje usa el número que dijo la persona', () => {
   const d = decidir('saqué 7 de 10', PUNTAJE10, { red: 'instagram' });
   assert.deepEqual(d.v, { puntaje: 7 });
   for (let i = 0; i < 20; i++) { const m = mensaje(d.v, PUNTAJE10); assert.ok(!/\{|\}/.test(m), m); }
+});
+
+test('puntajes como los escribe la gente', () => {
+  for (const [t, max, n] of [['todas', 8, 8], ['Todas bien', 8, 8], ['saqué todas', 8, 8], ['las 8', 8, 8], ['cinco', 8, 5], ['solo fallé la última', 8, 7], ['me equivoqué en una', 8, 7], ['fallé 2', 8, 6], ['todas menos una', 8, 7], ['Saqué todas menos la 3', 8, 7], ['Ninguna 😭', 8, 0], ['0', 8, 0], ['7 😮‍💨', 8, 7], ['12/12', 10, 12], ['8 de 8 facilito', 8, 8]])
+    assert.equal(puntajeDe(t, max)?.n, n, t);
+  for (const t of ['casi todas', 'la 3 estaba mal', 'perdí en la 4', 'a mi hijo de 6 le gustó mucho verlo', 'quiero la parte 2', 'no me salieron todas'])
+    assert.equal(puntajeDe(t, 8), null, t);
+});
+
+test('cada caso del banco se reconoce por sus propias palabras y tiene varias frases', () => {
+  for (const c of BANCO.casos) {
+    assert.ok(c.frases.length >= 4, c.id);
+    for (const p of c.palabras) assert.equal(decidir(`${p}`, CHARLA, { red: 'instagram' }).tipo, c.id, `${c.id}: «${p}»`);
+  }
+});
+
+test('ninguna respuesta queda con huecos sin llenar ni usa palabras que el dueño no quiso', () => {
+  for (let n = 0; n <= 10; n++) for (let i = 0; i < 40; i++) assert.doesNotMatch(mensaje({ puntaje: n }, PUNTAJE10), /[{}]|undefined/);
+  assert.doesNotMatch(JSON.stringify({ ...BANCO, _nota: '' }), /no jodas|carajo|un saludo grande/i);
 });
 
 test('el saludo nombra el lugar', () => {
@@ -106,7 +154,8 @@ test('con el nombre delante tampoco se repite la frase (Facebook)', () => {
 });
 
 test('ninguna frase del banco pide comentar, compartir, etiquetar ni jugar otro', () => {
-  const frases = (x) => (Array.isArray(x) ? x : x && typeof x === 'object' ? Object.values(x).flatMap(frases) : []);
-  for (const f of frases(BANCO)) assert.doesNotMatch(f, PIDE, f);
+  const frases = (x) => (typeof x === 'string' ? [x] : Array.isArray(x) ? x.flatMap(frases) : x && typeof x === 'object' ? Object.values(x).flatMap(frases) : []);
+  const { _nota, ...banco } = BANCO;
+  for (const f of frases(banco)) assert.doesNotMatch(f, PIDE, f);
   assert.ok(frases(BANCO).length > 150, `solo ${frases(BANCO).length} frases`);
 });
